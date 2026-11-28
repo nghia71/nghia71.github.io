@@ -41,6 +41,8 @@ The cup's puzzles are like the YOUR TURN puzzles at the end of every *Four Roads
 
 Mira must carry a medicine bottle on a 22-minute walk. The medicine must stay between 4 °C and 6 °C. Two insulated bags were tested earlier, in the same weather, with the bottle starting at 5 °C: in the **linen** bag the medicine stayed safe for **26 minutes**, and in the **dry wool** bag for **32 minutes**. After that time, nothing guarantees that it stays safe. The bag stays tightly closed.
 
+<p style="text-align:center"><img src="/img/mystical-egg/ch01-bags.png" alt="The two tested bags: linen, 26 minutes; dry wool, 32 minutes" style="max-width:420px;width:100%"></p>
+
 Mira plans to take the bottle out of its 5 °C storage, put it in the bag, then spend 6 minutes on the porch checking her straps and tying her bootlaces before setting off. The porch is as warm as the trail.
 
 a) With this plan, which bag should Mira choose, and at most how many extra minutes could she stop along the way?
@@ -66,6 +68,8 @@ b) She keeps the bottle in storage while she gets ready, and puts it in the line
 A round iron bar lies horizontally on two supports at its ends. The straight line through the centres of its two ends is the reference line. At first, the middle of the bar is **3 mm below** the reference line. The smith turns the bar half a turn about its own length (the ends stay where they are) and measures again: now the middle is **1 mm below** the line.
 
 The bar has a built-in bend: at first it curves downward, and after the half turn it curves upward. Its own weight also makes it sag downward by the same amount both times.
+
+<p style="text-align:center"><img src="/img/mystical-egg/ch03-bar.png" alt="The bar before and after turning, with close-ups of the middle: 3 mm and 1 mm below the reference line" style="max-width:520px;width:100%"></p>
 
 a) How many millimetres are the built-in bend and the sag from the bar's weight?
 
@@ -93,6 +97,8 @@ To study a river, Sedge puts in a float with two identical metal plates hanging 
 * The pull is proportional to the **square** of the water's speed relative to the float (double the speed, four times the pull).
 * In the steady motion, the two pulls are equal and opposite.
 
+<p style="text-align:center"><img src="/img/mystical-egg/ch02-float.png" alt="The float with its upper and lower plates; float 10 cm/s, upper layer 40 cm/s, lower layer unknown" style="max-width:600px;width:100%"></p>
+
 a) Which way does the lower layer flow, and how fast, relative to the bank?
 
 b) Now hang several identical plates side by side in the lower layer (their pulls add up). The float is held still relative to the bank, then let go. At least how many lower plates make it start drifting **upstream**?
@@ -109,6 +115,8 @@ When the float is held still, what is each layer's speed relative to the float?
 a) Relative to the float, the upper layer moves downstream at 40 − 10 = 30 cm/s, so the lower layer must move upstream at 30 cm/s relative to the float. Relative to the bank: **upstream at 30 − 10 = 20 cm/s**.
 
 b) With the float held still, the speeds are 40 and 20 cm/s. The upper plate pulls (40/20)² = 4 times as hard as each lower plate. Four lower plates only balance it, so at least **5 plates** are needed.
+
+<p style="text-align:center"><img src="/img/mystical-egg/ch02-float-answer.png" alt="Water speeds relative to the bank (40 and 20) and relative to the float (30 and 30)" style="max-width:600px;width:100%"></p>
 </details>
 
 A full answer in the cup looks like the answers above: the result, plus the few steps that show why.
