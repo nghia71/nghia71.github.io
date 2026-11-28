@@ -12,7 +12,11 @@ This page is the club's live index, for every role: where the roster and every t
 <strong>Next Sunday session: Sunday 6 December, 7:00–8:30 AM Pacific Standard Time (PST), which is 8:00–9:30 AM in Victoria/B.C. Students present their perfect-score solutions from the team tests sat from 22 November to 5 December.</strong>
 <p>Every problem on which a team scored full marks is presented once, by one team. When several teams solved it, the best-written solution is chosen, and the problems are shared out so that as many teams as possible present. Retakes count too: full marks on a second or third attempt earn an invitation. The Attempt column shows which attempt the solution comes from. Allow about 5 minutes per problem. <em>Provisional until Saturday 5 December:</em> a team that sits a team test by then and scores full marks on a problem will be added to this list, and problems may be moved so that as many teams as possible present. Teams that sit a test on Sunday 6 December are not invited this time.</p>
 <h3>7:00–7:45 AM: Levels T1 and T2</h3>
-<p>No problems yet: the T1 and T2 tests of 29 November to 5 December will fill this part.</p>
+<div class="ls-wrap"><table class="ls-table">
+<thead><tr><th class="ls-num">#</th><th>Problem (team test)</th><th>Attempt</th><th>Presenting team</th><th>Region</th></tr></thead>
+<tbody>
+<tr><td class="ls-num">1</td><td>Chapter 1: T1 Problem 3</td><td>1st</td><td><strong>T209</strong></td><td>FR</td></tr>
+</tbody></table></div>
 <h3>7:45–8:30 AM: Levels T3 and T4</h3>
 <div class="ls-wrap"><table class="ls-table">
 <thead><tr><th class="ls-num">#</th><th>Problem (team test)</th><th>Attempt</th><th>Presenting team</th><th>Region</th></tr></thead>
@@ -31,7 +35,7 @@ This page is the club's live index, for every role: where the roster and every t
 
 Chủ nhật 6/12, 7:00–8:30 sáng giờ Pacific Standard Time (PST), tức 8:00–9:30 sáng giờ Victoria/B.C.: học sinh trình bày các lời giải đạt điểm tuyệt đối trong các bài thi đội thi từ ngày 22/11 đến ngày 5/12. Mỗi bài có đội đạt điểm tối đa được trình bày một lần, bởi một đội. Khi nhiều đội cùng giải được một bài, chúng tôi chọn lời giải viết tốt nhất và chia các bài sao cho nhiều đội được trình bày nhất: nếu một đội có hai bài trong danh sách và một đội chưa được mời cũng đạt điểm tối đa ở một trong hai bài đó, bài đó được chuyển cho đội kia. Bài thi lại cũng được tính: đạt điểm tối đa ở lần thi thứ hai hoặc thứ ba vẫn được mời. Cột "Attempt" cho biết bài giải đến từ lần thi thứ mấy (1st, 2nd, 3rd). Mỗi bài khoảng 5 phút.
 
-* **7:00–7:45:** T1 và T2 (chưa có bài; các bài thi T1, T2 từ 29/11 đến 5/12 sẽ được thêm vào).
+* **7:00–7:45:** T1 và T2 (bảng ở trên, 1 bài; các bài thi T1, T2 từ 29/11 đến 5/12 sẽ được thêm vào).
 * **7:45–8:30:** T3 và T4 (bảng ở trên, 5 bài).
 
 Danh sách này còn tạm thời cho đến hết thứ Bảy 5/12: đội nào thi một bài thi đội trước ngày đó và đạt điểm tối đa ở một bài sẽ được thêm vào danh sách, và các bài có thể được chia lại để nhiều đội được trình bày nhất. Các đội thi vào Chủ nhật 6/12 lần này không được mời.
