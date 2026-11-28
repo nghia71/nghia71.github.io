@@ -30,7 +30,7 @@ The year has two semesters: **September to December**, ending with the [semester
 | US / Canada, East Coast (EC) | Mr. Son | [sonhho@gmail.com](mailto:sonhho@gmail.com) |
 | US / Canada, West Coast (WC) | Ms. Ngoc Anh | [tranngocanh0910@gmail.com](mailto:tranngocanh0910@gmail.com) |
 
-You can also write to Ms. Quynh Anh ([vquynhanh80@gmail.com](mailto:vquynhanh80@gmail.com)), or join the club's mailing list, [mcc-school-year-2026-2027@googlegroups.com](https://groups.google.com/g/mcc-school-year-2026-2027).
+You can also join the club's mailing list, [mcc-school-year-2026-2027@googlegroups.com](https://groups.google.com/g/mcc-school-year-2026-2027).
 
 ## Entrance test results
 
@@ -65,7 +65,7 @@ Teams that joined during the year, newest first. Each team sits two papers on it
 | Bờ Đông Mỹ/Canada (EC) | Anh Sơn | [sonhho@gmail.com](mailto:sonhho@gmail.com) |
 | Bờ Tây Mỹ/Canada (WC) | Cô Ngọc Anh | [tranngocanh0910@gmail.com](mailto:tranngocanh0910@gmail.com) |
 
-Có thể liên hệ thêm Cô Quỳnh Anh ([vquynhanh80@gmail.com](mailto:vquynhanh80@gmail.com)), hoặc tham gia danh sách thư của câu lạc bộ, [mcc-school-year-2026-2027@googlegroups.com](https://groups.google.com/g/mcc-school-year-2026-2027).
+Có thể tham gia thêm danh sách thư của câu lạc bộ, [mcc-school-year-2026-2027@googlegroups.com](https://groups.google.com/g/mcc-school-year-2026-2027).
 
 **Kết quả thi đầu vào** của các đội mới vào giữa năm nằm trong bảng *Entrance test results* ở trên: Day 1, Day 2 là điểm hai ngày thi, Average là điểm trung bình; từ 51 điểm trở lên là đạt level đó. Bảng ghi tên đội (hoặc mã đội, Team ID, nếu đội chưa đặt tên) và mã học sinh (Student ID), không ghi tên học sinh.
 

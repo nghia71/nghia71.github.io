@@ -16,7 +16,7 @@ Important links (note that you have to be a registered member of our club in ord
 
 [**Lecture Zoom link**](https://us06web.zoom.us/meeting/register/LpAttYMHS0mR_eJOTMG9aQ) - for this, you have to register before January 12.
 
-**Q&A**: If you would like to ask questions, propose something, please contact by email: **Ms. Le Ngoc Ha** [lengocha45@gmail.com](mailto:lengocha45@gmail.com), or **Ms. Tran Ngoc Anh** [tranngocanh0910@gmail.com](mailto:tranngocanh0910@gmail.com).
+**Q&A**: If you would like to ask questions, propose something, please contact by email: **Ms. Tran Ngoc Anh** [tranngocanh0910@gmail.com](mailto:tranngocanh0910@gmail.com).
 
 ## [2024-2025 Individual Standings](./24-25-individual-standings.md)
 
@@ -24,11 +24,11 @@ Important links (note that you have to be a registered member of our club in ord
 
 ## [2024-2025 Club Operation Organizers](#b-club-operation-organizers)
 
-1. Ms Le Ngoc Ha (FR): She is the representative of the group. She will be the first contact when you have any question for the club, whatever it is. If you are willing to volunteer for certain activities of the club, please contact her.
+1. The group representative (FR) was the first contact for any question about the club, and for families willing to volunteer.
 
-2. Ms Tran Ngoc Anh (US) substitutes Ms Le Ngoc Ha when needed or provides help to parents/students when assigned to.
+2. Ms Tran Ngoc Anh (US) substitutes the group representative when needed or provides help to parents/students when assigned to.
 
-3. Mr Le Anh Tuan (UK) leads the effort to draft, adjust, and update rules and procedures how the club functions. Mr Le Anh Tuan also substitutes Ms Le Ngoc Ha when needed.
+3. Mr Le Anh Tuan (UK) leads the effort to draft, adjust, and update rules and procedures how the club functions. Mr Le Anh Tuan also substitutes the group representative when needed.
 
 4. Parents volunteer to participate to grade submissions:
 - Mr. Dinh Xuan Quyen (FR): is responsible for organize volunteer parents for grading of students’ individual and team tests. He has the final word on reviewing graded results in case of dispute.
