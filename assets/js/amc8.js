@@ -12,7 +12,7 @@
 
   // ------------------------------------------------------------ network
   function post(body) {
-    body.id = S.id; body.pin = S.pin;
+    if (S.teacher) body.view = S.teacher; else { body.id = S.id; body.pin = S.pin; }
     return fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })
       .then(function (r) { return r.json(); })
       .then(function (j) { if (j.state && j.state.now) S.offset = j.state.now - Date.now(); return j; });
@@ -52,7 +52,9 @@
   function typeset(node) { return window.MathJax && MathJax.typesetPromise ? MathJax.typesetPromise([node]) : Promise.resolve(); }
   function mmss(ms) { ms = Math.max(0, ms); var s = Math.floor(ms / 1000); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
   var ERR = { signin: 'Student ID or PIN not recognised.', notToday: 'This test opens only on its booked day.', notBooked: 'This test is not booked for you.',
-              paper: 'This paper is not ready yet.', server: 'Server error — please try again in a minute.' };
+              paper: 'This paper is not ready yet.', server: 'Server error — please try again in a minute.',
+              viewExpired: 'This view link has expired. Make a new one from the menu (AMC 8 mock > See as a student).',
+              readOnly: 'Read-only view: nothing can be started or changed here.' };
 
   // ------------------------------------------------------------ sign-in and test list
   function signIn(e) {
@@ -80,6 +82,7 @@
     tests.forEach(function (x) {
       var tr = el('tr'), status, btn = null;
       if (x.phase === 'done') { status = 'Finished — ' + x.score + '/25'; btn = ['View results', function () { openResult(x.paper); }]; }
+      else if (S.teacher) status = x.phase !== 'ready' ? 'In progress' : !x.ready ? 'Paper not ready yet' : x.today ? 'Open today' : x.past ? 'Missed' : 'Opens on its day';
       else if (x.phase !== 'ready') { status = 'In progress'; btn = ['Resume', function () { openPaper(x.paper); }]; }
       else if (!x.ready) status = 'Paper not ready yet';
       else if (x.today) { status = 'Open today'; btn = ['Start', function () { confirmStart(x.paper); }]; }
@@ -387,6 +390,20 @@
       Array.prototype.forEach.call(document.querySelectorAll('details.amc8-sol'), function (d) { d.open = true; });
       window.print();
     };
+    var vt = /[?&]view=([0-9a-f]{64})/.exec(location.search);
+    if (vt) {   // Nghia's read-only view of one student, from the menu link
+      S.teacher = vt[1];
+      $('amc8-out').textContent = 'Close view'; $('amc8-out').onclick = function () { location.href = location.pathname; };
+      msg('Signing in…');
+      post({ action: 'status' }).then(function (j) {
+        if (!j.ok) { msg(ERR[j.error] || j.error); show('amc8-signin'); return; }
+        S.id = j.id; S.name = j.name; msg('');
+        var b = el('div', { cls: 'note amc8-noprint' }, '<strong>Read-only view</strong> of this student\'s page, exactly as the student sees it. Nothing can be started or changed.');
+        $('amc8-list').insertBefore(b, $('amc8-list').firstChild);
+        renderList(j.tests);
+      }, function () { msg('Cannot reach the server.'); });
+      return;
+    }
     var saved = null; try { saved = JSON.parse(sessionStorage.getItem('amc8') || 'null'); } catch (x) {}
     if (saved) { $('amc8-id').value = saved.id; $('amc8-pin').value = saved.pin; signIn(); }
     else {
