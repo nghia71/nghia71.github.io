@@ -46,6 +46,7 @@
     S.view = id;
     ['amc8-signin', 'amc8-list', 'amc8-run', 'amc8-result'].forEach(function (x) { $(x).hidden = x !== id; });
     $('amc8-info').hidden = !(id === 'amc8-signin' || id === 'amc8-list');   // programme information: not during a test or on results
+    $('amc8-fame').hidden = $('amc8-info').hidden || !$('amc8-fame').innerHTML;
   }
   function msg(t) { $('amc8-msg').innerHTML = t || ''; }
   function typeset(node) { return window.MathJax && MathJax.typesetPromise ? MathJax.typesetPromise([node]) : Promise.resolve(); }
@@ -345,9 +346,41 @@
     });
   }
 
+  // ------------------------------------------------------------ Hall of Fame (public: no sign-in, IDs and regions only)
+  var LV = { dhr: 'Distinguished Honor Roll', hr: 'Honor Roll', ar: 'Achievement Roll' };
+  function paperName(p) { var m = /^R(\d)-T(\d)$/.exec(p); return m ? 'Round ' + m[1] + ', Test ' + m[2] : p; }
+  function loadFame() {
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'fame' }) })
+      .then(function (r) { return r.json(); })
+      .then(function (f) {
+        if (!f || !f.ok) return;
+        var s = f.standard, h = ['<h2>Hall of Fame</h2>'];
+        h.push('<p>First-try scores out of 25 on each mock test, by student ID and region. The honor rolls use the ' + s.year +
+          ' AMC 8 cut-offs: <span class="amc8-lv amc8-lv-dhr">' + LV.dhr + '</span> ' + s.dhr + ' or more, <span class="amc8-lv amc8-lv-hr">' +
+          LV.hr + '</span> ' + s.hr + ' or more, <span class="amc8-lv amc8-lv-ar">' + LV.ar + '</span> ' + s.ar + ' or more. A test appears here once it is finished.</p>');
+        if (!f.papers.length) h.push('<p><em>The Hall of Fame opens when the first mock test has been taken.</em></p>');
+        f.papers.forEach(function (p) {
+          h.push('<h3>' + paperName(p.paper) + ' <span class="amc8-hint">(' + p.taken + ' student' + (p.taken === 1 ? '' : 's') + ')</span></h3>');
+          if (p.perfect.length) h.push('<p><span class="amc8-star">&#9733;</span> <strong>Perfect 25:</strong> ' + p.perfect.join(', ') + '</p>');
+          h.push('<table class="amc8-table"><thead><tr><th>Rank</th><th>Student</th><th>Region</th><th>Score</th><th>Honor roll</th></tr></thead><tbody>');
+          p.top.forEach(function (r) {
+            h.push('<tr><td class="amc8-num">' + r.rank + '</td><td><strong>' + r.sid + '</strong></td><td>' + (r.region || '') + '</td><td class="amc8-num">' +
+              r.score + '</td><td>' + (r.level ? '<span class="amc8-lv amc8-lv-' + r.level + '">' + LV[r.level] + '</span>' : '') + '</td></tr>');
+          });
+          h.push('</tbody></table>');
+          ['dhr', 'hr', 'ar'].forEach(function (k) {
+            if (p[k].length) h.push('<p><span class="amc8-lv amc8-lv-' + k + '">' + LV[k] + '</span> ' + p[k].join(', ') + '</p>');
+          });
+        });
+        $('amc8-fame').innerHTML = h.join('');
+        $('amc8-fame').hidden = $('amc8-info').hidden;
+      }, function () {});
+  }
+
   // ------------------------------------------------------------ boot
   document.addEventListener('DOMContentLoaded', function () {
     $('amc8-form').onsubmit = signIn;
+    loadFame();
     $('amc8-out').onclick = signOut;
     $('amc8-back').onclick = function () { show('amc8-list'); refreshList(); };
     $('amc8-print').onclick = function () {
