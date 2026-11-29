@@ -16,6 +16,7 @@ This page is the club's live index, for every role: where the roster and every t
 <thead><tr><th class="ls-num">#</th><th>Problem (team test)</th><th>Attempt</th><th>Presenting team</th><th>Region</th></tr></thead>
 <tbody>
 <tr><td class="ls-num">1</td><td>Chapter 1: T1 Problem 3</td><td>1st</td><td><strong>T209</strong></td><td>FR</td></tr>
+<tr><td class="ls-num">2</td><td>Chapter 4: T1 Problem 1</td><td>2nd</td><td><strong>Les deux Gourmands</strong></td><td>FR</td></tr>
 </tbody></table></div>
 <h3>7:45–8:30 AM: Levels T3 and T4</h3>
 <div class="ls-wrap"><table class="ls-table">
