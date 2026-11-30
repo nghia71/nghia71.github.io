@@ -19,6 +19,7 @@ This page is the club's live index, for every role: where the roster and every t
 <tr><td class="ls-num">2</td><td>Chapter 4: T1 Problem 1</td><td>2nd</td><td><strong>Les deux Gourmands</strong></td><td>FR</td></tr>
 <tr><td class="ls-num">3</td><td>Chapter 4: T2 Problem 5</td><td>3rd</td><td><strong>T107</strong></td><td>VN</td></tr>
 <tr><td class="ls-num">4</td><td>Chapter 5: T2 Problem 1</td><td>1st</td><td><strong>Baguette</strong></td><td>WC</td></tr>
+<tr><td class="ls-num">5</td><td>Chapter 3: T1 Problem 3</td><td>1st</td><td><strong>Tortoises</strong></td><td>UK</td></tr>
 </tbody></table></div>
 <h3>7:45–8:30 AM: Levels T3 and T4</h3>
 <div class="ls-wrap"><table class="ls-table">
@@ -38,7 +39,7 @@ This page is the club's live index, for every role: where the roster and every t
 
 Chủ nhật 6/12, 7:00–8:30 sáng giờ Pacific Standard Time (PST), tức 8:00–9:30 sáng giờ Victoria/B.C.: học sinh trình bày các lời giải đạt điểm tuyệt đối trong các bài thi đội thi từ ngày 22/11 đến ngày 5/12. Mỗi bài có đội đạt điểm tối đa được trình bày một lần, bởi một đội. Khi nhiều đội cùng giải được một bài, chúng tôi chọn lời giải viết tốt nhất và chia các bài sao cho nhiều đội được trình bày nhất: nếu một đội có hai bài trong danh sách và một đội chưa được mời cũng đạt điểm tối đa ở một trong hai bài đó, bài đó được chuyển cho đội kia. Bài thi lại cũng được tính: đạt điểm tối đa ở lần thi thứ hai hoặc thứ ba vẫn được mời. Cột "Attempt" cho biết bài giải đến từ lần thi thứ mấy (1st, 2nd, 3rd). Mỗi bài khoảng 5 phút.
 
-* **7:00–7:45:** T1 và T2 (bảng ở trên, 4 bài; các bài thi T1, T2 từ 29/11 đến 5/12 sẽ được thêm vào).
+* **7:00–7:45:** T1 và T2 (bảng ở trên, 5 bài; các bài thi T1, T2 từ 29/11 đến 5/12 sẽ được thêm vào).
 * **7:45–8:30:** T3 và T4 (bảng ở trên, 5 bài).
 
 Danh sách này còn tạm thời cho đến hết thứ Bảy 5/12: đội nào thi một bài thi đội trước ngày đó và đạt điểm tối đa ở một bài sẽ được thêm vào danh sách, và các bài có thể được chia lại để nhiều đội được trình bày nhất. Các đội thi vào Chủ nhật 6/12 lần này không được mời.
