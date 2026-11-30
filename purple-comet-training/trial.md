@@ -14,7 +14,7 @@ description: Try the Purple Comet training page with your Student ID and PIN
 #pct input[type=text],#pct input[type=password],#pct select{font-size:1em;padding:5px 8px;max-width:260px;width:100%}
 #pct button{font-size:1em;padding:6px 14px;margin:8px 8px 0 0;cursor:pointer}
 #pct .msg{color:#b3261e;margin-top:8px}
-#pct .timer{position:sticky;top:0;background:#fffaf0;border:1px solid #f2cc60;border-radius:8px;padding:6px 12px;font-weight:700;z-index:5}
+#pct .timer{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fffaf0;border:1px solid #f2cc60;border-radius:8px;padding:6px 12px;font-weight:700;z-index:5}
 #pct .prob{border:1px solid #d0d7de;border-radius:10px;padding:12px 16px;margin:12px 0}
 #pct .pn{font-weight:700}
 #pct .ansrow{margin-top:8px}#pct .ansrow input{width:110px}
@@ -63,7 +63,9 @@ Try the page the club will use for Purple Comet training from January. It works 
     if (window.renderMathInElement) renderMathInElement(el, { delimiters: [{ left: '\\[', right: '\\]', display: true }, { left: '\\(', right: '\\)', display: false }], output: 'html', throwOnError: false });
     else setTimeout(function () { math(el); }, 300);
   }
-  function show(html) { root.innerHTML = html; math(root); }
+  function show(html) { clearTimers(); root.innerHTML = html; math(root); }   // every new screen stops the old screen's timers
+  function bar(label) { return '<div class="timer"><span>' + label + '</span><span id="tm"></span></div>'; }
+  function tick(id, ms) { var el = document.getElementById(id); if (el) el.textContent = mmss(ms) + ' left'; }
   function msg(t) { var m = root.querySelector('.msg'); if (m) m.textContent = t || ''; }
   function clearTimers() { clearInterval(timer); clearInterval(poll); timer = poll = null; }
   function now() { return Date.now() + offset; }
@@ -135,14 +137,15 @@ Try the page the club will use for Purple Comet training from January. It works 
     var who = s.members.map(function (m) { return esc(m.id) + ': ' + (m.section ? 'section ' + m.section : '—') + (rd.indexOf(m.id) >= 0 ? ' ✓ ready' : ''); }).join(' · ');
     var rb = s.mySection ? '<p><button id="rdy">' + (s.myReady ? 'Not ready yet' : 'Ready to start') + '</button> ' +
       (s.myReady ? 'Waiting for the others. ' : '') + 'When every member is ready, the working time starts at once.</p>' : '';
-    show('<div class="timer" id="tm"></div><div class="box"><b>5-minute preview.</b> Read the whole paper, then choose your section. ' +
+    show(bar('Preview') + '<div class="box"><b>5-minute preview.</b> Read the whole paper, then choose your section. ' +
       (s.mySection ? 'Your section: <b>' + s.mySection + '</b>. You can still change it until the preview ends; then it is locked.' : 'You can change your choice until the preview ends; then it is locked.') + '<div>' + secs + '</div>' + rb + '<p style="font-size:.9em">' + who + '</p><div class="msg"></div></div>' +
       s.problems.map(function (p) { return '<div class="prob"><span class="pn">Problem ' + p.n + '.</span> ' + p.st + '</div>'; }).join(''));
     root.querySelectorAll('button[data-sec]').forEach(function (b) { b.onclick = function () {
       api({ action: 'choose', section: b.getAttribute('data-sec') }).then(function (r) { r.ok ? refresh() : msg(r.error); }); }; });
     var rdy = document.getElementById('rdy');
     if (rdy) rdy.onclick = function () { rdy.disabled = true; api({ action: 'ready', ready: !s.myReady }).then(function (r) { r.ok ? refresh() : msg(r.error); }); };
-    timer = setInterval(function () { var left = s.previewEnd - now(); document.getElementById('tm').textContent = 'Preview: ' + mmss(left) + ' left';
+    tick('tm', s.previewEnd - now());
+    timer = setInterval(function () { var left = s.previewEnd - now(); tick('tm', left);
       if (left <= 0) refresh(); }, 500);
     poll = setInterval(refresh, 5000);
   }
@@ -156,14 +159,15 @@ Try the page the club will use for Purple Comet training from January. It works 
   function work(s) {
     var others = s.members.filter(function (m) { return (s.done || []).indexOf(m.id) < 0; }).map(function (m) { return esc(m.id); });
     if (!s.mySection || s.myDone) {
-      show('<div class="timer" id="tm"></div><div class="box">' + (s.myDone ? 'You have finished; your answers are locked.' : 'You did not choose a section during the preview, so you have no problems to answer.') +
+      show(bar('Working time') + '<div class="box">' + (s.myDone ? 'You have finished; your answers are locked.' : 'You did not choose a section during the preview, so you have no problems to answer.') +
         ' Your teammates can still work' + (others.length ? ' (still working: ' + others.join(', ') + ')' : '') + '; the results appear when everyone has finished or the time is up.' +
         (s.myDone ? '' : '<p><button id="fin">I\'m finished</button></p>') + '<div class="msg"></div></div>');
       finBtn(s);
-      timer = setInterval(function () { var left = s.end - now(); document.getElementById('tm').textContent = 'Time left: ' + mmss(left); if (left <= 0) refresh(); }, 1000);
+      tick('tm', s.end - now());
+      timer = setInterval(function () { var left = s.end - now(); tick('tm', left); if (left <= 0) refresh(); }, 1000);
       poll = setInterval(refresh, 10000); return;
     }
-    show('<div class="timer" id="tm"></div><div class="box">Section ' + s.mySection + '. Type whole numbers only; each answer is saved as you type. Teammates in the same section share these boxes. <button id="fin">I\'m finished</button><div class="msg"></div></div>' +
+    show(bar('Working time · Section ' + s.mySection) + '<div class="box">Section ' + s.mySection + '. Type whole numbers only; each answer is saved as you type. Teammates in the same section share these boxes. <button id="fin">I\'m finished</button><div class="msg"></div></div>' +
       s.problems.map(function (p) { var v = s.teamAnswers && s.teamAnswers[p.n] !== undefined ? s.teamAnswers[p.n] : '';
         return '<div class="prob"><span class="pn">Problem ' + p.n + '.</span> ' + p.st +
           '<div class="ansrow">Answer: <input type="text" inputmode="numeric" data-n="' + p.n + '" value="' + esc(v) + '"><span class="saved" id="sv' + p.n + '"></span></div></div>'; }).join(''));
@@ -176,7 +180,8 @@ Try the page the club will use for Purple Comet training from January. It works 
         deb[n] = setTimeout(function () { save(n, inp.value, inp); }, 700);
       });
     });
-    timer = setInterval(function () { var left = s.end - now(); document.getElementById('tm').textContent = 'Time left: ' + mmss(left);
+    tick('tm', s.end - now());
+    timer = setInterval(function () { var left = s.end - now(); tick('tm', left);
       if (left <= 0) { clearTimers(); setTimeout(refresh, 3000); } }, 500);
     poll = setInterval(function () {
       api({ action: 'state' }).then(function (n) {
@@ -219,10 +224,13 @@ Try the page the club will use for Purple Comet training from January. It works 
       var b = document.getElementById('again'); if (b) b.onclick = function () { lobbyChoice({ me: r.me, open: true, attempts: r.attempt }); };
     });
   }
+  var seq = 0;
   function refresh() {
     clearTimers();
     if (!token) return signIn();
+    var mine = ++seq;
     api({ action: 'state' }).then(function (s) {
+      if (mine !== seq) return;   // a newer request is on its way; drawing this one would start a second set of timers
       if (!s.ok) { token = null; try { sessionStorage.removeItem('pcTrialToken'); } catch (e) {} return signIn(); }
       offset = s.now - Date.now(); lastState = s;
       if (s.phase === 'none') return lobbyChoice(s);
