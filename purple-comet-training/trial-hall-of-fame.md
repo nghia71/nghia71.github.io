@@ -6,7 +6,6 @@ description: Results of the Purple Comet training trial
 
 <style>
 #hof table{border-collapse:collapse;width:100%;margin:10px 0 24px}#hof td,#hof th{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
-#hof th{background:#f6f8fa}
 </style>
 
 # Purple Comet training — trial Hall of Fame
