@@ -1,0 +1,75 @@
+---
+title: Purple Comet training — team weeks
+permalink: /purple-comet-training/team-weeks
+description: The team weeks of the Purple Comet training, 25 January – 28 March 2027
+---
+
+# Purple Comet training: the team weeks
+
+From **week 3 (25 January) to week 11 (28 March)**, every week brings one new Middle School set and one new High School set, sat by **teams of 1 to 6**. Weeks 10 and 11 are the **dress rehearsals**, the closest match to the real contest. Teams are formed on the contest page each week, so they can change from one week to the next.
+
+## Week by week
+
+<div class="ls-wrap" markdown="0">
+<table class="ls-table">
+<thead><tr><th class="ls-num">Week</th><th>Dates (your own time zone)</th><th>What</th><th>Sit the set</th><th>After the week</th></tr></thead>
+<tbody>
+{% for w in site.data.pc_training.weeks %}{% if w.kind != "eval" %}<tr>
+<td class="ls-num">{{ w.n }}</td><td>{{ w.when_en }}</td><td>{{ w.what_en }}</td>
+<td>{% if w.page %}<a href="{{ w.page }}">Contest page</a>{% else %}—{% endif %}</td>
+<td>{% if w.solutions %}<a href="{{ w.solutions }}">Solutions</a>{% endif %}{% if w.results %}{% if w.solutions %} · {% endif %}<a href="{{ w.results }}">Results</a>{% endif %}{% unless w.solutions or w.results %}—{% endunless %}</td>
+</tr>{% endif %}
+{% endfor %}</tbody>
+</table>
+</div>
+
+Each week runs from Monday 00:00 to Sunday 23:59 in your own time zone. The contest page link appears in the table during the week; the solutions and results links appear on the Monday after.
+
+## Forming a team
+
+* **Choose your teammates** using the [evaluation results](/purple-comet-training/evaluation), the [Hall of Fame](/purple-comet-training/results) and your first-semester results. Teams may mix students from different chapter-test teams, levels and countries.
+* **1 to 6 members.** A team of one or two is fine.
+* **Middle School or High School.** A Middle School team has only Middle School students. Any team with a High School student sits the High School paper. A Middle School student may sit both sets of a week, with two different teams.
+* **A new team every week, if you like.** Nothing carries over: each week you create the team again on the contest page. A result stays with the team that sat it.
+
+## Sitting the week's set
+
+The steps are on the main page ([how a sitting works](/purple-comet-training#how-a-sitting-works)). In short:
+
+1. **Agree on a time** with your teammates, any time in the week.
+2. Everyone **signs in** on the contest page. One of you chooses the paper and **creates the team**, then sends the **5-letter code** to the others, who **join** with it.
+3. When everyone is in, any member presses **Start**. Nobody can join after Start.
+4. In the **5-minute preview**, read the whole paper and agree who takes which section; each member then locks a section.
+5. Work for **60 minutes (Middle School) or 90 minutes (High School)**. Answers are saved as you type; the team's answer is the last one entered by anyone on the team.
+
+Your team sits each week's set **once**.
+
+## After the week
+
+On Monday the contest page shows the official answers, the full solutions and your team's report: the team's number of correct answers, and each member's section, problems attempted, problems correct and percentage correct. The week's results go on the [Hall of Fame](/purple-comet-training/results).
+
+<details class="vn" markdown="1">
+<summary>🇻🇳 Tiếng Việt (click to expand)</summary>
+
+Từ **tuần 3 (25/1) đến tuần 11 (28/3)**, mỗi tuần có một đề Middle School mới và một đề High School mới, làm theo **đội từ 1 đến 6 em**. Tuần 10 và 11 là **tổng duyệt**, sát với cuộc thi thật nhất. Đội được lập trên trang thi mỗi tuần, nên có thể đổi từ tuần này sang tuần khác. Mỗi tuần tính từ 0:00 thứ Hai đến 23:59 Chủ nhật theo giờ địa phương. Đường dẫn tới trang thi có trong bảng trong suốt tuần; lời giải và kết quả có vào thứ Hai tuần sau.
+
+**Lập đội**
+
+* **Chọn bạn cùng đội** dựa vào [kết quả vòng đánh giá](/purple-comet-training/evaluation), [Bảng vàng](/purple-comet-training/results) và kết quả học kỳ 1. Đội có thể gồm các em từ nhiều đội thi chương, nhiều cấp độ và nhiều nước.
+* **1 đến 6 em**; đội một hai người cũng được.
+* **Middle School hay High School:** đội Middle School chỉ gồm học sinh Middle School; đội có học sinh High School thì làm đề High School. Học sinh Middle School được làm cả hai đề của một tuần, với hai đội khác nhau.
+* **Mỗi tuần một đội mới, nếu muốn:** không có gì giữ lại từ tuần trước; mỗi tuần các em tạo đội lại trên trang thi. Kết quả thuộc về đội đã làm bài.
+
+**Làm đề của tuần** (các bước chi tiết ở [trang chính](/purple-comet-training#how-a-sitting-works)):
+
+1. **Hẹn giờ** với các bạn, lúc nào trong tuần cũng được.
+2. Mọi người **đăng nhập** trang thi. Một em chọn đề, **tạo đội** và gửi **mã đội 5 ký tự** cho các bạn để **vào đội**.
+3. Khi đủ người, bất kỳ thành viên nào bấm **Start**. Sau khi bắt đầu thì không ai vào thêm được.
+4. Trong **5 phút xem đề**, đọc toàn bộ đề và thống nhất ai làm phần nào; rồi mỗi em khoá một phần.
+5. Làm bài **60 phút (MS) hoặc 90 phút (HS)**. Đáp số được lưu ngay khi gõ; đáp án của đội là đáp số được nhập sau cùng, bất kể ai nhập.
+
+Mỗi đội làm đề của mỗi tuần **một lần**.
+
+**Sau mỗi tuần:** thứ Hai trang thi hiện đáp án chính thức, lời giải đầy đủ và báo cáo của đội: số câu đúng của đội, và với từng thành viên là phần đã làm, số bài đã trả lời, số bài đúng và tỉ lệ đúng. Kết quả của tuần lên [Bảng vàng](/purple-comet-training/results).
+
+</details>
