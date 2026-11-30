@@ -1,32 +1,32 @@
 ---
-title: Purple Comet training — mocks
+title: Purple Comet training — the weekly sets
 permalink: /purple-comet-training/mocks
 ---
 
-# Purple Comet training: the mocks
+# Purple Comet training: the weekly sets
 
-Six mocks, every two weeks on a Sunday, from 8:00 AM US Pacific time: 60 minutes for Middle School, 90 minutes for High School. Rules, times in other cities and how to sign up are on the [Purple Comet training](/purple-comet-training) page.
+Eleven weeks, from 11 January to 28 March 2027, each with one new Middle School set (20 problems, 60 minutes) and one new High School set (30 problems, 90 minutes). How to form a team and sit a set is explained step by step on the [Purple Comet training](/purple-comet-training#how-to-take-part) page.
 
-**On the day**, the links to open the paper and to submit your team's answers appear in the table, shortly before 8:00 AM Pacific. **After the mock**, the table shows which Purple Comet year was used, with the paper, the answer key and the solutions.
+**During the week**, the contest page link appears in the table. **After the week** (on Monday), the table links to that week's solutions and results.
 
 <div class="ls-wrap" markdown="0">
 <table class="ls-table">
-<thead><tr><th class="ls-num">Mock</th><th>Date</th><th>Middle School</th><th>High School</th><th>Solutions</th></tr></thead>
+<thead><tr><th class="ls-num">Week</th><th>Dates</th><th>What</th><th>Sit the set</th><th>After the week</th></tr></thead>
 <tbody>
-{% for m in site.data.pc_training.mocks %}<tr>
-<td class="ls-num">{{ m.n }}</td>
-<td>{{ m.when_en }}{% if m.year %}<br><small>Purple Comet {{ m.year }}</small>{% endif %}{% if m.note_en != "" %}<br><small>{{ m.note_en }}</small>{% endif %}</td>
-<td>{% if m.start_ms %}<a href="{{ m.start_ms }}">Open the paper</a> · <a href="{{ m.submit_ms }}">Submit answers</a>{% elsif m.paper_ms %}<a href="{{ m.paper_ms }}">Paper</a>{% if m.key_ms %} · <a href="{{ m.key_ms }}">Answer key</a>{% endif %}{% else %}—{% endif %}</td>
-<td>{% if m.start_hs %}<a href="{{ m.start_hs }}">Open the paper</a> · <a href="{{ m.submit_hs }}">Submit answers</a>{% elsif m.paper_hs %}<a href="{{ m.paper_hs }}">Paper</a>{% if m.key_hs %} · <a href="{{ m.key_hs }}">Answer key</a>{% endif %}{% else %}—{% endif %}</td>
-<td>{% if m.solutions %}<a href="{{ m.solutions }}">Solutions</a>{% else %}—{% endif %}</td>
+{% for w in site.data.pc_training.weeks %}<tr>
+<td class="ls-num">{{ w.n }}</td><td>{{ w.when_en }}</td><td>{{ w.what_en }}</td>
+<td>{% if w.page %}<a href="{{ w.page }}">Contest page</a>{% else %}—{% endif %}</td>
+<td>{% if w.solutions %}<a href="{{ w.solutions }}">Solutions</a>{% endif %}{% if w.results %}{% if w.solutions %} · {% endif %}<a href="{{ w.results }}">Results</a>{% endif %}{% unless w.solutions or w.results %}—{% endunless %}</td>
 </tr>
 {% endfor %}</tbody>
 </table>
 </div>
 
+Before January, try the page with the [trial](/purple-comet-training/trial).
+
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
-Sáu buổi thi thử, hai tuần một lần vào Chủ nhật, bắt đầu 8:00 sáng giờ Pacific: MS 60 phút, HS 90 phút. Quy định, giờ ở các nơi và cách đăng ký nằm ở trang [Luyện thi Purple Comet](/purple-comet-training). **Trong ngày thi**, đường dẫn mở đề và nộp đáp số của đội hiện trong bảng trên, ngay trước 8:00 sáng giờ Pacific. **Sau buổi thi**, bảng ghi năm đề Purple Comet đã dùng, kèm đề, đáp án và lời giải.
+Mười một tuần, từ 11/1 đến 28/3/2027, mỗi tuần một đề Middle School mới (20 bài, 60 phút) và một đề High School mới (30 bài, 90 phút). Cách lập đội và làm đề được hướng dẫn từng bước ở trang [Luyện thi Purple Comet](/purple-comet-training#how-to-take-part). **Trong tuần**, đường dẫn tới trang thi hiện trong bảng trên. **Sau mỗi tuần** (thứ Hai), bảng có đường dẫn tới lời giải và kết quả của tuần đó. Trước tháng 1, các em có thể làm quen với trang thi bằng [bài thi thử](/purple-comet-training/trial).
 
 </details>
