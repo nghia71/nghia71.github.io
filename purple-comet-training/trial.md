@@ -130,10 +130,10 @@ Try the page the club will use for Purple Comet training from January. It works 
   }
   function preview(s) {
     var secs = Object.keys(s.sections).map(function (k) { var r = s.sections[k];
-      return '<button data-sec="' + k + '"' + (s.mySection ? ' disabled' : '') + '>Section ' + k + ': problems ' + r[0] + '–' + r[1] + '</button>'; }).join('');
+      return '<button data-sec="' + k + '"' + (Number(s.mySection) === Number(k) ? ' style="font-weight:700;outline:2px solid #137333"' : '') + '>Section ' + k + ': problems ' + r[0] + '–' + r[1] + (Number(s.mySection) === Number(k) ? ' ✓' : '') + '</button>'; }).join('');
     var who = s.members.map(function (m) { return esc(m.id) + ': ' + (m.section ? 'section ' + m.section : '—'); }).join(' · ');
     show('<div class="timer" id="tm"></div><div class="box"><b>5-minute preview.</b> Read the whole paper, then choose your section. ' +
-      (s.mySection ? 'Your section: <b>' + s.mySection + '</b> (locked).' : 'Your choice is final.') + '<div>' + secs + '</div><p style="font-size:.9em">' + who + '</p><div class="msg"></div></div>' +
+      (s.mySection ? 'Your section: <b>' + s.mySection + '</b>. You can still change it until the preview ends; then it is locked.' : 'You can change your choice until the preview ends; then it is locked.') + '<div>' + secs + '</div><p style="font-size:.9em">' + who + '</p><div class="msg"></div></div>' +
       s.problems.map(function (p) { return '<div class="prob"><span class="pn">Problem ' + p.n + '.</span> ' + p.st + '</div>'; }).join(''));
     root.querySelectorAll('button[data-sec]').forEach(function (b) { b.onclick = function () {
       api({ action: 'choose', section: b.getAttribute('data-sec') }).then(function (r) { r.ok ? refresh() : msg(r.error); }); }; });
