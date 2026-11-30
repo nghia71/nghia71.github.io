@@ -75,10 +75,10 @@ The trial, the evaluation rounds and the team weeks all use the same contest pag
 1. **Sign in** on the contest page with your Student ID and PIN.
 2. **Form your team.** One student chooses the paper (Middle School or High School) and creates the team. The page shows a **5-letter team code**; teammates sign in and join with it. A team has 1 to 6 members, and **everyone must join before Start**: once the team has started, nobody can join it. To sit alone, create a team and start it without teammates.
 3. **Start.** Any member presses **Start**. The clock starts for the whole team at that moment.
-4. **5-minute preview.** Everyone sees the whole paper. Each member chooses a section and may change it as often as they like until the preview ends; then it is locked. Several members may choose the same section. A member who has not chosen a section by the end of the preview cannot answer.
+4. **5-minute preview.** Everyone sees the whole paper. Each member chooses a section and may change it as often as they like until the preview ends; then it is locked. Several members may choose the same section. A member who has not chosen a section by the end of the preview cannot answer. When a member has chosen, they may press **Ready to start**; when **every** member is ready, the preview ends at once and the working time begins (a member who changes section must press Ready again).
 5. **Working time: 60 minutes (Middle School) or 90 minutes (High School).** Each member sees only their own section, with an answer box under each problem. **Each answer is saved as you type it**; there is no Submit button. Members in the same section share the same boxes and see each other's answers within a few seconds.
 6. **The team's answer** to each problem is **the last answer entered by anyone on the team** before time is up. Agree before you change an answer.
-7. When the time is up, the page closes the answer boxes. You do not need to do anything else.
+7. **Finishing early.** A member who has nothing more to do presses **I'm finished**; their answers are then locked, and teammates carry on. When **every** member has finished, the sitting ends at once and the results appear. Otherwise, when the time is up, the page closes the answer boxes; you do not need to do anything else.
 
 Use whatever you like to talk to each other during a sitting: a call, a chat, the same room. The club does not use Zoom for the training.
 
@@ -136,10 +136,10 @@ Chương trình gồm ba phần, mỗi phần một trang riêng:
 1. **Đăng nhập** trang thi bằng mã học sinh và mã PIN.
 2. **Lập đội:** một em chọn đề (MS hay HS) và tạo đội; trang hiện **mã đội gồm 5 ký tự**, các bạn đăng nhập và vào đội bằng mã đó. Đội có 1 đến 6 em; **mọi người phải vào đội trước khi bấm Start**, đội đã bắt đầu thì không ai vào thêm được. Muốn làm một mình thì tạo đội rồi bắt đầu luôn.
 3. **Bắt đầu:** bất kỳ thành viên nào bấm **Start**; đồng hồ chạy cho cả đội từ lúc đó.
-4. **5 phút xem đề:** cả đội xem toàn bộ đề, rồi mỗi em chọn một phần; em đổi được bao nhiêu lần cũng được cho đến khi hết 5 phút, rồi phần được khoá lại. Nhiều em có thể chọn cùng một phần. Em nào chưa chọn phần khi hết 5 phút thì không trả lời được.
+4. **5 phút xem đề:** cả đội xem toàn bộ đề, rồi mỗi em chọn một phần; em đổi được bao nhiêu lần cũng được cho đến khi hết 5 phút, rồi phần được khoá lại. Nhiều em có thể chọn cùng một phần. Em nào chưa chọn phần khi hết 5 phút thì không trả lời được. Chọn phần xong, em có thể bấm **Ready to start** (sẵn sàng); khi **tất cả** thành viên đều sẵn sàng, phần xem đề kết thúc ngay và thời gian làm bài bắt đầu (em nào đổi phần thì phải bấm sẵn sàng lại).
 5. **Thời gian làm bài: 60 phút (MS) hoặc 90 phút (HS).** Mỗi em chỉ thấy phần của mình. **Đáp số được lưu ngay khi gõ**, không có nút Nộp bài. Các em cùng phần dùng chung ô và thấy đáp số của nhau sau vài giây.
 6. **Đáp án của đội** cho mỗi bài là **đáp số được nhập sau cùng, bất kể ai nhập**, trước khi hết giờ. Hãy thống nhất trước khi sửa.
-7. Hết giờ, trang tự đóng các ô đáp số; không cần làm gì thêm.
+7. **Làm xong sớm:** em nào không còn gì để làm thì bấm **I'm finished** (xong); đáp số của em được khoá lại, các bạn trong đội vẫn làm tiếp. Khi **tất cả** thành viên đều bấm xong, buổi thi kết thúc ngay và kết quả hiện ra. Nếu không, hết giờ trang tự đóng các ô đáp số; không cần làm gì thêm.
 
 Trong lúc làm bài các em liên lạc với nhau bằng cách nào cũng được. Câu lạc bộ không dùng Zoom cho phần luyện thi.
 

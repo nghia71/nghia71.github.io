@@ -25,8 +25,8 @@ The steps are the ones on the main page ([how a sitting works](/purple-comet-tra
 
 1. Sign in on the contest page with your Student ID and PIN.
 2. Choose your paper and **create a team without inviting anyone**: you are a team of one.
-3. Press **Start**. During the 5-minute preview, read the whole paper and **choose one section**: the one that stretches you.
-4. Work on your section for the full 60 or 90 minutes. Each answer is saved as you type it.
+3. Press **Start**. During the 5-minute preview, read the whole paper and **choose one section**: the one that stretches you. Press **Ready to start** if you want to begin before the 5 minutes are up.
+4. Work on your section for up to 60 or 90 minutes. Each answer is saved as you type it. If you are done early, press **I'm finished**: your answers are locked and your results appear at once.
 
 You sit each round **once**. A Middle School student may also sit the High School paper of the same round, as a separate sitting.
 
@@ -58,8 +58,8 @@ Chương trình bắt đầu bằng **hai vòng đánh giá cá nhân**, ở tu�
 
 1. Đăng nhập trang thi bằng mã học sinh và mã PIN.
 2. Chọn đề và **tạo đội mà không mời ai**: em là đội một người.
-3. Bấm **Start**. Trong 5 phút xem đề, đọc toàn bộ đề và **chọn một phần**: phần khiến em phải cố gắng.
-4. Làm phần đó trong đủ 60 hoặc 90 phút; đáp số được lưu ngay khi gõ.
+3. Bấm **Start**. Trong 5 phút xem đề, đọc toàn bộ đề và **chọn một phần**: phần khiến em phải cố gắng. Muốn bắt đầu trước khi hết 5 phút thì bấm **Ready to start**.
+4. Làm phần đó trong tối đa 60 hoặc 90 phút; đáp số được lưu ngay khi gõ. Làm xong sớm thì bấm **I'm finished**: đáp số được khoá lại và kết quả hiện ra ngay.
 
 Mỗi vòng em làm **một lần**. Học sinh Middle School có thể làm thêm đề High School của cùng vòng, như một lần làm riêng.
 

@@ -26,7 +26,7 @@ description: Try the Purple Comet training page with your Student ID and PIN
 
 # Purple Comet training — trial
 
-Try the page the club will use for Purple Comet training from January. It works like a real sitting: sign in with your **Student ID and PIN**, sit alone or form an instant team of up to 6 with your friends, see the whole paper for 5 minutes, choose your section, then work for **60 minutes (Middle School, 20 problems)** or **90 minutes (High School, 30 problems)**. Every answer is a whole number and is saved as soon as you type it; the team's answer to a problem is the last one entered by anyone on the team.
+Try the page the club will use for Purple Comet training from January. It works like a real sitting: sign in with your **Student ID and PIN**, sit alone or form an instant team of up to 6 with your friends, see the whole paper for 5 minutes, choose your section, then work for **60 minutes (Middle School, 20 problems)** or **90 minutes (High School, 30 problems)**. Every answer is a whole number and is saved as soon as you type it; the team's answer to a problem is the last one entered by anyone on the team. When every member presses **Ready to start**, the preview ends at once; when every member presses **I'm finished**, the sitting ends at once.
 
 * You can take the trial **as often as you like**, alone or with different teams. Every sitting goes on the Hall of Fame with its attempt number (1 for your first sitting, 2 for your second, …).
 * **No AI of any kind.** Calculators are fine.
@@ -35,7 +35,7 @@ Try the page the club will use for Purple Comet training from January. It works 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
-Đây là trang thi mà câu lạc bộ sẽ dùng để luyện thi Purple Comet từ tháng 1. Bài thi thử diễn ra như một buổi thi thật: đăng nhập bằng **mã học sinh và mã PIN**, làm một mình hoặc lập đội ngay với bạn bè (tối đa 6 em), xem toàn bộ đề trong 5 phút, chọn phần của mình, rồi làm bài trong **60 phút (Middle School, 20 bài)** hoặc **90 phút (High School, 30 bài)**. Mọi đáp số là số nguyên và được lưu ngay khi gõ; đáp án của đội cho mỗi bài là đáp số được nhập sau cùng, bất kể ai nhập.
+Đây là trang thi mà câu lạc bộ sẽ dùng để luyện thi Purple Comet từ tháng 1. Bài thi thử diễn ra như một buổi thi thật: đăng nhập bằng **mã học sinh và mã PIN**, làm một mình hoặc lập đội ngay với bạn bè (tối đa 6 em), xem toàn bộ đề trong 5 phút, chọn phần của mình, rồi làm bài trong **60 phút (Middle School, 20 bài)** hoặc **90 phút (High School, 30 bài)**. Mọi đáp số là số nguyên và được lưu ngay khi gõ; đáp án của đội cho mỗi bài là đáp số được nhập sau cùng, bất kể ai nhập. Khi mọi thành viên bấm **Ready to start** (sẵn sàng), phần xem đề kết thúc ngay; khi mọi thành viên bấm **I'm finished** (xong), buổi thi kết thúc ngay.
 
 **Lập đội:** một em tạo đội và nhận mã đội gồm 5 ký tự, rồi gửi mã cho các bạn; mỗi bạn đăng nhập và vào đội bằng mã đó. Mọi người phải vào đội trước khi bấm Start. Học sinh High School không được vào đội Middle School.
 
@@ -131,15 +131,20 @@ Try the page the club will use for Purple Comet training from January. It works 
   function preview(s) {
     var secs = Object.keys(s.sections).map(function (k) { var r = s.sections[k];
       return '<button data-sec="' + k + '"' + (Number(s.mySection) === Number(k) ? ' style="font-weight:700;outline:2px solid #137333"' : '') + '>Section ' + k + ': problems ' + r[0] + '–' + r[1] + (Number(s.mySection) === Number(k) ? ' ✓' : '') + '</button>'; }).join('');
-    var who = s.members.map(function (m) { return esc(m.id) + ': ' + (m.section ? 'section ' + m.section : '—'); }).join(' · ');
+    var rd = s.ready || [];
+    var who = s.members.map(function (m) { return esc(m.id) + ': ' + (m.section ? 'section ' + m.section : '—') + (rd.indexOf(m.id) >= 0 ? ' ✓ ready' : ''); }).join(' · ');
+    var rb = s.mySection ? '<p><button id="rdy">' + (s.myReady ? 'Not ready yet' : 'Ready to start') + '</button> ' +
+      (s.myReady ? 'Waiting for the others. ' : '') + 'When every member is ready, the working time starts at once.</p>' : '';
     show('<div class="timer" id="tm"></div><div class="box"><b>5-minute preview.</b> Read the whole paper, then choose your section. ' +
-      (s.mySection ? 'Your section: <b>' + s.mySection + '</b>. You can still change it until the preview ends; then it is locked.' : 'You can change your choice until the preview ends; then it is locked.') + '<div>' + secs + '</div><p style="font-size:.9em">' + who + '</p><div class="msg"></div></div>' +
+      (s.mySection ? 'Your section: <b>' + s.mySection + '</b>. You can still change it until the preview ends; then it is locked.' : 'You can change your choice until the preview ends; then it is locked.') + '<div>' + secs + '</div>' + rb + '<p style="font-size:.9em">' + who + '</p><div class="msg"></div></div>' +
       s.problems.map(function (p) { return '<div class="prob"><span class="pn">Problem ' + p.n + '.</span> ' + p.st + '</div>'; }).join(''));
     root.querySelectorAll('button[data-sec]').forEach(function (b) { b.onclick = function () {
       api({ action: 'choose', section: b.getAttribute('data-sec') }).then(function (r) { r.ok ? refresh() : msg(r.error); }); }; });
+    var rdy = document.getElementById('rdy');
+    if (rdy) rdy.onclick = function () { rdy.disabled = true; api({ action: 'ready', ready: !s.myReady }).then(function (r) { r.ok ? refresh() : msg(r.error); }); };
     timer = setInterval(function () { var left = s.previewEnd - now(); document.getElementById('tm').textContent = 'Preview: ' + mmss(left) + ' left';
       if (left <= 0) refresh(); }, 500);
-    poll = setInterval(refresh, 15000);
+    poll = setInterval(refresh, 5000);
   }
   function save(n, v, el) {
     pending[n] = true;
@@ -149,14 +154,20 @@ Try the page the club will use for Purple Comet training from January. It works 
     }).catch(function () { delete pending[n]; var sp = document.getElementById('sv' + n); if (sp) sp.textContent = 'not saved — check your connection'; });
   }
   function work(s) {
-    if (!s.mySection) {
-      show('<div class="box">You did not choose a section during the preview, so you have no problems to answer. Your teammates can still work; results appear when the time is up.</div>');
-      timer = setInterval(function () { if (s.end - now() <= 0) refresh(); }, 2000); return;
+    var others = s.members.filter(function (m) { return (s.done || []).indexOf(m.id) < 0; }).map(function (m) { return esc(m.id); });
+    if (!s.mySection || s.myDone) {
+      show('<div class="timer" id="tm"></div><div class="box">' + (s.myDone ? 'You have finished; your answers are locked.' : 'You did not choose a section during the preview, so you have no problems to answer.') +
+        ' Your teammates can still work' + (others.length ? ' (still working: ' + others.join(', ') + ')' : '') + '; the results appear when everyone has finished or the time is up.' +
+        (s.myDone ? '' : '<p><button id="fin">I\'m finished</button></p>') + '<div class="msg"></div></div>');
+      finBtn(s);
+      timer = setInterval(function () { var left = s.end - now(); document.getElementById('tm').textContent = 'Time left: ' + mmss(left); if (left <= 0) refresh(); }, 1000);
+      poll = setInterval(refresh, 10000); return;
     }
-    show('<div class="timer" id="tm"></div><div class="box">Section ' + s.mySection + '. Type whole numbers only; each answer is saved as you type. Teammates in the same section share these boxes.</div>' +
+    show('<div class="timer" id="tm"></div><div class="box">Section ' + s.mySection + '. Type whole numbers only; each answer is saved as you type. Teammates in the same section share these boxes. <button id="fin">I\'m finished</button><div class="msg"></div></div>' +
       s.problems.map(function (p) { var v = s.teamAnswers && s.teamAnswers[p.n] !== undefined ? s.teamAnswers[p.n] : '';
         return '<div class="prob"><span class="pn">Problem ' + p.n + '.</span> ' + p.st +
           '<div class="ansrow">Answer: <input type="text" inputmode="numeric" data-n="' + p.n + '" value="' + esc(v) + '"><span class="saved" id="sv' + p.n + '"></span></div></div>'; }).join(''));
+    finBtn(s);
     var deb = {};
     root.querySelectorAll('input[data-n]').forEach(function (inp) {
       inp.addEventListener('input', function () {
@@ -179,6 +190,15 @@ Try the page the club will use for Purple Comet training from January. It works 
         });
       });
     }, 10000);
+  }
+  function finBtn(s) {
+    var b = document.getElementById('fin'); if (!b) return;
+    b.onclick = function () {
+      if (Object.keys(pending).length || [].some.call(root.querySelectorAll('.saved'), function (x) { return x.textContent === '…'; })) return msg('Wait a moment: an answer is still being saved.');
+      var solo = s.members.length === 1;
+      if (!confirm(solo ? 'Finish now? Your answers will be locked and the sitting ends.' : 'Finish now? Your answers will be locked. The sitting ends when every member has finished or the time is up.')) return;
+      b.disabled = true; api({ action: 'finish' }).then(function (r) { r.ok ? refresh() : (b.disabled = false, msg(r.error)); });
+    };
   }
   function results() {
     clearTimers();

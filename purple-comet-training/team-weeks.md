@@ -39,8 +39,8 @@ The steps are on the main page ([how a sitting works](/purple-comet-training#how
 1. **Agree on a time** with your teammates, any time in the week.
 2. Everyone **signs in** on the contest page. One of you chooses the paper and **creates the team**, then sends the **5-letter code** to the others, who **join** with it.
 3. When everyone is in, any member presses **Start**. Nobody can join after Start.
-4. In the **5-minute preview**, read the whole paper and agree who takes which section; each member chooses a section and may change it until the preview ends, when it locks.
-5. Work for **60 minutes (Middle School) or 90 minutes (High School)**. Answers are saved as you type; the team's answer is the last one entered by anyone on the team.
+4. In the **5-minute preview**, read the whole paper and agree who takes which section; each member chooses a section and may change it until the preview ends, when it locks. When everyone has pressed **Ready to start**, the working time begins at once.
+5. Work for **60 minutes (Middle School) or 90 minutes (High School)**. Answers are saved as you type; the team's answer is the last one entered by anyone on the team. When every member has pressed **I'm finished**, the sitting ends at once.
 
 Your team sits each week's set **once**.
 
@@ -65,8 +65,8 @@ Từ **tuần 3 (25/1) đến tuần 11 (28/3)**, mỗi tuần có một đề M
 1. **Hẹn giờ** với các bạn, lúc nào trong tuần cũng được.
 2. Mọi người **đăng nhập** trang thi. Một em chọn đề, **tạo đội** và gửi **mã đội 5 ký tự** cho các bạn để **vào đội**.
 3. Khi đủ người, bất kỳ thành viên nào bấm **Start**. Sau khi bắt đầu thì không ai vào thêm được.
-4. Trong **5 phút xem đề**, đọc toàn bộ đề và thống nhất ai làm phần nào; mỗi em chọn một phần và đổi được cho đến khi hết 5 phút, lúc đó phần được khoá lại.
-5. Làm bài **60 phút (MS) hoặc 90 phút (HS)**. Đáp số được lưu ngay khi gõ; đáp án của đội là đáp số được nhập sau cùng, bất kể ai nhập.
+4. Trong **5 phút xem đề**, đọc toàn bộ đề và thống nhất ai làm phần nào; mỗi em chọn một phần và đổi được cho đến khi hết 5 phút, lúc đó phần được khoá lại. Khi mọi người đều bấm **Ready to start**, thời gian làm bài bắt đầu ngay.
+5. Làm bài **60 phút (MS) hoặc 90 phút (HS)**. Đáp số được lưu ngay khi gõ; đáp án của đội là đáp số được nhập sau cùng, bất kể ai nhập. Khi mọi thành viên đều bấm **I'm finished**, buổi thi kết thúc ngay.
 
 Mỗi đội làm đề của mỗi tuần **một lần**.
 
