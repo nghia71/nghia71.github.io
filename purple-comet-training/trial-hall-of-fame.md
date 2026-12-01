@@ -10,12 +10,14 @@ description: Results of the Purple Comet training trial
 
 # Purple Comet training — trial Hall of Fame
 
+{% include pc-hof-nav.html here="trial" %}
+
 Results of the [trial](/purple-comet-training/trial). Each line is one sitting: the number of correct answers and the share of attempted answers that were correct. Students may sit the trial several times; the **attempt** column shows which sitting it was (1 = first sitting), and repeat sittings are marked in the team lists, because by then the student has seen the solutions. Students are listed by Student ID only. This page is cleared before the January evaluation rounds.
 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
-Kết quả của [bài thi thử](/purple-comet-training/trial). Mỗi dòng là một lần làm: số câu đúng và tỉ lệ đúng trên số câu đã trả lời; với mỗi đội, kèm danh sách thành viên. Các em được làm thử nhiều lần; cột **lần** cho biết đó là lần làm thứ mấy (1 = lần đầu), vì từ lần thứ hai các em đã xem lời giải. Chỉ ghi mã học sinh. Trang này sẽ được xoá trước các vòng đánh giá tháng 1.
+Chương trình có ba Bảng vàng: bài thi thử (trang này), [các vòng đánh giá](/purple-comet-training/evaluation-hall-of-fame) và [các tuần thi đội](/purple-comet-training/results). Kết quả của [bài thi thử](/purple-comet-training/trial). Mỗi dòng là một lần làm: số câu đúng và tỉ lệ đúng trên số câu đã trả lời; với mỗi đội, kèm danh sách thành viên. Các em được làm thử nhiều lần; cột **lần** cho biết đó là lần làm thứ mấy (1 = lần đầu), vì từ lần thứ hai các em đã xem lời giải. Chỉ ghi mã học sinh. Trang này sẽ được xoá trước các vòng đánh giá tháng 1.
 
 </details>
 

@@ -6,6 +6,8 @@ description: Results of the two individual evaluation rounds of the Purple Comet
 
 # Purple Comet training: evaluation Hall of Fame
 
+{% include pc-hof-nav.html here="evaluation" %}
+
 The results of the two individual [evaluation rounds](/purple-comet-training/evaluation), published on the Monday after each round: **Evaluation 1** on 18 January, **Evaluation 2** on 25 January. Students are shown by **Student ID only**, never by name.
 
 * **Both rounds together** comes first, one line per student and paper. Students who took harder sections come first (the two section numbers added up), then by the number of correct answers, then by the percentage correct.
@@ -14,7 +16,7 @@ The results of the two individual [evaluation rounds](/purple-comet-training/eva
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
-Kết quả của hai [vòng đánh giá cá nhân](/purple-comet-training/evaluation), công bố vào thứ Hai sau mỗi vòng: **vòng 1** ngày 18/1, **vòng 2** ngày 25/1. Chỉ ghi **mã học sinh**, không bao giờ ghi tên.
+Chương trình có ba Bảng vàng: [bài thi thử](/purple-comet-training/trial-hall-of-fame), các vòng đánh giá (trang này) và [các tuần thi đội](/purple-comet-training/results). Kết quả của hai [vòng đánh giá cá nhân](/purple-comet-training/evaluation), công bố vào thứ Hai sau mỗi vòng: **vòng 1** ngày 18/1, **vòng 2** ngày 25/1. Chỉ ghi **mã học sinh**, không bao giờ ghi tên.
 
 * **Cả hai vòng cộng lại** ở trên cùng, mỗi em một dòng cho mỗi đề. Em làm phần khó hơn đứng trước (cộng số thứ tự phần của hai vòng), sau đó xếp theo số câu đúng, rồi theo tỉ lệ đúng.
 * **Từng vòng** ở bên dưới, xếp hạng trong từng phần. Học sinh Middle School làm thêm đề High School được ghi "(MS)" trong bảng High School.

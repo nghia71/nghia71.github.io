@@ -1,11 +1,13 @@
 ---
-title: Purple Comet training — Hall of Fame
+title: Purple Comet training — team weeks Hall of Fame
 permalink: /purple-comet-training/results
 ---
 
-# Purple Comet training: Hall of Fame
+# Purple Comet training: team weeks Hall of Fame
 
-The results of the [team weeks](/purple-comet-training/team-weeks) (weeks 3–11), updated every Monday after the week closes. The two individual evaluation rounds have the [evaluation Hall of Fame](/purple-comet-training/evaluation-hall-of-fame), and the trial has its own [trial Hall of Fame](/purple-comet-training/trial-hall-of-fame).
+The training has three Halls of Fame. This page is the one for the [team weeks](/purple-comet-training/team-weeks) (weeks 3–11), updated every Monday after the week closes.
+
+{% include pc-hof-nav.html here="team" %}
 
 **All weeks so far** comes first: one line per student over every team week sat so far, with the weeks sat, the sections, the total number of correct answers and the **percentage correct** of the answers attempted, ranked within each paper. Then, for each week:
 
@@ -21,7 +23,7 @@ Students are shown by **Student ID only**, never by name. Families can use the r
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
-Kết quả của [các tuần thi đội](/purple-comet-training/team-weeks) (tuần 3–11), cập nhật mỗi thứ Hai sau khi tuần kết thúc. Hai vòng đánh giá cá nhân có [Bảng vàng các vòng đánh giá](/purple-comet-training/evaluation-hall-of-fame), và bài thi thử có [Bảng vàng riêng](/purple-comet-training/trial-hall-of-fame).
+Chương trình có ba Bảng vàng: [bài thi thử](/purple-comet-training/trial-hall-of-fame), [các vòng đánh giá](/purple-comet-training/evaluation-hall-of-fame) và [các tuần thi đội](/purple-comet-training/results). Trang này là Bảng vàng của [các tuần thi đội](/purple-comet-training/team-weeks) (tuần 3–11), cập nhật mỗi thứ Hai sau khi tuần kết thúc.
 
 **Tất cả các tuần đến nay** ở trên cùng: mỗi em một dòng, cộng dồn mọi tuần thi đội đã làm, với số tuần đã làm, các phần, tổng số câu đúng và **tỉ lệ đúng** trên số câu đã trả lời, xếp hạng trong từng đề. Sau đó, mỗi tuần, trang này ghi:
 
