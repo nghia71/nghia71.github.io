@@ -22,6 +22,7 @@ description: Try the Purple Comet training page with your Student ID and PIN
 #pct table{border-collapse:collapse;width:100%}#pct td,#pct th{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
 #pct .ok{color:#137333;font-weight:700}#pct .no{color:#b3261e;font-weight:700}
 #pct .sol{border-left:3px solid #d0d7de;padding-left:10px;margin:8px 0}
+#pct .fig{text-align:center;margin:10px 0}#pct .fig img{background:#fff}
 </style>
 
 # Purple Comet training — trial
@@ -215,7 +216,7 @@ Try the page the club will use for Purple Comet training from January. It works 
         return '<div class="prob"><span class="pn">Problem ' + p.n + '.</span> ' + p.st +
           '<p>Your team: <b>' + (p.team === '' ? '—' : esc(p.team)) + '</b> ' + (p.team === '' ? '' : p.ok ? '<span class="ok">correct</span>' : '<span class="no">wrong</span>') +
           ' · Official answer: <b>' + p.ans + '</b></p><details><summary>Solutions</summary>' +
-          p.sols.map(function (x, i) { return '<div class="sol"><b>Solution ' + (i + 1) + ' — ' + esc(x.t) + '.</b> ' + x.s + '</div>'; }).join('') + '</details></div>';
+          p.sols.map(function (x, i) { return '<div class="sol"><b>Solution ' + (i + 1) + (x.t ? ' — ' + esc(x.t) : '') + '.</b> ' + x.s + '</div>'; }).join('') + '</details></div>';
       }).join('');
       show('<div class="box"><b>Team ' + esc(s.teamName) + '</b> · ' + (s.division === 'MS' ? 'Middle School' : 'High School') + ' · your attempt ' + r.attempt +
         '<p>Correct: <b>' + s.correct + '</b> of ' + s.total + ' · attempted ' + s.attempted + ' · ' + s.pct + '% of attempted answers correct</p>' +
