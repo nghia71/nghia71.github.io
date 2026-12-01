@@ -6,7 +6,7 @@ description: The club's Purple Comet training, January to March 2027
 
 # Purple Comet training
 
-From January to March 2027 the club trains for the [Purple Comet! Math Meet](https://purplecomet.org), which runs from **6 to 15 April 2027**. Every week the club publishes **one new Middle School set and one new High School set**, written by the club in Purple Comet style, and sat on the club's contest page. Answers only, exactly like the real contest.
+From January to March 2027 the club trains for the [Purple Comet! Math Meet](https://purplecomet.org), which runs from **6 to 15 April 2027**. Every week the club publishes **one new Middle School set and one new High School set**, built from variations of real Purple Comet problems, and sat on the club's contest page. Answers only, exactly like the real contest.
 
 The training has three parts, each with its own page:
 
@@ -22,7 +22,7 @@ Official answers and full solutions of every week are on the [solutions](/purple
 
 * **Opt-in.** Only students who register take part, in the training and in the April contest.
 * **Format.** Middle School: **20 problems in 60 minutes**. High School: **30 problems in 90 minutes**. Every answer is a whole number (0, 1, 2, …).
-* **New problems every week**, written by the club with the same tools, techniques and rising difficulty as Purple Comet. No problem appears in both the Middle School and the High School set.
+* **New problems every week**, each a variation of a real Purple Comet problem from the same position in a real paper: the same tools, topics and rising difficulty, but with changed settings and numbers, so the published answers do not apply. No problem appears in both the Middle School and the High School set.
 * **Any time in the week.** A training week runs **Monday 00:00 to Sunday 23:59, in your own time zone**. You sit the week's set once, when it suits you.
 * **After each week** (on Monday): official answers and solutions, your report, and the results.
 
@@ -113,7 +113,7 @@ The club enters its teams in Purple Comet's *Mixed* category. Each team sits Pur
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt — Luyện thi Purple Comet (click to expand)</summary>
 
-Từ tháng 1 đến tháng 3/2027, câu lạc bộ luyện thi cho **Purple Comet! Math Meet**, diễn ra **từ 6 đến 15/4/2027**. Mỗi tuần câu lạc bộ ra **một đề mới cho Middle School và một đề mới cho High School**, do câu lạc bộ tự soạn theo đúng phong cách Purple Comet, làm trên trang thi của câu lạc bộ. Chỉ ghi đáp số, y như cuộc thi thật.
+Từ tháng 1 đến tháng 3/2027, câu lạc bộ luyện thi cho **Purple Comet! Math Meet**, diễn ra **từ 6 đến 15/4/2027**. Mỗi tuần câu lạc bộ ra **một đề mới cho Middle School và một đề mới cho High School**, gồm các biến thể của bài Purple Comet thật, làm trên trang thi của câu lạc bộ. Chỉ ghi đáp số, y như cuộc thi thật.
 
 Chương trình gồm ba phần, mỗi phần một trang riêng:
 
