@@ -13,7 +13,7 @@ The training has three parts, each with its own page:
 | | When | Who sits | Page |
 |---|---|---|---|
 | **Trial** | Now – 10 January | Alone or in an instant team; as often as you like | [Trial](/purple-comet-training/trial) · [its Hall of Fame](/purple-comet-training/trial-hall-of-fame) |
-| **Evaluation rounds** | Weeks 1–2: 11–24 January | Each student alone, one section | [Evaluation rounds](/purple-comet-training/evaluation) |
+| **Evaluation rounds** | Weeks 1–2: 11–24 January | Each student alone, one section | [Evaluation rounds](/purple-comet-training/evaluation) · [Evaluation 1](/purple-comet-training/evaluation-1) · [their Hall of Fame](/purple-comet-training/evaluation-hall-of-fame) |
 | **Team weeks** | Weeks 3–11: 25 January – 28 March, the last two are dress rehearsals | Teams of 1–6, formed on the contest page | [Team weeks](/purple-comet-training/team-weeks) · [Hall of Fame](/purple-comet-training/results) |
 
 Official answers and full solutions of every week are on the [solutions](/purple-comet-training/solutions) page.
@@ -35,7 +35,7 @@ Official answers and full solutions of every week are on the [solutions](/purple
 <tr class="cal-highlight"><td></td><td><strong>Now – Sun 10 Jan</strong></td><td><a href="/purple-comet-training/trial">Trial</a>, open to every club student</td></tr>
 <tr><td></td><td><strong>Mon 14 Dec 2026</strong></td><td>Semester 1 results. Registration for the training opens.</td></tr>
 <tr><td></td><td><strong>Sun 10 Jan 2027</strong></td><td>Semester 2 begins. Last day to register for Evaluation 1.</td></tr>
-{% for w in site.data.pc_training.weeks %}<tr{% if w.kind != "team" %} class="cal-highlight"{% endif %}><td>{{ w.n }}</td><td><strong>{{ w.when_en }}</strong></td><td>{% if w.kind == "eval" %}<a href="/purple-comet-training/evaluation">{{ w.what_en }}</a>{% else %}<a href="/purple-comet-training/team-weeks">{{ w.what_en }}</a>{% endif %}</td></tr>
+{% for w in site.data.pc_training.weeks %}<tr{% if w.kind != "team" %} class="cal-highlight"{% endif %}><td>{{ w.n }}</td><td><strong>{{ w.when_en }}</strong></td><td>{% if w.kind == "eval" %}<a href="/purple-comet-training/{% if w.n == 1 %}evaluation-1{% else %}evaluation{% endif %}">{{ w.what_en }}</a>{% else %}<a href="/purple-comet-training/team-weeks">{{ w.what_en }}</a>{% endif %}</td></tr>
 {% endfor %}<tr><td></td><td><strong>Mon 29 Mar</strong></td><td>Last results and standings. Teams agree their contest slots.</td></tr>
 <tr class="cal-highlight"><td></td><td><strong>Tue 6 – Thu 15 Apr</strong></td><td><strong>Purple Comet 2027</strong>: each team sits once, in a slot of its choice.</td></tr>
 </tbody>
@@ -118,7 +118,7 @@ Từ tháng 1 đến tháng 3/2027, câu lạc bộ luyện thi cho **Purple Com
 Chương trình gồm ba phần, mỗi phần một trang riêng:
 
 * **[Bài thi thử](/purple-comet-training/trial)** (từ nay đến 10/1): làm một mình hoặc lập đội ngay, bao nhiêu lần cũng được; có [Bảng vàng riêng](/purple-comet-training/trial-hall-of-fame).
-* **[Các vòng đánh giá](/purple-comet-training/evaluation)** (tuần 1–2, 11–24/1): mỗi em làm một mình, một phần của đề.
+* **[Các vòng đánh giá](/purple-comet-training/evaluation)** (tuần 1–2, 11–24/1): mỗi em làm một mình, một phần của đề; làm bài ở trang [vòng đánh giá 1](/purple-comet-training/evaluation-1); kết quả trên [Bảng vàng riêng](/purple-comet-training/evaluation-hall-of-fame).
 * **[Các tuần thi đội](/purple-comet-training/team-weeks)** (tuần 3–11, 25/1 – 28/3, hai tuần cuối là tổng duyệt): đội 1–6 em, lập ngay trên trang thi; kết quả trên [Bảng vàng](/purple-comet-training/results).
 
 Đáp án chính thức và lời giải của mọi tuần nằm ở trang [lời giải](/purple-comet-training/solutions).

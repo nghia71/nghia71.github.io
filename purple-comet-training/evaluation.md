@@ -38,11 +38,11 @@ You sit each round **once**. A Middle School student may also sit the High Schoo
 
 ## Results
 
-On the Monday after each round, this page lists every student's result, by **Student ID only**: grade, section, problems attempted, problems correct and the percentage correct, ranked within each paper and section. The official answers and solutions appear on the round's page (sign in to see your own answers beside them) and on the [solutions](/purple-comet-training/solutions) page.
+On the Monday after each round, the **[evaluation Hall of Fame](/purple-comet-training/evaluation-hall-of-fame)** lists every student's result, by **Student ID only**: grade, section, problems attempted, problems correct and the percentage correct, for each round and for both rounds together. The official answers and solutions appear on the round's page (sign in to see your own answers beside them) and on the [solutions](/purple-comet-training/solutions) page.
 
-<div id="evres"><div class="note" markdown="1">
+<div class="note" markdown="1">
 **No results yet.** Evaluation 1 runs from 11 to 17 January 2027.
-</div></div>
+</div>
 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
@@ -65,35 +65,6 @@ Mỗi vòng em làm **một lần**. Học sinh Middle School có thể làm th�
 
 **Chọn phần nào?** Phần 1 dễ nhất, phần 3 khó nhất; điểm khá ở phần 3 có giá trị hơn điểm tuyệt đối ở phần 1, và kết quả ghi rõ cả hai. Kết quả chỉ so trong cùng một phần và theo lớp. Nếu chưa chắc, hãy chọn phần mà em nghĩ mình làm đúng được khoảng một nửa.
 
-**Kết quả:** thứ Hai sau mỗi vòng, trang này ghi kết quả của từng em theo **mã học sinh**: lớp, phần đã làm, số bài đã trả lời, số bài đúng và tỉ lệ đúng, xếp hạng trong từng đề và từng phần. Đáp án và lời giải có trên trang [lời giải](/purple-comet-training/solutions) và trên trang thi. **Chưa có kết quả:** vòng đánh giá 1 diễn ra từ 11 đến 17/1/2027.
+**Kết quả:** thứ Hai sau mỗi vòng, **[Bảng vàng các vòng đánh giá](/purple-comet-training/evaluation-hall-of-fame)** ghi kết quả của từng em theo **mã học sinh**, cho từng vòng và cho cả hai vòng cộng lại: lớp, phần đã làm, số bài đã trả lời, số bài đúng và tỉ lệ đúng, xếp hạng trong từng đề và từng phần. Đáp án và lời giải có trên trang [lời giải](/purple-comet-training/solutions) và trên trang thi. **Chưa có kết quả:** vòng đánh giá 1 diễn ra từ 11 đến 17/1/2027.
 
 </details>
-
-<style>
-#evres table{border-collapse:collapse;width:100%;margin:10px 0 24px}#evres td,#evres th{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
-</style>
-<script>
-(function () {
-  var URL = 'https://script.google.com/macros/s/AKfycbwnt8x6vu_eief0GaJ1YguHjDa-mcHXD32Th3GZCy8YinbCwal5TeXYRoWHgOGwuA/exec';
-  var ROUNDS = [['EVAL1', 'Evaluation 1']];
-  var el = document.getElementById('evres');
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function table(rows) {
-    return '<table><tr><th>#</th><th>Student</th><th>Grade</th><th>Correct</th><th>Attempted</th><th>% correct</th></tr>' +
-      rows.map(function (r) { return '<tr><td>' + r.rank + '</td><td>' + esc(r.id) + (r.division === 'HS' && r.level === 'MS' ? ' (MS)' : '') + '</td><td>' + esc(r.grade || '—') + '</td><td>' + r.correct + '</td><td>' + r.attempted + '</td><td>' + r.pct + '%</td></tr>'; }).join('') + '</table>';
-  }
-  ROUNDS.forEach(function (rd) {
-    fetch(URL + '?action=evalresults&paper=' + rd[0]).then(function (r) { return r.json(); }).then(function (d) {
-      if (!d.ok || !d.released) return;
-      var h = '<h2>' + rd[1] + '</h2>';
-      [['MS', 'Middle School paper'], ['HS', 'High School paper']].forEach(function (dv) {
-        [3, 2, 1].forEach(function (sec) {
-          var rows = d.rows.filter(function (r) { return r.division === dv[0] && r.section === sec; });
-          if (rows.length) h += '<h3>' + dv[1] + ' — section ' + sec + '</h3>' + table(rows);
-        });
-      });
-      el.innerHTML = (el.getAttribute('data-done') ? el.innerHTML : '') + h; el.setAttribute('data-done', '1');
-    }).catch(function () {});
-  });
-})();
-</script>
