@@ -11,7 +11,7 @@ The training starts with **two individual evaluation rounds**, in weeks 1 and 2.
 | Round | Dates (your own time zone) | Results and solutions |
 |---|---|---|
 | **[Evaluation 1](/purple-comet-training/evaluation-1)** | Mon 11 Jan 00:00 – Sun 17 Jan 23:59 | Mon 18 Jan |
-| **Evaluation 2** | Mon 18 Jan 00:00 – Sun 24 Jan 23:59 | Mon 25 Jan |
+| **[Evaluation 2](/purple-comet-training/evaluation-2)** | Mon 18 Jan 00:00 – Sun 24 Jan 23:59 | Mon 25 Jan |
 
 ## Before you sit
 
@@ -21,7 +21,7 @@ The training starts with **two individual evaluation rounds**, in weeks 1 and 2.
 
 ## How to sit an evaluation round
 
-Each round has its own page: **[Evaluation 1](/purple-comet-training/evaluation-1)**. It opens at 00:00 on Monday in your own time zone and closes at 23:59 on Sunday.
+Each round has its own page: **[Evaluation 1](/purple-comet-training/evaluation-1)** and **[Evaluation 2](/purple-comet-training/evaluation-2)**. It opens at 00:00 on Monday in your own time zone and closes at 23:59 on Sunday.
 
 1. Sign in on the round's page with your Student ID and PIN.
 2. Choose your paper. You sit alone: there is no team code.
@@ -56,7 +56,7 @@ Chương trình bắt đầu bằng **hai vòng đánh giá cá nhân**, ở tu�
 
 **Cách làm một vòng đánh giá** (các bước như ở trang chính, nhưng làm một mình):
 
-1. Mỗi vòng có trang riêng: **[Vòng đánh giá 1](/purple-comet-training/evaluation-1)**, mở lúc 0:00 thứ Hai và đóng lúc 23:59 Chủ nhật theo giờ địa phương của em. Đăng nhập trang đó bằng mã học sinh và mã PIN.
+1. Mỗi vòng có trang riêng: **[Vòng đánh giá 1](/purple-comet-training/evaluation-1)** và **[Vòng đánh giá 2](/purple-comet-training/evaluation-2)**, mở lúc 0:00 thứ Hai và đóng lúc 23:59 Chủ nhật theo giờ địa phương của em. Đăng nhập trang đó bằng mã học sinh và mã PIN.
 2. Chọn đề. Em làm một mình: không có mã đội.
 3. Bấm **Start**. Trong 5 phút xem đề, đọc toàn bộ đề và **chọn một phần**: phần khiến em phải cố gắng. Muốn bắt đầu trước khi hết 5 phút thì bấm **Ready to start**.
 4. Làm phần đó trong tối đa 60 hoặc 90 phút; đáp số được lưu ngay khi gõ. Làm xong sớm thì bấm **I'm finished**: đáp số được khoá lại. Kết quả, đáp án và lời giải có vào thứ Hai sau vòng thi, khi mọi em đã làm xong.
