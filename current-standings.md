@@ -30,7 +30,7 @@ This page is the club's live index, for every role: where the roster and every t
 <tr><td class="ls-num">4</td><td>Chapter 4: T3 Problem 5</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
 <tr><td class="ls-num">5</td><td>Chapter 5: T3 Problem 2</td><td>1st</td><td><strong>T303</strong></td><td>WC</td></tr>
 </tbody></table></div>
-<p><strong>Order and who stays:</strong> problems are presented in chapter order, from the lowest chapter to the highest. Each team, presenting or not, stays only while the chapter being presented is one it has already sat, and leaves the call before the first chapter it has not sat yet. For example, T209 presents Chapter 1 and then leaves; Tortoises present Chapter 3 and then leave; Chapters 4 and 5 follow. This way no team hears the solutions of a test it has not sat yet.</p>
+<p><strong>Order and who stays:</strong> problems are presented in chapter order, from the lowest chapter to the highest. Each team, presenting or not, stays only while the chapter being presented is one it has already sat, and leaves the call before the first chapter it has not sat yet. For example, T209 presents Chapter 1 and then leaves; Tortoises present Chapter 3 and then leave; Chapters 4 and 5 follow. This way no team hears the solutions of a test it has not sat yet. Coordinators: check each team's current chapter on the Public Roster and tell the team when to leave.</p>
 <p>When a team has full marks on two problems and another team that is not yet presenting also has full marks on one of them, that problem goes to the other team, so that more teams present.</p>
 </div>
 
@@ -42,7 +42,14 @@ Chủ nhật 6/12, 7:00–8:30 sáng giờ Pacific Standard Time (PST), tức 8:
 * **7:00–7:45:** T1 và T2 (bảng ở trên, 4 bài; các bài thi T1, T2 từ 29/11 đến 5/12 sẽ được thêm vào).
 * **7:45–8:30:** T3 và T4 (bảng ở trên, 5 bài).
 
-**Thứ tự và ai ở lại:** các bài được trình bày theo thứ tự chương, từ chương thấp đến chương cao. Mỗi đội, dù có trình bày hay không, chỉ ở lại nghe những chương mình đã thi, và rời buổi họp trước chương đầu tiên mà đội chưa thi. Ví dụ: T209 trình bày chương 1 xong thì rời; Tortoises trình bày chương 3 xong thì rời; sau đó đến chương 4 và chương 5. Như vậy không đội nào nghe lời giải của một bài thi mà đội chưa thi.
+**Thứ tự và ai ở lại:** các bài được trình bày theo thứ tự chương, từ chương nhỏ đến chương lớn. Quy định này áp dụng cho **mọi đội** trong buổi họp, không chỉ các đội trình bày:
+
+* Đội **ở lại** khi chương đang được trình bày là chương đội **đã thi**.
+* Đội **rời buổi họp** ngay trước chương đầu tiên mà đội **chưa thi**.
+* Ví dụ: T209 trình bày chương 1 xong thì rời; Tortoises trình bày chương 3 xong thì rời; sau đó mới đến chương 4 và chương 5.
+* Phụ huynh điều phối xem chương hiện tại của từng đội trên Public Roster và nhắc đội rời đúng lúc.
+
+Như vậy không đội nào nghe lời giải của một bài thi mà đội chưa thi.
 
 Danh sách này còn tạm thời cho đến hết thứ Bảy 5/12: đội nào thi một bài thi đội trước ngày đó và đạt điểm tối đa ở một bài sẽ được thêm vào danh sách, và các bài có thể được chia lại để nhiều đội được trình bày nhất. Các đội thi vào Chủ nhật 6/12 lần này không được mời.
 
