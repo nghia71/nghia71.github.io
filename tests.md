@@ -90,13 +90,41 @@ Each semester ends with a **semester exam**, the club's own internal olympiad. T
 
 **When.** Your team chooses its own start time within the two days, whatever suits its time zone.
 
-**Proctored by another team's parent.** An unsupervised sitting is not an exam. Each team nominates one or two parents as proctors, and the Parents' Association assigns each of them to watch a *different* team over video, matched by time zone, never their own child's team. The proctor signs off on the sitting through a form; the Parents' Association will send the details before December.
+**Supervised.** An unsupervised sitting is not an exam. Every sitting is watched over video by a proctor, a parent from another team. The Parents' Association arranges the proctors and the video meetings and sends each team its own details.
 
 **Graded on the day.** Papers are graded straight after the sitting, so a team knows the same day whether it has passed.
 
 **Teams that joined mid-semester** sit the exam on the chapters they have passed so far. A team that has not yet passed any chapter by the exam starts with the next semester's exam instead.
 
 The best semester-exam results earn prizes.
+
+### On the exam day
+
+**Your schedule.** Each team's date and start time will be listed in a public exam schedule, a sheet like the Public Roster, linked here once it is ready. The Parents' Association's email to your team gives your start time in GMT and in your own time zone, and your video link.
+
+**Opening the paper and submitting: exactly as for a chapter test.**
+
+* Each student signs in to the **Test Paper Open/Submit Form** (the same link as for chapter tests, see [Current Standings](./current-standings.md#for-parents--students)) with the Gmail registered with the club. Another Gmail is not recognised.
+* At your start time, and only when your proctor says so, press **Start**. Your team's own paper opens and the clock starts.
+* When the time is up, put your pens down. Only then photograph or scan your work, and submit **one PDF file** for the team through the same form. The usual grace window for a late upload applies.
+
+**Allowed:** blank paper, pens, a ruler, a compass and a protractor; talking, chatting and sharing screens with your teammate in the video meeting.
+
+**Not allowed:** AI of any kind, the internet, books, notes, calculators, and help from anyone else, including parents, brothers and sisters, and tutors.
+
+**Before you start.**
+
+* Join the video meeting from a computer, about 15 minutes early, with camera and microphone on and your real name shown.
+* Show your desk and room on camera when asked: only paper, pens and drawing tools on the desk, your phone away and face down, nobody else in the room.
+* On the computer, keep only the video meeting and the form open. Close everything else.
+
+**During the exam.**
+
+* Keep your camera on the whole time, showing your face and hands. You may be asked to share your screen or turn your camera for a few seconds.
+* Toilet breaks: at most 5 minutes, one student at a time, after telling the proctor, and without your papers.
+* If you lose the connection, rejoin at once. No time is added; a break of more than 10 minutes is looked at case by case.
+
+**If outside help is suspected,** Teacher Nghia invites the team to present its solutions live, with parents and coordinators present.
 
 ### How a semester is graded
 
@@ -124,13 +152,41 @@ Once a team has passed it, its semester score is weighted half and half:
 
 **Giờ thi.** Mỗi đội tự chọn giờ bắt đầu trong hai ngày đó, tùy múi giờ.
 
-**Giám sát chéo.** Không có giám sát thì không phải là thi. Mỗi đội cử một hoặc hai phụ huynh làm giám thị; Hội Phụ huynh sẽ phân chéo các giám thị này giám sát **đội khác** qua video, theo múi giờ — không bao giờ giám sát đội của con mình. Giám thị xác nhận buổi thi qua một mẫu (form); Hội Phụ huynh sẽ gửi chi tiết trước tháng 12.
+**Có giám sát.** Không có giám sát thì không phải là thi. Mỗi buổi thi có một proctor, là phụ huynh của đội khác, theo dõi qua video. Hội Phụ huynh sắp xếp proctor và các buổi họp video, và gửi thông tin riêng cho từng đội.
 
 **Chấm ngay trong ngày.** Bài được chấm ngay sau khi thi, nên đội biết kết quả đạt hay không ngay trong ngày.
 
 **Đội vào giữa học kỳ** thi trên các chương đã đạt tính đến lúc đó. Đội chưa đạt chương nào trước kỳ thi sẽ bắt đầu từ kỳ thi học kỳ sau.
 
 Những kết quả thi học kỳ xuất sắc nhất sẽ có giải.
+
+**Ngày thi.**
+
+**Lịch thi.** Ngày và giờ bắt đầu của mỗi đội sẽ có trong một bảng lịch thi công khai (giống Public Roster), được đưa link vào đây khi sẵn sàng. Thư của Hội Phụ huynh gửi đội ghi giờ bắt đầu theo GMT và theo giờ nơi các em ở, cùng link họp video.
+
+**Mở đề và nộp bài: giống hệt bài kiểm tra chương.**
+
+* Mỗi em đăng nhập **Test Paper Open/Submit Form** (cùng link như bài kiểm tra chương, xem [Current Standings](./current-standings.md#for-parents--students)) bằng đúng Gmail đã đăng ký với CLB. Gmail khác sẽ không được nhận.
+* Đúng giờ bắt đầu, và chỉ khi proctor cho phép, bấm **Start**. Đề riêng của đội mở ra và đồng hồ bắt đầu chạy.
+* Hết giờ thì bỏ bút. Sau đó mới chụp hoặc scan bài, và nộp **một file PDF** cho cả đội qua cùng form đó. Thời gian ân hạn nộp bài như thường lệ.
+
+**Được phép:** giấy trắng, bút, thước, compa, thước đo góc; nói chuyện, nhắn tin và chia sẻ màn hình với đồng đội trong buổi họp video.
+
+**Không được phép:** AI dưới mọi hình thức, tra mạng, sách, vở, ghi chép, máy tính bỏ túi, và sự giúp đỡ của bất kỳ ai khác, kể cả bố mẹ, anh chị em và gia sư.
+
+**Trước giờ thi.**
+
+* Vào họp video bằng máy tính, sớm khoảng 15 phút, bật camera và micro, để tên thật.
+* Khi được yêu cầu, xoay camera cho thấy bàn và phòng: trên bàn chỉ có giấy, bút và dụng cụ vẽ hình; điện thoại để xa, úp màn hình; không có người khác trong phòng.
+* Trên máy tính chỉ mở buổi họp video và form. Đóng mọi thứ khác.
+
+**Trong giờ thi.**
+
+* Bật camera suốt buổi, thấy mặt và tay. Các em có thể được yêu cầu chia sẻ màn hình hoặc xoay camera vài giây.
+* Đi vệ sinh: tối đa 5 phút, từng em một, báo proctor trước, không mang theo bài làm.
+* Mất kết nối: vào lại ngay. Thời gian không được cộng thêm; mất trên 10 phút sẽ được xem xét riêng.
+
+**Nếu có nghi vấn trợ giúp bên ngoài,** thầy Nghĩa sẽ mời đội trình bày trực tiếp lời giải, có mặt phụ huynh và coordinator.
 
 **Tính điểm học kỳ.** Thi học kỳ phải đạt. Các bài kiểm tra chương trong học kỳ là để luyện tập: chỉ được tính vào kết quả học kỳ khi đội đã thi học kỳ đạt. Khi đã đạt, điểm học kỳ tính **50% từ các bài kiểm tra chương** trong học kỳ và **50% từ bài thi học kỳ**.
 
