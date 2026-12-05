@@ -895,7 +895,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">12 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">13 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/baltic-way-2026' | relative_url }}">Baltic Way 2026</a></h3>
@@ -946,6 +946,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/tournament-of-towns-fall-2026' | relative_url }}">Tournament of Towns 2026 (Fall)</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>24 problems. Tournament of Towns, Fall 2026: Junior and Senior, O-level and A-level, 24 problems.</p>
+  </div>
+  <div class="card" data-lo="8" data-hi="11">
+    <h3><a href="{{ '/contests/tournament-of-towns-spring-2026' | relative_url }}">Tournament of Towns 2026 (Spring)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>30 problems. Tournament of Towns, Spring 2026: Junior and Senior, O-level and A-level, and the grade 11 oral round, 30 problems.</p>
   </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/usemo-2026' | relative_url }}">USEMO 2026</a></h3>
