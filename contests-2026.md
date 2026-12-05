@@ -463,7 +463,7 @@ The contests are grouped from primary school to the International Mathematical O
 <h2 id="national-olympiads">National olympiads</h2>
 <p>National olympiads and their rounds. Most problems ask for a proof; where a problem has a final answer, it is shown separately.</p>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">32 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">33 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/iran-alborz-mo-2026' | relative_url }}">Alborz MO 2026</a></h3>
@@ -539,6 +539,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/kosovo-mo-2026' | relative_url }}">Kosovo MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>24 problems. Grades 7 to 12, four per grade; a good mix for younger students.</p>
+  </div>
+  <div class="card" data-lo="6" data-hi="7">
+    <h3><a href="{{ '/contests/mathematical-festival-2026' | relative_url }}">Mathematical Festival 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>12 problems. Mathematical Festival 2026 (Moscow): grades 6 and 7, 12 problems.</p>
   </div>
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/mexican-girls-mo-2026' | relative_url }}">Mexican Girls MO 2026</a></h3>
@@ -890,7 +895,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">11 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">12 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/baltic-way-2026' | relative_url }}">Baltic Way 2026</a></h3>
@@ -946,6 +951,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/usemo-2026' | relative_url }}">USEMO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>12 problems. US Ersatz Math Olympiad: Eastern and Western zones, six problems each.</p>
+  </div>
+  <div class="card" data-lo="8" data-hi="11">
+    <h3><a href="{{ '/contests/yasinskyi-geometry-2026' | relative_url }}">Yasinskyi Geometry 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>15 problems. Yasinskyi Geometry Olympiad 2026: 15 geometry problems in three grade groups.</p>
   </div>
 </div></div>
 <div class="ct-bandwrap">
