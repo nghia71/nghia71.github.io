@@ -200,7 +200,7 @@ at most $h-1$ green lamps, and at most $n-2$ lamps are green.</p><p><strong>The 
 $j+2r-1$ adds $+1$ at $j+2r$ and $-1$ at $j+2r-2$; adding up, all intermediate changes cancel and the net effect is $+1$ at lamp
 $j+2k$ and $-1$ at lamp $j$, nothing else. So we can move one unit from lamp $j$ to lamp $j+2k$. When $n$ is odd, the numbers
 $j+2k$ cover all residues modulo $n$, so a unit can be moved between any two lamps; when $n$ is even, between any two lamps of the
-same parity class.</p><p><strong>Construction.</strong> Take any target values $y_j$ whose sum (for odd $n$), or whose sum in each parity class (for even $n$), is
+same parity class.</p><div class="ct-fig"><img style="width:385px" src="/assets/contests/2026-27/jbmo-3_s1x.svg" alt="Figure for the solution"></div><p><strong>Construction.</strong> Take any target values $y_j$ whose sum (for odd $n$), or whose sum in each parity class (for even $n$), is
 $\equiv 0\pmod 3$. Fix a base lamp $r$ (one in each class if $n$ is even). For every other lamp $j$ in the same class, move $y_j$
 units from $r$ to $j$. Now lamp $j$ shows $y_j$, and lamp $r$ shows $-\sum_{j\ne r}y_j\equiv y_r$. So every such target is
 reachable. We use the targets:</p><ul class="ct-ul"><li><p>$n$ odd, $3\mid n$: all lamps green (total $2n\equiv 0$): $n$ green lamps.</p></li><li><p>$n$ odd, $3\nmid n$: $n-1$ green lamps and one lamp with value $v\equiv-2(n-1)\equiv n+2\pmod 3$, which is $0$ (red) if
@@ -249,7 +249,7 @@ on the same side of $BC$, the point $X$ lies on the circle $BIC$, which is $\ome
 $\omega$) and swaps $P$ and $Q$ (because $MP\cdot MQ=MB^2$ with $P,Q$ on one ray from $M$). The circle $\Gamma$ passes through $M$,
 $B$, $C$, so $\Psi$ maps it to the line $BC$; hence $\Psi(A)$ is the point of $BC$ on line $MA$, namely $\Psi(A)=D$.</p><p><strong>Step 4: Miquel.</strong> In triangle $XBC$ the points $D$, $P$, $Q$ lie on the lines $BC$, $XB$, $XC$ and differ from the vertices
 ($D$ is inside segment $BC$; $P\ne X$ because line $CQ$ meets $m$ only at $Q$; similarly $Q\ne X$). By Miquel's theorem the circles
-$(BDP)$, $(CDQ)$ and $(XPQ)$ have a common point $W$.</p><p>The circle $(XPQ)$ does not pass through $M$: otherwise $\Psi$ would map it to a line through $\Psi(X)=X$, $\Psi(P)=Q$,
+$(BDP)$, $(CDQ)$ and $(XPQ)$ have a common point $W$.</p><div class="ct-fig"><img style="width:260px" src="/assets/contests/2026-27/jbmo-4_s1x.svg" alt="Figure for the solution"></div><p>The circle $(XPQ)$ does not pass through $M$: otherwise $\Psi$ would map it to a line through $\Psi(X)=X$, $\Psi(P)=Q$,
 $\Psi(Q)=P$, but $X\notin m$ (line $BP$ meets $m$ only at $P\ne X$). So $W\ne M$; let $Z=\Psi(W)$. The circle $(BDP)$ does not pass
 through $M$ either, since otherwise its image would be a line through $B$, $A$, $Q$, and these are not collinear ($Q$ is inside the
 triangle). So $\Psi$ maps it to the circle through $\Psi(B)=B$, $\Psi(D)=A$, $\Psi(P)=Q$, i.e. to the circle $(ABQ)$. In the same way
@@ -267,7 +267,7 @@ $MB=\frac1{\cos\alpha}$, and $N$ lies between $M$ and $P,Q$. So $MP\cdot MQ=MB^2
 Using $\tan u+\tan v=\frac{\sin(u+v)}{\cos u\cos v}$ this becomes $\sin(x+\alpha)\sin(y+\alpha)=\cos x\cos y$, i.e.
 \[\cos(x-y)-\cos(x+y+2\alpha)=\cos(x-y)+\cos(x+y),\]
 so $\cos(x+y+2\alpha)+\cos(x+y)=2\cos(x+y+\alpha)\cos\alpha=0$. As $\cos\alpha\ne 0$ and $0&lt;x+y+\alpha&lt;270^\circ$, we get
-$x+y+\alpha=90^\circ$, i.e. $x+y=90^\circ-\frac{\angle A}{2}=\frac{\angle B+\angle C}{2}$.</p><p><strong>The angle chase.</strong> We use directed angles between lines, modulo $180^\circ$. Place $B$ to the left of $C$ with $A$ above $BC$,
+$x+y+\alpha=90^\circ$, i.e. $x+y=90^\circ-\frac{\angle A}{2}=\frac{\angle B+\angle C}{2}$.</p><div class="ct-fig"><img style="width:287px" src="/assets/contests/2026-27/jbmo-4_s2x.svg" alt="Figure for the solution"></div><p><strong>The angle chase.</strong> We use directed angles between lines, modulo $180^\circ$. Place $B$ to the left of $C$ with $A$ above $BC$,
 and measure the direction of each line counterclockwise from $BC$. By symmetry in the perpendicular bisector,
 $\angle PCB=x$ and $\angle QCB=y$. The directions are: $BA$: $\angle B$; $BQ$: $y$; $BP$: $x$; $CQ$: $-y$; $CP$: $-x$; $CA$: $-\angle C$.</p><p>The circles $(ABQ)$ and $(PQX)$ share $Q$ and are different, since one circle cannot contain the three collinear points $B,P,X$. Let $Z$ be their second common point (if they touch at $Q$, take $Z=Q$ and read $ZQ$ as the common
 tangent). If $Z=A$ or $Z=P$, there is nothing to prove: then $A$, respectively $P$, already lies on all three circles. Otherwise, using these two circles,

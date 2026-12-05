@@ -177,21 +177,21 @@ admissible network has a cycle through at least $n$ cities (we count the differe
 and ends is counted once). The answer is $n=\boxed{4}$.</p><p><em>At most $4$.</em> Take two cities $P,Q$ and join each of the other ten cities to both $P$ and $Q$ (and build no other roads). The condition holds:
 two of the ten cities are joined through $P$ or through $Q$, whichever is not $Z$; $P$ is joined directly to each of the ten; $P$ and $Q$ are joined
 through any of the ten except $Z$. Every road joins one of $P,Q$ to one of the ten, so along a cycle the cities alternate between $\{P,Q\}$ and the
-ten, and a cycle has at most $4$ cities.</p><p><em>At least $4$.</em> First, every city $X$ has at least two roads. Indeed, $X$ has a road (it can reach other cities); if it had only one road, to
+ten, and a cycle has at most $4$ cities.</p><div class="ct-fig"><img style="width:282px" src="/assets/contests/2026-27/portugal-mo-3_s1xa.svg" alt="Figure for the solution"></div><p><em>At least $4$.</em> First, every city $X$ has at least two roads. Indeed, $X$ has a road (it can reach other cities); if it had only one road, to
 $W$, then $X$ could not reach a third city $Y$ without passing through $W$.</p><p>Take a city $X$ with neighbours $Y$ and $W$. Using the condition with $Z=X$, there is a route from $Y$ to $W$ avoiding $X$; a shortest such route
 repeats no city, and together with the roads $XY,XW$ it forms a cycle through $X$. If this cycle has at least $4$ cities, we are done. Otherwise
 it is the triangle $XYW$.</p><p>There are $12&gt;3$ cities and the network is connected, so some city $U\notin\{X,Y,W\}$ has a road to one of $X,Y,W$; the triangle is symmetric, so
 say to $X$. Using the condition with $Z=X$, there is a route from $U$ to $Y$ avoiding $X$; let $V$ be the first city of $\{Y,W\}$ on it, and let $R$
 be the part of the route from $U$ to $V$ (shortened, if necessary, so that no city repeats). Then $R$ avoids $X,Y,W$ except at its end $V$, and
 \[X\to U\xrightarrow{\ R\ }V\to V'\to X,\qquad \{V,V'\}=\{Y,W\},\]
-is a cycle containing $X,U,Y,W$: at least $4$ cities.</p>
+is a cycle containing $X,U,Y,W$: at least $4$ cities.</p><div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/portugal-mo-3_s1xb.svg" alt="Figure for the solution"></div>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; A longest path</summary><div class="ct-text">
 <p>Cities are vertices, roads are edges; the requested closed route is a cycle, and we count the different cities on it. The two-hub network (cities $P,Q$, each joined to all of the other ten
 and no other roads) satisfies the condition and has no cycle with more than $4$ cities, because every road joins $\{P,Q\}$ to the other ten, so the
 cities of a cycle alternate between the two groups. It remains to show that every admissible network has a cycle with at least $4$ cities.</p><p><em>Every city has at least two roads:</em> a city with a single road, to $W$, could not reach any third city without passing through $W$.</p><p>Let $v_1v_2\dots v_k$ be a longest path (no repeated cities). Since $v_2$ has a second neighbour, $k\ge3$. All neighbours of $v_1$ lie on the path,
 otherwise the path could be extended. If $v_1$ is adjacent to some $v_j$ with $j\ge4$, then $v_1v_2\dots v_jv_1$ is a cycle with $j\ge4$ cities.</p><p>Otherwise the neighbours of $v_1$ are exactly $v_2$ and $v_3$. Apply the condition with $Z=v_3$ and $X=v_1$, $Y$ any city outside $\{v_1,v_2,v_3\}$:
-a route from $v_1$ avoiding $v_3$ must start $v_1v_2$ and then leave $v_2$ along a road to some city $w\notin\{v_1,v_3\}$.</p><ul class="ct-ul"><li><p>If $w$ is not on the path, then $w\,v_2\,v_1\,v_3\,v_4\dots v_k$ is a longer path, a contradiction.</p></li><li><p>If $w=v_j$ with $j\ge4$, then $v_1\,v_2\,v_j\,v_{j-1}\dots v_3\,v_1$ is a cycle through $v_1,v_2,v_3,v_j$, so it has at least $4$ cities.</p></li></ul><p>Hence the greatest $n$ is $\boxed{4}$.</p>
+a route from $v_1$ avoiding $v_3$ must start $v_1v_2$ and then leave $v_2$ along a road to some city $w\notin\{v_1,v_3\}$.</p><ul class="ct-ul"><li><p>If $w$ is not on the path, then $w\,v_2\,v_1\,v_3\,v_4\dots v_k$ is a longer path, a contradiction.</p></li><li><p>If $w=v_j$ with $j\ge4$, then $v_1\,v_2\,v_j\,v_{j-1}\dots v_3\,v_1$ is a cycle through $v_1,v_2,v_3,v_j$, so it has at least $4$ cities.</p></li></ul><p>Hence the greatest $n$ is $\boxed{4}$.</p><div class="ct-fig"><img style="width:300px" src="/assets/contests/2026-27/portugal-mo-3_s2x.svg" alt="Figure for the solution"></div>
 </div></details>
 </section>
 <h2 class="ct-group" id="day-2">Day 2</h2>
@@ -280,7 +280,7 @@ Add a point $\Omega$ outside $K$ and join it to $R_1,G_1,R_2,G_2$ by four arcs o
 in the order $R_1,G_1,R_2,G_2$. The arcs $\Omega R_1$, $\Omega R_2$ and $\pi$ form a closed curve $J$, and since the arcs towards $G_1$ and $G_2$
 leave $\Omega$ on different sides of $J$, the points $G_1$ and $G_2$ lie on different sides of $J$ (Jordan curve theorem). The curve $\sigma$ lies in
 $K$ and does not meet the outer arcs, so it must meet $\pi$. But a red segment and a green segment have no common endpoint, so they would cross
-at an inner point, which is forbidden. Hence at most two colour changes are necessary.</p><p><em>Sufficiency.</em> Call a set of red and green points with no three on a line <em>solvable</em> if Melo's task can be
+at an inner point, which is forbidden. Hence at most two colour changes are necessary.</p><div class="ct-fig"><img style="width:252px" src="/assets/contests/2026-27/portugal-mo-6_s1x.svg" alt="Figure for the solution"></div><p><em>Sufficiency.</em> Call a set of red and green points with no three on a line <em>solvable</em> if Melo's task can be
 done for it (a colour with at most one point needs no segment). Only connectivity is asked, so we never need to worry about cycles
 among the drawn segments. We use one remark.</p><p><em>Gluing.</em> Let a convex polygon whose vertices are marked points be cut into convex pieces by segments joining
 marked points, and suppose that no marked point lies inside a cutting segment. If the task is done separately in

@@ -165,7 +165,7 @@ Its only possible predecessor is $(-(1-2),\,1\cdot(-2))=(1,-2)$, and $s_0$ is a 
 \[t_B=\tan\tfrac B2,\qquad t_C=\tan\tfrac C2 .\]
 Since the triangle is acute, $\tfrac B2,\tfrac C2&lt;45^\circ$, so $0&lt;t_B,t_C&lt;1$.</p><p><strong>Two standard facts.</strong> (a) The excircle opposite $B$ touches line $BC$ at a point $T$ with $BT=s$, and $BI_B$ bisects angle $B$; in the right
 triangle $BTI_B$ this gives $BI_B\cos\tfrac B2=s$ and $r_b=s\,t_B$. (b) $t_Bt_C=\dfrac{s-a}{s}$. Indeed $t_B=\dfrac r{s-b}$, $t_C=\dfrac r{s-c}$, and Heron's
-formula gives $r^2s=(s-a)(s-b)(s-c)$.</p><p><strong>Locating $X$.</strong> In triangle $BI_BE$ the angle at $I_B$ is right and the angle at $B$ is $\tfrac B2$ (the angle between line $BA$ and the bisector
+formula gives $r^2s=(s-a)(s-b)(s-c)$.</p><div class="ct-fig"><img style="width:281px" src="/assets/contests/2026-27/germany-tst-2_s1x.svg" alt="Figure for the solution"></div><p><strong>Locating $X$.</strong> In triangle $BI_BE$ the angle at $I_B$ is right and the angle at $B$ is $\tfrac B2$ (the angle between line $BA$ and the bisector
 $BI_B$), so $I_BX=I_BE=BI_B\,t_B&lt;BI_B$ and $X$ lies on segment $BI_B$ with $BX=BI_B(1-t_B)$. Place $B$ at the origin and $C=(a,0)$, with $A$ above the
 $x$-axis. As $X$ lies on the bisector of angle $B$,
 \[X=BX\bigl(\cos\tfrac B2,\ \sin\tfrac B2\bigr)=s(1-t_B)\,\bigl(1,\ t_B\bigr)\]
@@ -179,6 +179,7 @@ $BY$ and $CX$ both point into the half-plane above $BC$, so they meet at a point
 $180^\circ-90^\circ=90^\circ$. Hence $BY\perp CX$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Similar triangles on the circle with diameter $I_BI_C$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:406px" src="/assets/contests/2026-27/germany-tst-2_s2.svg" alt="Figure for the solution"></div>
 <p>Write $\beta=\angle B$ and $s$ for the semiperimeter.
 The line $BI_B$ is the internal and $BI_C$ the external bisector of angle $B$, so $\angle I_CBI_B=90^\circ$; likewise
 $\angle I_BCI_C=90^\circ$. Hence $B$ and $C$ lie on the circle with diameter $I_BI_C$. Both excenters lie on the external bisector of
@@ -285,6 +286,8 @@ $U$ is everything. Then $k=|U|=n$, contradicting $n&lt;k$. So some remainder occ
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Work out where Skippy next grazes in a small example, especially when she starts at the last paddock. Follow several starting points long enough to see which cycles appear.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Away from the last paddock, the move is doubling followed by folding to the distance from a multiple of $2n$. A paddock common to all orbits must lie on their common eventual cycle, so consider when that cycle could be a fixed point. (LPS VII, Chapter 20: Parity, Coloring, and Process Termination)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Solve the folded congruence for a fixed point and separate out the power of two in the modulus. Use a start divisible by that power to look for an additional cycle when the odd part permits it. In the remaining case, find a divisibility property that the folded iterates preserve and account for any orbit that hits the last paddock.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The last paddock has its own transition rule, so the folded formula cannot be iterated through it unchanged.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$n=3\cdot2^a$ with $a\ge0$ (i.e. $n=3,6,12,24,\dots$)</p></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Folding the doubling map</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:350px" src="/assets/contests/2026-27/germany-tst-5_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:399px" src="/assets/contests/2026-27/germany-tst-5_s1b.svg" alt="Figure for the solution"></div>
 <p>Let $f(k)$ be the paddock after grazing in paddock $k$.</p><p><strong>The map $f$.</strong> If $2k\le n$, the $k$ hops go straight right and $f(k)=2k$. If $\frac n2&lt;k\le n-1$, Skippy reaches $n$ after $n-k$ hops, turns, and
 makes $2k-n\le n-2$ more hops to the left, so $f(k)=2n-2k$. If $k=n$, she hops left $n-1$ times to paddock $1$ and then once to the right: $f(n)=2$. For an
 integer $x$ let $\|x\|$ be the distance from $x$ to the nearest multiple of $2n$. Then
@@ -316,7 +319,7 @@ of $f_{2m}$ not containing $2m$ halves to such a cycle of $f_m$.</p></li><li><p>
 $2m\to2\to4\to2f_m(2)\to\dots\to2m$ (as $f_{2m}(2)=2f_m(1)=4$): the doubled cycle with an extra point $2$ inserted after $2m$. Conversely a
 cycle of $f_{2m}$ through $2m$ continues $2m\to2\to4$, and deleting the point $2$ and halving gives a cycle of $f_m$ through $m$.</p></li></ul><p>These correspondences are inverse to each other, so $f_m$ and $f_{2m}$ have the same number of cycles, and the fixed points correspond (a
 fixed point of $f_m$ is never $m$, and cycles through $m$ correspond to cycles of length at least $3$). Hence, for $m\ge3$, $2m$ is good if
-and only if $m$ is good.</p><p><strong>Conclusion.</strong> Write $n=2^a b$ with $b$ odd. If $b=1$, $n$ is a power of $2$ and is not good. If $b\ge3$, all the numbers
+and only if $m$ is good.</p><div class="ct-fig"><img style="width:290px" src="/assets/contests/2026-27/germany-tst-5_s2x.svg" alt="Figure for the solution"></div><p><strong>Conclusion.</strong> Write $n=2^a b$ with $b$ odd. If $b=1$, $n$ is a power of $2$ and is not good. If $b\ge3$, all the numbers
 $b,2b,\dots,2^{a-1}b$ are at least $3$, so by doubling $n$ is good if and only if $b$ is good, i.e. $b=3$. So exactly one paddock is
 overgrazed if and only if $\boxed{n=3\cdot2^a,\ a\ge0}$.</p>
 </div></details>
@@ -339,7 +342,7 @@ exactly one of the angles at $x$, $y$ exceeds $180^\circ$; in that case we draw 
 <em>head</em>. Hence
 \[q=e-(\text{number of arrows}),\]
 (different inner edges give different pairs of triangles, hence different quokkalaterals)
-where $q$ is the number of quokkalaterals.</p><p><strong>Where arrows point.</strong></p><ul class="ct-ul"><li><p>A vertex of $P$ is never a head: all triangle angles there add up to an angle of $P$, which is less than $180^\circ$.</p></li><li><p>If an inner point $y$ is the head of two edges $yu$, $yv$, these edges are neighbours in the cyclic order of edges around $y$: otherwise the two
+where $q$ is the number of quokkalaterals.</p><div class="ct-fig"><img style="width:305px" src="/assets/contests/2026-27/germany-tst-6_s1x.svg" alt="Figure for the solution"></div><p><strong>Where arrows point.</strong></p><ul class="ct-ul"><li><p>A vertex of $P$ is never a head: all triangle angles there add up to an angle of $P$, which is less than $180^\circ$.</p></li><li><p>If an inner point $y$ is the head of two edges $yu$, $yv$, these edges are neighbours in the cyclic order of edges around $y$: otherwise the two
 pairs of angles adjacent to $yu$ and to $yv$ would be disjoint, and together they would exceed $360^\circ$.</p></li><li><p>Consequently an inner point is the head of at most $3$ arrows, and of $3$ only if it has exactly $3$ edges (three edges pairwise neighbouring).</p></li></ul><p>Let $V_j$ be the set of inner points that are heads of exactly $j$ arrows ($j=0,1,2,3$). The number of arrows is $3|V_3|+2|V_2|+|V_1|$, and
 \[3|V_3|+3|V_2|+2|V_1|\le3(n-m). \tag{1}\]
 Call a triangle <em>special</em> if two of its sides are arrows with a common head. A point of $V_3$ lies in $3$ special triangles (its three triangles),
@@ -393,7 +396,7 @@ the third lies. Whether an inner edge is bad depends only on such signs for its 
 by a small enough amount, the status (bad or not) of every inner edge whose two triangles keep their vertices is unchanged.</p><p><em>Start.</em> Triangulate $P$ by $97$ diagonals from one vertex into $98$ triangles, put one point inside each (in general position) and join it to
 the three corners. The
 $294$ new edges are bad (charged to their inner endpoint of degree $3$), so at most the $97$ diagonals give quokkalaterals: $F\le97$, with $98$ inner
-points.</p><p><em>Insertion.</em> Let $O$ be an inner point of degree $3$ with neighbours $A,B,C$, so $O$ lies inside triangle $ABC$ and
+points.</p><div class="ct-fig"><img style="width:332px" src="/assets/contests/2026-27/germany-tst-6_s2x.svg" alt="Figure for the solution"></div><p><em>Insertion.</em> Let $O$ be an inner point of degree $3$ with neighbours $A,B,C$, so $O$ lies inside triangle $ABC$ and
 $\overrightarrow{OC}=-\alpha\,\overrightarrow{OA}-\beta\,\overrightarrow{OB}$ with $\alpha,\beta&gt;0$. Choose small numbers $0&lt;\eta&lt;\min(\alpha,\beta,1)$ and
 $\varepsilon&gt;0$, and put
 \[P=O+\varepsilon\bigl(\overrightarrow{OC}+\eta\,\overrightarrow{OA}\bigr),\qquad Q=O+\varepsilon\bigl(\overrightarrow{OC}+\eta\,\overrightarrow{OB}\bigr).\]
@@ -433,6 +436,7 @@ itself, and it maps the one common point $T_1$ of $t$ and $(BDK)$ to a single co
 meets $(CDL)$ in exactly one point, i.e. it is tangent to $(CDL)$ as well. Thus $t$ is a line through $S$ tangent to both circles.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates and a homothety centred at $S$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:334px" src="/assets/contests/2026-27/germany-tst-7_s2.svg" alt="Figure for the solution"></div>
 <p>Put $D=(0,0)$, $B=(-u,0)$, $C=(v,0)$ and $I=(0,r)$, where $u=BD$, $v=DC$ and $r$ is the inradius. Then $\omega$ is
 $x^2+y^2-2ry=0$, and the circle $BCI$ is
 \[x^2+y^2+(u-v)x+\Bigl(\frac{uv}r-r\Bigr)y-uv=0,\]
@@ -466,7 +470,7 @@ gaps $i&lt;j$ is balanced exactly when $P_i=P_j$.</p><p><strong>$N\ge2$.</strong
 remove all balls except either the first two, or the last two, or the first and the last. These pairs are $BB$, $BB$ and $BB$ (as $n-2\ge2$), never one
 white and one black, while the removed segment, and hence the remaining pair, would have to be balanced. So one removal is not enough.</p><p><strong>$N\le2$.</strong> Fix a row and $k$, and put $L=2n-2k$, the number of balls to remove. If $L=0$ do nothing. Otherwise let $z$ be the last gap with
 $z&lt;L$ and $P_z=0$ (it exists, since $P_0=0$), and let $z'$ be the first gap with $z'\ge L$ and $P_{z'}=0$ (it exists, since $P_{2n}=0$). Between
-$z$ and $z'$ the walk does not return to $0$, so $P_t$ has constant sign for $z&lt;t&lt;z'$; say $P_t\ge0$ on $[z,z']$ (the other case is symmetric).</p><p>Put $\ell=L-z$; it is even and $0&lt;\ell\le z'-z$. For $z\le i\le z'-\ell$ consider $g(i)=P_{i+\ell}-P_i$. Then
+$z$ and $z'$ the walk does not return to $0$, so $P_t$ has constant sign for $z&lt;t&lt;z'$; say $P_t\ge0$ on $[z,z']$ (the other case is symmetric).</p><div class="ct-fig"><img style="width:380px" src="/assets/contests/2026-27/germany-tst-8_s1x.svg" alt="Figure for the solution"></div><p>Put $\ell=L-z$; it is even and $0&lt;\ell\le z'-z$. For $z\le i\le z'-\ell$ consider $g(i)=P_{i+\ell}-P_i$. Then
 \[g(z)=P_{z+\ell}\ge0,\qquad g(z'-\ell)=-P_{z'-\ell}\le0,\]
 all values of $g$ are even (since $\ell$ is even), and $g(i+1)-g(i)\in\{-2,0,2\}$. Hence $g(i)=0$ for some $i$: the balls between gaps $i$ and $i+\ell$
 form a balanced segment of length $\ell$ lying between gaps $z$ and $z'$.</p><p>Now remove this segment, and then (if $z&gt;0$) the first $z$ balls, which form a balanced segment because $P_z=P_0$ and are still contiguous at the start
@@ -491,7 +495,7 @@ $y\in H$ and $0$ otherwise. Adding the hypothesis for $n$ and for $-n$ therefore
 integer $N$ (that would mean $Nx_i=a\in H$). For $n\ge1$, the colour-$i$ balls in $(0,n)$ correspond to the $a\in H$ with $0&lt;a&lt;nx_i$, and there are
 $\lfloor nx_i+\frac12\rfloor$ of them; so $(0,n)$ contains exactly $n$ balls for every $n\ge1$, and each <em>bucket</em> $(N-1,N)$, $N\ge1$, contains exactly one
 ball. The balls are symmetric under $t\mapsto-t$, so this holds for all $N\in\mathbb Z$. Let $C(N)$ be the colour in bucket $(N-1,N)$; then $C(1-N)=C(N)$.
-Call $P=C(1)C(2)C(3)\dots$ the <em>positive word</em>; the whole sequence reads (reversed $P$)$\,P$ around $0$.</p><p>If $x_i=x_j$ for $i\neq j$, two balls would coincide; so $x_1&gt;x_2&gt;\dots&gt;x_k$. The first positive ball of colour $i$ is at $1/(2x_i)$, so in $P$ the
+Call $P=C(1)C(2)C(3)\dots$ the <em>positive word</em>; the whole sequence reads (reversed $P$)$\,P$ around $0$.</p><div class="ct-fig"><img style="width:427px" src="/assets/contests/2026-27/germany-tst-9_s1x.svg" alt="Figure for the solution"></div><p>If $x_i=x_j$ for $i\neq j$, two balls would coincide; so $x_1&gt;x_2&gt;\dots&gt;x_k$. The first positive ball of colour $i$ is at $1/(2x_i)$, so in $P$ the
 first $i$ comes before the first $i+1$; and $C(1)=1$, because bucket $(0,1)$ holds the smallest positive ball.</p><p><strong>Balance lemma.</strong> <em>For each colour $i$, any two blocks of $m$ consecutive buckets contain numbers of $i$'s that differ by at most $1$.</em>
 The block $(N,N+m)$ contains as many $i$'s as there are $a\in H$ in $(Nx_i,(N+m)x_i)$, an open interval of length $mx_i$ with endpoints outside $H$; such
 an interval contains $\lfloor mx_i\rfloor$ or $\lfloor mx_i\rfloor+1$ half-integers.</p><p>Two consequences. A <em>gap</em> of colour $i$ is a maximal run of buckets without $i$ (every colour occurs infinitely often in both directions). (G) Two
@@ -528,6 +532,7 @@ and the solution is unique.</p>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Draw a small board, fill in its gcd values, and trace a path from $(1,1)$ to $(n,n)$. Record the coordinate sum $i+j$ at each step.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Group the visited cells on the anti-diagonals with sums $2m$ and $2m+1$. Their gcd values both divide the shared coordinate, and any common divisor of those values also divides the two consecutive coordinates. (LPS VII, Chapter 49: Combinatorial Number Theory and Structure)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Bound the two-cell contribution first when one gcd is $1$, then use $(a-2)(b-2)\ge0$ when both gcds $a,b$ are at least $2$. Set aside the terminal cell and look for a path that attains the bound on every pair at once.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">Maximizing the contribution on each anti-diagonal independently can select cells that are not consecutive along any path.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac{n^2+3n-2}{2}$</p></div></details>
 <details class="ct-sol"><summary>Show the solution &ndash; Pairing consecutive anti-diagonals</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:314px" src="/assets/contests/2026-27/germany-tst-10_s1.svg" alt="Figure for the solution"></div>
 <p>Write $(i,j)$ for the cell in row $i$ and column $j$ and $g(i,j)=\gcd(i,j)$. Every step increases $i+j$ by $1$, so the koala's path
 visits exactly one cell on each anti-diagonal $i+j=s$, $s=2,3,\dots,2n$.</p><p><strong>Construction.</strong> The staircase $(1,1),(1,2),(2,2),(2,3),\dots,(n-1,n),(n,n)$ visits the diagonal cells $(m,m)$, worth $m$, and the cells
 $(m,m+1)$, worth $\gcd(m,m+1)=1$. It collects $1+2+\cdots+n+(n-1)=\frac{n^2+3n-2}{2}$ leaves.</p><p><strong>Key lemma.</strong> Let $A$ be the visited cell with $i+j=2m$ $(1\le m\le n-1)$ and $B$ the next visited cell (with $i+j=2m+1$). Then
@@ -567,14 +572,14 @@ exactly when it sees the chord under an angle greater than $180^\circ-2\beta$; h
 the circle, and segment $BC$, which joins an outside point to an inside point, meets the circle exactly once. Hence $T=Q^*$. Consequently line $TQ$ is the line $QQ^*$, perpendicular to $AC$.</p><p><strong>Step 3: a harmonic division on $AC$.</strong> Recall that $M$, the midpoint of $QQ^*$, lies on $AC$. The line $CR=CA$ is the internal bisector of angle $QCB$; let
 the external bisector meet line $BQ$ at $R'$. Then $(B,Q;R,R')=-1$. Project line $BQ$ onto line $AC$ in the direction perpendicular to $AC$: $B\mapsto E$,
 $Q\mapsto M$, $R\mapsto R$, and $R'\mapsto C$ (since $CR'\perp CA$). Parallel projection preserves cross-ratios, so $(E,M;R,C)=-1$, i.e.
-\[\frac{\overline{RM}}{\overline{RE}}=-\frac{\overline{CM}}{\overline{CE}}. \tag{1}\]</p><p><strong>Step 4: $X$ lies on the altitude from $C$.</strong> Use coordinates with $AC$ as $x$-axis; points of $AC$ have abscissae $r,c,m,e$ (for $R,C,M,E$). As the
+\[\frac{\overline{RM}}{\overline{RE}}=-\frac{\overline{CM}}{\overline{CE}}. \tag{1}\]</p><div class="ct-fig"><img style="width:402px" src="/assets/contests/2026-27/germany-tst-11_s1x.svg" alt="Figure for the solution"></div><p><strong>Step 4: $X$ lies on the altitude from $C$.</strong> Use coordinates with $AC$ as $x$-axis; points of $AC$ have abscissae $r,c,m,e$ (for $R,C,M,E$). As the
 triangle is acute, $D$ is the reflection of $H$ in $AC$: $D=(e,d)$, $H=(e,-d)$. The point $X$ lies on line $QQ^*$, i.e. $X=(m,x)$, and on line $RD$:
 \[x=d\,\frac{m-r}{e-r}.\]
 The altitude from $C$ is line $CH$; it meets line $QQ^*$ at $X'=(m,x')$ with $x'=-d\,\dfrac{m-c}{e-c}$. By (1) these are equal, so $X=X'$ lies on line
 $CH$, and $CX\perp AB$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Three pairs of similar right triangles</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:368px" src="/assets/contests/2026-27/germany-tst-11_s2.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:364px" src="/assets/contests/2026-27/germany-tst-11_s2.svg" alt="Figure for the solution"></div>
 <p>Write $\alpha,\beta,\gamma$ for the angles of $ABC$; $AB&lt;AC$ gives $\gamma&lt;\beta$. Let $E$ be the foot of the altitude from $B$ (so $B,E,D$ are
 collinear). We use $\measuredangle$ for directed angles between lines, modulo $180^\circ$.</p><p><strong>Where $Q$ and $R$ are.</strong> The chords $AQ$ and $AB$ are equal, so the arcs $AQ$ and $AB$ (not containing $C$) both measure $2\gamma$. Since
 $2\gamma&lt;2\beta$, the point $Q$ lies on the arc $AC$ not containing $B$, strictly between $A$ and $C$, and the arc $QC$ measures $2\beta-2\gamma$. Hence
@@ -601,6 +606,7 @@ and $\angle ACF=90^\circ-\alpha$. The rays $CX$ and $CF$ lie on the same side of
 Hence $X$ lies on the altitude $CF$, and $CX\perp AB$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 3 &ndash; Coordinates: $T$ is the reflection of $Q$ in $AC$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:331px" src="/assets/contests/2026-27/germany-tst-11_s3.svg" alt="Figure for the solution"></div>
 <p>Put $A=(0,0)$, $C=(1,0)$, $B=(u,v)$ with $v&gt;0$, and let $r=u^2+v^2=AB^2$ and $n=(1-u)^2+v^2=BC^2=r+1-2u$. Since $AB&lt;AC$,
 $r&lt;1$. The angles at $A$ and $C$ are acute, so $0&lt;u&lt;1$, and the angle at $B$ is acute: $\overrightarrow{BA}\cdot\overrightarrow{BC}=r-u&gt;0$. Put
 $w=\frac{r-u}{v}&gt;0$. We shall use the identity
@@ -678,7 +684,7 @@ $L-1+c$ is nonnegative, so $a_{L-1}=L-1+c$ and $b_{L-1}=c$, contradicting the ch
 <div class="ct-text"><p>Let $ABC$ be a triangle such that $\angle A$ is obtuse. Let $D$ and $E$ be points on sides $AB$ and $AC$, respectively, such that $BDEC$ is cyclic. Suppose the circumcircle of triangle $ADE$ intersects side $BC$ at two points $X$ and $Y$, where $B,X,Y$ and $C$ lie in that order. Let the circumcircles of triangles $BDX$ and $CEY$ be $\Omega$ and $\Gamma$, respectively. Let $P$ be a point such that $PD$ is tangent to $\Omega$ and $PE$ is tangent to $\Gamma$. Let $Q$ be a point such that $QB$ is tangent to $\Omega$ and $QC$ is tangent to $\Gamma$. Prove that points $A$, $P$ and $Q$ are collinear.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">On the sketch, draw the tangent at $A$ to circle $ADE$ and mark the chord $XY$ on $BC$. Which angles with $AB$ can you read from the two given circles?<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Use the tangent–chord theorem and cyclicity of $BDEC$ to compare that tangent with $BC$, then look for equal chords from $A$. For the collinearity, compare the powers of $A,P,Q$ with respect to $\Omega$ and $\Gamma$. (LPS VII, Chapter 15: Circles, Power, and Radical Structure)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Use the equal chords to compare the base angles of $QBC$ and then those of $PDE$ via tangent–chord angles and the circle through $A,D,E,X,Y$. Write the powers at $P,Q$ using their tangent lengths, and those at $A$ using the secants along $AB$ and $AC$.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">Use directed angles because the collinear rays through $B,D,A$ and $C,E,A$ can point in opposite directions.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Three points on a radical axis</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:267px" src="/assets/contests/2026-27/germany-tst-13_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:323px" src="/assets/contests/2026-27/germany-tst-13_s1.svg" alt="Figure for the solution"></div>
 <p>We use $\measuredangle$ for directed angles between lines, modulo $180^\circ$. Let $\omega$ be the circle through $A,D,E,X,Y$.</p><p><strong>Step 1: $AX=AY$.</strong> Let $t$ be the tangent to $\omega$ at $A$. By the tangent-chord angle and then the cyclic quadrilateral $BDEC$,
 \[\measuredangle(t,AB)=\measuredangle(t,AD)=\measuredangle(EA,ED)=\measuredangle(EC,ED)=\measuredangle(BC,BD)=\measuredangle(BC,AB),\]
 so $t\parallel BC$. A tangent parallel to the chord $XY$ touches $\omega$ at the midpoint of an arc $XY$, so $AX=AY$, and in directed angles
@@ -695,6 +701,7 @@ $\Omega$ is $AD\cdot AB$ and with respect to $\Gamma$ is $AE\cdot AC$; these are
 of $Q$ are $QB^2$ and $QC^2$; they are equal by Steps 3 and 2. So $A$, $P$, $Q$ all lie on the radical axis of $\Omega$ and $\Gamma$, which is a line.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Oblique coordinates along $BA$ and $BC$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:454px" src="/assets/contests/2026-27/germany-tst-13_s2.svg" alt="Figure for the solution"></div>
 <p>Scale so that $BC=1$ and put $B=(0,0)$, $C=(1,0)$, $A=(u,v)$ with $v&gt;0$, $X=(p,0)$, $Y=(q,0)$, $0&lt;p&lt;q&lt;1$. Let
 $\lambda=BA^2=u^2+v^2$ and $\mu=CA^2=(u-1)^2+v^2$.</p><p><strong>The points $D,E$.</strong> The circle $ADE$ passes through $X$ and $Y$. The power of $B$ with respect to it is $BX\cdot BY=pq=BD\cdot BA$, so
 $D=B+\frac{pq}{\lambda}\overrightarrow{BA}$; likewise $E=C+\frac{(1-p)(1-q)}{\mu}\overrightarrow{CA}$. The power of $A$ with respect to the circle $BDEC$
@@ -750,7 +757,7 @@ $(5,4)$ and $(4,5)$ are empty.</p><p><em>Step $k$</em> ($k=6,7,\dots,n$): place 
 $\equiv1\pmod3$; the cells $(k-1,k-2)$ and $(k-2,k-1)$ are empty; and all rows and columns with index $\ge k$ are empty. For $k=6$ this is the
 situation after the start. Given the claim, the four moves of step $k$ are legal:</p><ul class="ct-parts"><li><p><span class="ct-lbl">1.</span> $(k,k-2)$: row $r_k$ is empty (open); $c_{k-2}$ goes from $\equiv2$ to $\equiv0$.</p></li><li><p><span class="ct-lbl">2.</span> $(k-1,k-2)$: column $c_{k-2}$ is open now; the cell is empty; $r_{k-1}$ goes from $\equiv1$ to $\equiv2$.</p></li><li><p><span class="ct-lbl">3.</span> $(k-2,k)$: column $c_k$ is empty (open); $r_{k-2}$ goes from $\equiv2$ to $\equiv0$.</p></li><li><p><span class="ct-lbl">4.</span> $(k-2,k-1)$: row $r_{k-2}$ is open now; the cell is empty; $c_{k-1}$ goes from $\equiv1$ to $\equiv2$.</p></li></ul><p>After step $k$: $r_{k-1}$ and $c_{k-1}$ have counts $\equiv2$; $r_k$ and $c_k$ have one lolly each, at $(k,k-2)$ and $(k-2,k)$, so the
 cells $(k,k-1)$ and $(k-1,k)$ are empty; lines with index $\ge k+1$ are untouched. So the claim holds for $k+1$. Also $r_{k-2}$ and $c_{k-2}$ now
-have counts $\equiv2+2\equiv1\pmod 3$, and no other line changed.</p><p>After step $n$ every line has count $\equiv1$ or $2\pmod3$ (only $r_{n-1}$ and $c_{n-1}$ are $\equiv2$), so Bluey stops, having placed
+have counts $\equiv2+2\equiv1\pmod 3$, and no other line changed.</p><div class="ct-fig"><img style="width:222px" src="/assets/contests/2026-27/germany-tst-14_s1x.svg" alt="Figure for the solution"></div><p>After step $n$ every line has count $\equiv1$ or $2\pmod3$ (only $r_{n-1}$ and $c_{n-1}$ are $\equiv2$), so Bluey stops, having placed
 $15+4(n-5)=4n-5=3995$ lollies.</p><p>So the maximum is $\boxed{3995}$.</p>
 </div></details>
 </section>
@@ -803,6 +810,7 @@ has three distinct prime factors.)</p>
 Show that if every vertex of $P$ is a vertex of exactly three faces, then Anne can find a colouring where every face of $P$ is diverse.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">At a vertex of a convex polyhedron, imagine a small plane slice that separates the vertex from the others. Use the slice to relate the number of incident faces to the number of incident edges.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Choose a coloring maximizing the total number of checkered edges. Ask whether flipping just one vertex could improve it if two of the incident edges had matching endpoints. (LPS VII, Chapter 39: Graph Theory and Structural Combinatorics)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Use the flip comparison to restrict how same-color edges can occur at a vertex. Then walk around one face and compare the positions of its same-color edges with their immediate successors along the boundary.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">Maximizing the number of diverse faces would not directly give the local restriction on edges from a single flip.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; A colouring with the most checkered edges</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:311px" src="/assets/contests/2026-27/germany-tst-16_s1.svg" alt="Figure for the solution"></div>
 <p>There are finitely many colourings; choose one with the largest possible number of checkered edges.</p><p><strong>Every vertex has at most one non-checkered edge.</strong> Each vertex $v$ lies on exactly three faces, hence on exactly three edges. If two or three
 of these edges were non-checkered, recolour $v$ alone. The edges at $v$ swap status (checkered $\leftrightarrow$ non-checkered) and no other edge
 changes, so the number of checkered edges goes up by at least $2-1=1$, contradicting maximality.</p><p><strong>Every face is diverse.</strong> The boundary of a face with $m$ edges is a cycle $v_1v_2\ldots v_m$. Two consecutive edges of this cycle share a
@@ -811,6 +819,7 @@ $\lfloor m/2\rfloor$ elements, so at least $m-\lfloor m/2\rfloor\ge m/2$ edges o
 colouring works.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; The four colour theorem and a Tait colouring</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:441px" src="/assets/contests/2026-27/germany-tst-16_s2.svg" alt="Figure for the solution"></div>
 <p><strong>Local structure.</strong> Around a vertex $V$ the faces and edges at $V$ alternate. As $V$ lies on exactly three faces, it has exactly
 three edges, and each of them separates two of the three faces at $V$; so every two faces at $V$ share an edge.</p><p><strong>Colouring the faces.</strong> By the four colour theorem (applied to the planar graph whose vertices are the faces of $P$, two faces being joined when
 they share an edge), the faces can be coloured with four colours so that faces with a common edge get different colours. Use as colours the four pairs
@@ -886,7 +895,7 @@ which vanishes only for $n=3$. Contradiction.</p><p>Hence $P_n$ factors exactly 
 <div class="ct-text"><p>Let $ABCD$ be a cyclic quadrilateral with circumcircle $\Omega$ such that $CD&gt;BD&gt;BC$. The tangents to $\Omega$ at $B$ and $C$ meet at a point $S$. A line $\ell$ is called <em>coastal</em> if:</p><ul class="ct-ul"><li><p>$\ell$ does not pass through $A$,</p></li><li><p>$\ell$ intersects ray $SD$ at a point $X_\ell$ beyond $D$, and</p></li><li><p>there is a circle tangent to line $\ell$, line $X_\ell A$, segment $SB$ and segment $SC$.</p></li></ul><p>Prove that there is a circle that is tangent to $\Omega$ and all coastal lines.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Pick one coastal line and sketch its witnessing circle inside angle $BSC$. Mark the contact points of its two tangents through $X_\ell$ and ask what data about the configuration remain fixed as the coastal line varies.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Let $K$ be the pole of $SD$ and $U$ the second intersection of $AK$ with $\Omega$. Use a homothety about $S$ to send a witnessing circle to $\Omega$, and use polarity to keep track of the chord joining the new points of contact. (LPS VII, Chapter 48: Inversion and Circle-Preserving Transformation)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Write $Y$ for the image of $X_\ell$ and $E,F$ for the contacts of the images of $X_\ell A,\ell$; use Brocard's theorem to locate $AE\cap UF$ on $SD$. Use a homothety about that intersection, or a translation in the parallel case, to compare $\ell\cap UF$ with $F$, then use parallel chords in this construction to study the homothety about $U$ sending $K$ to $A$. When the witnessing circle is already $\Omega$, use the polar of $X_\ell$ directly, and when $E=U,F=A$, use the harmonic division on $AU$.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The two points of contact can coincide with $U$ and $A$, so the four-distinct-point version of Brocard's theorem does not cover every case.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Pole of $SD$, a homothety from $S$, and a homothety from $U$</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:256px" src="/assets/contests/2026-27/germany-tst-18_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:376px" src="/assets/contests/2026-27/germany-tst-18_s1.svg" alt="Figure for the solution"></div>
 <p>Let $O$ be the centre of $\Omega$. For a point $P\ne O$, its <em>polar</em> is taken with respect to $\Omega$; we use La Hire's principle ($P$ lies on
 the polar of $Q$ iff $Q$ lies on the polar of $P$) and Brocard's theorem: for four distinct points of $\Omega$, the three intersection points of opposite
 sides of the complete quadrangle form a self-polar triangle (with points at infinity allowed). Directed lengths are written with a bar.</p><p><strong>The configuration.</strong> If $D$ were on the minor arc $BC$ we would have $BD&lt;BC$; so the minor arc $BC$, which is the part of $\Omega$ seen from $S$,
@@ -900,7 +909,7 @@ Both $\omega$ and $\Omega$ are inscribed in angle $BSC$, so a homothety $\rho$ w
 polar of $K$, the point $K$ lies on the polar $AT$ of $X$; so $T$ is the second point of $KA$ on $\Omega$, i.e. $T=U$. The homothety $\nu$ fixes $U$ and
 maps the tangent to $\Omega$ at $U$ to the parallel tangent of $\Gamma$ at $U$, i.e. to itself. So $\ell$ touches $\Gamma$ at $U$.</p><p><em>Case $\omega\ne\Omega$.</em> Then the ratio of $\rho$ is not $1$. Put $Y=\rho(X)\in SD$. The lines $XA$ and $\ell$ (tangents to $\omega$ through $X$)
 are mapped to the two tangents from $Y$ to $\Omega$; let $E$ and $F$ be their points of contact, so $YE\parallel XA$ and $YF\parallel\ell$, and $E\ne F$.</p><ul class="ct-ul"><li><p>$E\ne A$: $S\notin XA$ (else $XA=SD\ni A$), so $YE$ is a line parallel to and different from $XA$, and it cannot contain $A\in XA$.</p></li><li><p>$K\in EF$: $Y$ lies on $SD$, the polar of $K$, so $K$ lies on the polar of $Y$, which is $EF$.</p></li><li><p>Since $K\in AU$, $K\in EF$ and $K\notin\Omega$: if $F=A$ then $E=U$ (otherwise the lines $AU$, $AE$ meet only at $A$), and conversely if $E=U$
-then $F=A$; and $F\ne U$ (otherwise $AU$, $EU$ would meet only at $U$, as $E\ne A$).</p></li></ul><p><strong>Key claim: if $L$ is the intersection of lines $UF$ and $\ell$, then $AL\parallel EF$ and $\nu(F)=L$.</strong></p><p><em>Main case: $A,E,U,F$ are four distinct points.</em> By Brocard's theorem applied to them, the point $J=AE\cap UF$ lies on the polar of
+then $F=A$; and $F\ne U$ (otherwise $AU$, $EU$ would meet only at $U$, as $E\ne A$).</p></li></ul><p><strong>Key claim: if $L$ is the intersection of lines $UF$ and $\ell$, then $AL\parallel EF$ and $\nu(F)=L$.</strong></p><div class="ct-fig"><img style="width:314px" src="/assets/contests/2026-27/germany-tst-18_s1x.svg" alt="Figure for the solution"></div><p><em>Main case: $A,E,U,F$ are four distinct points.</em> By Brocard's theorem applied to them, the point $J=AE\cap UF$ lies on the polar of
 $AU\cap EF=K$, that is, on line $SD$ (if $AE\parallel UF$, this means that $AE$ and $UF$ are parallel to $SD$). Let $\tau$ be the homothety with centre
 $J$ (a translation along $SD$ in the parallel case) that maps $A$ to $E$. It fixes the lines $SD$ and $UF$ through $J$. It maps line $XA$ to the parallel
 line through $E$, which is $YE$; hence $\tau(X)=\tau(XA\cap SD)=YE\cap SD=Y$. Then $\tau(\ell)$ is the line through $Y$ parallel to $\ell$, namely $YF$.
@@ -917,6 +926,7 @@ the line $YF$, to the tangent of $\Gamma$ at $L$, a line through $L$ parallel to
 Therefore every coastal line is tangent to the fixed circle $\Gamma$, which is tangent to $\Omega$ at $U$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; A fixed circle from the tangent equations</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:315px" src="/assets/contests/2026-27/germany-tst-18_s2.svg" alt="Figure for the solution"></div>
 <p>Put $S$ at the origin with ray $SD$ as the positive $x$-axis. Let $2\gamma=\angle BSC$ ($0&lt;\gamma&lt;90^\circ$), let $(e,f)$ be the unit vector
 along the internal bisector of $\angle BSC$, and $d=\sin\gamma$.</p><p><strong>Circles tangent to the segments $SB$ and $SC$.</strong> Let a circle with centre $K$ be tangent to segments $SB$ and $SC$, and let $\hat b,\hat c$ be
 the unit vectors along $SB,SC$. Its points of tangency are the feet of $K$ on the two lines, $(K\cdot\hat b)\hat b$ and $(K\cdot\hat c)\hat c$; they lie on
@@ -1014,7 +1024,7 @@ Hence $f(m)=-m$, completing the induction.</p><p>The only function is $\boxed{f(
 Let $O$ be the circumcentre of triangle $BXY$. Suppose point $R\neq O$ lies on the perpendicular bisector of $AC$ such that lines $OR$ and $AC$ are parallel.</p><p>Prove that line $RO$ bisects angle $\angle DRB$.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Draw $AC$ horizontally with $D$ above and $B$ below it. Mark $X,Y$ and extend $DX,DY$ to meet the circle through $A,C,D$ again, looking for diameters on that circle.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Call the new points on $DX,DY$ respectively $U,V$. Use the given angles to find circles through $B$ that give $BU\perp BX$ and $BV\perp BY$, then look for a homothety about $D$ taking $X,Y$ to $U,V$. (LPS VII, Chapter 51: Spiral Similarity and Advanced Transformational Geometry)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Track the antipode of $B$ on $(BXY)$ and the centre $O$ under the homothety, calling the image of $O$ by $O'$. Use a signed coordinate on $BD$ to compare how $O$ and $O'$ divide $BD$, and locate $R$ using their perpendiculars to $AC$. Test whether $R$ is on the Apollonius circle determined by those two division points.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The homothety at $D$ has positive ratio greater than $1$, so $O$ lies between $D$ and $B$; this internal position is what makes the internal angle bisector theorem apply.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; A homothety centred at $D$ and the Apollonius circle</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:301px" src="/assets/contests/2026-27/germany-tst-21_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:366px" src="/assets/contests/2026-27/germany-tst-21_s1.svg" alt="Figure for the solution"></div>
 <p>We use $\measuredangle$ for directed angles between lines (mod $180^\circ$). Place $AC$ horizontally with $A$ on the left and $D$ above; by convexity $B$
 is below $AC$. As $\angle ADC&gt;90^\circ$, the feet of the rays $DX\perp DA$ and $DY\perp DC$ lie inside segment $AC$, in the order $A,Y,X,C$.</p><p><strong>Step 1: two right angles at $B$.</strong> Let $DX$ and $DY$ meet the circle $(ACD)$ again at $U$ and $V$. From $\angle ADU=\angle VDC=90^\circ$, both $AU$
 and $CV$ are diameters, so $AVUC$ is a rectangle: $VU\parallel AC$, $VU=AC$, and $U,V$ lie below $AC$.
@@ -1038,7 +1048,7 @@ circle, and $R\ne O,O'$ means $R$ is not on line $BD$. Hence $RB:RD=OB:OD$ with 
 line $RO$ bisects angle $DRB$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; An isosceles trapezoid and the reflection of $B$</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:301px" src="/assets/contests/2026-27/germany-tst-21_s2.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:366px" src="/assets/contests/2026-27/germany-tst-21_s2.svg" alt="Figure for the solution"></div>
 <p>We use $\measuredangle$ for directed angles between lines (mod $180^\circ$). Place $AC$ horizontally with $A$ on the left and $D$ above; by convexity $B$
 is below $AC$. As $\angle ADC&gt;90^\circ$, the feet of the rays $DX\perp DA$ and $DY\perp DC$ lie inside segment $AC$, in the order $A,Y,X,C$.</p><p><strong>Two right angles at $B$.</strong> Let $DX$ and $DY$ meet the circle $(ACD)$ again at $U$ and $V$. From $\angle ADU=\angle VDC=90^\circ$, both $AU$
 and $CV$ are diameters, so $AVUC$ is a rectangle: $VU\parallel AC$, $VU=AC$, and $U,V$ lie below $AC$.
@@ -1067,6 +1077,7 @@ $YX$ point the same way). It maps line $O_1R$ to the parallel line $YQ$ and line
 between $D$ and $R$. If $Q=B$, then $B$ would be on line $RO\parallel AC$ and on line $RD$, so $DB\parallel AC$, impossible; thus $Q\ne B$.</p><p>Therefore ray $RQ$ is ray $RD$, and since $Q$ is the mirror image of $B$ in line $RO$, the line $RO$ bisects angle $BRQ$, which is angle $DRB$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 3 &ndash; Coordinates with $D$ at the origin</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:373px" src="/assets/contests/2026-27/germany-tst-21_s3.svg" alt="Figure for the solution"></div>
 <p>Put $D=(0,0)$ and scale so that $AC$ is the line $y=1$; let $A=(a,1)$ and $C=(c,1)$ with $a&lt;c$. As $\angle ADC&gt;90^\circ$,
 $\overrightarrow{DA}\cdot\overrightarrow{DC}=ac+1&lt;0$, so $a&lt;0&lt;c$. Put $\alpha=a+c$ and $\beta=ac&lt;-1$.</p><p><strong>$X$, $Y$, $B$.</strong> For $X=(p,1)$ the condition $\angle ADX=90^\circ$ is $ap+1=0$, so $p=-1/a$; likewise $Y=(q,1)$ with $q=-1/c$. Then
 $a&lt;q&lt;p&lt;c$: indeed $q-a=-\frac{1+\beta}{c}&gt;0$, $c-p=\frac{1+\beta}{a}&gt;0$ and $p-q=\frac1c-\frac1a&gt;0$. As $ABCD$ is convex, $B$ and $D$ are on opposite
@@ -1125,7 +1136,7 @@ $a_j=\mp49$. Contradiction. So $M\ge75$.</p><p>The smallest sunshine cost is $\b
 <p>Call an inversion $(i,j)$ <em>even</em> if $j-i$ is even; let $E=A-B$ be the number of even inversions.</p><p><strong>(a)</strong> We show $E\le4B$, which is equivalent to $A\le5B$. Let $(i,j)$ be an even inversion, $j-i=2d$. Put
 \[k=\begin{cases}i+d,&amp; d\text{ odd},\\ i+d-1,&amp; d\text{ even}.\end{cases}\]
 Then $i&lt;k&lt;j$ and $k-i$, $j-k$ are odd. Since $a_i&gt;a_j$, we have $a_i&gt;a_k$ or $a_k&gt;a_j$; so $(i,k)$ or $(k,j)$ is an odd inversion. Assign
-$(i,j)$ to $(i,k)$ if $a_i&gt;a_k$, and to $(k,j)$ otherwise.</p><p>Now fix an odd inversion $(u,v)$, $h=v-u$ (odd), and count the even inversions assigned to it.</p><ul class="ct-ul"><li><p>As $(i,k)=(u,v)$: then $i=u$ and $k-i=h$ equals $d$ (if $d$ is odd) or $d-1$ (if $d$ is even), so $d\in\{h,h+1\}$ and $j=u+2d$ takes at most $2$ values.</p></li><li><p>As $(k,j)=(u,v)$: then $j=v$ and $j-k=2d-(k-i)=h$ equals $d$ ($d$ odd) or $d+1$ ($d$ even), so $d\in\{h,h-1\}$ and $i=v-2d$ takes at most $2$ values.</p></li></ul><p>Hence every odd inversion receives at most $4$ even inversions, and $E\le4B$, i.e. $A=E+B\le5B$.</p><p><strong>(b)</strong> Let $m$ and $C$ be even positive integers, $n=Cm$, and use positions $x=0,1,\dots,n-1$ (shift by $1$ for the indexing of the problem). For a
+$(i,j)$ to $(i,k)$ if $a_i&gt;a_k$, and to $(k,j)$ otherwise.</p><div class="ct-fig"><img style="width:331px" src="/assets/contests/2026-27/germany-tst-23_s1xa.svg" alt="Figure for the solution"></div><p>Now fix an odd inversion $(u,v)$, $h=v-u$ (odd), and count the even inversions assigned to it.</p><ul class="ct-ul"><li><p>As $(i,k)=(u,v)$: then $i=u$ and $k-i=h$ equals $d$ (if $d$ is odd) or $d-1$ (if $d$ is even), so $d\in\{h,h+1\}$ and $j=u+2d$ takes at most $2$ values.</p></li><li><p>As $(k,j)=(u,v)$: then $j=v$ and $j-k=2d-(k-i)=h$ equals $d$ ($d$ odd) or $d+1$ ($d$ even), so $d\in\{h,h-1\}$ and $i=v-2d$ takes at most $2$ values.</p></li></ul><p>Hence every odd inversion receives at most $4$ even inversions, and $E\le4B$, i.e. $A=E+B\le5B$.</p><p><strong>(b)</strong> Let $m$ and $C$ be even positive integers, $n=Cm$, and use positions $x=0,1,\dots,n-1$ (shift by $1$ for the indexing of the problem). For a
 position $x$ let $c(x)=\lfloor x/m\rfloor$ be its <em>block</em> and define its <em>band</em>
 \[\beta(x)=\begin{cases}c(x),&amp; x\equiv c(x)\pmod 2,\\ c(x)-1,&amp; \text{otherwise},\end{cases}\qquad a_x=n\,\beta(x)-x .\]
 <em>Properties.</em> Always $x\equiv\beta(x)\pmod2$; band $b$ consists of the positions of parity $b$ in blocks $b$ and $b+1$. Since $0\le x&lt;n$, $a_x&gt;a_y$ holds
@@ -1137,7 +1148,7 @@ Bands $0,\dots,C-2$ have $m$ elements, bands $-1$ and $C-1$ have $\frac m2$, so 
 for even $c$ the pairs counted are (even offset, later odd offset), $\frac{m}{2}\cdot\frac{m/2+1}{2}$ of them, and for odd $c$ they are $\frac m2\cdot\frac{m/2-1}2$. As
 $C$ is even, $B=\frac C2\cdot\frac{m^2}{4}=\frac{Cm^2}8$. Therefore
 \[\frac AB=1+\frac EB=1+\frac{4(C-1)(m-1)+2(m-2)}{Cm}=5-\frac4m-\frac2C .\]
-With $m=C=1000$ (so $n=10^6$) this is $4.994&gt;4.99$, as required.</p>
+With $m=C=1000$ (so $n=10^6$) this is $4.994&gt;4.99$, as required.</p><div class="ct-fig"><img style="width:467px" src="/assets/contests/2026-27/germany-tst-23_s1xb.svg" alt="Figure for the solution"></div>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; A periodic example built from residues modulo $2m+1$</summary><div class="ct-text">
 <p>Call an inversion $(i,j)$ <em>even</em> if $j-i$ is even; let $E=A-B$ be the number of even inversions.</p><p><strong>(a)</strong> We show $E\le4B$, which is equivalent to $A\le5B$. Let $(i,j)$ be an even inversion, $j-i=2s$, and put $c=i+s$ if $s$ is odd and
@@ -1161,7 +1172,7 @@ Let $T\ge2$. For every occurring distance $d&lt;2k$, the interval $[0,n-d)$ cont
 \[A\ge(T-2)\Bigl(\sum_{s=1}^{2m}(k-s)+\frac{m(m+1)}2\Bigr)=(T-2)\Bigl(m(2m+1)+\frac{m(m+1)}2\Bigr).\]
 Hence $A\ge\bigl(1-\frac2T\bigr)\bigl(1+\frac{2(2m+1)}{m+1}\bigr)B=\bigl(1-\frac2T\bigr)\bigl(5-\frac2{m+1}\bigr)B$. For $m=250$ and $T=20000$ (so
 $n=10\,020\,000$), $\bigl(1-\frac1{10000}\bigr)\bigl(5-\frac2{251}\bigr)&gt;0.9999\cdot4.992&gt;4.9915$, and $B&gt;0$ (for instance $(i,i+1)$ is an inversion
-whenever $r_i\ge m+1$). So $A&gt;4.99B$.</p>
+whenever $r_i\ge m+1$). So $A&gt;4.99B$.</p><div class="ct-fig"><img style="width:407px" src="/assets/contests/2026-27/germany-tst-23_s2x.svg" alt="Figure for the solution"></div>
 </div></details>
 </section>
 <section class="ct-problem" id="p24">
@@ -1253,6 +1264,7 @@ be a parallelogram inscribed in $k$, hence a rectangle, and $\angle ACB=90^\circ
 So $Z$ lies on the circle through $D,V,S$. Since $\angle DVS=90^\circ$, $DS$ is a diameter of that circle, and therefore $\angle DZS=90^\circ$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates adapted to the parallel lines $BY$ and $AC$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:412px" src="/assets/contests/2026-27/germany-tst-26_s2.svg" alt="Figure for the solution"></div>
 <p>Scale so that $AD=BC=1$ and put $D=(0,0)$, $A=(0,1)$, $B=(-u,0)$, $C=(v,0)$ with $u,v&gt;0$ (the foot $D$ lies between $B$ and $C$, as
 the triangle is acute) and $u+v=1$.</p><p><strong>New coordinates.</strong> Put $h=x+vy+u$ and $t=vx-y+uv$. The linear part sends $(1,0)$ to $(1,v)$ and $(0,1)$ to $(v,-1)$, two perpendicular vectors
 of the same length $\sqrt{1+v^2}$; so $(x,y)\mapsto(h,t)$ is a similarity. It multiplies all lengths by $\sqrt{1+v^2}$, keeps right angles, and maps
@@ -1296,7 +1308,7 @@ $\max(t(b),t(d))&lt;\min(t(a),t(c))$. Then the
 route segment $\Gamma_1$ between $b$ and $d$ uses only times below $\min(t(a),t(c))$, and the segment $\Gamma_2$ between $a$ and $c$ only times above;
 they are disjoint and avoid the other two corners, so neither uses a side of the square. Close $\Gamma_1$ by the diagonal $bd$ to a closed curve $J$. Near
 the diagonal, $a$ and $c$ lie on different sides of $J$, but $\Gamma_2$ joins them without meeting $\Gamma_1$ or the diagonal (it stays outside the open
-square). This contradicts the Jordan curve theorem.</p><p><strong>Lemma 2 (no source or sink with four neighbours).</strong> Let $x$ have neighbours $L,R$ in its row and $U,W$ in its column. If all four arrows at $x$ point
+square). This contradicts the Jordan curve theorem.</p><div class="ct-fig"><img style="width:309px" src="/assets/contests/2026-27/germany-tst-27_s1xa.svg" alt="Figure for the solution"></div><div class="ct-fig"><img style="width:284px" src="/assets/contests/2026-27/germany-tst-27_s1xb.svg" alt="Figure for the solution"></div><p><strong>Lemma 2 (no source or sink with four neighbours).</strong> Let $x$ have neighbours $L,R$ in its row and $U,W$ in its column. If all four arrows at $x$ point
 out of $x$, then $t(L),t(R)&lt;t(x)&lt;t(U),t(W)$; if all point in, the inequalities are reversed. In the first case the route segment $\Gamma_1$ between $L$ and
 $R$ uses only times $&lt;t(x)$, and the segment $\Gamma_2$ between $U$ and $W$ only times $&gt;t(x)$ (the second case is the same with the roles exchanged).
 Close $\Gamma_1$ by the segments $Lx$ and $xR$ to a closed curve $J$. Near $x$, $J$ is a straight horizontal line, so $U$ and $W$ lie on different sides of

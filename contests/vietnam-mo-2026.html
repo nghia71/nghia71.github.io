@@ -137,6 +137,7 @@ so $(c_n)$ is increasing, and since $\sum_{k\le n}\frac1{k^2}&lt;2$ it is bounde
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Write the satellite position as $(x,y,0)$ and expand the squared distance to the object. Which term is the same at every point on the orbit?<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Add $x^2+3y^2-17$ to the objective after removing its constant vertical contribution. This changes nothing on the ellipse and lets you complete two squares independently. (LPS VII, Chapter 36: Coordinate Geometry and Analytic Representation)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Complete the squares to get a lower bound on the distance squared. Solve for the point where both squares vanish and check the ellipse equation at that point before using it.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The point that minimizes a sum of completed squares attains the constrained bound only if it lies on the orbit.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$C\left(1,\dfrac{4}{\sqrt3},0\right)$, with $CA=\sqrt{113}$</p></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Completing squares on the ellipse</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:379px" src="/assets/contests/2026-27/vietnam-mo-2_s1.svg" alt="Figure for the solution"></div>
 <p>For $C=(x,y,0)$ on the orbit, $CA^2=(x-2)^2+\bigl(y-\frac{16}{\sqrt3}\bigr)^2+64$, so we minimise $g=(x-2)^2+\bigl(y-\frac{16}{\sqrt3}\bigr)^2$ under
 $x^2+3y^2=17$. Adding $x^2+3y^2-17=0$ to $g-49$:
 \[g-49=(x-2)^2+\Bigl(y-\tfrac{16}{\sqrt3}\Bigr)^2-49+(x^2+3y^2-17)=2(x-1)^2+4\Bigl(y-\tfrac{4}{\sqrt3}\Bigr)^2\ge0\]
@@ -145,7 +146,7 @@ $x^2+3y^2=17$. Adding $x^2+3y^2-17=0$ to $g-49$:
 \[\boxed{C\Bigl(1,\tfrac{4}{\sqrt3},0\Bigr)} .\]</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; A supporting tangent line</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:264px" src="/assets/contests/2026-27/vietnam-mo-2_s2.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:293px" src="/assets/contests/2026-27/vietnam-mo-2_s2.svg" alt="Figure for the solution"></div>
 <p>Let $A'=\bigl(2,\frac{16}{\sqrt3},0\bigr)$ be the projection of $A$ on the plane $Oxy$. For $C$ in that plane, $CA^2=CA'^2+64$, so we minimise $CA'$
 over the ellipse.</p><p>At $C_0=\bigl(1,\frac4{\sqrt3}\bigr)$ the tangent line is $x+4\sqrt3\,y=17$. The whole ellipse lies in the half-plane $x+4\sqrt3y\le17$: by Cauchy&ndash;Schwarz,
 $x+4\sqrt3y=1\cdot x+4\cdot(\sqrt3y)\le\sqrt{17}\sqrt{x^2+3y^2}=17$, with equality only at $C_0$. The point $A'$ satisfies $2+4\sqrt3\cdot\frac{16}{\sqrt3}=66&gt;17$, so it
@@ -218,7 +219,7 @@ rule $\angle(\ell_1,A^*B)=\angle(A^*B,\ell)$:
 \[\angle(\ell_1,\ell_2)=\angle(\ell_1,A^*B)+\angle(A^*B,A^*C)+\angle(A^*C,\ell_2)=\angle(A^*B,\ell)+\angle(A^*B,A^*C)+\angle(\ell,A^*C)=2\angle(A^*B,A^*C).\]
 In the same way, since $A^*H_1$, $A^*H_2$ are the reflections of $A^*A'$ in $A^*B$, $A^*C$, $\angle(A^*H_1,A^*H_2)=2\angle(A^*B,A^*C)$. Hence for $T=\ell_1\cap\ell_2$,
 $\angle(TH_1,TH_2)=\angle(A^*H_1,A^*H_2)$, so $T$ lies on the circle through $A^*,H_1,H_2$, which is $\Omega$. (If $T$ coincides with $H_1$ or $H_2$ it is on $\Omega$
-anyway.) This proves (a).</p><div class="ct-fig"><img style="width:379px" src="/assets/contests/2026-27/vietnam-mo-5_s1x.svg" alt="Figure for the solution"></div><p><strong>Part (b).</strong> Keep the notation of (a): $\ell=AM$, $\ell_1=IE$, $\ell_2=PF$, and $D=A^*$. The homothety $h$ with centre $A$ and ratio $2$ maps $B,C,M,O$ to
+anyway.) This proves (a).</p><div class="ct-fig"><img style="width:379px" src="/assets/contests/2026-27/vietnam-mo-5_s1xa.svg" alt="Figure for the solution"></div><p><strong>Part (b).</strong> Keep the notation of (a): $\ell=AM$, $\ell_1=IE$, $\ell_2=PF$, and $D=A^*$. The homothety $h$ with centre $A$ and ratio $2$ maps $B,C,M,O$ to
 $E,F,A',D$. So $A'$ is the midpoint of $EF$, $EF\parallel BC$, and $DE=DF=DA$, $DA'\perp EF$.</p><p><strong>Step 1: the bisectors at $T$.</strong> The reflections in $DB$ and $DC$ fix $D$ and map $\ell$ to $\ell_1$ and $\ell_2$, so $D$ is at the same distance from
 $\ell_1$ and $\ell_2$. Hence $TD$ is a bisector of the angles between $\ell_1$ and $\ell_2$. (Here $T\ne D$: $D\in\ell_1$ would give $D\in\ell$, i.e. $AB=AC$.)
 Since $AD$ is a diameter of $\Omega$ and $T\in\Omega$, $TA\perp TD$, so $TA$ is the other bisector.</p><p><strong>Step 2: an Apollonius circle.</strong> $T\notin\ell$ (otherwise $T=I=P$, but $BD$ and $CD$ meet only at $D\notin\ell$). In triangle $TIP$ the two bisectors at $T$
@@ -234,8 +235,8 @@ computation gives $\angle(DE,DF)=2\angle(DB,DC)$. Hence $D\in\Gamma$. As $DE=DF$
 $\Gamma$. Then $D'E=D'F$, and $\angle DTD'=90^\circ=\angle DTA$ shows that $D'$ lies on line $AT$.</p><p><strong>Step 5: $Q,D,J,A'$ are concyclic.</strong> Here $Q\ne D,J,D'$ (see the remark after Step 6). Using $\Gamma$ (points $Q,D,T,D'$) and $\mathcal A$ (points $Q,T,A,J$),
 \[\angle(QD,QJ)=\angle(QD,QT)+\angle(QT,QJ)=\angle(D'D,D'T)+\angle(AT,AJ)=\angle(DA',AT)+\angle(AT,\ell)=\angle(A'D,A'J).\]
 Let $U_0$ be the point of line $EF$ with $JU_0\perp TD$ (so $JU_0\parallel AT$). Since $\angle DJU_0=\angle DA'U_0=90^\circ$, the circle $DJA'$ has diameter $DU_0$, and
-$Q$ lies on it: $\angle DQU_0=90^\circ$. Also $\angle DQD'=90^\circ$. Therefore $Q$, $U_0$, $D'$ are collinear.</p><p><strong>Step 6: $U_0=U$.</strong> Let $J_1$ be the midpoint of $AJ$. Then $h^{-1}$ maps $J\mapsto J_1$ and $U_0$ to the point $X_0$ of $BC$ with $J_1X_0\parallel AT$.
-We show $XJ_1\parallel AT$; then $X=X_0$ and $U=h(X)=U_0$.</p><p>(i) <em>The reflection $\ell_3$ of $\ell$ in $BC$ passes through $T$.</em> Let $H_3$ be the reflection of $A'$ in $BC$; it lies on $\Omega$ and on $\ell_3=MH_3$. Let $T_3$ be the
+$Q$ lies on it: $\angle DQU_0=90^\circ$. Also $\angle DQD'=90^\circ$. Therefore $Q$, $U_0$, $D'$ are collinear.</p><div class="ct-fig"><img style="width:532px" src="/assets/contests/2026-27/vietnam-mo-5_s1xb.svg" alt="Figure for the solution"></div><p><strong>Step 6: $U_0=U$.</strong> Let $J_1$ be the midpoint of $AJ$. Then $h^{-1}$ maps $J\mapsto J_1$ and $U_0$ to the point $X_0$ of $BC$ with $J_1X_0\parallel AT$.
+We show $XJ_1\parallel AT$; then $X=X_0$ and $U=h(X)=U_0$.</p><div class="ct-fig"><img style="width:365px" src="/assets/contests/2026-27/vietnam-mo-5_s1xc.svg" alt="Figure for the solution"></div><p>(i) <em>The reflection $\ell_3$ of $\ell$ in $BC$ passes through $T$.</em> Let $H_3$ be the reflection of $A'$ in $BC$; it lies on $\Omega$ and on $\ell_3=MH_3$. Let $T_3$ be the
 second intersection of $\ell_3$ with $\Omega$. As in (a), $\angle(T_3H_3,T_3H_1)=\angle(BH_3,BH_1)=2\angle(BC,BD)=\angle(\ell_3,\ell_1)$, so the line $T_3H_1$ is the line through
 $H_1$ parallel to $\ell_1$, which is $\ell_1$. Likewise $T_3\in\ell_2$, so $T_3=T$.</p><p>(ii) <em>The tangents to $\Omega$ at $A$ and $T$ meet on $BC$.</em> Let $N$ be the second intersection of $\ell$ with $\Omega$. The reflection in the perpendicular bisector $OM$ of $BC$
 preserves $\Omega$ and maps $\ell$ to $\ell_3$ (the reflections of a line through $M$ in $BC$ and in $OM$ coincide), $A\mapsto H_3$, hence $N\mapsto T$ and $NT\parallel BC$.
@@ -253,6 +254,7 @@ $D$ (the reflection of $A$ in $O$, whose foot is $M$) is on the other side. So $
 $\Gamma$ and the line $EF$, hence $T\leftrightarrow L$ and $Q\leftrightarrow U$. So $D'T\cdot D'L=D'Q\cdot D'U$, and $T$, $L$, $U$, $Q$ are concyclic.</p><p>Thus the circles $TAJ$, $TIP$, $TEF$, $TLU$ all pass through $Q\ne T$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Oblique coordinates and a pencil of circles</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:371px" src="/assets/contests/2026-27/vietnam-mo-5_s2.svg" alt="Figure for the solution"></div>
 <p><strong>Coordinates.</strong> Take Cartesian coordinates with $B=(-1,0)$, $C=(1,0)$, $A=(u,h)$, $h&gt;0$, so that $M$ is the origin and $BC$ is the $x$-axis.
 The angles at $B$ and $C$ are acute, so $\overrightarrow{BA}\cdot\overrightarrow{BC}=2(1+u)&gt;0$ and $\overrightarrow{CA}\cdot\overrightarrow{CB}=2(1-u)&gt;0$; and $AB&lt;AC$ means $u&lt;0$.
 Thus $-1&lt;u&lt;0$. Put $q=u^2+h^2$; the angle at $A$ is acute, so $\overrightarrow{AB}\cdot\overrightarrow{AC}=q-1&gt;0$. Hence $q&gt;1&gt;u^2$, and the numbers

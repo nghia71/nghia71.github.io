@@ -132,7 +132,7 @@ consecutive values of $N$ work; a computer summation shows that they are exactly
 <div class="ct-text"><p>Let $ABC$ be a triangle with $AB&lt;BC$. The perpendicular bisector of $AC$ intersects $BC$ in $D$. The circle passing through $A,C,D$ contains a point $E\ne D$ such that $DE$ is parallel to $AB$. Prove that $AE^2+BC^2=BE^2$.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Compare $\angle A$ and $\angle C$ using $AB&lt;BC$. Use $DA=DC$ to locate $D$ on $BC$, and mark where the line through $D$ parallel to $AB$ crosses the chord $AC$.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Use the order of $A,D,C,E$ on their circle and $DE\parallel AB$ to express angles at $A$ and $C$ involving $E$. Let ray $CE$ meet line $BA$ at $Q$, and use those angles to compare triangles $BQC$ and $BCA$. (LPS VII, Chapter 3: Foundational Angle and Configuration Chasing)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Use the similarity to express $BA\cdot BQ$ and locate $A$ relative to $B,Q$. Compare the angles at $A$ and $Q$ in $AEQ$ and draw the perpendicular from $E$ to $AQ$. Use the two right triangles to turn the difference of squares into a product along the line $BA$.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The second circle intersection $E$ lies across $AC$ from $B$, which affects whether the angles at $A$ are added or subtracted.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Similar triangles and an isosceles triangle</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:336px" src="/assets/contests/2026-27/spain-mo-2_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:282px" src="/assets/contests/2026-27/spain-mo-2_s1.svg" alt="Figure for the solution"></div>
 <p>Let $\alpha,\beta,\gamma$ be the angles of triangle $ABC$ at $A,B,C$. Since $AB&lt;BC$, we have $\gamma&lt;\alpha$.</p><p><em>Where the points are.</em> Since $\gamma&lt;\alpha$, the ray from $A$ inside the angle $BAC$ that makes the angle $\gamma$ with $AC$
 meets segment $BC$ at an interior point $D_0$ with $\angle D_0AC=\gamma=\angle D_0CA$, so $D_0A=D_0C$. The perpendicular bisector of $AC$
 meets line $BC$ only once, so $D=D_0$: the point $D$ is inside segment $BC$, $\angle DAC=\gamma$ and $\angle BAD=\alpha-\gamma$. Let $\omega$
@@ -154,6 +154,7 @@ triangles $EHB$ and $EHA$,
 Therefore $AE^2+BC^2=BE^2$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:324px" src="/assets/contests/2026-27/spain-mo-2_s2.svg" alt="Figure for the solution"></div>
 <p>Put $B=(0,0)$, $C=(a,0)$ with $a=BC$, and $A=(p,q)$ with $q\neq0$; write $c^2=AB^2=p^2+q^2$, so $c&lt;a$.</p><p><em>The point $D$.</em> $D=(d,0)$ with $DA=DC$ means $(d-p)^2+q^2=(a-d)^2$, i.e. $2d(a-p)=a^2-c^2$. (Here $a\ne p$: if $a=p$ then
 $c^2=a^2+q^2&gt;a^2$.)</p><p><em>The circle.</em> A circle through $C=(a,0)$ and $D=(d,0)$ meets the $x$-axis at $x=a$ and $x=d$ ($d\ne a$, because $DA=DC&gt;0$), so its equation is
 $x^2+y^2-(a+d)x+vy+ad=0$ for some $v$. It passes through $A$, so
@@ -224,6 +225,7 @@ The second factor $3j(j+1)+1$ is $\equiv1$ modulo $3$ and modulo $j+1$, so it is
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Write guest $H_k$'s three dishes as $x_k,y_k,z_k$ on evenings $k,k+1,k+2$. For each evening, mark which guests' entries must be different, including the evenings with fewer than three guests.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Work through the guests in order. Once $x_k$ and the previous guest's last dish $z_{k-1}$ are known, see how their equality or inequality changes the choices for $y_k$, and then use the remaining dishes to find $z_k$ and $x_{k+1}$. (LPS VII, Chapter 23: Recurrence and Combinatorial Construction)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Compare how $x_{k+1}$ and $z_k$ are chosen as the third dish after excluding $y_k$ and one other dish. Use that comparison to see how the condition $x_k=z_{k-1}$ carries from one guest to the next. Count the two branches according to the choice of $x_2$, keeping the condition on the penultimate evening in the last guest's choices.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">On the penultimate evening there are still two guests, so $y_n$ must differ from $z_{n-1}$.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$3\cdot2^n+6$</p></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Choosing the dishes guest by guest</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:342px" src="/assets/contests/2026-27/spain-mo-5_s1.svg" alt="Figure for the solution"></div>
 <p>Call the dishes $\mathrm A,\mathrm B,\mathrm C$. Guest $H_k$ is at dinner on evenings $k,k+1,k+2$; let him eat $x_k,y_k,z_k$
 on these evenings, so $\{x_k,y_k,z_k\}=\{\mathrm A,\mathrm B,\mathrm C\}$. On evening $j$ the guests present are those $H_k$ with
 $k\le j\le k+2$. So the conditions are: each triple $(x_k,y_k,z_k)$ is an ordering of the three dishes, and
@@ -239,6 +241,8 @@ $z_{k-2}$; by guest $H_{k-1}$, $z_{k-1}$ is the dish different from $y_{k-1}$ an
 $\{y_{k-1},z_{k-2}\}$ and $\{y_{k-1},x_{k-1}\}$ coincide exactly when $z_{k-2}=x_{k-1}$.</p><p>So all the conditions $x_k=z_{k-1}$ ($2\le k\le n$) hold or all fail, according to the choice of $x_2$:</p><ul class="ct-ul"><li><p>if $x_2=z_1$: each of $y_2,\dots,y_n$ has $2$ choices, giving $3\cdot2\cdot2^{n-1}=3\cdot2^n$ arrangements;</p></li><li><p>if $x_2=x_1$: each $y_k$ is forced, giving $3\cdot2=6$ arrangements.</p></li></ul><p>The total is $\boxed{3\cdot2^n+6}$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Two families of guests</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:221px" src="/assets/contests/2026-27/spain-mo-5_s2.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:221px" src="/assets/contests/2026-27/spain-mo-5_s2b.svg" alt="Figure for the solution"></div>
 <p>Call the dishes $\mathrm A,\mathrm B,\mathrm C$, and let guest $H_k$ eat $x_k,y_k,z_k$ on evenings $k,k+1,k+2$; call the triple
 $\rho_k=(x_k,y_k,z_k)$ (an ordering of the three dishes) his <em>menu</em>. On evening $j$ the guests present are the $H_k$ with $k\le j\le k+2$,
 and they must eat different dishes.</p><p><em>Claim 1. For $2\le k\le n$, either $\rho_k=\rho_{k-1}$, or $x_k=z_{k-1}$, and not both.</em> On evening $k$ both $H_{k-1}$ and $H_k$ dine, so
@@ -273,13 +277,13 @@ Finally $G\ne D'$: with $a=BC$ and $s$ the semiperimeter, the line $AG$ lies at 
 So $GD'\perp AD$: the line $GD'$ is the altitude from $G$.</p><p>The altitudes from $D$ and from $G$ meet at $D'$, so $D'$ is the orthocenter of $ADG$, and it lies on $\omega$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; A harmonic pencil</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:371px" src="/assets/contests/2026-27/spain-mo-6_s2.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:430px" src="/assets/contests/2026-27/spain-mo-6_s2.svg" alt="Figure for the solution"></div>
 <p>Let $I$ be the incenter, $D'$ the point of $\omega$ opposite to $D$, $M$ the midpoint of $BC$, $U=DD'\cap EF$, and let $AD$ meet
 $\omega$ again at $X$. ($G$ exists because the triangle is scalene, so $EF\nparallel BC$.)</p><p><em>Step 1: $U$ lies on the median $AM$.</em> Draw through $U$ the parallel to $BC$; let it meet $AB,AC$ at $P,R$. Since $ID\perp BC$, $IU\perp PR$.
 The points $P,U,F,I$ lie on the circle with diameter $IP$ (right angles at $U$ and $F$), and $R,U,E,I$ on the circle with diameter $IR$. Hence
 $\angle IPU=\angle IFU=\angle IFE=\angle IEF=\angle IEU=\angle IRU$, using $IE=IF$ (in other positions of $U$ the same chain holds with
 directed angles). So triangle $IPR$ is isosceles and its altitude $IU$ bisects $PR$.
-The homothety at $A$ taking $PR$ to $BC$ takes the midpoint $U$ of $PR$ to $M$; so $A,U,M$ are collinear.</p><p><em>Step 2: a harmonic range on $EF$.</em> The lines $AB,AC,AM,AG$ cut the line $BC$ at $B,C,M$ and the point at infinity (as $AG\parallel BC$), and
+The homothety at $A$ taking $PR$ to $BC$ takes the midpoint $U$ of $PR$ to $M$; so $A,U,M$ are collinear.</p><div class="ct-fig"><img style="width:251px" src="/assets/contests/2026-27/spain-mo-6_s2x.svg" alt="Figure for the solution"></div><p><em>Step 2: a harmonic range on $EF$.</em> The lines $AB,AC,AM,AG$ cut the line $BC$ at $B,C,M$ and the point at infinity (as $AG\parallel BC$), and
 $(B,C;M,\infty)=-1$ because $M$ is the midpoint. So the four lines form a harmonic pencil, and cutting it by the line $EF$ gives
 \[(F,E;U,G)=-1 .\]
 <em>Step 3: a harmonic quadrilateral.</em> The tangents to $\omega$ at $E$ and $F$ meet at $A$, and $A,D,X$ are collinear; hence $(D,X;E,F)=-1$ on $\omega$.

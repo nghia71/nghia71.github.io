@@ -111,6 +111,7 @@ description: "Azerbaijan Junior Team Selection Tests 2026 (JBMO TST and Junior T
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Mark the cells carrying the smallest and largest numbers in a sample grid. Trace a short route between them using only the permitted kinds of neighboring cells.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Use diagonal steps to bound how many moves are needed to connect the two extreme labels. Compare the total change in label with the largest change along a single step. (LPS VI, Chapter 22: Pigeonhole Principle and Guaranteed Existence)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Choose a path by reducing the row and column distances together as long as both are nonzero, then use an average change along the path to get a guaranteed bound. For sharpness, look for a filling in which every neighbour difference stays within that bound, checking horizontal, vertical and both diagonal differences separately.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">Neighboring cells can share only a corner, so diagonal differences count as well.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$k=n+1$</p></div></details>
 <details class="ct-sol"><summary>Show the solution &ndash; A short king path from $1$ to $n^2$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:291px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-1_s1.svg" alt="Figure for the solution"></div>
 <p>Let $n\ge2$.</p><p><em>Every arrangement has two neighbours differing by at least $n+1$.</em> Neighbours are king moves. A king can go from any cell to any
 other cell of the $n\times n$ board in at most $n-1$ moves (each move changes the row and the column by at most $1$). Take such a path
 $c_0,c_1,\dots,c_j$ ($j\le n-1$) from the cell of $1$ to the cell of $n^2$. The differences of consecutive numbers along it add up to $n^2-1$,
@@ -155,7 +156,7 @@ the three fractions add up to $\frac{1+a+ab}{1+a+ab}=1$. This proves the inequal
 <div class="ct-text"><p>Let $ABCD$ be a cyclic quadrilateral. The line through $A$ parallel to $BD$ intersects the line through $B$ parallel to $AC$ at $E$. Let $M$ and $N$ be the second intersections of the circumcircle of triangle $EAB$ with the lines $EC$ and $ED$, respectively. Prove that the quadrilateral $MNDC$ is cyclic.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Sketch both circles and mark the two given parallel directions. On each secant through $E$, note which original vertex lies on the same line as the second intersection.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Draw the tangent to $(EAB)$ at $E$. Use the tangent–chord theorem at $E$ and the cyclic angles of $ABCD$ to compare its direction with $CD$. (LPS VI, Chapter 36: Power of a Point and Circle Measurement)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Replace the directions of $EA$ and $EB$ using the specified parallels when computing the tangent's direction. Next apply the tangent–chord theorem to chord $EN$ and the angle formed at $M$. Translate the resulting angle using $EC$ and $ED$ to set up a concyclicity test.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">Use directed angles because $M$ and $N$ are defined on whole lines.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; The tangent at $E$ is parallel to $CD$</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-3_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:293px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-3_s1.svg" alt="Figure for the solution"></div>
 <p>Directed angles between lines are taken modulo $180^\circ$. Let $\omega$ be the circle $EAB$ and $t$ its tangent at $E$.</p><p><em>$t\parallel CD$.</em> By the tangent-chord angle, $\angle(t,EA)=\angle(BE,BA)$. As $EA\parallel BD$ and $EB\parallel AC$, this says
 $\angle(t,BD)=\angle(AC,AB)$. In the circle $ABCD$, $\angle(AC,AB)=\angle(DC,DB)$ (both subtend the chord $BC$). So
 $\angle(t,BD)=\angle(DC,BD)$, i.e. $t\parallel DC$.</p><p><em>Conclusion.</em> $M,N$ lie on $\omega$, so by the tangent-chord angle $\angle(ME,MN)=\angle(t,EN)$. Since $t\parallel DC$ and $EN$ is the
@@ -164,6 +165,7 @@ line $ED$, $\angle(t,EN)=\angle(DC,DE)$. As $M\in EC$ and $N\in ED$,
 so $M,N,D,C$ are concyclic.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Power of a point as a linear function</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:293px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-3_s2.svg" alt="Figure for the solution"></div>
 <p>Let $\omega$ be the circle $EAB$ with centre $O$. For a point $Z$ put $\Phi(Z)=EZ^2-\operatorname{pow}_\omega(Z)$. Since
 $\operatorname{pow}_\omega(Z)=OZ^2-OE^2$, we get $\Phi(Z)=(Z-E)^2-(Z-O)^2+(E-O)^2=2(Z-E)\cdot(O-E)$, a linear function of $Z$.</p><p>For $Z=C$: the line $EC$ meets $\omega$ at $E$ and $M$, so $\operatorname{pow}_\omega(C)=CM\cdot CE$ (signed) and
 $\Phi(C)=CE^2-CM\cdot CE=EM\cdot EC$ (signed). Similarly $\Phi(D)=EN\cdot ED$. So
@@ -296,6 +298,7 @@ $AD^2=AB\cdot AC-BD\cdot DC$, i.e. $36x^2=54-6x^2$, so $x^2=\frac97$, $DC^2=9x^2
 Hence $AD:DE=\frac{18}{\sqrt7}:\frac6{\sqrt7}=\boxed{3}$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; The angle $ADC$ is $120^\circ$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-11_s2.svg" alt="Figure for the solution"></div>
 <p>By the bisector theorem, $BD:DC=AB:AC=2:3$ and $AE:EC=AD:DC$; with $AE:EC=2:1$ this gives $AD=2DC$, $AE=6$,
 $EC=3$. Let $DC=d$, so $AD=2d$. The law of cosines in triangle $ADC$:
 $81=4d^2+d^2-4d^2\cos\angle ADC$. Using $BD=\frac23d$ and $AB=6$ in triangle $ABD$ with $\cos\angle ADB=-\cos\angle ADC$:
@@ -312,13 +315,14 @@ $DE=\frac{2d\cdot d}{3d}=\frac23d$ and $\frac{AD}{DE}=\frac{2d}{\frac23d}=\boxed
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Draw both diagonals in the intended convex order. Mark the two given angle pieces at $A$ and the two at $D$.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Use angle sums in $ABD$ and $ACD$ to look for equal angles within each triangle. Their common side $AD$ lets you compare the other two sides meeting at $D$. (LPS VI, Chapter 8: Triangle Congruence and Rigid Geometry)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Find the missing angles in both triangles and use the equal-angle pairs to relate $DB$ and $DC$ to $AD$. Combine these length relations with the included angle in $BCD$ to choose an area formula.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The angle additions use the convex vertex order, so track which diagonal lies inside each vertex angle.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$36\sqrt3$</p></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Two isosceles triangles</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:333px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-12_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:263px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-12_s1.svg" alt="Figure for the solution"></div>
 <p>The quadrilateral is convex, so $C$ lies inside $\angle BAD$ and $B$ inside $\angle ADC$. In triangle $ABD$: $\angle BAD=30^\circ+50^\circ=80^\circ$ and $\angle BDA=20^\circ$, so $\angle ABD=80^\circ=\angle BAD$ and
 $DB=DA=12$. In triangle $ACD$: $\angle CAD=50^\circ$ and $\angle ADC=20^\circ+60^\circ=80^\circ$, so $\angle ACD=50^\circ=\angle CAD$ and
 $DC=DA=12$. So triangle $BCD$ has $DB=DC=12$ and $\angle BDC=60^\circ$: it is equilateral with side $12$, and its area is
 $\frac{\sqrt3}4\cdot144=\boxed{36\sqrt3}$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; The circle centred at $D$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:289px" src="/assets/contests/2026-27/azerbaijan-junior-tsts-12_s2.svg" alt="Figure for the solution"></div>
 <p>The quadrilateral is convex, so $C$ lies inside $\angle BAD$ and $B$ inside $\angle ADC$. Let $\Gamma$ be the circle with centre $D$
 and radius $DA=12$. In triangle $ABD$, $\angle BAD=80^\circ$ and $\angle ADB=20^\circ$ give $\angle ABD=80^\circ$, so $DB=DA$ and $B\in\Gamma$.</p><p>Let $C'$ be the point of $\Gamma$ on the ray $DC$. The central angle $\angle BDC'=60^\circ$ and $\angle ADC'=20^\circ+60^\circ=80^\circ&lt;180^\circ$, so
 $A$ is not on the minor arc $BC'$ and the inscribed angle is $\angle BAC'=\frac12\angle BDC'=30^\circ$. Also $C'$ is not on the minor arc $AB$

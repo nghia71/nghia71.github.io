@@ -163,6 +163,8 @@ Find all $n\ge 3$ such that starting from any coloring of the $n$-gon it is poss
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Label the vertices cyclically and draw a few isosceles triples by placing the endpoints equally far from an apex. Track the color of a vertex selected more than once.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">A vertex's final color depends only on the parity of its number of flips. Try combining moves so the triples overlap and all but one selected vertex are flipped an even number of times. (LPS VII, Chapter 18: Invariants and Monovariants)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Use two triples of consecutive vertices shifted by one position and inspect the two positions that do not cancel. Try covering both remaining positions with a longer isosceles triple, checking when its vertices are distinct. For any $n$ where this fails, list the legal triples and look for a group of vertices whose total black parity is preserved.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">Cyclic labels can refer to the same vertex, so check distinctness before using any proposed triple.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>all $n\ge 4$ except $n=6$</p></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Flipping one vertex with three moves</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:413px" src="/assets/contests/2026-27/belarus-mo-3_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:273px" src="/assets/contests/2026-27/belarus-mo-3_s1b.svg" alt="Figure for the solution"></div>
 <p>Number the vertices $0,1,\dots,n-1$ around the polygon and read indices modulo $n$. Any three distinct vertices of a regular
 polygon form a triangle, and $\{x-d,\,x,\,x+d\}$ (three distinct vertices) is an isosceles triangle with apex $x$.</p><p>The order of the moves does not matter: a vertex ends up with its original colour or the opposite one according to the parity of the number
 of moves that contain it. So a sequence of moves changes exactly the colours of the <em>symmetric difference</em> of the triangles used.
@@ -179,6 +181,7 @@ Thus three moves change the colour of the single vertex $x+3$ and nothing else. 
 separately.</p><p>The answer is: <strong>all $n\ge4$ with $n\ne6$</strong>.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Generating sets modulo 2</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:276px" src="/assets/contests/2026-27/belarus-mo-3_s2.svg" alt="Figure for the solution"></div>
 <p>Call a set $S$ of vertices <em>achievable</em> if some sequence of moves changes the colours of exactly the vertices of $S$.
 A vertex changes colour exactly when it lies in an odd number of the triangles used, so achievable sets are closed under symmetric
 difference, every isosceles triangle is achievable, and the answer is &ldquo;yes&rdquo; exactly when every set is achievable. For $n=3$ the only
@@ -285,6 +288,7 @@ $\frac ab=\frac13$. Thus $\frac13$ and $\frac12$ are consecutive terms; since $\
 is just $\frac13,\frac12$, contradicting that it has at least three terms. Therefore $\frac25$ belongs to the sequence.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Removing the largest denominator</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:534px" src="/assets/contests/2026-27/belarus-mo-7_s2.svg" alt="Figure for the solution"></div>
 <p>Let the sequence be $\frac{p_0}{q_0}=\frac13,\ \frac{p_1}{q_1},\dots,\frac{p_k}{q_k}=\frac12$ with $k\ge2$, in lowest terms
 with positive denominators. Since $\frac{p_{i+1}}{q_{i+1}}-\frac{p_i}{q_i}=\frac{p_{i+1}q_i-p_iq_{i+1}}{q_iq_{i+1}}$, the condition says $p_{i+1}q_i-p_iq_{i+1}=1$ for all $i$. Call such a sequence a <em>chain</em>.</p><p>Every term strictly between $\frac13$ and $\frac12$ has denominator at least $5$ (denominators $1,2,3,4$ give no such fraction). So the
 largest denominator in a chain with $k\ge2$ occurs at an inner index $j$ ($0&lt;j&lt;k$). Subtracting the relations for the pairs $(j-1,j)$ and
@@ -309,7 +313,7 @@ Determine $\angle PMR$.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Mark the angles that $AM$ makes with $AB$ and $AD$. Compare $AD$ with the altitude from $C$ and look for a familiar quadrilateral.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Use the rectangle involving $A,D,C,K$ to find the line through $D,K,N$ and to compare triangles at $P$. Then use the two chords through $N$ in the circle through $A,P,D$. (LPS VII, Chapter 3: Foundational Angle and Configuration Chasing)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Use similarity to locate $P$ on $AC$, then use the chord product at $N$ to locate $Q$. Apply Menelaus to triangle $AKN$ along $CQR$ to locate $R$. Look for a side-angle-side comparison of triangles $PCM$ and $MBR$.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The point $C$ is on the extension of $AN$ when applying Menelaus, so use the full segment from $C$ to $A$ in that ratio.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\angle PMR=60^\circ$</p></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; A rectangle, a power of a point and similar triangles</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:409px" src="/assets/contests/2026-27/belarus-mo-8_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:405px" src="/assets/contests/2026-27/belarus-mo-8_s1.svg" alt="Figure for the solution"></div>
 <p>Let $a$ be the side of the triangle.</p><p><em>The point $D$.</em> The median $AM$ bisects $\angle BAC$, so $\angle BAM=\angle MAC=30^\circ$. The ray $AD$ makes $60^\circ$ with $AM$ on the
 side of $C$, so $\angle BAD=90^\circ$ and $AD=AM=\frac{\sqrt3}2a$. The altitude $CK$ also has length $\frac{\sqrt3}2a$ and is perpendicular to
 $AB$, on the same side as $D$. Hence $ADCK$ is a rectangle: $DC\parallel AB$, $DC=AK=\frac a2$, and its diagonals $AC$ and $DK$ (both of length
@@ -326,6 +330,7 @@ $CA$, $AB$ and $M$ on $BC$,
 So $\angle PMR=\boxed{60^\circ}$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:380px" src="/assets/contests/2026-27/belarus-mo-8_s2.svg" alt="Figure for the solution"></div>
 <p>Take $A=(0,0)$, $B=(4,0)$, $C=(2,2\sqrt3)$, so $M=(3,\sqrt3)$, $N=(1,\sqrt3)$, $K=(2,0)$.</p><p><em>$D$.</em> Rotating $M$ about $A$ by $60^\circ$ counterclockwise (towards $C$) gives $D=\bigl(3\cdot\frac12-\sqrt3\cdot\frac{\sqrt3}2,\
 3\cdot\frac{\sqrt3}2+\sqrt3\cdot\frac12\bigr)=(0,2\sqrt3)$.</p><p><em>$P$.</em> Line $BD$ is $\frac x4+\frac y{2\sqrt3}=1$ and line $AC$ is $y=\sqrt3x$; so $\frac x4+\frac x2=1$, $P=(\frac43,\frac{4\sqrt3}3)$.</p><p><em>The circle $(APD)$.</em> Its centre lies on the perpendicular bisector $y=\sqrt3$ of $AD$; let it be $(h,\sqrt3)$. Equal distances to $A$ and
 $P$ give $h^2+3=(\frac43-h)^2+\frac13$, so $h=-\frac13$, and the circle is $x^2+y^2+\frac23x-2\sqrt3y=0$.</p><p><em>$Q$.</em> Points of segment $KN$ are $(2-s,\sqrt3s)$, $0\le s\le1$. Substituting,
@@ -397,7 +402,7 @@ So the last card contains $\boxed{1814400}$ and $\boxed{-1814400}$.</p>
 Prove that $FL$ passes through the centre of $\Gamma$.</p></div>
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Extend $AI$ to meet the circumcircle again and mark the arc midpoint it reaches. Draw the altitude from $A$ and compare its direction with the ray $IF$.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">The altitude from $A$ and the line from $A$ to the circumcenter are symmetric about the angle bisector. Use this and the isosceles triangles $AIF$ and $AOF$ to get two expressions for the same chord. (LPS VII, Chapter 19: Triangle Centers and Classical Triangle Geometry)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Compare the two chord expressions using the half-angle formula for $IA$ to restrict the angle at $A$. Then use the incenter–arc midpoint lemma and similarity at the arc midpoint to find the ratio for a homothety centred at $L$ that takes $I$ to that midpoint. Track its image of $F$ by direction and distance along the perpendicular bisector of $BC$.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">Handle the symmetric triangle separately when the altitude, bisector, and circumcenter line coincide.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; The condition forces a 60 degree angle; then a homothety at L</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:256px" src="/assets/contests/2026-27/belarus-mo-11_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:292px" src="/assets/contests/2026-27/belarus-mo-11_s1.svg" alt="Figure for the solution"></div>
 <p>Let $O,R$ be the centre and radius of $\Gamma$, write $A,B,C$ also for the angles of the triangle, let $M$ be the second
 intersection of line $AI$ with $\Gamma$ (the midpoint of arc $BC$ not containing $A$), $N$ the midpoint of $BC$ and $H$ the foot of the
 altitude from $A$. We use the standard facts:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(F1)</span> $MB=MC=MI$ (incentre&ndash;excentre lemma), and $MB=2R\sin\frac A2$;</p></li><li><p><span class="ct-lbl">(F2)</span> $AH$ and $AO$ are symmetric with respect to $AI$ (if $B\le90^\circ$ then $\angle BAH=90^\circ-B=\angle CAO$; if $B&gt;90^\circ$ then $H$ lies beyond $B$ and $\angle BAH=B-90^\circ$ on the other side of $AB$, with the same conclusion);</p></li><li><p><span class="ct-lbl">(F3)</span> $IA=4R\sin\frac B2\sin\frac C2$ (since $IA=\frac r{\sin(A/2)}$ and $r=4R\sin\frac A2\sin\frac B2\sin\frac C2$);</p></li><li><p><span class="ct-lbl">(F4)</span> triangles $MBL$ and $MAB$ are similar (common angle at $M$, $\angle MBL=\angle MBC=\frac A2=\angle MAB$), so $MB^2=ML\cdot MA$.</p></li></ul><p><strong>Case $B=C$.</strong> Then $D=N$, and the line $ID$ is the axis of symmetry of the triangle; it contains $A,I,L,O$ and meets $\Gamma$ again at
@@ -424,6 +429,7 @@ which is perpendicular to $BC$). Hence $F'=O$. A homothety maps each point to a 
 $h(F)=O$ are collinear: the line $FL$ passes through the centre of $\Gamma$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; A reflection in OI, then a homothety at L</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:292px" src="/assets/contests/2026-27/belarus-mo-11_s2.svg" alt="Figure for the solution"></div>
 <p>Let $O,R$ be the centre and radius of $\Gamma$, $M$ the second intersection of line $AI$ with $\Gamma$ (the midpoint of arc
 $BC$ not containing $A$). Recall that $MB=MC=MI$ (incentre&ndash;excentre lemma: $MB=MC$ by equal arcs, and
 $\angle MBI=\frac A2+\frac B2=\angle MIB$).</p><p>If $AB=AC$, the line $ID$ is the axis of symmetry, so $F=M$ and the line $FL$ is the axis, which contains $O$. Let $AB\ne AC$. Then
@@ -441,6 +447,7 @@ $\frac{LM}{LI}\cdot IF=\frac{MI}{IA}\cdot IA=MI=R$ from $M$, which is $O$. So $L
 through the centre of $\Gamma$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 3 &ndash; Coordinates from the point of tangency</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:375px" src="/assets/contests/2026-27/belarus-mo-11_s3.svg" alt="Figure for the solution"></div>
 <p>Scale the figure so that the inradius is $1$, and take coordinates with $D=(0,0)$, $I=(0,1)$, $B=(-u,0)$ and $C=(v,0)$, where
 $u=BD&gt;0$ and $v=CD&gt;0$. Put $w=uv$ and $t=u+v$.</p><p><em>The vertex $A$.</em> The line $(u^2-1)y=2u(x+u)$ passes through $B$, and its distance from $I$ is
 \[\frac{|(u^2-1)-2u^2|}{\sqrt{(u^2-1)^2+4u^2}}=\frac{u^2+1}{u^2+1}=1,\]
@@ -797,7 +804,7 @@ $p_j=2t+1-\lceil\frac j2\rceil$, which takes each value $1,\dots,2t$ twice; the 
 $0,\dots,2n$, and $r+c=8t+3$.</p></li><li><p>$n=3t+2$ ($t\ge0$): $r=2t+2$, $c=6t+4$, $R_i\in\{0,2,\dots,4t+2\}$. Row values: $2t+2,\dots,6t+4$. Columns: for $j\le4t+2$,
 $p_j=2t+2-\lceil\frac j2\rceil\in\{1,\dots,2t+1\}$ (each twice), the remaining $2t+2$ columns have $0$. Again all of $0,2,\dots,2n$ occur, and
 $r+c=8t+6$.</p></li><li><p>$n=3t$ ($t\ge1$): $r=2t$, $c=6t+1$, $R_i\in\{1,3,\dots,4t-1\}$. Row values: $2t+2,\dots,6t$. Columns: $p_j=2t+1-\lceil\frac{j+1}2\rceil$
-for $j\le4t-1$ (the values $2t,2t-1,2t-1,\dots,1,1$), and $0$ for the last $2t+2$ columns. All of $0,2,\dots,2n$ occur, and $r+c=8t+1$.</p></li></ul><p>In each case $r+c-(n+1)=\lfloor\frac{5n}3\rfloor$. Hence the least number of added numbers is $\boxed{\lfloor\frac{5n}3\rfloor}$.</p>
+for $j\le4t-1$ (the values $2t,2t-1,2t-1,\dots,1,1$), and $0$ for the last $2t+2$ columns. All of $0,2,\dots,2n$ occur, and $r+c=8t+1$.</p></li></ul><p>In each case $r+c-(n+1)=\lfloor\frac{5n}3\rfloor$. Hence the least number of added numbers is $\boxed{\lfloor\frac{5n}3\rfloor}$.</p><div class="ct-fig"><img style="width:475px" src="/assets/contests/2026-27/belarus-mo-22_s1x.svg" alt="Figure for the solution"></div>
 </div></details>
 </section>
 <section class="ct-problem" id="p23">
@@ -922,6 +929,7 @@ $T\ne A$). So the segment $ET$ crosses $\Gamma$ at exactly one point, and this i
 $\Gamma$, namely $F$. Hence $EF&lt;ET=ED$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; Power of the reflected point</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:326px" src="/assets/contests/2026-27/belarus-mo-27_s2.svg" alt="Figure for the solution"></div>
 <p>Put $A$ at the origin with $AB$ along the positive $x$-axis: $B=(c,0)$, $C=(b\cos A,b\sin A)$, where $b=AC$, $c=AB$. The
 circle through $A,B,C$ is
 \[x^2+y^2-cx+\lambda y=0,\qquad\lambda=\frac{c\cos A-b}{\sin A}\]
@@ -938,6 +946,7 @@ So $D^*$ lies outside $\Gamma$, while $E$ lies inside. The ray from $E$ towards 
 its intersection $F$ with $\Gamma$ lies strictly between $E$ and $D^*$. Therefore $EF&lt;ED^*=ED$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 3 &ndash; Power of the point E</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:285px" src="/assets/contests/2026-27/belarus-mo-27_s3.svg" alt="Figure for the solution"></div>
 <p>Let $\Gamma$ be the circumcircle, $b=AC$, $c=AB$, and write $B,C$ also for the angles of the triangle.</p><p><em>The length $ED$.</em> Since $D$ is inside the triangle, $\angle CAD=\angle BAC-\angle BAD=\angle BAC-\angle CAM=\angle BAM$. The ray from $D$
 parallel to $AB$ that meets $AC$ has the direction from $B$ to $A$, so $\angle ADE=\angle DAB=\angle CAM$ (alternate angles). By the law of
 sines in triangles $ABM$ and $ACM$, $\frac{BM}{\sin\angle BAM}=\frac{AM}{\sin B}$ and $\frac{CM}{\sin\angle CAM}=\frac{AM}{\sin C}$; as $BM=CM$,
@@ -1070,6 +1079,7 @@ computation, is a real restriction: for
 $BH=1$, $HC=\frac45$, $AH=\frac{\sqrt5}2$ the point $F$ on ray $DB$ with $DF=2\,DB$ satisfies all the conditions, and then $X=F$.)</p><p>Hence $P$ lies on the circumcircles of $CDF$, $AHC$ and $FXG$.</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; The arc midpoint of XP</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:362px" src="/assets/contests/2026-27/belarus-mo-30_s2.svg" alt="Figure for the solution"></div>
 <p><em>The point $P$.</em> Since $\angle AHC=90^\circ$, the circle $(AHC)$ has diameter $AC$; since $F$ lies on line $DB$ and
 $\angle CDB=90^\circ$, the circle $(CDF)$ has diameter $CF$. Let $P$ be the foot of the perpendicular from $C$ to line $AF$. Then $P\ne A$
 (as $\angle FAC\ne90^\circ$), and $P\ne F$ (as $\angle AFC=\frac12\angle AFB&lt;90^\circ$), so $\angle APC=\angle FPC=90^\circ$ and $P$ lies on both

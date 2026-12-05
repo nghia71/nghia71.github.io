@@ -110,6 +110,7 @@ description: "Nordic Mathematical Contest 2026: problems with answers and soluti
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">Write a circular string of zeros and ones for a small arrangement of candles. Look at each consecutive pair of entries to work out the corresponding knight's count.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">A knight with exactly one lit neighbour corresponds to a change in the circular string. Compare the two directions of change to find a parity restriction on $m_1$, then use it with $m_0+m_1+m_2=n$. (LPS VII, Chapter 31: Extremal Principle and Bounding Arguments)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Start with the average of the three counts as a lower bound and check when parity prevents them from being as balanced as that bound would require. For a construction, arrange the lit candles so that the three counts are as balanced as the parity restriction allows. Handle each residue class of $n$ modulo $6$ separately.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The final candle and the first candle form a consecutive pair too.</div></details></div></details></div></details></div></details>
 <details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$m_{\min}=\lceil n/3\rceil$ if $n\not\equiv 3 \pmod 6$, and $m_{\min}=n/3+1$ if $n\equiv 3\pmod 6$</p></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Counting runs of lit candles</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:438px" src="/assets/contests/2026-27/nordic-1_s1.svg" alt="Figure for the solution"></div>
 <p>Number the knights $1,2,\dots,n$ around the table and let candle $i$ be the one between knights $i$ and $i+1$
 (indices modulo $n$). Put $x_i=1$ if candle $i$ is lit and $x_i=0$ otherwise. Knight $i$ sits between candles $i-1$ and $i$, so he is next to
 $x_{i-1}+x_i$ lit candles. Thus $m_1$ is the number of indices $i$ with $x_{i-1}\ne x_i$, $m_2$ the number with $x_{i-1}=x_i=1$ and $m_0$ the
@@ -177,6 +178,7 @@ $x_1=\frac{y_1}{y_1-1}$ the pair $(x_1,y_1)$ is a real solution of the system wi
 <details class="ct-hint"><summary>Hint 1: understand the problem</summary><div class="ct-text">On the circle through $A,B,D$, mark the midpoint of the arc $AD$ avoiding $B$. Compare its distances to $A,D$ and the two angles it determines at $B$.<details class="ct-hint"><summary>Hint 2: key idea</summary><div class="ct-text">Identify $E$ and $F$ as arc midpoints on the circles through $A,B,D$ and $C,B,D$. Apply Ptolemy to those quadrilaterals to relate the distances that will appear after inversion at $D$. (LPS VII, Chapter 15: Circles, Power, and Radical Structure)<details class="ct-hint"><summary>Hint 3: approach</summary><div class="ct-text">Invert about $D$ so that the two circles in question become lines. Use the Ptolemy relations to compare the ratios $B^*E^*/B^*A^*$ and $B^*F^*/B^*C^*$, also checking the order along each ray from $B^*$. Interpret those ratios as a homothety and examine its effect on the two image lines.<details class="ct-hint"><summary>Common trap</summary><div class="ct-text">The defining bisectors can coincide when $AB=BD$, and if $ABCD$ is cyclic the image lines can coincide, so check what the construction guarantees in those cases.</div></details></div></details></div></details></div></details>
 <details class="ct-sol"><summary>Show solution 1 &ndash; Inversion at $D$ and Ptolemy</summary><div class="ct-text">
 <div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/nordic-3_s1.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:422px" src="/assets/contests/2026-27/nordic-3_s1b.svg" alt="Figure for the solution"></div>
 <p>For $E$ and $F$ to be defined we need $BA\ne BD$ (otherwise the bisector of $\angle DBA$ is the perpendicular
 bisector of $AD$); since $BA=BC$ this also gives $BC\ne BD$. We also use that $D,E,F$ are not collinear, as the circle $(DEF)$ exists.</p><p><em>Step 1: $E$ lies on the circle $(ABD)$.</em> Let $M$ be the midpoint of the arc $AD$ of the circle $(ABD)$ not containing $B$. Equal arcs give
 $\angle ABM=\angle MBD$, so $M$ is on the bisector of $\angle DBA$; and $MA=MD$, so $M$ is on the perpendicular bisector of $AD$. These two lines are
@@ -196,7 +198,7 @@ no common point. Therefore the circles $(DAC)$ and $(DEF)$ have no common point 
 same argument shows that the two circles coincide, a degenerate form of tangency.)</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 2 &ndash; A common foot on $BD$ and isogonal lines</summary><div class="ct-text">
-<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/nordic-3_s2.svg" alt="Figure for the solution"></div>
+<div class="ct-fig"><img style="width:295px" src="/assets/contests/2026-27/nordic-3_s2.svg" alt="Figure for the solution"></div>
 <p>Put $\angle ABD=2\alpha$ and $\angle DBC=2\beta$. We need $BA\ne BD$ (otherwise the
 bisector of $\angle DBA$ coincides with the perpendicular bisector of $AD$ and $E$ is not defined); as $BA=BC$, also $BC\ne BD$. Let $O_1$ and $O_2$
 be the centres of the circles $(DEF)$ and $(DAC)$. Two circles through $D$ are tangent at $D$ exactly when their centres are collinear with $D$
@@ -226,6 +228,7 @@ So the lines $DO_1$ and $DO_2$ have the same direction and both pass through $D$
 $(DAC)$ and $(DEF)$ have the same tangent at $D$ and are tangent there. (If $O_1=O_2$, which happens when $ABCD$ is cyclic, the circles coincide.)</p>
 </div></details>
 <details class="ct-sol"><summary>Show solution 3 &ndash; Coordinates centred at $D$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:454px" src="/assets/contests/2026-27/nordic-3_s3.svg" alt="Figure for the solution"></div>
 <p>For $E$ to be defined we need $BA\ne BD$: otherwise $B$ lies on the perpendicular bisector of $AD$, and this
 bisector is the bisector of $\angle DBA$. Put $B$ at the origin with the positive $x$-axis along ray $BD$, and choose the unit of length so that
 $BA=BC=1$. Then $D=(d,0)$ with $d&gt;0$ and $d\ne1$. Since $ABCD$ is convex, ray $BD$ lies inside $\angle ABC$, so $A$ and $C$ are on opposite sides of
