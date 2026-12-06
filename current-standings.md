@@ -26,10 +26,11 @@ This page is the club's live index, for every role: where the roster and every t
 <thead><tr><th class="ls-num">#</th><th>Problem (team test)</th><th>Attempt</th><th>Presenting team</th><th>Region</th></tr></thead>
 <tbody>
 <tr><td class="ls-num">1</td><td>Chapter 4: T3 Problem 1</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">2</td><td>Chapter 4: T3 Problem 3</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">3</td><td>Chapter 4: T3 Problem 4</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">4</td><td>Chapter 4: T3 Problem 5</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">5</td><td>Chapter 5: T3 Problem 2</td><td>1st</td><td><strong>T303</strong></td><td>WC</td></tr>
+<tr><td class="ls-num">2</td><td>Chapter 4: T3 Problem 2</td><td>1st</td><td><strong>T208</strong></td><td>UK</td></tr>
+<tr><td class="ls-num">3</td><td>Chapter 4: T3 Problem 3</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
+<tr><td class="ls-num">4</td><td>Chapter 4: T3 Problem 4</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
+<tr><td class="ls-num">5</td><td>Chapter 4: T3 Problem 5</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
+<tr><td class="ls-num">6</td><td>Chapter 5: T3 Problem 2</td><td>1st</td><td><strong>T303</strong></td><td>WC</td></tr>
 </tbody></table></div>
 <p><strong>Order and who stays:</strong> problems are presented in chapter order, from the lowest chapter to the highest. Each team, presenting or not, stays only while the chapter being presented is one it has already sat, and leaves the call before the first chapter it has not sat yet. For example, T209 presents Chapter 1 and then leaves; Tortoises present Chapter 3 and then leave; Chapters 4 and 5 follow. This way no team hears the solutions of a test it has not sat yet. Coordinators: check each team's current chapter on the Public Roster and tell the team when to leave.</p>
 <p>When a team has full marks on two problems and another team that is not yet presenting also has full marks on one of them, that problem goes to the other team, so that more teams present.</p>
@@ -41,7 +42,7 @@ This page is the club's live index, for every role: where the roster and every t
 Chủ nhật 6/12, 7:00–8:30 sáng giờ Pacific Standard Time (PST), tức 8:00–9:30 sáng giờ Victoria/B.C.: học sinh trình bày các lời giải đạt điểm tuyệt đối trong các bài thi đội thi từ ngày 22/11 đến ngày 5/12. Mỗi bài có đội đạt điểm tối đa được trình bày một lần, bởi một đội. Khi nhiều đội cùng giải được một bài, chúng tôi chọn lời giải viết tốt nhất và chia các bài sao cho nhiều đội được trình bày nhất: nếu một đội có hai bài trong danh sách và một đội chưa được mời cũng đạt điểm tối đa ở một trong hai bài đó, bài đó được chuyển cho đội kia. Bài thi lại cũng được tính: đạt điểm tối đa ở lần thi thứ hai hoặc thứ ba vẫn được mời. Cột "Attempt" cho biết bài giải đến từ lần thi thứ mấy (1st, 2nd, 3rd). Mỗi bài khoảng 5 phút.
 
 * **7:00–7:45:** T1 và T2 (bảng ở trên, 5 bài).
-* **7:45–8:30:** T3 và T4 (bảng ở trên, 5 bài).
+* **7:45–8:30:** T3 và T4 (bảng ở trên, 6 bài).
 
 **Thứ tự và ai ở lại:** các bài được trình bày theo thứ tự chương, từ chương nhỏ đến chương lớn. Quy định này áp dụng cho **mọi đội** trong buổi họp, không chỉ các đội trình bày:
 
