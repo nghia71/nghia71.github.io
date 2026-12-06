@@ -632,7 +632,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">26 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">27 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/austria-mo-2026' | relative_url }}">Austria MO 2026 (National Round)</a></h3>
@@ -743,6 +743,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/spain-mo-2026' | relative_url }}">Spain MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>6 problems. Spanish national olympiad: two days, three problems each.</p>
+  </div>
+  <div class="card" data-lo="6" data-hi="11">
+    <h3><a href="{{ '/contests/st-petersburg-mo-2026' | relative_url }}">St Petersburg Mathematical Olympiad 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>69 problems. St Petersburg Mathematical Olympiad 2026: district round and city round, grades 6 to 11, 69 problems.</p>
   </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/taiwan-mo-2026' | relative_url }}">Taiwan MO 2026</a></h3>
