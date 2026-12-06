@@ -9,51 +9,28 @@ This page is the club's live index, for every role: where the roster and every t
 **Jump to:** [Sunday session](#sunday-session) · [Team standings](#team-standings) · [Start here](#start-here) · [Where the data lives](#where-the-clubs-data-lives) · [Glossary](#glossary) · [The public roster](#the-public-roster) · [For Parents & Students](#for-parents--students) · [Coordinator & organizer resources](#coordinator--organizer-resources) · [For Graders](#for-graders){% if site.show_test_material %} · [Test suites](#test-suites){% endif %}
 
 <div class="note" id="sunday-session" markdown="0">
-<strong>Next Sunday session: Sunday 6 December, 7:00–8:30 AM Pacific Standard Time (PST), which is 8:00–9:30 AM in Victoria/B.C. Students present their perfect-score solutions from the team tests sat from 22 November to 5 December.</strong>
-<p>Every problem on which a team scored full marks is presented once, by one team. When several teams solved it, the best-written solution is chosen, and the problems are shared out so that as many teams as possible present. Retakes count too: full marks on a second or third attempt earn an invitation. The Attempt column shows which attempt the solution comes from. Allow about 5 minutes per problem. <em>Provisional until Saturday 5 December:</em> a team that sits a team test by then and scores full marks on a problem will be added to this list, and problems may be moved so that as many teams as possible present. Teams that sit a test on Sunday 6 December are not invited this time.</p>
-<h3>7:00–7:45 AM: Levels T1 and T2</h3>
-<div class="ls-wrap"><table class="ls-table">
-<thead><tr><th class="ls-num">#</th><th>Problem (team test)</th><th>Attempt</th><th>Presenting team</th><th>Region</th></tr></thead>
-<tbody>
-<tr><td class="ls-num">1</td><td>Chapter 1: T1 Problem 3</td><td>1st</td><td><strong>T209</strong></td><td>FR</td></tr>
-<tr><td class="ls-num">2</td><td>Chapter 3: T1 Problem 3</td><td>1st</td><td><strong>Tortoises</strong></td><td>UK</td></tr>
-<tr><td class="ls-num">3</td><td>Chapter 4: T1 Problem 1</td><td>1st</td><td><strong>Cosmic Club</strong></td><td>WC</td></tr>
-<tr><td class="ls-num">4</td><td>Chapter 4: T2 Problem 5</td><td>3rd</td><td><strong>T107</strong></td><td>VN</td></tr>
-<tr><td class="ls-num">5</td><td>Chapter 5: T2 Problem 1</td><td>1st</td><td><strong>Baguette</strong></td><td>WC</td></tr>
-</tbody></table></div>
-<h3>7:45–8:30 AM: Levels T3 and T4</h3>
-<div class="ls-wrap"><table class="ls-table">
-<thead><tr><th class="ls-num">#</th><th>Problem (team test)</th><th>Attempt</th><th>Presenting team</th><th>Region</th></tr></thead>
-<tbody>
-<tr><td class="ls-num">1</td><td>Chapter 4: T3 Problem 1</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">2</td><td>Chapter 4: T3 Problem 2</td><td>1st</td><td><strong>T208</strong></td><td>UK</td></tr>
-<tr><td class="ls-num">3</td><td>Chapter 4: T3 Problem 3</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">4</td><td>Chapter 4: T3 Problem 4</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">5</td><td>Chapter 4: T3 Problem 5</td><td>1st</td><td><strong>T203</strong></td><td>EC</td></tr>
-<tr><td class="ls-num">6</td><td>Chapter 5: T3 Problem 2</td><td>1st</td><td><strong>T303</strong></td><td>WC</td></tr>
-</tbody></table></div>
-<p><strong>Order and who stays:</strong> problems are presented in chapter order, from the lowest chapter to the highest. Each team, presenting or not, stays only while the chapter being presented is one it has already sat, and leaves the call before the first chapter it has not sat yet. For example, T209 presents Chapter 1 and then leaves; Tortoises present Chapter 3 and then leave; Chapters 4 and 5 follow. This way no team hears the solutions of a test it has not sat yet. Coordinators: check each team's current chapter on the Public Roster and tell the team when to leave.</p>
-<p>When a team has full marks on two problems and another team that is not yet presenting also has full marks on one of them, that problem goes to the other team, so that more teams present.</p>
+<strong>Sunday sessions: semester 1 is finished. The last session was on Sunday 6 December. The next session will be in January 2027; its date and agenda will be posted here.</strong>
+<p>Until then there are no Sunday sessions: the semester exam is on 12–13 December, followed by the winter break, and semester 2 starts in January.</p>
+<p><strong>How the sessions work.</strong> Students present their perfect-score solutions from the team tests sat since the previous session, Pacific time 7:00–7:45 AM for Levels T1 and T2, then 7:45–8:30 AM for Levels T3 and T4 (8:00–9:30 AM in Victoria/B.C.). Every problem on which a team scored full marks is presented once, by one team: the best-written solution is chosen, and problems are shared out so that as many teams as possible present. Retakes count too. Allow about 5 minutes per problem.</p>
+<p><strong>Order and who stays:</strong> problems are presented in chapter order, from the lowest chapter to the highest. Each team, presenting or not, stays only while the chapter being presented is one it has already sat, and leaves the call before the first chapter it has not sat yet, so that no team hears the solutions of a test it has not sat. Coordinators: check each team's current chapter on the Public Roster and tell the team when to leave.</p>
 </div>
 
 <details class="vn" markdown="1">
-<summary>🇻🇳 Tiếng Việt — Buổi sinh hoạt Chủ nhật 6/12 (click to expand)</summary>
+<summary>🇻🇳 Tiếng Việt — Buổi sinh hoạt Chủ nhật (click to expand)</summary>
 
-Chủ nhật 6/12, 7:00–8:30 sáng giờ Pacific Standard Time (PST), tức 8:00–9:30 sáng giờ Victoria/B.C.: học sinh trình bày các lời giải đạt điểm tuyệt đối trong các bài thi đội thi từ ngày 22/11 đến ngày 5/12. Mỗi bài có đội đạt điểm tối đa được trình bày một lần, bởi một đội. Khi nhiều đội cùng giải được một bài, chúng tôi chọn lời giải viết tốt nhất và chia các bài sao cho nhiều đội được trình bày nhất: nếu một đội có hai bài trong danh sách và một đội chưa được mời cũng đạt điểm tối đa ở một trong hai bài đó, bài đó được chuyển cho đội kia. Bài thi lại cũng được tính: đạt điểm tối đa ở lần thi thứ hai hoặc thứ ba vẫn được mời. Cột "Attempt" cho biết bài giải đến từ lần thi thứ mấy (1st, 2nd, 3rd). Mỗi bài khoảng 5 phút.
+**Học kỳ 1 đã kết thúc. Buổi sinh hoạt Chủ nhật cuối cùng là ngày 6/12. Buổi tiếp theo sẽ diễn ra vào tháng 1/2027; ngày và danh sách bài trình bày sẽ được đăng tại đây.**
 
-* **7:00–7:45:** T1 và T2 (bảng ở trên, 5 bài).
-* **7:45–8:30:** T3 và T4 (bảng ở trên, 6 bài).
+Từ nay đến lúc đó không có buổi sinh hoạt Chủ nhật: thi học kỳ vào ngày 12–13/12, sau đó là kỳ nghỉ đông, và học kỳ 2 bắt đầu vào tháng 1.
+
+**Cách tổ chức buổi sinh hoạt.** Học sinh trình bày các lời giải đạt điểm tuyệt đối trong các bài thi đội thi từ buổi trước, 7:00–7:45 sáng giờ Pacific cho T1 và T2, rồi 7:45–8:30 cho T3 và T4 (8:00–9:30 sáng giờ Victoria/B.C.). Mỗi bài có đội đạt điểm tối đa được trình bày một lần, bởi một đội: chọn lời giải viết tốt nhất, và chia bài sao cho nhiều đội được trình bày nhất. Bài thi lại cũng được tính. Mỗi bài khoảng 5 phút.
 
 **Thứ tự và ai ở lại:** các bài được trình bày theo thứ tự chương, từ chương nhỏ đến chương lớn. Quy định này áp dụng cho **mọi đội** trong buổi họp, không chỉ các đội trình bày:
 
 * Đội **ở lại** khi chương đang được trình bày là chương đội **đã thi**.
 * Đội **rời buổi họp** ngay trước chương đầu tiên mà đội **chưa thi**.
-* Ví dụ: T209 trình bày chương 1 xong thì rời; Tortoises trình bày chương 3 xong thì rời; sau đó mới đến chương 4 và chương 5.
 * Phụ huynh điều phối xem chương hiện tại của từng đội trên Public Roster và nhắc đội rời đúng lúc.
 
 Như vậy không đội nào nghe lời giải của một bài thi mà đội chưa thi.
-
-Danh sách này còn tạm thời cho đến hết thứ Bảy 5/12: đội nào thi một bài thi đội trước ngày đó và đạt điểm tối đa ở một bài sẽ được thêm vào danh sách, và các bài có thể được chia lại để nhiều đội được trình bày nhất. Các đội thi vào Chủ nhật 6/12 lần này không được mời.
 
 </details>
 
