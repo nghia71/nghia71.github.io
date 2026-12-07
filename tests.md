@@ -100,7 +100,7 @@ The best semester-exam results earn prizes.
 
 ### On the exam day
 
-**Your schedule.** Each team's date and start time will be listed in a public exam schedule, a sheet like the Public Roster, linked here once it is ready. The Parents' Association's email to your team gives your start time in GMT and in your own time zone, and your video link.
+**Your schedule.** Each team's date and start time are on the [Semester Exam tab of the Public Roster](https://docs.google.com/spreadsheets/d/1m_CzWRfQxUt7puw1mVBqAZCpm1zvYDrxievSJXKGGFI/edit?usp=sharing#gid=369497581), with the start in GMT and in the team's own time zone. It updates itself every few minutes. The Parents' Association's email to your team gives your start time in GMT and in your own time zone, and your video link.
 
 **Opening the paper and submitting: exactly as for a chapter test.**
 
@@ -162,7 +162,7 @@ Những kết quả thi học kỳ xuất sắc nhất sẽ có giải.
 
 **Ngày thi.**
 
-**Lịch thi.** Ngày và giờ bắt đầu của mỗi đội sẽ có trong một bảng lịch thi công khai (giống Public Roster), được đưa link vào đây khi sẵn sàng. Thư của Hội Phụ huynh gửi đội ghi giờ bắt đầu theo GMT và theo giờ nơi các em ở, cùng link họp video.
+**Lịch thi.** Ngày và giờ bắt đầu của mỗi đội có trong [tab Semester Exam của Public Roster](https://docs.google.com/spreadsheets/d/1m_CzWRfQxUt7puw1mVBqAZCpm1zvYDrxievSJXKGGFI/edit?usp=sharing#gid=369497581), ghi giờ bắt đầu theo GMT và theo giờ nơi đội ở. Bảng tự cập nhật vài phút một lần. Thư của Hội Phụ huynh gửi đội ghi giờ bắt đầu theo GMT và theo giờ nơi các em ở, cùng link họp video.
 
 **Mở đề và nộp bài: giống hệt bài kiểm tra chương.**
 
