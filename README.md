@@ -7,6 +7,8 @@ permalink: /
 
 # Math Club & Competitions
 
+<p class="motto">{{ site.motto }}</p>
+
 <p class="lede">A global online mathematics club for students in Grades 4–12. Founded in Canada by Nghia Doan, MCC has grown over more than a decade from a small group of curious students into an international community spanning nine countries.</p>
 
 We teach problem solving, not formulas. Our students learn to read a problem carefully, experiment with small cases, build and test a conjecture, and write an argument that convinces. They do it together, in teams, and they take that habit into national and international competition.
