@@ -1,6 +1,6 @@
 /* Semester 1 results page (semester-1-results.md).
- * Reads the 'Semester 1 Results' and 'Semester 1 Prizes' tabs of the Public
- * Roster (written by publishSemesterResults() in mcc-automation) and draws
+ * Reads the 'Semester 1 Results' and 'Semester 1 Prizes' tabs of the website
+ * data spreadsheet (written by publishSemesterResults() in mcc-automation) and draws
  * three tables: the prizes (Top Teams, Teacher's Prize), the Snowflake Cup,
  * and every team ranked by semester score.
  * Links to grading notes, certificates and letters open only for the team's
@@ -8,7 +8,9 @@
  */
 (function () {
   "use strict";
-  var ROSTER_ID = "1m_CzWRfQxUt7puw1mVBqAZCpm1zvYDrxievSJXKGGFI";
+  // The website data spreadsheet "MCC Semester 1 Results (website data)", written by
+  // publishSemesterResults() in mcc-automation (not the Public Roster).
+  var ROSTER_ID = "1TxT4lxL9InlhhHSTztOpLT7QrwLQ1QgdE4Kq_ih80bQ";
   var SCORE = "Score (Insight + Rigour + Clarity + Difficulty)";
   var CERT_LABEL = {
     pass: "Semester exam", cup: "Snowflake Cup", gold: "Gold medal", silver: "Silver medal",
