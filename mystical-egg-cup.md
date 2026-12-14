@@ -9,22 +9,27 @@ description: A weekly family puzzle contest, January to Easter 2027
 From January to Easter 2027, the club runs a **weekly family puzzle contest**. Every week brings **three new science puzzles**, rated ★, ★★ and ★★★, in the style of our story book [*Four Roads*](/books#four-roads). Students can solve them alone or **together with their family**.
 
 <div class="note" markdown="1">
-**The cup starts on Monday 11 January 2027 and ends on Easter Sunday, 28 March 2027**: 11 weeks, 33 puzzles. Registration, the weekly puzzles and the submission page will appear here in January.
+**The cup starts on Monday 11 January 2027 and ends on Easter Sunday, 28 March 2027**: 11 weeks, 33 puzzles. No registration: each week's puzzles appear below on Monday, and you send your answers here.
 </div>
+
+## This week
+
+{% include egg-app.html %}
 
 ## How it works
 
 * **Every week runs from Monday 00:00 to Sunday 23:59**, in your own time zone. The new puzzles appear on Monday morning.
 * **Three puzzles a week**: one ★, one ★★ and one ★★★. They are **new puzzles**, written for Volume 2 of *Four Roads*. You won't find them anywhere else.
-* **Send an answer and a short explanation** for each puzzle: what you worked out, and why it is right. A few clear sentences, a small table or a sketch is enough.
+* **Send an answer and a short explanation** for each puzzle: what you worked out, and why it is right. A few clear sentences, a small table or a sketch is enough. Type it in the form above, or **upload your written work** as a PDF or photos (10 MB at most per submission).
 * **Families are welcome.** Parents enter **with the student's account** (Student ID and PIN): one entry per student, either the student alone or the student with their family. If you send more than one submission in a week, the last one before Sunday 23:59 counts.
-* **Register once** for the whole cup.
+* **No registration.** Sign in with the student's **Student ID and PIN**, found in the **Sign-in** tab of the team's [Family Pacing](/family-pacing) sheet.
+* The puzzles, the form and the solutions are in **English and Vietnamese** (switch with the buttons above).
 
 ## Points
 
 * A correct answer with a clear explanation earns **1, 2 or 3 points**, matching the stars.
 * **Partial credit** is given for a good explanation with a small slip.
-* Teacher Nghia grades every entry. Solutions and the updated **Hall of Fame** are published after each week is graded.
+* Teacher Nghia grades every entry. Solutions and the updated **Hall of Fame** are published after each week is graded. Entries are listed as **"S302 Family"**: Student ID only, never names.
 * At Easter the club selects the **top entries**.
 
 ## Rules
@@ -32,6 +37,11 @@ From January to Easter 2027, the club runs a **weekly family puzzle contest**. E
 * **No AI of any kind** (ChatGPT, Gemini, Copilot, Claude, …): not to solve, explain or check a puzzle. Calculators are fine.
 * Books, notes and a ruler and pencil are welcome. The puzzles need careful thinking, not special knowledge.
 * Please do not share puzzles or answers with other entries before the week closes.
+
+## Hall of Fame
+
+<div id="egg-fame" markdown="0"><p>No results yet: the first results follow week 1 (11–17 January).</p></div>
+<div id="egg-past" markdown="0"></div>
 
 ## What the puzzles are like
 
@@ -127,8 +137,9 @@ A full answer in the cup looks like the answers above: the result, plus the few 
 **Cúp Giải đố Quả trứng Thần kỳ** là cuộc thi giải đố hằng tuần dành cho cả gia đình, từ thứ Hai 11/1/2027 đến Chủ nhật Phục sinh 28/3/2027 (11 tuần, 33 câu đố).
 
 * Mỗi tuần (từ 00:00 thứ Hai đến 23:59 Chủ nhật, theo giờ địa phương) có **ba câu đố khoa học mới**, mức ★, ★★ và ★★★, viết cho Tập hai của *Bốn ngả đường*.
-* Gửi **đáp số kèm lời giải thích ngắn** cho mỗi câu. Đúng và giải thích rõ: 1, 2 hoặc 3 điểm theo số sao; có điểm từng phần khi lời giải tốt nhưng sơ suất nhỏ.
+* Gửi **đáp số kèm lời giải thích ngắn** cho mỗi câu, gõ trong mẫu gửi bài ở trên hoặc **tải lên bài viết tay** (PDF hoặc ảnh chụp, tối đa 10 MB mỗi lần gửi). Đúng và giải thích rõ: 1, 2 hoặc 3 điểm theo số sao; có điểm từng phần khi lời giải tốt nhưng sơ suất nhỏ.
 * **Phụ huynh tham gia bằng tài khoản của học sinh** (mã học sinh và PIN): mỗi học sinh một bài, làm một mình hoặc cùng gia đình. Nếu gửi nhiều lần trong tuần, bài gửi cuối cùng trước 23:59 Chủ nhật được tính.
-* Đăng ký một lần cho cả cuộc thi. Không dùng AI. Lời giải và Bảng vàng được công bố sau khi chấm mỗi tuần. Đến Phục sinh, câu lạc bộ chọn ra các bài dự thi xuất sắc nhất.
+* **Không cần đăng ký:** đăng nhập bằng mã học sinh và mã PIN, có trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội. Câu đố, mẫu gửi bài và lời giải có cả tiếng Anh và tiếng Việt (chọn bằng nút ở trên).
+* Không dùng AI. Lời giải và Bảng vàng được công bố sau khi chấm mỗi tuần; bài dự thi được ghi là **"S302 Family"** (chỉ mã học sinh, không ghi tên). Đến Phục sinh, câu lạc bộ chọn ra các bài dự thi xuất sắc nhất.
 * Ba câu đố mẫu ở trên lấy từ chương 1–3 của Tập một, học sinh đã đọc trong [bản đọc thử (PDF)](/four-roads/sample-vi.pdf).
 </details>

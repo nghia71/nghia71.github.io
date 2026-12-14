@@ -1,0 +1,183 @@
+<div id="egg-app" markdown="0">
+<div class="egg-lang"><button type="button" data-lang="en">English</button> <button type="button" data-lang="vn">Tiếng Việt</button></div>
+<div id="egg-week" class="egg-box">Loading…</div>
+<div id="egg-send" class="egg-box"></div>
+</div>
+
+<style>
+#egg-app .egg-box{border:1px solid #d0d7de;border-radius:6px;padding:12px 14px;margin:12px 0}
+#egg-app .egg-lang button{padding:3px 10px;margin-right:4px;border:1px solid #d0d7de;border-radius:4px;background:#fff;cursor:pointer}
+#egg-app .egg-lang button.on{background:#0969da;color:#fff;border-color:#0969da}
+#egg-app .egg-pz{margin:14px 0 18px}
+#egg-app .egg-pz h4{margin:0 0 6px}
+#egg-app img{max-width:100%;height:auto;display:block;margin:8px auto}
+#egg-app label{display:block;margin:8px 0 2px;font-weight:600}
+#egg-app input[type=text],#egg-app input[type=password],#egg-app textarea{width:100%;max-width:520px;padding:5px;box-sizing:border-box}
+#egg-app textarea{max-width:100%;min-height:120px}
+#egg-app button.go{margin-top:10px;padding:6px 16px;cursor:pointer}
+#egg-app .msg{margin-top:8px;font-weight:600}
+#egg-app .err{color:#b00020}
+#egg-app .ok{color:#1a7f37}
+#egg-app .muted{color:#57606a;font-size:.92em}
+#egg-fame table,#egg-past table{border-collapse:collapse;width:100%;margin:8px 0}
+#egg-fame td,#egg-fame th{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
+</style>
+
+<script>
+(function () {
+  var URL = 'https://script.google.com/macros/s/AKfycbwLkVQCWDLRiopawD9g9FyvEAVnAlsm3V-Rvok2oE3tdtf_Nu4_u55BgNVQI_zQaPuzcg/exec';
+  var TZ = -new Date().getTimezoneOffset();
+  var T = {
+    en: { loading: 'Loading…', none: 'The first puzzles appear here on <b>Monday 11 January 2027</b>, in your own time zone.',
+      upcoming: 'Week {w} opens on <b>{d}</b> (your time).', week: 'Week {w}', closes: 'Send your answers by <b>{d}</b> (your time).',
+      closed: 'Week {w} is closed. Solutions and results follow after grading.', hint: 'Hint', answer: 'Answer', solution: 'Solution',
+      send: 'Send your answers', sid: 'Student ID', pin: 'PIN', signin: 'Sign in', signout: 'Sign out',
+      pinwhere: 'Your Student ID and PIN are in the Sign-in tab of your team’s Family Pacing sheet.',
+      as: 'Signed in as <b>{e}</b>. One entry per student: the student alone or with the family.',
+      ans: 'Answer to puzzle {n}', expl: 'Your explanations (for all three puzzles)', files: 'Or upload your written work: PDF or photos, 10 MB at most',
+      submit: 'Send', sending: 'Sending…', sent: 'Received: version {v}, {d}. You can send again until the week closes; the last one counts.',
+      last: 'Your last submission for week {w}: {d}', lastfiles: 'files', nothing: 'Write an answer, an explanation or add a file first.',
+      big: 'The files are larger than 10 MB in total.', badsign: 'Student ID or PIN not recognised.', noopen: 'No week is open for answers right now.',
+      fame: 'Hall of Fame', famenone: 'No results yet: the first results follow week 1 (11–17 January).', entry: 'Entry', total: 'Points', past: 'Past weeks', yours: 'Your points' },
+    vn: { loading: 'Đang tải…', none: 'Các câu đố đầu tiên có ở đây vào <b>thứ Hai 11/1/2027</b>, theo giờ địa phương.',
+      upcoming: 'Tuần {w} mở vào <b>{d}</b> (giờ của em).', week: 'Tuần {w}', closes: 'Gửi bài trước <b>{d}</b> (giờ của em).',
+      closed: 'Tuần {w} đã đóng. Lời giải và kết quả có sau khi chấm.', hint: 'Gợi ý', answer: 'Đáp số', solution: 'Lời giải',
+      send: 'Gửi bài', sid: 'Mã học sinh', pin: 'Mã PIN', signin: 'Đăng nhập', signout: 'Đăng xuất',
+      pinwhere: 'Mã học sinh và mã PIN có trong thẻ Sign-in của bảng Family Pacing của đội.',
+      as: 'Đã đăng nhập: <b>{e}</b>. Mỗi học sinh một bài dự thi: một mình hoặc cùng gia đình.',
+      ans: 'Đáp số câu {n}', expl: 'Lời giải thích (cho cả ba câu)', files: 'Hoặc tải lên bài viết tay: PDF hoặc ảnh chụp, tối đa 10 MB',
+      submit: 'Gửi', sending: 'Đang gửi…', sent: 'Đã nhận: lần gửi {v}, {d}. Có thể gửi lại đến khi tuần đóng; bài gửi cuối được tính.',
+      last: 'Bài gửi cuối của em cho tuần {w}: {d}', lastfiles: 'tệp', nothing: 'Hãy ghi đáp số, lời giải thích hoặc thêm tệp trước đã.',
+      big: 'Tổng dung lượng tệp vượt 10 MB.', badsign: 'Mã học sinh hoặc mã PIN không đúng.', noopen: 'Hiện chưa có tuần nào đang nhận bài.',
+      fame: 'Bảng vàng', famenone: 'Chưa có kết quả: kết quả đầu tiên có sau tuần 1 (11–17/1).', entry: 'Bài dự thi', total: 'Điểm', past: 'Các tuần trước', yours: 'Điểm của em' }
+  };
+  var lang = 'en'; try { lang = localStorage.getItem('eggLang') || (navigator.language || '').slice(0, 2) === 'vi' && 'vn' || 'en'; } catch (e) {}
+  var data = null, me = null, mine = null;
+  try { me = JSON.parse(sessionStorage.getItem('eggMe') || 'null'); } catch (e) {}
+  function t(k, o) { var s = T[lang][k] || k; Object.keys(o || {}).forEach(function (x) { s = s.split('{' + x + '}').join(o[x]); }); return s; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmt(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'); }
+  function when(ms) { return new Date(ms).toLocaleString(lang === 'vn' ? 'vi-VN' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }); }
+  function pick(o) { return (o && (o[lang] || o.en || o.vn)) || ''; }
+  function stars(n) { return '★★★'.slice(0, n || 1); }
+  function post(body) { body.app = 'egg'; body.tz = TZ; return fetch(URL, { method: 'POST', body: JSON.stringify(body) }).then(function (r) { return r.json(); }); }
+  function $(id) { return document.getElementById(id); }
+
+  function puzzleHtml(p, keyed) {
+    var h = '<div class="egg-pz"><h4>' + stars(p.stars) + ' ' + esc(pick(p.title)) + '</h4><div>' + fmt(pick(p.text)) + '</div>';
+    if (p.image) h += '<img src="' + esc(p.image) + '" alt="">';
+    if (pick(p.hint)) h += '<details><summary>' + t('hint') + '</summary>' + fmt(pick(p.hint)) + '</details>';
+    if (keyed) h += '<details><summary>' + t('answer') + ' · ' + t('solution') + '</summary><p><b>' + esc(p.answer) + '</b></p>' + fmt(pick(p.solution)) + '</details>';
+    return h + '</div>';
+  }
+  function openWeek() { return data && data.weeks.filter(function (w) { return w.status === 'open'; })[0]; }
+
+  function renderWeek() {
+    var el = $('egg-week'); if (!data) { el.innerHTML = t('loading'); return; }
+    var open = openWeek(), closed = data.weeks.filter(function (w) { return w.status === 'closed'; }).pop();
+    var next = data.weeks.filter(function (w) { return w.status === 'upcoming'; })[0];
+    var h = '';
+    if (open) {
+      h += '<h3>' + t('week', { w: open.week }) + '</h3><p>' + t('closes', { d: when(open.closes - 60000) }) + '</p>';
+      (open.puzzles || []).forEach(function (p) { h += puzzleHtml(p, false); });
+    } else if (closed) h += '<p>' + t('closed', { w: closed.week }) + '</p>';
+    if (!open && next) h += '<p>' + (next.week === 1 ? t('none') : t('upcoming', { w: next.week, d: when(next.opens) })) + '</p>';
+    el.innerHTML = h || t('noopen');
+    renderPast();
+  }
+  function renderPast() {
+    var el = $('egg-past'); if (!el || !data) return;
+    var rel = data.weeks.filter(function (w) { return w.status === 'released'; });
+    if (!rel.length) { el.innerHTML = ''; return; }
+    var my = {}; (mine && mine.grades || []).forEach(function (g) { my[g.week] = g; });
+    el.innerHTML = '<h3>' + t('past') + '</h3>' + rel.reverse().map(function (w) {
+      var g = my[w.week];
+      return '<details><summary>' + t('week', { w: w.week }) + (g ? ' · ' + t('yours') + ': ' + g.points.join(' + ') : '') + '</summary>' +
+        (g && g.comment ? '<p class="muted">' + fmt(g.comment) + '</p>' : '') + (w.puzzles || []).map(function (p) { return puzzleHtml(p, true); }).join('') + '</details>';
+    }).join('');
+  }
+
+  function renderSend(msg, cls) {
+    var el = $('egg-send'), h = '<h3>' + t('send') + '</h3>';
+    if (!me) {
+      h += '<p class="muted">' + t('pinwhere') + '</p><label>' + t('sid') + '</label><input type="text" id="egg-sid" autocomplete="username">' +
+        '<label>' + t('pin') + '</label><input type="password" id="egg-pin" autocomplete="current-password"><div><button class="go" id="egg-in">' + t('signin') + '</button></div>';
+    } else {
+      h += '<p>' + t('as', { e: esc(me.entry) }) + ' <button type="button" id="egg-out">' + t('signout') + '</button></p>';
+      var open = openWeek();
+      if (!open) h += '<p>' + t('noopen') + '</p>';
+      else {
+        var last = (mine && mine.submissions || []).filter(function (s) { return s.week === open.week; })[0];
+        if (last) h += '<p class="muted">' + t('last', { w: open.week, d: when(last.submitted) }) + (last.files.length ? ' · ' + last.files.length + ' ' + t('lastfiles') : '') + '</p>';
+        (open.puzzles || []).forEach(function (p, i) {
+          h += '<label>' + t('ans', { n: (i + 1) + ' ' + stars(p.stars) }) + '</label><input type="text" class="egg-a" value="' + esc(last ? last.answers[i] : '') + '">';
+        });
+        h += '<label>' + t('expl') + '</label><textarea id="egg-x">' + esc(last ? last.explanation : '') + '</textarea>' +
+          '<label>' + t('files') + '</label><input type="file" id="egg-f" multiple accept=".pdf,application/pdf,image/*">' +
+          '<div><button class="go" id="egg-go">' + t('submit') + '</button></div>';
+      }
+    }
+    if (msg) h += '<div class="msg ' + (cls || '') + '">' + msg + '</div>';
+    el.innerHTML = h;
+    if ($('egg-in')) $('egg-in').onclick = signin;
+    if ($('egg-out')) $('egg-out').onclick = function () { me = null; mine = null; try { sessionStorage.removeItem('eggMe'); } catch (e) {} renderSend(); renderPast(); };
+    if ($('egg-go')) $('egg-go').onclick = submit;
+  }
+  function signin() {
+    var id = $('egg-sid').value.trim(), pin = $('egg-pin').value.trim();
+    renderSend(t('loading'));
+    post({ action: 'signin', id: id, pin: pin }).then(function (r) {
+      if (!r.ok) { renderSend(t('badsign'), 'err'); return; }
+      me = { id: r.id, pin: pin, entry: r.entry }; try { sessionStorage.setItem('eggMe', JSON.stringify(me)); } catch (e) {}
+      loadMine();
+    }).catch(function () { renderSend(t('badsign'), 'err'); });
+  }
+  function loadMine(msg, cls) {
+    post({ action: 'mine', id: me.id, pin: me.pin }).then(function (r) { mine = r.ok ? r : null; renderSend(msg, cls); renderPast(); })
+      .catch(function () { renderSend(msg, cls); });
+  }
+  function readFiles(list) {
+    return Promise.all(Array.prototype.map.call(list, function (f) {
+      return new Promise(function (ok, no) { var r = new FileReader(); r.onload = function () { ok({ name: f.name, type: f.type, data: String(r.result).split(',')[1] || '', size: f.size }); }; r.onerror = no; r.readAsDataURL(f); });
+    }));
+  }
+  function submit() {
+    var open = openWeek(); if (!open) return;
+    var answers = Array.prototype.map.call(document.querySelectorAll('#egg-send .egg-a'), function (x) { return x.value.trim(); });
+    var expl = $('egg-x').value, fl = $('egg-f').files;
+    var size = Array.prototype.reduce.call(fl, function (s, f) { return s + f.size; }, 0);
+    if (size > 10 * 1024 * 1024) { showMsg(t('big'), 'err'); return; }
+    if (!answers.join('') && !expl.trim() && !fl.length) { showMsg(t('nothing'), 'err'); return; }
+    $('egg-go').disabled = true; showMsg(t('sending'));
+    readFiles(fl).then(function (files) {
+      return post({ action: 'submit', id: me.id, pin: me.pin, week: open.week, answers: answers, explanation: expl,
+        files: files.map(function (f) { return { name: f.name, type: f.type, data: f.data }; }) });
+    }).then(function (r) {
+      if (!r.ok) { $('egg-go').disabled = false; showMsg(esc(r.message || r.error), 'err'); return; }
+      loadMine(t('sent', { v: r.version, d: when(r.submitted) }), 'ok');
+    }).catch(function (e) { $('egg-go').disabled = false; showMsg(esc(e && e.message || 'Error'), 'err'); });
+  }
+  function showMsg(m, cls) { var el = document.querySelector('#egg-send .msg'); if (!el) { el = document.createElement('div'); $('egg-send').appendChild(el); } el.className = 'msg ' + (cls || ''); el.innerHTML = m; }
+
+  function renderFame(f) {
+    var el = $('egg-fame'); if (!el) return;
+    if (!f || !f.rows || !f.rows.length) { el.innerHTML = '<p>' + t('famenone') + '</p>'; return; }
+    var weeks = f.released.sort(function (a, b) { return a - b; });
+    el.innerHTML = '<table><thead><tr><th>#</th><th>' + t('entry') + '</th>' + weeks.map(function (w) { return '<th>' + t('week', { w: w }) + '</th>'; }).join('') +
+      '<th>' + t('total') + '</th></tr></thead><tbody>' + f.rows.map(function (r) {
+        return '<tr><td>' + r.rank + '</td><td>' + esc(r.entry) + '</td>' + weeks.map(function (w) { return '<td>' + (r.weeks[w] == null ? '–' : r.weeks[w]) + '</td>'; }).join('') + '<td><b>' + r.total + '</b></td></tr>';
+      }).join('') + '</tbody></table>';
+  }
+  var fame = null;
+  function setLang(l) {
+    lang = l; try { localStorage.setItem('eggLang', l); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('#egg-app .egg-lang button'), function (b) { b.className = b.getAttribute('data-lang') === l ? 'on' : ''; });
+    renderWeek(); renderSend(); renderFame(fame);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('#egg-app .egg-lang button'), function (b) { b.onclick = function () { setLang(b.getAttribute('data-lang')); }; });
+  setLang(lang);
+  post({ action: 'weeks' }).then(function (r) { data = r.ok ? r : { weeks: [] }; renderWeek(); renderSend(); if (me) loadMine(); })
+    .catch(function () { $('egg-week').innerHTML = t('none'); });
+  post({ action: 'fame' }).then(function (r) { fame = r; renderFame(r); }).catch(function () { renderFame(null); });
+})();
+</script>
