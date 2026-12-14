@@ -48,7 +48,7 @@ A new team is added to this table when it is registered.
 - The sheet is called **Family Pacing - <your team name> (<your team ID>)**. It is shared with both students and their parents, using the Google accounts on the club's registration list. Its link is in the table above; it never changes.
 - Open it while signed in to that Google account. If Google says you need access, you are signed in with another account: switch accounts, or ask your coordinator which address is registered.
 - Each sheet holds one team only. Nobody else's dates or results are in it.
-- The **Sign-in** tab lists each student's **Student ID and PIN** for the club's contest pages (the [Purple Comet training](/purple-comet-training) and the TOML lessons). Keep the PINs private; if one is missing, ask your coordinator.
+- The **Sign-in** tab lists each student's **Student ID and PIN** for the club's contest pages (the [Purple Comet training](/purple-comet-training) and the AMC 8 mock). Keep the PINs private; if one is missing, ask your coordinator.
 
 ## Choosing your test date and pace
 
