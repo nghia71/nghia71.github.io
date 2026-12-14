@@ -27,8 +27,15 @@ Changes are applied within the hour. Then the **Last change** line says *Accepte
 - the date is a club no-test day: the semester exam weekend or a semester break;
 - the test has already started (the paper has been opened), or its test day has already begun;
 - it is an entrance test: your coordinator sets those dates.
+- your team has a semester exam to pass in January: chapter tests are paused until then (see below).
 
 When a change is not accepted, the cell goes back to the current date and the reason is shown.
+
+## Semester exam
+
+The **Semester exam** line on the Pacing tab shows your team's semester exam status. It is for information only; the club sets semester exam dates.
+
+A team that did not pass the semester exam, or whose exam was moved, sits it in January. **Until it passes that exam, the team takes no chapter tests:** no chapter test is booked, and a new test date is not accepted. Once it has passed, chapter tests resume and your coordinator, or you, set the next test date.
 
 ## When a test shows on the Public Roster
 
