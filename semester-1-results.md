@@ -22,10 +22,10 @@ The Snowflake Cup goes to the finest solution written in the semester exam; gold
 
 ## All teams
 
-Teams that passed the semester exam are ranked by **semester score**. The **P1–P6** columns show the points earned on each problem; the four shaded problems are the team's best four. Teams that have not passed yet are listed below the ranked teams with their exam points (they retake the exam in January); teams that did not sit are listed without numbers. A few results are still being confirmed; they are marked **On hold** and will be added as soon as they are confirmed. **Last chapter passed** is the highest chapter test the team has passed. On a narrow screen, slide the table sideways.
+Teams that passed the semester exam are ranked by **semester score**. The **P1–P6** columns show the points earned on each problem; the four shaded problems are the team's best four. Teams that have not passed yet are listed below the ranked teams with their exam points (they retake the exam in January); teams that did not sit are listed without numbers. A few results are still being confirmed; they are marked **On hold** and will be added as soon as they are confirmed. On a narrow screen, slide the table sideways.
 
 <div id="s1-results" class="live-standings"></div>
-<script src="{{ '/assets/js/s1-results.js' | relative_url }}?v=7"></script>
+<script src="{{ '/assets/js/s1-results.js' | relative_url }}?v=8"></script>
 
 ## How the exam was marked
 
@@ -54,7 +54,7 @@ Học kỳ 1 năm học 2026–27 kết thúc với kỳ thi học kỳ ngày 12
 
 **Cúp Bông Tuyết.** Cúp dành cho lời giải hay nhất của kỳ thi; huy chương vàng, bạc, đồng và bằng khen dành cho các lời giải xuất sắc khác. Xét các lời giải đạt từ 90% số điểm của bài trở lên. Mỗi lời giải được chấm từ 1 đến 3 theo bốn tiêu chí: ý tưởng, chặt chẽ, trình bày và độ khó của bài; cột điểm là tổng của bốn tiêu chí. Mỗi đội nhận một giải, giải cao nhất của đội. Đường link **lời bình** giải thích vì sao lời giải được chọn, không tiết lộ lời giải; ai cũng mở được.
 
-**Bảng các đội.** Các đội đạt kỳ thi học kỳ được xếp theo **điểm học kỳ**. Các cột **P1–P6** là điểm của từng bài; bốn ô tô màu là bốn bài tốt nhất của đội. Các đội chưa đạt được liệt kê bên dưới kèm điểm bài thi (các em thi lại vào tháng 1); các đội không dự thi được liệt kê không ghi điểm. Một vài kết quả đang được xác nhận, được ghi **On hold** và sẽ được cập nhật ngay khi có xác nhận. **Last chapter passed** là chương cao nhất đội đã đạt.
+**Bảng các đội.** Các đội đạt kỳ thi học kỳ được xếp theo **điểm học kỳ**. Các cột **P1–P6** là điểm của từng bài; bốn ô tô màu là bốn bài tốt nhất của đội. Các đội chưa đạt được liệt kê bên dưới kèm điểm bài thi (các em thi lại vào tháng 1); các đội không dự thi được liệt kê không ghi điểm. Một vài kết quả đang được xác nhận, được ghi **On hold** và sẽ được cập nhật ngay khi có xác nhận.
 
 **Cách chấm.**
 

@@ -121,12 +121,12 @@
         '<td class="ls-num">' + (passed ? num(r["Chapter average"], 1) : "") + "</td>" +
         '<td class="ls-num"><strong>' + (passed ? num(r["Semester score"], 1) : "") + "</strong></td>" +
         '<td class="ls-status">' + esc(passed ? "" : r.Status) + "</td>" +
-        '<td class="ls-num">' + esc(r["Last chapter passed"]) + "</td>" +
         "<td>" + link(r["Grading notes"], "Notes") + "</td><td>" + certLinks(r.Certificates) + "</td><td>" +
         link(r["Review letter"], "Letter") + "</td></tr>";
     });
+    // "Last chapter passed" removed and short headers (Nghia, 13 Dec 17:18) so the link columns fit.
     el.innerHTML = table(["#", "Team", "Level", "P1", "P2", "P3", "P4", "P5", "P6", "Exam", "Chapter avg", "Semester",
-      "Status", "Last chapter passed", "Grading notes", "Certificates", "Review letter"], rows, "s1-results");
+      "Status", "Notes", "Certificates", "Letter"], rows, "s1-results");
   }
 
   function start() {
