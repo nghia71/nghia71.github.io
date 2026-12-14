@@ -92,16 +92,16 @@
 
   function drawResults(res, el) {
     var rows = res.map(function (r) {
-      var passed = r.Status === "Passed";
+      var passed = r.Status === "Passed", nums = r["Exam score"] !== "" && r["Exam score"] !== null;
       var best = String(r["Best four"] || "").split(/,\s*/);
       var pcells = ["P1", "P2", "P3", "P4", "P5", "P6"].map(function (p) {
-        if (!passed) return '<td class="ls-num ls-notyet"></td>';
+        if (!nums) return '<td class="ls-num ls-notyet"></td>';
         return '<td class="ls-num' + (best.indexOf(p) !== -1 ? " s1-best" : "") + '">' + num(r[p], 1) + "</td>";
       }).join("");
       return "<tr" + (passed ? "" : ' class="s1-other"') + "><td class=\"ls-num ls-rank ls-pin1\">" + esc(r.Rank) +
         "</td><td class=\"ls-team ls-pin2\">" + teamCell(r.TeamID, r.Team) + "</td><td class=\"ls-num\">" + esc(r.Level) +
         "</td>" + pcells +
-        '<td class="ls-num ls-first"><strong>' + (passed ? num(r["Exam score"], 0) : "") + "</strong></td>" +
+        '<td class="ls-num ls-first"><strong>' + (nums ? num(r["Exam score"], 0) : "") + "</strong></td>" +
         '<td class="ls-num">' + (passed ? num(r["Chapter average"], 1) : "") + "</td>" +
         '<td class="ls-num"><strong>' + (passed ? num(r["Semester score"], 1) : "") + "</strong></td>" +
         '<td class="ls-status">' + esc(passed ? "" : r.Status) + "</td>" +
