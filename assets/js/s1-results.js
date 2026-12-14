@@ -80,7 +80,12 @@
       else if (rows.length) html += head + table(["Place", "Team", "Semester score", "Certificate"], rows, "s1-cup s1-top");
     });
     var teacher = prizes.filter(function (p) { return p.Award === "Teacher's Prize"; });
-    if (teacher.length) html += '<div class="s1-teacher"><span class="s1-icon" aria-hidden="true">\uD83C\uDF4E</span> <strong>The Teacher\'s Prize</strong><br>' + esc(teacher[0].For) + "</div>";
+    if (teacher.length) {
+      var tp = teacher[0];
+      html += '<div class="s1-teacher"><span class="s1-icon" aria-hidden="true">\uD83C\uDF4E</span> <strong>The Teacher\'s Prize</strong>' +
+        (tp.TeamID ? ': ' + teamCell(tp.TeamID, tp.Team) : '') + "<br>" + esc(tp.For) +
+        (tp.Certificate ? ' &middot; ' + link(tp.Certificate, "Certificate") : "") + "</div>";
+    }
     el.innerHTML = html || '<p class="ls-status">The prizes will be posted here once they are final.</p>';
   }
 
