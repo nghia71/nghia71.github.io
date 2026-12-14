@@ -20,7 +20,7 @@ Official answers and full solutions of every week are on the [solutions](/purple
 
 ## At a glance
 
-* **Opt-in.** Only students who register take part, in the training and in the April contest.
+* **Opt-in, no registration.** Any club student can take part: sign in on the contest page with your Student ID and PIN, and choose your level yourself.
 * **Format.** Middle School: **20 problems in 60 minutes**. High School: **30 problems in 90 minutes**. Every answer is a whole number (0, 1, 2, …).
 * **New problems every week**, each a variation of a real Purple Comet problem from the same position in a real paper: the same tools, topics and rising difficulty, but with changed settings and numbers, so the published answers do not apply. No problem appears in both the Middle School and the High School set.
 * **Any time in the week.** A training week runs **Monday 00:00 to Sunday 23:59, in your own time zone**. You sit the week's set once, when it suits you.
@@ -32,9 +32,8 @@ Official answers and full solutions of every week are on the [solutions](/purple
 <table class="cal-upcoming">
 <thead><tr><th>Week</th><th>Dates</th><th>What</th></tr></thead>
 <tbody>
-<tr><td></td><td><strong>Fri 25 Dec 2026</strong></td><td>Registration for the training opens.</td></tr>
 <tr class="cal-highlight"><td></td><td><strong>Fri 25 Dec – Sun 10 Jan</strong></td><td><a href="/purple-comet-training/trial">Trial</a>, open to every club student</td></tr>
-<tr><td></td><td><strong>Sun 10 Jan 2027</strong></td><td>Semester 2 begins. Last day to register for Evaluation 1.</td></tr>
+<tr><td></td><td><strong>Sun 10 Jan 2027</strong></td><td>Semester 2 begins.</td></tr>
 {% for w in site.data.pc_training.weeks %}<tr{% if w.kind != "team" %} class="cal-highlight"{% endif %}><td>{{ w.n }}</td><td><strong>{{ w.when_en }}</strong></td><td>{% if w.kind == "eval" %}<a href="/purple-comet-training/evaluation-{{ w.n }}">{{ w.what_en }}</a>{% else %}<a href="/purple-comet-training/team-weeks">{{ w.what_en }}</a>{% endif %}</td></tr>
 {% endfor %}<tr><td></td><td><strong>Mon 29 Mar</strong></td><td>Last results and standings. Teams agree their contest slots.</td></tr>
 <tr class="cal-highlight"><td></td><td><strong>Tue 6 – Thu 15 Apr</strong></td><td><strong>Purple Comet 2027</strong>: each team sits once, in a slot of its choice.</td></tr>
@@ -64,9 +63,13 @@ Purple Comet's rule: **Middle School** = not yet finished the eighth grade (or l
 * A student in a Middle School year who is already 16 on the contest day is High School. Homeschooled students: the year that matches their age.
 * **A High School student can never sit the Middle School paper or join a Middle School team.** A Middle School student may sit the High School paper, and in a team week may sit both the Middle School and the High School set, with different teams.
 
-## Registering (from 25 December)
+## Signing in (no registration)
 
-The registration form appears on this page on **Friday 25 December 2026**. You give your Student ID, your country and your school year; this fixes your division (Middle School or High School) for the whole training. Register by **Sunday 10 January** to sit Evaluation 1. Your Student ID and PIN come from your regional coordinator, as for the TOML lessons. The trial needs no registration.
+There is no registration form. Every club student can take part from **Friday 25 December 2026**:
+
+* **Student ID and PIN.** Each student signs in on the contest page with their own Student ID and PIN, the same as for the TOML lessons. Families find them in the **Sign-in** tab of their team's [Family Pacing](/family-pacing) sheet; the coordinator can help if one is missing.
+* **Your level is your choice and your responsibility.** When you create or join a team, or start an evaluation round, you say whether you are a Middle School or a High School student (see the rule below). A High School student must never sit the Middle School paper or join a Middle School team.
+* **Teams form on the contest page.** One student chooses the paper and creates the team; the others join with its 5-letter code. In the evaluation rounds each student sits alone.
 
 ## How a sitting works
 
@@ -123,13 +126,13 @@ Chương trình gồm ba phần, mỗi phần một trang riêng:
 
 Đáp án chính thức và lời giải của mọi tuần nằm ở trang [lời giải](/purple-comet-training/solutions).
 
-**Tóm tắt.** Tự nguyện: chỉ những em đăng ký mới tham gia luyện thi và thi Purple Comet tháng 4. Middle School **20 bài trong 60 phút**, High School **30 bài trong 90 phút**; mọi đáp số là số nguyên không âm. Mỗi tuần một đề mới; đề MS và HS không trùng bài nào. Mỗi tuần tính từ **0:00 thứ Hai đến 23:59 Chủ nhật, theo giờ địa phương**; mỗi em làm đề của tuần một lần, vào giờ tiện cho mình. Sau mỗi tuần (thứ Hai): đáp án, lời giải, báo cáo và kết quả.
+**Tóm tắt.** Tự nguyện, không cần đăng ký: mọi học sinh của câu lạc bộ đều có thể tham gia, đăng nhập trang thi bằng mã học sinh và mã PIN, tự chọn hạng thi của mình. Middle School **20 bài trong 60 phút**, High School **30 bài trong 90 phút**; mọi đáp số là số nguyên không âm. Mỗi tuần một đề mới; đề MS và HS không trùng bài nào. Mỗi tuần tính từ **0:00 thứ Hai đến 23:59 Chủ nhật, theo giờ địa phương**; mỗi em làm đề của tuần một lần, vào giờ tiện cho mình. Sau mỗi tuần (thứ Hai): đáp án, lời giải, báo cáo và kết quả.
 
-**Lịch.** 25/12/2026: mở đăng ký. 25/12 – 10/1: bài thi thử. 10/1/2027: hạn đăng ký vòng đánh giá 1. Tuần 1 (11–17/1) và tuần 2 (18–24/1): hai vòng đánh giá. Tuần 3–9 (25/1 – 14/3): thi đội. Tuần 10–11 (15–28/3): tổng duyệt. 29/3: kết quả cuối cùng, các đội thống nhất giờ thi. **6–15/4: Purple Comet 2027.** Tháng 3 đổi giờ không ảnh hưởng, vì mỗi đội tự chọn giờ trong tuần.
+**Lịch.** 25/12 – 10/1: bài thi thử. 10/1/2027: bắt đầu học kỳ 2. Tuần 1 (11–17/1) và tuần 2 (18–24/1): hai vòng đánh giá. Tuần 3–9 (25/1 – 14/3): thi đội. Tuần 10–11 (15–28/3): tổng duyệt. 29/3: kết quả cuối cùng, các đội thống nhất giờ thi. **6–15/4: Purple Comet 2027.** Tháng 3 đổi giờ không ảnh hưởng, vì mỗi đội tự chọn giờ trong tuần.
 
 **Middle School hay High School?** Theo Purple Comet, Middle School là học sinh chưa học xong lớp 8 (hoặc tương đương) và chưa đủ 16 tuổi vào ngày thi; High School là học sinh chưa tốt nghiệp phổ thông và chưa đủ 20 tuổi. Ở Việt Nam: đến hết **lớp 8** là Middle School; **lớp 9** (dù vẫn học THCS) là High School, rồi THPT. Ở Pháp: đến hết 4e; **3e** là High School. Mỹ và Canada: đến hết grade 8; Anh (England, Wales): đến hết Year 9. **Học sinh High School không bao giờ được làm đề Middle School hay vào đội Middle School.** Học sinh Middle School được làm đề High School, và trong tuần thi đội được làm cả đề MS lẫn đề HS, với hai đội khác nhau.
 
-**Đăng ký (từ 25/12).** Mẫu đăng ký sẽ có trên trang này ngày 25/12/2026. Ghi mã học sinh, nước và lớp đang học; thông tin này xác định hạng thi cho suốt chương trình. Đăng ký trước hết Chủ nhật 10/1 để làm vòng đánh giá 1. Mã học sinh và mã PIN do điều phối viên vùng cung cấp. Bài thi thử không cần đăng ký.
+**Đăng nhập (không cần đăng ký).** Không có mẫu đăng ký. Từ thứ Sáu 25/12/2026, mỗi em đăng nhập trang thi bằng mã học sinh và mã PIN của mình (giống như các bài học TOML); gia đình xem trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội, thiếu thì hỏi điều phối viên. **Hạng thi (Middle School hay High School) do em tự chọn và tự chịu trách nhiệm** khi lập đội, vào đội hay bắt đầu vòng đánh giá; học sinh High School không bao giờ được làm đề hay vào đội Middle School. Đội được lập ngay trên trang thi: một em chọn đề và lập đội, các em khác vào đội bằng mã 5 chữ cái. Ở các vòng đánh giá, mỗi em làm bài một mình.
 
 **Một buổi làm bài diễn ra thế nào** (giống nhau cho bài thi thử, vòng đánh giá và tuần thi đội):
 
