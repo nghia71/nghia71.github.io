@@ -86,11 +86,19 @@
     var rows = prizes.filter(function (p) { return order[p.Award] !== undefined; })
       .sort(function (a, b) { return order[a.Award] - order[b.Award] || String(a.TeamID).localeCompare(String(b.TeamID)); })
       .map(function (p) {
-        return "<tr><td>" + esc(p.Award.replace("Snowflake Cup: ", "")) + "</td><td class=\"ls-team\">" + teamCell(p.TeamID, p.Team) +
-          "</td><td class=\"s1-for\">" + esc(p.For) + "</td><td class=\"ls-num\">" + esc(p[SCORE] || "") +
+        // Decoration (Nghia, 13 Dec 17:13): a badge and a tint for each award.
+        var k = ["cup", "gold", "silver", "bronze", "mention"][order[p.Award]];
+        var icon = { cup: "\uD83C\uDFC6", gold: "\uD83E\uDD47", silver: "\uD83E\uDD48", bronze: "\uD83E\uDD49", mention: "\uD83C\uDF96\uFE0F" }[k];
+        var label = esc(p.Award === "Snowflake Cup" ? "Snowflake Cup" : p.Award.replace("Snowflake Cup: ", ""));
+        var total = String(p[SCORE] || "").split("=")[1];
+        return '<tr class="s1-aw s1-aw-' + k + '"><td class="s1-award"><span class="s1-icon" aria-hidden="true">' + icon + "</span> " + label +
+          "</td><td class=\"ls-team\">" + teamCell(p.TeamID, p.Team) +
+          "</td><td class=\"s1-for\">" + esc(p.For) + "</td><td class=\"ls-num s1-score\">" +
+          (total ? '<span class="s1-total">' + esc(total.trim()) + '</span><span class="s1-parts">' + esc(String(p[SCORE]).split("=")[0].trim()) + "</span>" : "") +
           "</td><td>" + link(p.Citation, "Why it won") + "</td><td>" + link(p.Certificate, "Certificate") + "</td></tr>";
       });
-    el.innerHTML = rows.length ? table(["Award", "Team", "Solution", "Score<br><small>insight + rigour + clarity + difficulty</small>", "Citation", "Certificate"], rows)
+    el.innerHTML = rows.length ? '<p class="s1-snow" aria-hidden="true">\u2744 \u2745 \u2746 \u2744 \u2745 \u2746 \u2744</p>' +
+      table(["Award", "Team", "Solution", "Score<br><small>insight + rigour + clarity + difficulty</small>", "Citation", "Certificate"], rows, "s1-cup")
       : '<p class="ls-status">The Snowflake Cup will be posted here once it is final.</p>';
   }
 
