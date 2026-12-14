@@ -65,18 +65,22 @@
     ["Senior", "Junior"].forEach(function (g) {
       var rows = top.filter(function (p) { return p.Group === g; }).sort(function (a, b) { return a.Place - b.Place; })
         .map(function (p) {
-          return "<tr><td class=\"ls-num\">" + esc(p.Place) + "</td><td class=\"ls-team\">" + teamCell(p.TeamID, p.Team) +
-            "</td><td>" + esc(p.For) + "</td><td>" + link(p.Certificate, "Certificate") + "</td></tr>";
+          // Decoration (Nghia, 13 Dec 17:14): a medal and a tint for each place.
+          var k = ["", "gold", "silver", "bronze"][p.Place] || "bronze";
+          var medal = { gold: "\uD83E\uDD47", silver: "\uD83E\uDD48", bronze: "\uD83E\uDD49" }[k];
+          return '<tr class="s1-aw s1-aw-' + k + '"><td class="s1-award"><span class="s1-icon" aria-hidden="true">' + medal + "</span> " +
+            ["", "1st", "2nd", "3rd"][p.Place] + "</td><td class=\"ls-team\">" + teamCell(p.TeamID, p.Team) +
+            '</td><td class="ls-num s1-score"><span class="s1-total">' + esc(Number(p.For).toFixed(1)) + "</span></td><td>" + link(p.Certificate, "Certificate") + "</td></tr>";
         });
-      var head = "<h3>" + g + " group (" + (g === "Senior" ? "Levels 3 and 4" : "Levels 1 and 2") + ")</h3>";
+      var head = "<h3>" + (g === "Senior" ? "\uD83C\uDF93 " : "\uD83C\uDF31 ") + g + " group (" + (g === "Senior" ? "Levels 3 and 4" : "Levels 1 and 2") + ")</h3>";
       // A place still waiting for confirmation: show the whole group as "To be announced"
       // (Nghia, 13 Dec 17:12), not a table with a gap.
       var waiting = top.some(function (p) { return p.Group === g && !p.TeamID; });
-      if (waiting) html += head + '<p class="ls-status">To be announced</p>';
-      else if (rows.length) html += head + table(["Place", "Team", "Semester score", "Certificate"], rows);
+      if (waiting) html += head + '<p class="s1-tba">\u2728 To be announced</p>';
+      else if (rows.length) html += head + table(["Place", "Team", "Semester score", "Certificate"], rows, "s1-cup s1-top");
     });
     var teacher = prizes.filter(function (p) { return p.Award === "Teacher's Prize"; });
-    if (teacher.length) html += "<h3>The Teacher's Prize</h3><p>" + esc(teacher[0].For) + "</p>";
+    if (teacher.length) html += '<div class="s1-teacher"><span class="s1-icon" aria-hidden="true">\uD83C\uDF4E</span> <strong>The Teacher\'s Prize</strong><br>' + esc(teacher[0].For) + "</div>";
     el.innerHTML = html || '<p class="ls-status">The prizes will be posted here once they are final.</p>';
   }
 

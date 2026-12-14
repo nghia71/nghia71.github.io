@@ -25,7 +25,7 @@ The Snowflake Cup goes to the finest solution written in the semester exam; gold
 Teams that passed the semester exam are ranked by **semester score**. The **P1–P6** columns show the points earned on each problem; the four shaded problems are the team's best four. Teams that have not passed yet are listed below the ranked teams with their exam points (they retake the exam in January); teams that did not sit are listed without numbers. A few results are still being confirmed; they are marked **On hold** and will be added as soon as they are confirmed. **Last chapter passed** is the highest chapter test the team has passed. On a narrow screen, slide the table sideways.
 
 <div id="s1-results" class="live-standings"></div>
-<script src="{{ '/assets/js/s1-results.js' | relative_url }}?v=6"></script>
+<script src="{{ '/assets/js/s1-results.js' | relative_url }}?v=7"></script>
 
 ## How the exam was marked
 
