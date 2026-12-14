@@ -32,7 +32,7 @@ Teams that passed the semester exam are ranked by **semester score**. The **P1�
 * **Points are minutes of work.** Every part of every problem is worth the time a typical student at the paper's level needs to do it well. Each team's solutions booklet opens with the table for its own paper.
 * **The best four are worth 100.** A team's four best problems are scaled to 100 points; anything earned on a fifth or sixth problem is added at the same rate. So a score above 100 is possible.
 * **Exam score**: the total, to the nearest whole number. The pass mark is 51.
-* **Semester score** = 50% chapter average + 50% exam score. The chapter average counts every attempt at the chapters on the team's exam. Tests of later chapters count in semester 2.
+* **Semester score** = 50% chapter average + 50% exam score. The chapter average counts every attempt at the chapters on the team's exam; a missed test is not counted. Tests of later chapters count in semester 2.
 * Scores are shares of each team's own paper, so compare teams within a level.
 * Teams that have not passed yet retake the semester exam in January; they receive their grading notes now.
 
@@ -61,7 +61,7 @@ Học kỳ 1 năm học 2026–27 kết thúc với kỳ thi học kỳ ngày 12
 * **Điểm là số phút làm bài.** Mỗi phần của mỗi bài có giá trị bằng thời gian một học sinh bình thường ở level đó cần để làm tốt. Tập lời giải của mỗi đội mở đầu bằng bảng điểm của đề của đội.
 * **Bốn bài tốt nhất được tính 100 điểm.** Phần làm được ở bài thứ năm, thứ sáu được cộng thêm theo cùng tỉ lệ, nên có thể đạt trên 100.
 * **Điểm thi**: tổng điểm, làm tròn đến số nguyên gần nhất. Điểm đạt là 51.
-* **Điểm học kỳ** = 50% trung bình các bài kiểm tra chương + 50% điểm thi. Trung bình tính mọi lần thi của các chương có trong đề thi của đội; các chương sau được tính vào học kỳ 2.
+* **Điểm học kỳ** = 50% trung bình các bài kiểm tra chương + 50% điểm thi. Trung bình tính mọi lần thi của các chương có trong đề thi của đội, không tính lần vắng thi; các chương sau được tính vào học kỳ 2.
 * Điểm là tỉ lệ trên đề của chính đội, nên chỉ so sánh trong cùng level.
 * Các đội chưa đạt sẽ thi lại vào tháng 1; các em nhận nhận xét chấm bài ngay bây giờ.
 
