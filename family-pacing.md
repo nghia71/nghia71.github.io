@@ -6,9 +6,46 @@ title: Family Pacing
 
 From semester 2, each team has its own **Family Pacing** sheet: a Google Sheet where the team's students and parents choose when the next chapter test is and how often the team tests, read their graded tests and see every change made to their schedule. Nobody has to e-mail a coordinator to book or move a test.
 
+## Team sheets
+
+Find your team and open its sheet. Each sheet opens **only for the Google accounts of that team's students and parents** (as registered with the club) and for its coordinator; for anyone else Google shows "You need access". If that happens with your own team's sheet, you are signed in with another Google account: switch accounts, or ask your coordinator which address is registered. Please do not click *Request access*.
+
+| Team ID | Team | Sheet |
+|---|---|---|
+| T101 | T101 | [Open](https://docs.google.com/spreadsheets/d/1UZPG6uN7KIMPERrY11Fxv0LzGKf0ngia3LxjZdfkZ2s/edit) |
+| T102 | Dragons | [Open](https://docs.google.com/spreadsheets/d/1JZzowDbjOf7T3prbqZ728E55sEz2KN7iaDz_DwDr85E/edit) |
+| T103 | Baguette | [Open](https://docs.google.com/spreadsheets/d/1ACvbCsyaemMypLSOyLlnoKc3VfwmxEdrwBJwSDnXsW0/edit) |
+| T104 | Les deux Gourmands | [Open](https://docs.google.com/spreadsheets/d/16VLlaoUKDMjaS2SjuD1-19oRffA2jRPFRvYXRkp7cMI/edit) |
+| T105 | T105 | [Open](https://docs.google.com/spreadsheets/d/1VF6jj8nRcW85pPruvqW15S17lmfHSrnIw-EWK1o7XjY/edit) |
+| T106 | The underdog | [Open](https://docs.google.com/spreadsheets/d/1QBvPkrw8yLOrvhGUJ57Z47gntEgDyBzej07bryCFRXg/edit) |
+| T107 | T107 (chapter tests paused: see [Semester exam](#semester-exam)) | [Open](https://docs.google.com/spreadsheets/d/1UKR-fXoi0Yp7VznTCuvGg1M27yviHtZvbMiGWnuJT4Y/edit) |
+| T108 | T108 | [Open](https://docs.google.com/spreadsheets/d/1mQcZxMx2U656UbRmDr5x-WwCy8xBNqe4AE1WwfJGvvU/edit) |
+| T110 | SoKool | [Open](https://docs.google.com/spreadsheets/d/1kqoHYB7ANnuHOPOVkLs_L9ZoC5i_OfgchlBDd3SfALs/edit) |
+| T111 | Cosmic Club (chapter tests paused: see [Semester exam](#semester-exam)) | [Open](https://docs.google.com/spreadsheets/d/1y-2WaZDhgKJr3iJP93lFU2e49jhkddWtwtseQc5JVL4/edit) |
+| T119 | Brainrot buddies | [Open](https://docs.google.com/spreadsheets/d/1YLGIcumUtPLUU2UQaCBdIwnOYeq28xptVqL23NMy_WY/edit) |
+| T202 | T202 | [Open](https://docs.google.com/spreadsheets/d/1IT3iA_u9E1tcMhaQunEcML2sxeGa3BCZhFNO0-9cvpA/edit) |
+| T203 | T203 | [Open](https://docs.google.com/spreadsheets/d/1h4enHsBn3vvEEufIzFwzmnSyhcFAMotzpa867H4wmRE/edit) |
+| T204 | Big Potatoes | [Open](https://docs.google.com/spreadsheets/d/13a2JqYS7CxT941-oL8tikQJYBrdY4VL2geRtrOZwJzw/edit) |
+| T205 | The Dragon Mathletes | [Open](https://docs.google.com/spreadsheets/d/1llEkqSMZEGoF2WMZ-OIKc_gCRTZmWCo3Ys9dUfd3sok/edit) |
+| T206 | T206 | [Open](https://docs.google.com/spreadsheets/d/1RubgzFxXH6UfBm6cCe8Z7R2YGEgX3-9Awm3seITsSIo/edit) |
+| T208 | T208 | [Open](https://docs.google.com/spreadsheets/d/1LEalBx1s_ntXpJ6aBgC6xchiHizNK-lZt3129f3zlbU/edit) |
+| T209 | T209 | [Open](https://docs.google.com/spreadsheets/d/1JSQEqNn1XdHX-blEoqP0s-z7Qx6utLp3LKqLVxuTbH0/edit) |
+| T212 | The Mathematics Manipulators | [Open](https://docs.google.com/spreadsheets/d/1D4iW8bz0lIU6wgsK5_gVhfAo95FXCZM-LlqSJE3inwQ/edit) |
+| T214 | Dragon2012 | [Open](https://docs.google.com/spreadsheets/d/1z0wtLrrMb5wgnB-3UXOfHlKP9PMAyLLfRmQLGG5HpvM/edit) |
+| T302 | T302 | [Open](https://docs.google.com/spreadsheets/d/12f3NzMIj5Nz-3rUZQKUaNSQAraeBXl4-pFkJfZ5Ecw8/edit) |
+| T303 | T303 | [Open](https://docs.google.com/spreadsheets/d/1OwDuOk0eAUrqfINsod0_VBErm5WWhOG4q3JU_i8lG2I/edit) |
+| T401 | T401 | [Open](https://docs.google.com/spreadsheets/d/1aU2EtjWVFoQ15sPabFlzUXbrdHEfuZ5dRaR7yu2aWnc/edit) |
+| Algebraic Uniformity | Algebraic Uniformity | [Open](https://docs.google.com/spreadsheets/d/1zBjT-_XEivuadkdoWaRjmeyOWxw0QPK4-cCRRQUH-eE/edit) |
+| Manche | Manche (chapter tests paused: see [Semester exam](#semester-exam)) | [Open](https://docs.google.com/spreadsheets/d/1AR-whq2z5xssjSA_TI0khpzitI6yoHS6EAp9Yy60ORM/edit) |
+| Red Devil | Red Devil (chapter tests paused: see [Semester exam](#semester-exam)) | [Open](https://docs.google.com/spreadsheets/d/1-nSa8uPAt-oAUgD4ZeMmyVvCSCVLhD5Rsk0Q3h8aky8/edit) |
+| Tortoises | Tortoises (chapter tests paused: see [Semester exam](#semester-exam)) | [Open](https://docs.google.com/spreadsheets/d/1tVQCuPKVIj09mFHRg1J1G3eZycvpgdOOx0y-UuewbSY/edit) |
+| Westminster | Westminster | [Open](https://docs.google.com/spreadsheets/d/1GaV10FoSXY2MxObFmPDF9ujRxOozKCzC_JM5VIdAH6g/edit) |
+
+A new team is added to this table when it is registered.
+
 ## Opening your sheet
 
-- The sheet is called **Family Pacing - <your team name> (<your team ID>)**. It is shared with both students and their parents, using the Google accounts on the club's registration list. Your coordinator sends you the link once; it never changes.
+- The sheet is called **Family Pacing - <your team name> (<your team ID>)**. It is shared with both students and their parents, using the Google accounts on the club's registration list. Its link is in the table above; it never changes.
 - Open it while signed in to that Google account. If Google says you need access, you are signed in with another account: switch accounts, or ask your coordinator which address is registered.
 - Each sheet holds one team only. Nobody else's dates or results are in it.
 
@@ -27,15 +64,17 @@ Changes are applied within the hour. Then the **Last change** line says *Accepte
 - the date is a club no-test day: the semester exam weekend or a semester break;
 - the test has already started (the paper has been opened), or its test day has already begun;
 - it is an entrance test: your coordinator sets those dates.
-- your team has a semester exam to pass in January: chapter tests are paused until then (see below).
+- your team still has the semester exam to pass: chapter tests are paused until then (see below).
 
 When a change is not accepted, the cell goes back to the current date and the reason is shown.
 
 ## Semester exam
 
-The **Semester exam** line on the Pacing tab shows your team's semester exam status. It is for information only; the club sets semester exam dates.
+The **Semester exam** line on the Pacing tab shows your team's semester exam status. It is for information only.
 
-A team that did not pass the semester exam, or whose exam was moved, sits it in January. **Until it passes that exam, the team takes no chapter tests:** no chapter test is booked, and a new test date is not accepted. Once it has passed, chapter tests resume and your coordinator, or you, set the next test date.
+A team that did not pass the semester exam, or did not sit it, takes it again. **The family decides when:** first make sure the students are ready, then choose a date and e-mail it to your coordinator and Mr. Nghia ([nghia71@gmail.com](mailto:nghia71@gmail.com)). Semester exams are scheduled separately by the club, not in this sheet.
+
+**Until the team passes the semester exam, it takes no chapter tests:** no chapter test is booked, and a new test date is not accepted. Once it has passed, chapter tests resume and your coordinator, or you, set the next test date.
 
 ## When a test shows on the Public Roster
 
@@ -72,4 +111,4 @@ If something can't be done in the sheet, for example a test day has already begu
 - You keep editing **Regional Pacing only**. Your changes show in the family sheet within the hour and are logged as *Coordinator*. If you change the date of a test that is already on the Public Roster, the booked test moves too.
 - A family's change overrides yours. Check the Family Changes tab before changing a date a family has chosen.
 - Emergencies, such as a test day that has begun or a missed test to excuse, are still handled on the Public Roster, as before.
-- A new team gets its family sheet when it is registered. Send the family the link from the **Family Files** tab of the Master Registration sheet.
+- Every team's sheet is linked in the [Team sheets](#team-sheets) table above. A new team gets its sheet, and a row in the table, when it is registered (Nghia).
