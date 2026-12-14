@@ -12,7 +12,7 @@ The training has three parts, each with its own page:
 
 | | When | Who sits | Page |
 |---|---|---|---|
-| **Trial** | Now – 10 January | Alone or in an instant team; as often as you like | [Trial](/purple-comet-training/trial) · [its Hall of Fame](/purple-comet-training/trial-hall-of-fame) |
+| **Trial** | 25 December – 10 January | Alone or in an instant team; as often as you like | [Trial](/purple-comet-training/trial) · [its Hall of Fame](/purple-comet-training/trial-hall-of-fame) |
 | **Evaluation rounds** | Weeks 1–2: 11–24 January | Each student alone, one section | [Evaluation rounds](/purple-comet-training/evaluation) · [Evaluation 1](/purple-comet-training/evaluation-1) · [Evaluation 2](/purple-comet-training/evaluation-2) · [their Hall of Fame](/purple-comet-training/evaluation-hall-of-fame) |
 | **Team weeks** | Weeks 3–11: 25 January – 28 March, the last two are dress rehearsals | Teams of 1–6, formed on the contest page | [Team weeks](/purple-comet-training/team-weeks) · [Hall of Fame](/purple-comet-training/results) |
 
@@ -32,8 +32,8 @@ Official answers and full solutions of every week are on the [solutions](/purple
 <table class="cal-upcoming">
 <thead><tr><th>Week</th><th>Dates</th><th>What</th></tr></thead>
 <tbody>
-<tr class="cal-highlight"><td></td><td><strong>Now – Sun 10 Jan</strong></td><td><a href="/purple-comet-training/trial">Trial</a>, open to every club student</td></tr>
 <tr><td></td><td><strong>Mon 14 Dec 2026</strong></td><td>Semester 1 results. Registration for the training opens.</td></tr>
+<tr class="cal-highlight"><td></td><td><strong>Fri 25 Dec – Sun 10 Jan</strong></td><td><a href="/purple-comet-training/trial">Trial</a>, open to every club student</td></tr>
 <tr><td></td><td><strong>Sun 10 Jan 2027</strong></td><td>Semester 2 begins. Last day to register for Evaluation 1.</td></tr>
 {% for w in site.data.pc_training.weeks %}<tr{% if w.kind != "team" %} class="cal-highlight"{% endif %}><td>{{ w.n }}</td><td><strong>{{ w.when_en }}</strong></td><td>{% if w.kind == "eval" %}<a href="/purple-comet-training/evaluation-{{ w.n }}">{{ w.what_en }}</a>{% else %}<a href="/purple-comet-training/team-weeks">{{ w.what_en }}</a>{% endif %}</td></tr>
 {% endfor %}<tr><td></td><td><strong>Mon 29 Mar</strong></td><td>Last results and standings. Teams agree their contest slots.</td></tr>
@@ -117,7 +117,7 @@ Từ tháng 1 đến tháng 3/2027, câu lạc bộ luyện thi cho **Purple Com
 
 Chương trình gồm ba phần, mỗi phần một trang riêng:
 
-* **[Bài thi thử](/purple-comet-training/trial)** (từ nay đến 10/1): làm một mình hoặc lập đội ngay, bao nhiêu lần cũng được; có [Bảng vàng riêng](/purple-comet-training/trial-hall-of-fame).
+* **[Bài thi thử](/purple-comet-training/trial)** (25/12 – 10/1): làm một mình hoặc lập đội ngay, bao nhiêu lần cũng được; có [Bảng vàng riêng](/purple-comet-training/trial-hall-of-fame).
 * **[Các vòng đánh giá](/purple-comet-training/evaluation)** (tuần 1–2, 11–24/1): mỗi em làm một mình, một phần của đề; làm bài ở trang [vòng đánh giá 1](/purple-comet-training/evaluation-1) và [vòng đánh giá 2](/purple-comet-training/evaluation-2); kết quả trên [Bảng vàng riêng](/purple-comet-training/evaluation-hall-of-fame).
 * **[Các tuần thi đội](/purple-comet-training/team-weeks)** (tuần 3–11, 25/1 – 28/3, hai tuần cuối là tổng duyệt): đội 1–6 em, lập ngay trên trang thi; kết quả trên [Bảng vàng](/purple-comet-training/results).
 
@@ -125,7 +125,7 @@ Chương trình gồm ba phần, mỗi phần một trang riêng:
 
 **Tóm tắt.** Tự nguyện: chỉ những em đăng ký mới tham gia luyện thi và thi Purple Comet tháng 4. Middle School **20 bài trong 60 phút**, High School **30 bài trong 90 phút**; mọi đáp số là số nguyên không âm. Mỗi tuần một đề mới; đề MS và HS không trùng bài nào. Mỗi tuần tính từ **0:00 thứ Hai đến 23:59 Chủ nhật, theo giờ địa phương**; mỗi em làm đề của tuần một lần, vào giờ tiện cho mình. Sau mỗi tuần (thứ Hai): đáp án, lời giải, báo cáo và kết quả.
 
-**Lịch.** Từ nay đến 10/1: bài thi thử. 14/12/2026: mở đăng ký. 10/1/2027: hạn đăng ký vòng đánh giá 1. Tuần 1 (11–17/1) và tuần 2 (18–24/1): hai vòng đánh giá. Tuần 3–9 (25/1 – 14/3): thi đội. Tuần 10–11 (15–28/3): tổng duyệt. 29/3: kết quả cuối cùng, các đội thống nhất giờ thi. **6–15/4: Purple Comet 2027.** Tháng 3 đổi giờ không ảnh hưởng, vì mỗi đội tự chọn giờ trong tuần.
+**Lịch.** 25/12 – 10/1: bài thi thử. 14/12/2026: mở đăng ký. 10/1/2027: hạn đăng ký vòng đánh giá 1. Tuần 1 (11–17/1) và tuần 2 (18–24/1): hai vòng đánh giá. Tuần 3–9 (25/1 – 14/3): thi đội. Tuần 10–11 (15–28/3): tổng duyệt. 29/3: kết quả cuối cùng, các đội thống nhất giờ thi. **6–15/4: Purple Comet 2027.** Tháng 3 đổi giờ không ảnh hưởng, vì mỗi đội tự chọn giờ trong tuần.
 
 **Middle School hay High School?** Theo Purple Comet, Middle School là học sinh chưa học xong lớp 8 (hoặc tương đương) và chưa đủ 16 tuổi vào ngày thi; High School là học sinh chưa tốt nghiệp phổ thông và chưa đủ 20 tuổi. Ở Việt Nam: đến hết **lớp 8** là Middle School; **lớp 9** (dù vẫn học THCS) là High School, rồi THPT. Ở Pháp: đến hết 4e; **3e** là High School. Mỹ và Canada: đến hết grade 8; Anh (England, Wales): đến hết Year 9. **Học sinh High School không bao giờ được làm đề Middle School hay vào đội Middle School.** Học sinh Middle School được làm đề High School, và trong tuần thi đội được làm cả đề MS lẫn đề HS, với hai đội khác nhau.
 
