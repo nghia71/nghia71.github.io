@@ -65,6 +65,7 @@ Changes are applied within the hour. Then the **Last change** line says *Accepte
 - the test has already started (the paper has been opened), or its test day has already begun;
 - it is an entrance test: your coordinator sets those dates.
 - your team still has the semester exam to pass: chapter tests are paused until then (see below).
+- your team did not pass its current chapter in three attempts: chapter tests are paused until there is a plan (see below).
 
 When a change is not accepted, the cell goes back to the current date and the reason is shown.
 
@@ -75,6 +76,12 @@ The **Semester exam** line on the Pacing tab shows your team's semester exam sta
 A team that did not pass the semester exam, or did not sit it, takes it again. **The family decides when:** first make sure the students are ready, then choose a date and e-mail it to your coordinator and Mr. Nghia ([nghia71@gmail.com](mailto:nghia71@gmail.com)). Semester exams are scheduled separately by the club, not in this sheet.
 
 **Until the team passes the semester exam, it takes no chapter tests:** no chapter test is booked, and a new test date is not accepted. Once it has passed, chapter tests resume and your coordinator, or you, set the next test date.
+
+## A chapter not passed in three attempts
+
+A team has three attempts at each chapter test. A team that does not pass a chapter in three attempts stops taking chapter tests: no test is booked, and a new date is not accepted. **The family and the students then make a concrete plan for how to go on**, and e-mail it to their coordinator and Mr. Nghia ([nghia71@gmail.com](mailto:nghia71@gmail.com)).
+
+As a rule, such a team should take a break of a few months to rebuild its foundations, then try the chapter again. The club has no preparatory class at the moment, so the plan says how the students will study in the meantime. When the plan is agreed, the coordinator records the next step in Regional Pacing and chapter tests resume.
 
 ## When a test shows on the Public Roster
 
@@ -108,7 +115,7 @@ If something can't be done in the sheet, for example a test day has already begu
 ## For coordinators
 
 - You have **view access** to each family sheet of your teams, and every change is copied to the **Family Changes** tab of Regional Pacing.
-- You keep editing **Regional Pacing only**. Your changes show in the family sheet within the hour and are logged as *Coordinator*. If you change the date of a test that is already on the Public Roster, the booked test moves too.
+- You keep editing **Regional Pacing only**, and only when a family asks you to make a change instead of doing it in its sheet. Your changes show in the family sheet within the hour and are logged as *Coordinator*. If you change the date of a test that is already on the Public Roster, the booked test moves too.
 - A family's change overrides yours. Check the Family Changes tab before changing a date a family has chosen.
-- Emergencies, such as a test day that has begun or a missed test to excuse, are still handled on the Public Roster, as before.
+- Emergencies, such as a test day that has begun or a missed test to excuse, can still be handled by you on the Public Roster, as before, if you wish.
 - Every team's sheet is linked in the [Team sheets](#team-sheets) table above. A new team gets its sheet, and a row in the table, when it is registered (Nghia).
