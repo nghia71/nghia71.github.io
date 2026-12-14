@@ -68,8 +68,12 @@
           return "<tr><td class=\"ls-num\">" + esc(p.Place) + "</td><td class=\"ls-team\">" + teamCell(p.TeamID, p.Team) +
             "</td><td>" + esc(p.For) + "</td><td>" + link(p.Certificate, "Certificate") + "</td></tr>";
         });
-      if (rows.length) html += "<h3>" + g + " group (" + (g === "Senior" ? "Levels 3 and 4" : "Levels 1 and 2") + ")</h3>" +
-        table(["Place", "Team", "Semester score", "Certificate"], rows);
+      var head = "<h3>" + g + " group (" + (g === "Senior" ? "Levels 3 and 4" : "Levels 1 and 2") + ")</h3>";
+      // A place still waiting for confirmation: show the whole group as "To be announced"
+      // (Nghia, 13 Dec 17:12), not a table with a gap.
+      var waiting = top.some(function (p) { return p.Group === g && !p.TeamID; });
+      if (waiting) html += head + '<p class="ls-status">To be announced</p>';
+      else if (rows.length) html += head + table(["Place", "Team", "Semester score", "Certificate"], rows);
     });
     var teacher = prizes.filter(function (p) { return p.Award === "Teacher's Prize"; });
     if (teacher.length) html += "<h3>The Teacher's Prize</h3><p>" + esc(teacher[0].For) + "</p>";
