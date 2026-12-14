@@ -32,7 +32,7 @@ Official answers and full solutions of every week are on the [solutions](/purple
 <table class="cal-upcoming">
 <thead><tr><th>Week</th><th>Dates</th><th>What</th></tr></thead>
 <tbody>
-<tr><td></td><td><strong>Mon 14 Dec 2026</strong></td><td>Semester 1 results. Registration for the training opens.</td></tr>
+<tr><td></td><td><strong>Fri 25 Dec 2026</strong></td><td>Registration for the training opens.</td></tr>
 <tr class="cal-highlight"><td></td><td><strong>Fri 25 Dec – Sun 10 Jan</strong></td><td><a href="/purple-comet-training/trial">Trial</a>, open to every club student</td></tr>
 <tr><td></td><td><strong>Sun 10 Jan 2027</strong></td><td>Semester 2 begins. Last day to register for Evaluation 1.</td></tr>
 {% for w in site.data.pc_training.weeks %}<tr{% if w.kind != "team" %} class="cal-highlight"{% endif %}><td>{{ w.n }}</td><td><strong>{{ w.when_en }}</strong></td><td>{% if w.kind == "eval" %}<a href="/purple-comet-training/evaluation-{{ w.n }}">{{ w.what_en }}</a>{% else %}<a href="/purple-comet-training/team-weeks">{{ w.what_en }}</a>{% endif %}</td></tr>
@@ -64,9 +64,9 @@ Purple Comet's rule: **Middle School** = not yet finished the eighth grade (or l
 * A student in a Middle School year who is already 16 on the contest day is High School. Homeschooled students: the year that matches their age.
 * **A High School student can never sit the Middle School paper or join a Middle School team.** A Middle School student may sit the High School paper, and in a team week may sit both the Middle School and the High School set, with different teams.
 
-## Registering (from 14 December)
+## Registering (from 25 December)
 
-The registration form appears on this page on **Monday 14 December 2026**. You give your Student ID, your country and your school year; this fixes your division (Middle School or High School) for the whole training. Register by **Sunday 10 January** to sit Evaluation 1. Your Student ID and PIN come from your regional coordinator, as for the TOML lessons. The trial needs no registration.
+The registration form appears on this page on **Friday 25 December 2026**. You give your Student ID, your country and your school year; this fixes your division (Middle School or High School) for the whole training. Register by **Sunday 10 January** to sit Evaluation 1. Your Student ID and PIN come from your regional coordinator, as for the TOML lessons. The trial needs no registration.
 
 ## How a sitting works
 
@@ -125,11 +125,11 @@ Chương trình gồm ba phần, mỗi phần một trang riêng:
 
 **Tóm tắt.** Tự nguyện: chỉ những em đăng ký mới tham gia luyện thi và thi Purple Comet tháng 4. Middle School **20 bài trong 60 phút**, High School **30 bài trong 90 phút**; mọi đáp số là số nguyên không âm. Mỗi tuần một đề mới; đề MS và HS không trùng bài nào. Mỗi tuần tính từ **0:00 thứ Hai đến 23:59 Chủ nhật, theo giờ địa phương**; mỗi em làm đề của tuần một lần, vào giờ tiện cho mình. Sau mỗi tuần (thứ Hai): đáp án, lời giải, báo cáo và kết quả.
 
-**Lịch.** 25/12 – 10/1: bài thi thử. 14/12/2026: mở đăng ký. 10/1/2027: hạn đăng ký vòng đánh giá 1. Tuần 1 (11–17/1) và tuần 2 (18–24/1): hai vòng đánh giá. Tuần 3–9 (25/1 – 14/3): thi đội. Tuần 10–11 (15–28/3): tổng duyệt. 29/3: kết quả cuối cùng, các đội thống nhất giờ thi. **6–15/4: Purple Comet 2027.** Tháng 3 đổi giờ không ảnh hưởng, vì mỗi đội tự chọn giờ trong tuần.
+**Lịch.** 25/12/2026: mở đăng ký. 25/12 – 10/1: bài thi thử. 10/1/2027: hạn đăng ký vòng đánh giá 1. Tuần 1 (11–17/1) và tuần 2 (18–24/1): hai vòng đánh giá. Tuần 3–9 (25/1 – 14/3): thi đội. Tuần 10–11 (15–28/3): tổng duyệt. 29/3: kết quả cuối cùng, các đội thống nhất giờ thi. **6–15/4: Purple Comet 2027.** Tháng 3 đổi giờ không ảnh hưởng, vì mỗi đội tự chọn giờ trong tuần.
 
 **Middle School hay High School?** Theo Purple Comet, Middle School là học sinh chưa học xong lớp 8 (hoặc tương đương) và chưa đủ 16 tuổi vào ngày thi; High School là học sinh chưa tốt nghiệp phổ thông và chưa đủ 20 tuổi. Ở Việt Nam: đến hết **lớp 8** là Middle School; **lớp 9** (dù vẫn học THCS) là High School, rồi THPT. Ở Pháp: đến hết 4e; **3e** là High School. Mỹ và Canada: đến hết grade 8; Anh (England, Wales): đến hết Year 9. **Học sinh High School không bao giờ được làm đề Middle School hay vào đội Middle School.** Học sinh Middle School được làm đề High School, và trong tuần thi đội được làm cả đề MS lẫn đề HS, với hai đội khác nhau.
 
-**Đăng ký (từ 14/12).** Mẫu đăng ký sẽ có trên trang này ngày 14/12/2026. Ghi mã học sinh, nước và lớp đang học; thông tin này xác định hạng thi cho suốt chương trình. Đăng ký trước hết Chủ nhật 10/1 để làm vòng đánh giá 1. Mã học sinh và mã PIN do điều phối viên vùng cung cấp. Bài thi thử không cần đăng ký.
+**Đăng ký (từ 25/12).** Mẫu đăng ký sẽ có trên trang này ngày 25/12/2026. Ghi mã học sinh, nước và lớp đang học; thông tin này xác định hạng thi cho suốt chương trình. Đăng ký trước hết Chủ nhật 10/1 để làm vòng đánh giá 1. Mã học sinh và mã PIN do điều phối viên vùng cung cấp. Bài thi thử không cần đăng ký.
 
 **Một buổi làm bài diễn ra thế nào** (giống nhau cho bài thi thử, vòng đánh giá và tuần thi đội):
 

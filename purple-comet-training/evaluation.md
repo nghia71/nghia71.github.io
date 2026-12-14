@@ -15,7 +15,7 @@ The training starts with **two individual evaluation rounds**, in weeks 1 and 2.
 
 ## Before you sit
 
-* **Register by Sunday 10 January** (the form opens on the [Purple Comet training](/purple-comet-training#registering-from-14-december) page on 14 December). Registration fixes your division: Middle School or High School.
+* **Register by Sunday 10 January** (the form opens on the [Purple Comet training](/purple-comet-training#registering-from-25-december) page on 25 December). Registration fixes your division: Middle School or High School.
 * Try the contest page first with the [trial](/purple-comet-training/trial).
 * Find 60 quiet minutes (Middle School) or 90 minutes (High School), plus 5 minutes for the preview, at any time during the week.
 
@@ -52,7 +52,7 @@ Chương trình bắt đầu bằng **hai vòng đánh giá cá nhân**, ở tu�
 * **Vòng đánh giá 1:** từ 0:00 thứ Hai 11/1 đến 23:59 Chủ nhật 17/1 (giờ địa phương); kết quả và lời giải thứ Hai 18/1.
 * **Vòng đánh giá 2:** từ 0:00 thứ Hai 18/1 đến 23:59 Chủ nhật 24/1; kết quả và lời giải thứ Hai 25/1.
 
-**Trước khi làm bài:** đăng ký trước hết Chủ nhật 10/1 (mẫu đăng ký mở ngày 14/12 trên trang [Luyện thi Purple Comet](/purple-comet-training)); đăng ký xác định hạng thi MS hay HS. Hãy làm quen với trang thi bằng [bài thi thử](/purple-comet-training/trial). Dành ra 60 phút (MS) hoặc 90 phút (HS), cộng 5 phút xem đề, vào lúc nào trong tuần cũng được.
+**Trước khi làm bài:** đăng ký trước hết Chủ nhật 10/1 (mẫu đăng ký mở ngày 25/12 trên trang [Luyện thi Purple Comet](/purple-comet-training)); đăng ký xác định hạng thi MS hay HS. Hãy làm quen với trang thi bằng [bài thi thử](/purple-comet-training/trial). Dành ra 60 phút (MS) hoặc 90 phút (HS), cộng 5 phút xem đề, vào lúc nào trong tuần cũng được.
 
 **Cách làm một vòng đánh giá** (các bước như ở trang chính, nhưng làm một mình):
 
