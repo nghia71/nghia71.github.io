@@ -14,7 +14,7 @@ description: First Taste is the club's new T0 program for students in Grades 4�
 <a class="btn secondary" href="mailto:hainam@gmail.com?subject=First%20Taste%20(T0)">Write to Mr. Nam</a>
 
 <div class="note" markdown="1">
-**Would you like to join?** Please write to **Mr. Nam**, the coordinator of First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. He answers all questions about the program, the start and the registration. Please don't use the registration form for T1–T4.
+**Would you like to join?** Please write to **Mr. Nam**, the coordinator of First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. He answers all questions about the program and the registration. **First Taste starts in Semester 2, in 2027.** Please don't use the registration form for T1–T4.
 </div>
 
 ## Who it is for
@@ -100,7 +100,9 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 
 1. **Read the first three chapters** with your child: [foreword and Chapters 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf). Let your child try one or two problems.
 2. **Write to Mr. Nam**, the coordinator of First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Tell him your child's grade, your country, and what your child likes in mathematics.
-3. Mr. Nam registers your child and explains how the tests work.
+3. **Create a Google account for your child**, if there is none yet. Every student opens the tests and hands in the solutions with their own account, so a parent's account can't be used.
+4. **Get the book.** Every student needs *Your First Taste of Problem Solving*, because the whole program follows it. Mr. Nam tells you how to get it.
+5. Mr. Nam registers your child and explains how the tests work.
 
 <div class="vn" markdown="1">
 ### First Taste: chương trình T0 cho học sinh lớp 4–6
@@ -113,5 +115,5 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 
 **Thi học kỳ.** Cuối mỗi học kỳ, các em dự thi học kỳ như mọi học sinh khác của câu lạc bộ, trong phạm vi các chương đã học.
 
-**Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Xin không dùng form đăng ký của T1–T4.
+**Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Chương trình bắt đầu từ **học kỳ 2, năm 2027**. Mỗi em cần có **tài khoản Google riêng** để mở đề và nộp bài (không dùng tài khoản của phụ huynh), và cần có **cuốn sách của chương trình**; Mr. Nam sẽ hướng dẫn cách nhận sách. Xin không dùng form đăng ký của T1–T4.
 </div>
