@@ -69,14 +69,14 @@ There is no registration form. Every club student can take part from **Friday 25
 
 * **Student ID and PIN.** Each student signs in on the contest page with their own Student ID and PIN. Families find them in the **Sign-in** tab of their team's [Family Pacing](/family-pacing) sheet; the coordinator can help if one is missing.
 * **Your level is your choice and your responsibility.** When you create or join a team, or start an evaluation round, you say whether you are a Middle School or a High School student (see the rule below). A High School student must never sit the Middle School paper or join a Middle School team.
-* **Teams form on the contest page.** One student chooses the paper and creates the team; the others join with its 5-letter code. In the evaluation rounds each student sits alone.
+* **Teams form on the contest page.** One student chooses the paper and creates the team; the others join with its 5-letter code. The code stays with the team: for a later sitting, open the team again under **My teams** and the others join with the same code. In the evaluation rounds each student sits alone.
 
 ## How a sitting works
 
 The trial, the evaluation rounds and the team weeks all use the same contest page and the same steps. What differs (alone or in a team, how often, when results appear) is on each part's own page.
 
 1. **Sign in** on the contest page with your Student ID and PIN.
-2. **Form your team.** One student chooses the paper (Middle School or High School) and creates the team. The page shows a **5-letter team code**; teammates sign in and join with it. A team has 1 to 6 members, and **everyone must join before Start**: once the team has started, nobody can join it. To sit alone, create a team and start it without teammates.
+2. **Form your team.** One student chooses the paper (Middle School or High School) and creates the team. The page shows a **5-letter team code**; teammates sign in and join with it. A team has 1 to 6 members, and **everyone must join before Start**: once the team has started, nobody can join it. To sit alone, create a team and start it without teammates. The code stays with the team: for a later sitting, open the team again under **My teams** and the others join with the same code.
 3. **Start.** Any member presses **Start**. The clock starts for the whole team at that moment.
 4. **5-minute preview.** Everyone sees the whole paper. Each member chooses a section and may change it as often as they like until the preview ends; then it is locked. Several members may choose the same section. A member who has not chosen a section by the end of the preview cannot answer. When a member has chosen, they may press **Ready to start**; when **every** member is ready, the preview ends at once and the working time begins (a member who changes section must press Ready again).
 5. **Working time: 60 minutes (Middle School) or 90 minutes (High School).** Each member sees only their own section, with an answer box under each problem. **Each answer is saved as you type it**; there is no Submit button. Members in the same section share the same boxes and see each other's answers within a few seconds.
@@ -137,7 +137,7 @@ Chương trình gồm ba phần, mỗi phần một trang riêng:
 **Một buổi làm bài diễn ra thế nào** (giống nhau cho bài thi thử, vòng đánh giá và tuần thi đội):
 
 1. **Đăng nhập** trang thi bằng mã học sinh và mã PIN.
-2. **Lập đội:** một em chọn đề (MS hay HS) và tạo đội; trang hiện **mã đội gồm 5 ký tự**, các bạn đăng nhập và vào đội bằng mã đó. Đội có 1 đến 6 em; **mọi người phải vào đội trước khi bấm Start**, đội đã bắt đầu thì không ai vào thêm được. Muốn làm một mình thì tạo đội rồi bắt đầu luôn.
+2. **Lập đội:** một em chọn đề (MS hay HS) và tạo đội; trang hiện **mã đội gồm 5 ký tự**, các bạn đăng nhập và vào đội bằng mã đó. Đội có 1 đến 6 em; **mọi người phải vào đội trước khi bấm Start**, đội đã bắt đầu thì không ai vào thêm được. Muốn làm một mình thì tạo đội rồi bắt đầu luôn. Đội giữ nguyên mã: lần sau, mở lại đội trong mục **My teams**, các bạn vào bằng chính mã đó.
 3. **Bắt đầu:** bất kỳ thành viên nào bấm **Start**; đồng hồ chạy cho cả đội từ lúc đó.
 4. **5 phút xem đề:** cả đội xem toàn bộ đề, rồi mỗi em chọn một phần; em đổi được bao nhiêu lần cũng được cho đến khi hết 5 phút, rồi phần được khoá lại. Nhiều em có thể chọn cùng một phần. Em nào chưa chọn phần khi hết 5 phút thì không trả lời được. Chọn phần xong, em có thể bấm **Ready to start** (sẵn sàng); khi **tất cả** thành viên đều sẵn sàng, phần xem đề kết thúc ngay và thời gian làm bài bắt đầu (em nào đổi phần thì phải bấm sẵn sàng lại).
 5. **Thời gian làm bài: 60 phút (MS) hoặc 90 phút (HS).** Mỗi em chỉ thấy phần của mình. **Đáp số được lưu ngay khi gõ**, không có nút Nộp bài. Các em cùng phần dùng chung ô và thấy đáp số của nhau sau vài giây.

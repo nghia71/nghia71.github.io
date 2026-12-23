@@ -29,6 +29,7 @@ description: Try the Purple Comet training page with your Student ID and PIN
 
 Try the page the club will use for Purple Comet training from January. It works like a real sitting: sign in with your **Student ID and PIN**, sit alone or form an instant team of up to 6 with your friends, see the whole paper for 5 minutes, choose your section, then work for **60 minutes (Middle School, 20 problems)** or **90 minutes (High School, 30 problems)**. Every answer is a whole number and is saved as soon as you type it; the team's answer to a problem is the last one entered by anyone on the team. When every member presses **Ready to start**, the preview ends at once; when every member presses **I'm finished**, the sitting ends at once.
 
+* **A team keeps its code.** To sit again with the same friends, choose the team under **My teams** (or type its code): if a teammate is already waiting you join them, otherwise you open a new sitting and the others join with the same code. You can also create a new team or join another one at any time, but never be in two sittings at once.
 * You can take the trial **as often as you like**, alone or with different teams. Every sitting goes on the Hall of Fame with its attempt number (1 for your first sitting, 2 for your second, …).
 * **No AI of any kind.** Calculators are fine.
 * When your sitting ends you see the official answers, the solutions and your team's results. Results go on the [trial Hall of Fame](/purple-comet-training/trial-hall-of-fame), which is cleared before the January evaluation rounds.
@@ -39,6 +40,8 @@ Try the page the club will use for Purple Comet training from January. It works 
 Đây là trang thi mà câu lạc bộ sẽ dùng để luyện thi Purple Comet từ tháng 1. Bài thi thử diễn ra như một buổi thi thật: đăng nhập bằng **mã học sinh và mã PIN**, làm một mình hoặc lập đội ngay với bạn bè (tối đa 6 em), xem toàn bộ đề trong 5 phút, chọn phần của mình, rồi làm bài trong **60 phút (Middle School, 20 bài)** hoặc **90 phút (High School, 30 bài)**. Mọi đáp số là số nguyên và được lưu ngay khi gõ; đáp án của đội cho mỗi bài là đáp số được nhập sau cùng, bất kể ai nhập. Khi mọi thành viên bấm **Ready to start** (sẵn sàng), phần xem đề kết thúc ngay; khi mọi thành viên bấm **I'm finished** (xong), buổi thi kết thúc ngay.
 
 **Lập đội:** một em tạo đội và nhận mã đội gồm 5 ký tự, rồi gửi mã cho các bạn; mỗi bạn đăng nhập và vào đội bằng mã đó. Mọi người phải vào đội trước khi bấm Start. Học sinh High School không được vào đội Middle School.
+
+**Đội giữ nguyên mã:** muốn làm tiếp với cùng các bạn, chọn đội trong mục **My teams** (hoặc gõ mã đội): nếu đã có bạn đang chờ thì em vào cùng bạn, nếu chưa thì em mở một buổi thi mới và các bạn vào bằng chính mã đó. Em vẫn có thể lập đội mới hoặc vào đội khác bất cứ lúc nào, nhưng không được ở hai buổi thi cùng một lúc.
 
 * Các em được làm thử **bao nhiêu lần cũng được**, một mình hoặc với các đội khác nhau. Mỗi lần làm đều lên Bảng vàng kèm số thứ tự lần làm (1 là lần đầu, 2 là lần thứ hai, …).
 * **Không dùng AI dưới bất kỳ hình thức nào.** Được dùng máy tính bỏ túi.
@@ -103,28 +106,59 @@ Try the page the club will use for Purple Comet training from January. It works 
       }).catch(function () { msg('Could not reach the server. Try again.'); });
     };
   }
+  var PAPER_OPTS = '<option value="MS">Middle School (20 problems, 60 min)</option><option value="HS">High School (30 problems, 90 min)</option>';
+  function myTeams(s) {        // the student's lasting teams: continue with one of them
+    if (!s.crews || !s.crews.length) return '';
+    return '<div class="box"><b>My teams</b><p style="font-size:.9em">Teams you have sat with. Continue with one: if a teammate is already waiting you join them; otherwise you open a new sitting and your teammates join with the same code.</p>' +
+      s.crews.map(function (c, i) {
+        var wait = c.waiting ? '<b>Waiting now:</b> ' + c.waiting.members.map(esc).join(', ') + ' (' + (c.waiting.division === 'MS' ? 'Middle School' : 'High School') + ' paper)' : 'Nobody is waiting.';
+        return '<div style="border-top:1px solid #d0d7de;padding:8px 0"><b>' + esc(c.name) + '</b> · code <b style="letter-spacing:2px">' + esc(c.code) + '</b> · ' + c.sittings + (c.sittings === 1 ? ' sitting' : ' sittings') +
+          '<br><span style="font-size:.9em">Last time: ' + c.lastMembers.map(esc).join(', ') + '. ' + wait + '</span>' +
+          (c.waiting ? '' : '<label>Paper</label><select id="cdiv' + i + '">' + PAPER_OPTS + '</select>') +
+          '<label>Your school level</label><select id="cmine' + i + '"><option value="MS">Middle School</option><option value="HS">High School</option></select>' +
+          '<div><button data-crew="' + i + '">' + (c.waiting ? 'Join them' : 'Open a sitting for this team') + '</button></div></div>';
+      }).join('') + '</div>';
+  }
   function lobbyChoice(s) {
     if (!s.open) return show('<div class="box">The trial is closed. See the <a href="/purple-comet-training/trial-hall-of-fame">Hall of Fame</a>.</div>');
-    show('<div class="box"><b>Signed in as ' + esc(s.me) + '.</b>' + (s.attempts ? ' You have sat the trial ' + s.attempts + (s.attempts > 1 ? ' times' : ' time') + '; this will be attempt ' + (s.attempts + 1) + '.' : '') + ' Sit alone (a team of one) or with friends: one of you creates the team and shares its code.</div>' +
-      '<div class="box"><b>Create a team</b><label>Paper</label><select id="div"><option value="MS">Middle School (20 problems, 60 min)</option><option value="HS">High School (30 problems, 90 min)</option></select>' +
+    if (!s.crews) return api({ action: 'crews' }).then(function (r) { s.crews = r.ok ? r.crews : []; lobbyChoice(s); }).catch(function () { s.crews = []; lobbyChoice(s); });
+    show('<div class="box"><b>Signed in as ' + esc(s.me) + '.</b>' + (s.attempts ? ' You have sat the trial ' + s.attempts + (s.attempts > 1 ? ' times' : ' time') + '; this will be attempt ' + (s.attempts + 1) + '.' : '') + ' Sit alone (a team of one) or with friends: one of you creates the team and shares its code. A team keeps its code: use it again for later sittings.</div>' + myTeams(s) +
+      '<div class="box"><b>Create a new team</b><label>Paper</label><select id="div">' + PAPER_OPTS + '</select>' +
       '<label>Your school level</label><select id="mine1"><option value="MS">Middle School (not yet finished grade 8, under 16)</option><option value="HS">High School</option></select>' +
       '<label>Team name (optional)</label><input type="text" id="tname" maxlength="40"><div><button id="mk">Create</button></div></div>' +
       '<div class="box"><b>Join a team</b><label>Team code</label><input type="text" id="code" maxlength="5">' +
-      '<label>Your school level</label><select id="mine2"><option value="MS">Middle School</option><option value="HS">High School</option></select><div><button id="jn">Join</button></div></div>' +
+      '<label>Your school level</label><select id="mine2"><option value="MS">Middle School</option><option value="HS">High School</option></select>' +
+      '<div id="jdivbox" style="display:none"><label>Paper (nobody from this team is waiting yet, so you open a new sitting)</label><select id="jdiv">' + PAPER_OPTS + '</select></div><div><button id="jn">Join</button></div></div>' +
       '<div class="box" style="font-size:.9em">In France, 3e is High School for Purple Comet; in Vietnam, lớp 9 is High School. A High School student cannot sit the Middle School paper. <div class="msg"></div></div>');
     root.querySelector('#mk').onclick = function () {
       api({ action: 'create', division: root.querySelector('#div').value, mine: root.querySelector('#mine1').value, teamName: root.querySelector('#tname').value })
         .then(function (r) { r.ok ? refresh() : msg(r.error); });
     };
     root.querySelector('#jn').onclick = function () {
-      api({ action: 'join', code: root.querySelector('#code').value, mine: root.querySelector('#mine2').value })
-        .then(function (r) { r.ok ? refresh() : msg(r.error); });
+      var box = root.querySelector('#jdivbox'), q = { action: 'join', code: root.querySelector('#code').value, mine: root.querySelector('#mine2').value };
+      if (box.style.display !== 'none') q.division = root.querySelector('#jdiv').value;
+      api(q).then(function (r) {
+        if (r.ok) return refresh();
+        if (r.needPaper) { box.style.display = ''; root.querySelector('#jn').textContent = 'Open a sitting for ' + r.team; }
+        msg(r.error);
+      });
     };
+    root.querySelector('#code').oninput = function () { root.querySelector('#jdivbox').style.display = 'none'; root.querySelector('#jn').textContent = 'Join'; };
+    root.querySelectorAll('button[data-crew]').forEach(function (b) {
+      b.onclick = function () {
+        var i = b.getAttribute('data-crew'), c = s.crews[i], d = root.querySelector('#cdiv' + i);
+        var q = { action: 'join', code: c.code, mine: root.querySelector('#cmine' + i).value }; if (d) q.division = d.value;
+        api(q).then(function (r) {
+          if (r.ok) return refresh();
+          if (r.needPaper) { s.crews = null; lobbyChoice(s); setTimeout(function () { msg(r.error); }, 400); } else msg(r.error);   // the waiting teammate left: show the list again
+        });
+      };
+    });
   }
   function lobby(s) {
     var rows = s.members.map(function (m) { return '<li>' + esc(m.id) + (m.id === s.leader ? ' (created the team)' : '') + '</li>'; }).join('');
     show('<div class="box"><b>Team ' + esc(s.teamName) + '</b> · ' + (s.division === 'MS' ? 'Middle School paper' : 'High School paper') +
-      '<p>Team code: <b style="font-size:1.3em;letter-spacing:2px">' + esc(s.code) + '</b> — friends join with this code (up to 6).</p>' +
+      '<p>Team code: <b style="font-size:1.3em;letter-spacing:2px">' + esc(s.code) + '</b> — friends join with this code (up to 6).' + (s.lasting ? ' The code stays with the team: use it again for later sittings.' : '') + '</p>' +
       '<ul>' + rows + '</ul><p>When everyone is here, any member presses <b>Start</b>. The clock starts for the whole team.</p>' +
       '<button id="st">Start</button><button id="lv">Leave the team</button><div class="msg"></div></div>');
     root.querySelector('#st').onclick = function () { if (confirm('Start now for the whole team?')) api({ action: 'start' }).then(function (r) { r.ok ? refresh() : msg(r.error); }); };
@@ -222,7 +256,7 @@ Try the page the club will use for Purple Comet training from January. It works 
         '<p>Correct: <b>' + s.correct + '</b> of ' + s.total + ' · attempted ' + s.attempted + ' · ' + s.pct + '% of attempted answers correct</p>' +
         '<table><tr><th>Member</th><th>Section</th><th>Attempted</th><th>Correct</th><th>% correct</th><th>Changes</th></tr>' + mem + '</table>' +
         '<p><button id="again">Take the trial again</button> <a href="/purple-comet-training/trial-hall-of-fame">Hall of Fame</a></p></div>' + probs);
-      var b = document.getElementById('again'); if (b) b.onclick = function () { lobbyChoice({ me: r.me, open: true, attempts: r.attempt }); };
+      var b = document.getElementById('again'); if (b) b.onclick = function () { lobbyChoice({ me: r.me, open: true, attempts: r.attempt }); };   // lobbyChoice fetches My teams
     });
   }
   var seq = 0;
