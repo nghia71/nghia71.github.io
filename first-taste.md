@@ -101,7 +101,7 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 1. **Read the first three chapters** with your child: [foreword and Chapters 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf). Let your child try one or two problems.
 2. **Write to Mr. Nam**, the coordinator of First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Tell him your child's grade, your country, and what your child likes in mathematics.
 3. **Create a Google account for your child**, if there is none yet. Every student opens the tests and hands in the solutions with their own account, so a parent's account can't be used.
-4. **Get the book.** Every student needs *Your First Taste of Problem Solving*, because the whole program follows it. Mr. Nam tells you how to get it.
+4. **Get the book.** Every student needs *Your First Taste of Problem Solving*, because the whole program follows it. When the book is complete, you will find the link to buy it on our [Books](./books.md) page, with the other books of the club.
 5. Mr. Nam registers your child and explains how the tests work.
 
 <div class="vn" markdown="1">
@@ -115,5 +115,5 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 
 **Thi học kỳ.** Cuối mỗi học kỳ, các em dự thi học kỳ như mọi học sinh khác của câu lạc bộ, trong phạm vi các chương đã học.
 
-**Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Chương trình bắt đầu từ **học kỳ 2, năm 2027**. Mỗi em cần có **tài khoản Google riêng** để mở đề và nộp bài (không dùng tài khoản của phụ huynh), và cần có **cuốn sách của chương trình**; Mr. Nam sẽ hướng dẫn cách nhận sách. Xin không dùng form đăng ký của T1–T4.
+**Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Chương trình bắt đầu từ **học kỳ 2, năm 2027**. Mỗi em cần có **tài khoản Google riêng** để mở đề và nộp bài (không dùng tài khoản của phụ huynh), và cần có **cuốn sách của chương trình**; khi sách hoàn thành, link mua sách sẽ có ở trang [Books](./books.md), cùng với các sách khác của câu lạc bộ. Xin không dùng form đăng ký của T1–T4.
 </div>
