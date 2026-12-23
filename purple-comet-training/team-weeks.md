@@ -23,7 +23,7 @@ From **week 3 (25 January) to week 11 (28 March)**, every week brings one new Mi
 </table>
 </div>
 
-Each week runs from Monday 00:00 to Sunday 23:59 in your own time zone. The contest page link appears in the table during the week; the solutions and results links appear on the Monday after.
+Each week runs from Monday 00:00 to Sunday 23:59 in your own time zone. Every team week uses the same [contest page](/purple-comet-training/team-contest), which opens the week's papers automatically; the solutions and results links appear on the Monday after.
 
 ## Forming a team
 
@@ -51,7 +51,7 @@ On Monday the contest page shows the official answers, the full solutions and yo
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
-Từ **tuần 3 (25/1) đến tuần 11 (28/3)**, mỗi tuần có một đề Middle School mới và một đề High School mới, làm theo **đội từ 1 đến 6 em**. Tuần 10 và 11 là **tổng duyệt**, sát với cuộc thi thật nhất. Đội được lập trên trang thi; đội có thể giữ mã từ tuần này sang tuần khác, hoặc thay đổi. Mỗi tuần tính từ 0:00 thứ Hai đến 23:59 Chủ nhật theo giờ địa phương. Đường dẫn tới trang thi có trong bảng trong suốt tuần; lời giải và kết quả có vào thứ Hai tuần sau.
+Từ **tuần 3 (25/1) đến tuần 11 (28/3)**, mỗi tuần có một đề Middle School mới và một đề High School mới, làm theo **đội từ 1 đến 6 em**. Tuần 10 và 11 là **tổng duyệt**, sát với cuộc thi thật nhất. Đội được lập trên trang thi; đội có thể giữ mã từ tuần này sang tuần khác, hoặc thay đổi. Mỗi tuần tính từ 0:00 thứ Hai đến 23:59 Chủ nhật theo giờ địa phương. Mọi tuần thi đội dùng chung một [trang thi](/purple-comet-training/team-contest), trang tự mở đề của tuần; lời giải và kết quả có vào thứ Hai tuần sau.
 
 **Lập đội**
 
