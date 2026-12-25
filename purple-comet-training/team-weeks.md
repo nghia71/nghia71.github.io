@@ -27,7 +27,7 @@ Each week runs from Monday 00:00 to Sunday 23:59 in your own time zone. Every te
 
 ## Forming a team
 
-* **Choose your teammates** using the [evaluation results](/purple-comet-training/evaluation), the [Hall of Fame](/purple-comet-training/results) and your first-semester results. Teams may mix students from different chapter-test teams, levels and countries.
+* **Choose your teammates** using the [evaluation results](/purple-comet-training/evaluation), the [Hall of Fame](/purple-comet-training/results), the [compare page](/purple-comet-training/compare) (any students or teams side by side) and your first-semester results. Teams may mix students from different chapter-test teams, levels and countries.
 * **1 to 6 members.** A team of one or two is fine.
 * **Middle School or High School.** A Middle School team has only Middle School students. Any team with a High School student sits the High School paper. A Middle School student may sit both sets of a week, with two different teams.
 * **Keep your team, or form a new one.** A team keeps its 5-letter code from one week to the next (also a team formed in the trial): each week one member opens a sitting for it under **My teams**, and the others join with the same code. Members can change, and a student may belong to several teams, sitting with them at different times but never in two sittings at once. You can also create a new team at any time. A result stays with the team that sat it.
@@ -55,7 +55,7 @@ Từ **tuần 3 (25/1) đến tuần 11 (28/3)**, mỗi tuần có một đề M
 
 **Lập đội**
 
-* **Chọn bạn cùng đội** dựa vào [kết quả vòng đánh giá](/purple-comet-training/evaluation), [Bảng vàng](/purple-comet-training/results) và kết quả học kỳ 1. Đội có thể gồm các em từ nhiều đội thi chương, nhiều cấp độ và nhiều nước.
+* **Chọn bạn cùng đội** dựa vào [kết quả vòng đánh giá](/purple-comet-training/evaluation), [Bảng vàng](/purple-comet-training/results), [trang so sánh](/purple-comet-training/compare) (đặt các em hoặc các đội cạnh nhau) và kết quả học kỳ 1. Đội có thể gồm các em từ nhiều đội thi chương, nhiều cấp độ và nhiều nước.
 * **1 đến 6 em**; đội một hai người cũng được.
 * **Giữ đội hoặc lập đội mới:** đội giữ nguyên mã 5 ký tự từ tuần này sang tuần khác (cả đội lập từ bài thi thử). Mỗi tuần, một em mở buổi thi cho đội trong mục **My teams**, các bạn vào bằng chính mã đó. Thành viên có thể thay đổi; một em có thể ở nhiều đội, làm với từng đội vào những lúc khác nhau nhưng không bao giờ ở hai buổi thi cùng lúc. Lập đội mới lúc nào cũng được.
 * **Middle School hay High School:** đội Middle School chỉ gồm học sinh Middle School; đội có học sinh High School thì làm đề High School. Học sinh Middle School được làm cả hai đề của một tuần, với hai đội khác nhau.
