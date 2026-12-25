@@ -12,7 +12,7 @@ This page shows a whole sitting on the club's contest page, step by step. The tr
 
 **Before you start**
 
-* **Your Student ID and PIN.** They are in the **Sign-in** tab of your team's [Family Pacing](/family-pacing) sheet. Ask your coordinator if one is missing.
+* **Your Student ID and PIN.** They are in the **Sign-in** tab of your team's [Family Pacing](/family-pacing) sheet.
 * **The right page.** The yellow box above shows the part of the training that is open today and its page.
 * **Time.** 5 minutes of preview, then 60 minutes (Middle School, 20 problems) or 90 minutes (High School, 30 problems). Calculators are fine; **no AI of any kind**.
 * **Your level.** Middle School = not yet finished grade 8 (or the local equivalent) and under 16 on the contest day; in Vietnam lớp 9 and in France 3e are High School. A High School student never sits the Middle School paper. See [Middle School or High School?](/purple-comet-training#middle-school-or-high-school)
@@ -77,7 +77,7 @@ Trang này hướng dẫn từng bước một buổi làm bài trên trang thi 
 
 **Trước khi bắt đầu**
 
-* **Mã học sinh và mã PIN:** có trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội; thiếu thì hỏi điều phối viên.
+* **Mã học sinh và mã PIN:** có trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội.
 * **Đúng trang:** ô vàng ở đầu trang cho biết phần nào của chương trình đang mở hôm nay và trang của phần đó.
 * **Thời gian:** 5 phút xem đề, rồi 60 phút (Middle School, 20 bài) hoặc 90 phút (High School, 30 bài). Được dùng máy tính bỏ túi; **tuyệt đối không dùng AI**.
 * **Hạng thi:** Middle School là chưa học xong lớp 8 (hoặc tương đương) và chưa đủ 16 tuổi vào ngày thi; ở Việt Nam, **lớp 9** đã là High School. Học sinh High School không bao giờ được làm đề Middle School.

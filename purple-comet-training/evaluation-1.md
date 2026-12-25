@@ -96,7 +96,7 @@ First time? See the [quick guide with pictures](/purple-comet-training/guide). �
     show('<div class="box"><b>Sign in</b><label>Student ID</label><input type="text" id="sid" autocomplete="username">' +
       '<label>PIN</label><input type="password" id="spin" autocomplete="current-password">' +
       '<div><button id="go">Sign in</button></div><div class="msg"></div>' +
-      '<p style="font-size:.9em">Your Student ID and PIN are in the <b>Sign-in</b> tab of your team\'s <a href="/family-pacing">Family Pacing</a> sheet; your coordinator can help if one is missing. · Mã học sinh và mã PIN có trong thẻ <b>Sign-in</b> của bảng Family Pacing của đội; thiếu thì hỏi điều phối viên.</p></div>');
+      '<p style="font-size:.9em">Your Student ID and PIN are in the <b>Sign-in</b> tab of your team\'s <a href="/family-pacing">Family Pacing</a> sheet. · Mã học sinh và mã PIN có trong thẻ <b>Sign-in</b> của bảng Family Pacing của đội.</p></div>');
     root.querySelector('#go').onclick = function () {
       msg('Checking…');
       api({ action: 'signin', id: root.querySelector('#sid').value, pin: root.querySelector('#spin').value }).then(function (r) {

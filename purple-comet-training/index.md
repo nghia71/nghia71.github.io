@@ -71,7 +71,7 @@ Purple Comet's rule: **Middle School** = not yet finished the eighth grade (or l
 
 There is no registration form. Every club student can take part from **Friday 25 December 2026**:
 
-* **Student ID and PIN.** Each student signs in on the contest page with their own Student ID and PIN. Families find them in the **Sign-in** tab of their team's [Family Pacing](/family-pacing) sheet; the coordinator can help if one is missing.
+* **Student ID and PIN.** Each student signs in on the contest page with their own Student ID and PIN. Families find them in the **Sign-in** tab of their team's [Family Pacing](/family-pacing) sheet.
 * **Your level is your choice and your responsibility.** When you create or join a team, or start an evaluation round, you say whether you are a Middle School or a High School student (see the rule below). A High School student must never sit the Middle School paper or join a Middle School team.
 * **Teams form on the contest page.** One student chooses the paper and creates the team; the others join with its 5-letter code. The code stays with the team: for a later sitting, open the team again under **My teams** and the others join with the same code. In the evaluation rounds each student sits alone.
 
@@ -136,7 +136,7 @@ Chương trình gồm ba phần, mỗi phần một trang riêng:
 
 **Middle School hay High School?** Theo Purple Comet, Middle School là học sinh chưa học xong lớp 8 (hoặc tương đương) và chưa đủ 16 tuổi vào ngày thi; High School là học sinh chưa tốt nghiệp phổ thông và chưa đủ 20 tuổi. Ở Việt Nam: đến hết **lớp 8** là Middle School; **lớp 9** (dù vẫn học THCS) là High School, rồi THPT. Ở Pháp: đến hết 4e; **3e** là High School. Mỹ và Canada: đến hết grade 8; Anh (England, Wales): đến hết Year 9. **Học sinh High School không bao giờ được làm đề Middle School hay vào đội Middle School.** Học sinh Middle School được làm đề High School, và trong tuần thi đội được làm cả đề MS lẫn đề HS, với hai đội khác nhau.
 
-**Đăng nhập (không cần đăng ký).** Không có mẫu đăng ký. Từ thứ Sáu 25/12/2026, mỗi em đăng nhập trang thi bằng mã học sinh và mã PIN của mình; gia đình xem trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội, thiếu thì hỏi điều phối viên. **Hạng thi (Middle School hay High School) do em tự chọn và tự chịu trách nhiệm** khi lập đội, vào đội hay bắt đầu vòng đánh giá; học sinh High School không bao giờ được làm đề hay vào đội Middle School. Đội được lập ngay trên trang thi: một em chọn đề và lập đội, các em khác vào đội bằng mã 5 chữ cái. Ở các vòng đánh giá, mỗi em làm bài một mình.
+**Đăng nhập (không cần đăng ký).** Không có mẫu đăng ký. Từ thứ Sáu 25/12/2026, mỗi em đăng nhập trang thi bằng mã học sinh và mã PIN của mình; gia đình xem trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội. **Hạng thi (Middle School hay High School) do em tự chọn và tự chịu trách nhiệm** khi lập đội, vào đội hay bắt đầu vòng đánh giá; học sinh High School không bao giờ được làm đề hay vào đội Middle School. Đội được lập ngay trên trang thi: một em chọn đề và lập đội, các em khác vào đội bằng mã 5 chữ cái. Ở các vòng đánh giá, mỗi em làm bài một mình.
 
 **Một buổi làm bài diễn ra thế nào** (giống nhau cho bài thi thử, vòng đánh giá và tuần thi đội):
 
