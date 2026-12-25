@@ -1,7 +1,7 @@
 ---
 title: Purple Comet training — trial
 permalink: /purple-comet-training/trial
-description: The Purple Comet training trial, 25 December – 10 January: sit alone or in a team with your Student ID and PIN
+description: "The Purple Comet training trial, 25 December – 10 January. Sit alone or in a team with your Student ID and PIN."
 ---
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
