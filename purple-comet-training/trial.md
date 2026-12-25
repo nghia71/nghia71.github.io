@@ -1,7 +1,7 @@
 ---
 title: Purple Comet training — trial
 permalink: /purple-comet-training/trial
-description: Try the Purple Comet training page with your Student ID and PIN
+description: The Purple Comet training trial, 25 December – 10 January: sit alone or in a team with your Student ID and PIN
 ---
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -27,7 +27,7 @@ description: Try the Purple Comet training page with your Student ID and PIN
 
 # Purple Comet training — trial
 
-Try the page the club will use for Purple Comet training from January. It works like a real sitting: sign in with your **Student ID and PIN**, sit alone or form an instant team of up to 6 with your friends, see the whole paper for 5 minutes, choose your section, then work for **60 minutes (Middle School, 20 problems)** or **90 minutes (High School, 30 problems)**. Every answer is a whole number and is saved as soon as you type it; the team's answer to a problem is the last one entered by anyone on the team. When every member presses **Ready to start**, the preview ends at once; when every member presses **I'm finished**, the sitting ends at once.
+**Open from Friday 25 December to Sunday 10 January, in your own time zone.** The trial is the first part of the [Purple Comet training](/purple-comet-training) and a rehearsal for the evaluation rounds and team weeks: the same contest page, the same steps, at the real level. It works like a real sitting: sign in with your **Student ID and PIN**, sit alone or form an instant team of up to 6 with your friends, see the whole paper for 5 minutes, choose your section, then work for **60 minutes (Middle School, 20 problems)** or **90 minutes (High School, 30 problems)**. Every answer is a whole number and is saved as soon as you type it; the team's answer to a problem is the last one entered by anyone on the team. When every member presses **Ready to start**, the preview ends at once; when every member presses **I'm finished**, the sitting ends at once.
 
 * **A team keeps its code.** To sit again with the same friends, choose the team under **My teams** (or type its code): if a teammate is already waiting you join them, otherwise you open a new sitting and the others join with the same code. You can also create a new team or join another one at any time, but never be in two sittings at once.
 * You can take the trial **as often as you like**, alone or with different teams. Every sitting goes on the Hall of Fame with its attempt number (1 for your first sitting, 2 for your second, …).
@@ -37,7 +37,7 @@ Try the page the club will use for Purple Comet training from January. It works 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
-Đây là trang thi mà câu lạc bộ sẽ dùng để luyện thi Purple Comet từ tháng 1. Bài thi thử diễn ra như một buổi thi thật: đăng nhập bằng **mã học sinh và mã PIN**, làm một mình hoặc lập đội ngay với bạn bè (tối đa 6 em), xem toàn bộ đề trong 5 phút, chọn phần của mình, rồi làm bài trong **60 phút (Middle School, 20 bài)** hoặc **90 phút (High School, 30 bài)**. Mọi đáp số là số nguyên và được lưu ngay khi gõ; đáp án của đội cho mỗi bài là đáp số được nhập sau cùng, bất kể ai nhập. Khi mọi thành viên bấm **Ready to start** (sẵn sàng), phần xem đề kết thúc ngay; khi mọi thành viên bấm **I'm finished** (xong), buổi thi kết thúc ngay.
+**Mở từ thứ Sáu 25/12 đến Chủ nhật 10/1, theo giờ địa phương.** Bài thi thử là phần đầu tiên của chương trình [luyện thi Purple Comet](/purple-comet-training), để làm quen trước các vòng đánh giá và các tuần thi đội: cùng trang thi, cùng các bước, đề đúng trình độ thật. Bài thi thử diễn ra như một buổi thi thật: đăng nhập bằng **mã học sinh và mã PIN**, làm một mình hoặc lập đội ngay với bạn bè (tối đa 6 em), xem toàn bộ đề trong 5 phút, chọn phần của mình, rồi làm bài trong **60 phút (Middle School, 20 bài)** hoặc **90 phút (High School, 30 bài)**. Mọi đáp số là số nguyên và được lưu ngay khi gõ; đáp án của đội cho mỗi bài là đáp số được nhập sau cùng, bất kể ai nhập. Khi mọi thành viên bấm **Ready to start** (sẵn sàng), phần xem đề kết thúc ngay; khi mọi thành viên bấm **I'm finished** (xong), buổi thi kết thúc ngay.
 
 **Lập đội:** một em tạo đội và nhận mã đội gồm 5 ký tự, rồi gửi mã cho các bạn; mỗi bạn đăng nhập và vào đội bằng mã đó. Mọi người phải vào đội trước khi bấm Start. Học sinh High School không được vào đội Middle School.
 
@@ -48,6 +48,10 @@ Try the page the club will use for Purple Comet training from January. It works 
 * Làm xong, em xem được đáp án chính thức, lời giải và kết quả của đội. Kết quả lên [Bảng vàng bài thi thử](/purple-comet-training/trial-hall-of-fame), sẽ được xoá trước các vòng đánh giá tháng 1.
 
 </details>
+
+{% include pc-now.html here="trial" %}
+
+First time? See the [quick guide with pictures](/purple-comet-training/guide). · *Lần đầu? Xem [hướng dẫn nhanh có hình](/purple-comet-training/guide).*
 
 <div id="pct"><div class="box">Loading…</div></div>
 
@@ -96,7 +100,7 @@ Try the page the club will use for Purple Comet training from January. It works 
     show('<div class="box"><b>Sign in</b><label>Student ID</label><input type="text" id="sid" autocomplete="username">' +
       '<label>PIN</label><input type="password" id="spin" autocomplete="current-password">' +
       '<div><button id="go">Sign in</button></div><div class="msg"></div>' +
-      '<p style="font-size:.9em">Your Student ID and PIN come from your regional coordinator, as for the TOML lessons.</p></div>');
+      '<p style="font-size:.9em">Your Student ID and PIN are in the <b>Sign-in</b> tab of your team\'s <a href="/family-pacing">Family Pacing</a> sheet; your coordinator can help if one is missing. · Mã học sinh và mã PIN có trong thẻ <b>Sign-in</b> của bảng Family Pacing của đội; thiếu thì hỏi điều phối viên.</p></div>');
     root.querySelector('#go').onclick = function () {
       msg('Checking…');
       api({ action: 'signin', id: root.querySelector('#sid').value, pin: root.querySelector('#spin').value }).then(function (r) {

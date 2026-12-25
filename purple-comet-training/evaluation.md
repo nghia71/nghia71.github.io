@@ -10,13 +10,13 @@ The training starts with **two individual evaluation rounds**, in weeks 1 and 2.
 
 | Round | Dates (your own time zone) | Results and solutions |
 |---|---|---|
-| **[Evaluation 1](/purple-comet-training/evaluation-1)** | Mon 11 Jan 00:00 – Sun 17 Jan 23:59 | Mon 18 Jan |
-| **[Evaluation 2](/purple-comet-training/evaluation-2)** | Mon 18 Jan 00:00 – Sun 24 Jan 23:59 | Mon 25 Jan |
+| **[Evaluation 1](/purple-comet-training/evaluation-1)** | Mon 11 Jan 00:00 – Sun 17 Jan 23:59 | Mon 18 Jan, 06:00 Vancouver (20:00 Vietnam) |
+| **[Evaluation 2](/purple-comet-training/evaluation-2)** | Mon 18 Jan 00:00 – Sun 24 Jan 23:59 | Mon 25 Jan, 06:00 Vancouver (20:00 Vietnam) |
 
 ## Before you sit
 
 * **No registration.** Sign in with your Student ID and PIN (in the Sign-in tab of your team's [Family Pacing](/family-pacing) sheet) and choose your level yourself: Middle School or High School ([how to sign in](/purple-comet-training#signing-in-no-registration)).
-* Try the contest page first with the [trial](/purple-comet-training/trial).
+* Try the contest page first with the [trial](/purple-comet-training/trial) (until 10 January), and read the [quick guide with pictures](/purple-comet-training/guide).
 * Find 60 quiet minutes (Middle School) or 90 minutes (High School), plus 5 minutes for the preview, at any time during the week.
 
 ## How to sit an evaluation round

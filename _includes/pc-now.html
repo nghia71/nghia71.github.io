@@ -1,0 +1,51 @@
+{% comment %}
+"Sit now" box of the Purple Comet training (25 Dec 2026). Shows, in the visitor's own time zone, which part of the
+training is open today and when the next results come. Usage: {% include pc-now.html here="hub|trial|eval1|eval2|team" %}
+Dates follow _data/pc_training.yml and the backend (Code.gs): a week runs Monday 00:00 to Sunday 23:59 local time;
+results are published on the Monday after at 06:00 Vancouver (13:00 UTC: B.C. stays on UTC-7 all year).
+{% endcomment %}
+<div id="pc-now" class="pc-now" data-here="{{ include.here | default: 'hub' }}" markdown="0" style="border:2px solid #d4a72c;background:#fff8c5;border-radius:10px;padding:10px 16px;margin:14px 0 18px">
+<noscript>See the <a href="/purple-comet-training">calendar</a>: trial 25 Dec – 10 Jan, Evaluation 1 11–17 Jan, Evaluation 2 18–24 Jan, team weeks 25 Jan – 28 Mar.</noscript>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('pc-now'); if (!box) return; var here = box.getAttribute('data-here');
+  // parts of the training, by local date (inclusive), and their pages
+  var P = [
+    { id: 'trial', from: [2026, 11, 25], to: [2027, 0, 10], en: 'the trial', vn: 'bài thi thử', url: '/purple-comet-training/trial', how: 'alone or in a team, as often as you like', howvn: 'một mình hoặc theo đội, bao nhiêu lần cũng được' },
+    { id: 'eval1', from: [2027, 0, 11], to: [2027, 0, 17], en: 'Evaluation 1', vn: 'vòng đánh giá 1', url: '/purple-comet-training/evaluation-1', how: 'alone, once', howvn: 'một mình, một lần' },
+    { id: 'eval2', from: [2027, 0, 18], to: [2027, 0, 24], en: 'Evaluation 2', vn: 'vòng đánh giá 2', url: '/purple-comet-training/evaluation-2', how: 'alone, once', howvn: 'một mình, một lần' }
+  ];
+  for (var n = 3; n <= 11; n++) {
+    var d = new Date(Date.UTC(2027, 0, 25 + 7 * (n - 3))), e = new Date(d.getTime() + 6 * 86400000);
+    P.push({ id: 'team', week: n, from: [d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()], to: [e.getUTCFullYear(), e.getUTCMonth(), e.getUTCDate()],
+      en: n >= 10 ? 'dress rehearsal ' + (n - 9) + ' (week ' + n + ')' : 'team week ' + n, vn: n >= 10 ? 'tổng duyệt ' + (n - 9) + ' (tuần ' + n + ')' : 'tuần thi đội ' + n,
+      url: '/purple-comet-training/team-contest', how: 'in a team of 1 to 6, each student once', howvn: 'theo đội 1–6 em, mỗi em một lần' });
+  }
+  // results releases (UTC)
+  var R = [['the trial\'s answers and solutions on the solutions page', 'đáp án và lời giải bài thi thử', Date.UTC(2027, 0, 11, 13)],
+    ['Evaluation 1 results', 'kết quả vòng đánh giá 1', Date.UTC(2027, 0, 18, 13)], ['Evaluation 2 results', 'kết quả vòng đánh giá 2', Date.UTC(2027, 0, 25, 13)]];
+  for (n = 3; n <= 11; n++) { var r = Date.UTC(2027, 0, 25 + 7 * (n - 2)); R.push([(n >= 10 ? 'Dress rehearsal ' + (n - 9) : 'Team week ' + n) + ' results', 'kết quả ' + (n >= 10 ? 'tổng duyệt ' + (n - 9) : 'tuần thi đội ' + n), r + 13 * 3600000]); }
+  var now = new Date(), today = [now.getFullYear(), now.getMonth(), now.getDate()];
+  function key(a) { return a[0] * 10000 + a[1] * 100 + a[2]; }
+  function day(a, vn) { var dt = new Date(a[0], a[1], a[2]); return vn ? ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'][dt.getDay()] + ' ' + a[2] + '/' + (a[1] + 1) : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][dt.getDay()] + ' ' + a[2] + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][a[1]]; }
+  function local(ms) { try { return new Date(ms).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); } catch (x) { return new Date(ms).toString(); } }
+  var cur = P.filter(function (p) { return key(today) >= key(p.from) && key(today) <= key(p.to); })[0];
+  var next = P.filter(function (p) { return key(p.from) > key(today); })[0];
+  var rel = R.filter(function (x) { return x[2] > now.getTime(); })[0];
+  var h = '';
+  if (cur) {
+    var mine = here === 'hub' || here === cur.id;
+    h += '<b>' + (here === 'hub' || !mine ? 'Open now: ' : 'This page is open now: ') + cur.en.charAt(0).toUpperCase() + cur.en.slice(1) + '</b>, ' + cur.how + ', until <b>' + day(cur.to) + ' 23:59</b> your time. ' +
+      (mine && here !== 'hub' ? 'Sign in below.' : '<a href="' + cur.url + '" style="font-weight:700">Go to the contest page →</a>') +
+      '<br><span lang="vi">' + (mine && here !== 'hub' ? 'Trang này đang mở: ' : 'Đang mở: ') + cur.vn + ', ' + cur.howvn + ', đến <b>23:59 ' + day(cur.to, true) + '</b> theo giờ của em.' + (mine && here !== 'hub' ? ' Đăng nhập bên dưới.' : ' <a href="' + cur.url + '">Vào trang thi →</a>') + '</span>';
+    if (!mine) h += '<br><span style="font-size:.92em">This page is for ' + ({ trial: 'the trial', eval1: 'Evaluation 1', eval2: 'Evaluation 2', team: 'the team weeks' })[here] + ', which is not open now. · Trang này không mở lúc này.</span>';
+  } else if (next) {
+    h += '<b>Next: ' + next.en + '</b>, from <b>' + day(next.from) + ' 00:00</b> your time. <a href="' + next.url + '">Its page →</a><br><span lang="vi">Sắp tới: ' + next.vn + ', từ <b>0:00 ' + day(next.from, true) + '</b> theo giờ của em.</span>';
+  } else {
+    h += '<b>The training weeks are over.</b> Purple Comet 2027 runs from 6 to 15 April. <span lang="vi">Các tuần luyện thi đã kết thúc; Purple Comet 2027 diễn ra từ 6 đến 15/4.</span>';
+  }
+  if (rel) h += '<div style="margin-top:6px;font-size:.92em">Next results: ' + rel[0] + ', <b>' + local(rel[2]) + '</b> your time (06:00 in Vancouver). · Kết quả sắp tới: ' + rel[1] + ', <b>' + local(rel[2]) + '</b> theo giờ của em.</div>';
+  box.innerHTML = h;
+})();
+</script>

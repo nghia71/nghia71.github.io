@@ -47,6 +47,29 @@ Việc tổ chức hằng ngày — phân đội, đầu mối liên lạc theo 
 
 </div>
 
+## 📣 Purple Comet training: the trial is open
+
+<div class="note" markdown="1">
+
+The club's training for **Purple Comet 2027** (6–15 April) has begun. It is voluntary and needs no registration: every club student signs in with the Student ID and PIN from the **Sign-in** tab of the team's [Family Pacing](./family-pacing.md) sheet.
+
+* **25 December – 10 January:** the **trial**, alone or in a team, as often as you like.
+* **11–24 January:** two **evaluation rounds**, each student alone, one per week.
+* **25 January – 28 March:** nine **team weeks**, in teams of 1 to 6 (the last two are dress rehearsals).
+
+{% include pc-now.html here="hub" %}
+
+[Purple Comet training](/purple-comet-training){: .btn}
+[Quick guide with pictures](/purple-comet-training/guide){: .btn .secondary}
+
+</div>
+
+<div class="vn" markdown="1">
+
+**📣 Luyện thi Purple Comet: bài thi thử đã mở.** Chương trình luyện thi **Purple Comet 2027** (6–15/4) đã bắt đầu, tự nguyện, không cần đăng ký: mọi học sinh của câu lạc bộ đăng nhập bằng mã học sinh và mã PIN trong thẻ **Sign-in** của bảng [Family Pacing](./family-pacing.md) của đội. **25/12 – 10/1:** bài thi thử, một mình hoặc theo đội, bao nhiêu lần cũng được. **11–24/1:** hai vòng đánh giá, mỗi em làm một mình. **25/1 – 28/3:** chín tuần thi đội, đội 1–6 em (hai tuần cuối là tổng duyệt). [Trang luyện thi](/purple-comet-training) · [Hướng dẫn nhanh có hình](/purple-comet-training/guide)
+
+</div>
+
 ## Purple Comet 2026 — three teams first in the world
 
 <div class="stats" markdown="0">
@@ -181,6 +204,7 @@ Find your regional contact on the **[Organization](./organization.md)** page.
 * [**Books**](./books.md) — the full curriculum and how to order it.
 * [**Video Lectures**](./video-lectures.md) — one recorded lecture per chapter of LPS VI and LPS VII, for club members.
 * [**Tests**](./tests.md) — the test format, submission rules, grading, and the yearbook.
+* [**Purple Comet training**](/purple-comet-training) — the trial, the evaluation rounds and the team weeks for Purple Comet 2027.
 * [**Purple Comet 2026**](./purple-comet-2026.md) — teams, results, and student profiles.
 * [**Competition history**](./history.md) — our Purple Comet results, 2019 to 2026.
 * [**Join MCC**](./register.md) — how to join at any time during the school year, and who to write to.

@@ -29,16 +29,20 @@ description: Sit Evaluation 2 of the Purple Comet training (18–24 January 2027
 
 **Monday 18 January 00:00 – Sunday 24 January 23:59, in your own time zone.** Sit **alone**, once, at any time during the week: sign in with your **Student ID and PIN**, choose your paper, read the whole paper for 5 minutes, choose **one section**, then work for **60 minutes (Middle School)** or **90 minutes (High School)**. Every answer is a whole number and is saved as soon as you type it. **No AI of any kind;** calculators are fine. How to choose a section, and how results work: see the [evaluation rounds](/purple-comet-training/evaluation) page.
 
-Results, answers and solutions: **Monday 25 January**, here and on the [evaluation rounds](/purple-comet-training/evaluation) page.
+Results, answers and solutions: **Monday 25 January at 06:00 Vancouver time** (13:00 UTC, 20:00 in Vietnam), here and on the [evaluation rounds](/purple-comet-training/evaluation) page.
 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
 
 **Từ 0:00 thứ Hai 18/1 đến 23:59 Chủ nhật 24/1, theo giờ địa phương của em.** Làm bài **một mình**, một lần, vào lúc nào trong tuần cũng được: đăng nhập bằng **mã học sinh và mã PIN**, chọn đề, đọc toàn bộ đề trong 5 phút, chọn **một phần**, rồi làm bài trong **60 phút (Middle School)** hoặc **90 phút (High School)**. Mọi đáp số là số nguyên và được lưu ngay khi gõ. **Không dùng AI dưới bất kỳ hình thức nào;** được dùng máy tính bỏ túi. Cách chọn phần và cách tính kết quả: xem trang [các vòng đánh giá](/purple-comet-training/evaluation).
 
-Kết quả, đáp án và lời giải: **thứ Hai 25/1**, trên trang này và trang [các vòng đánh giá](/purple-comet-training/evaluation).
+Kết quả, đáp án và lời giải: **6:00 sáng thứ Hai 25/1 giờ Vancouver** (20:00 giờ Việt Nam), trên trang này và trang [các vòng đánh giá](/purple-comet-training/evaluation).
 
 </details>
+
+{% include pc-now.html here="eval2" %}
+
+First time? See the [quick guide with pictures](/purple-comet-training/guide). · *Lần đầu? Xem [hướng dẫn nhanh có hình](/purple-comet-training/guide).*
 
 <div id="pct"><div class="box">Loading…</div></div>
 
@@ -92,7 +96,7 @@ Kết quả, đáp án và lời giải: **thứ Hai 25/1**, trên trang này v�
     show('<div class="box"><b>Sign in</b><label>Student ID</label><input type="text" id="sid" autocomplete="username">' +
       '<label>PIN</label><input type="password" id="spin" autocomplete="current-password">' +
       '<div><button id="go">Sign in</button></div><div class="msg"></div>' +
-      '<p style="font-size:.9em">Your Student ID and PIN come from your regional coordinator, as for the TOML lessons.</p></div>');
+      '<p style="font-size:.9em">Your Student ID and PIN are in the <b>Sign-in</b> tab of your team\'s <a href="/family-pacing">Family Pacing</a> sheet; your coordinator can help if one is missing. · Mã học sinh và mã PIN có trong thẻ <b>Sign-in</b> của bảng Family Pacing của đội; thiếu thì hỏi điều phối viên.</p></div>');
     root.querySelector('#go').onclick = function () {
       msg('Checking…');
       api({ action: 'signin', id: root.querySelector('#sid').value, pin: root.querySelector('#spin').value }).then(function (r) {

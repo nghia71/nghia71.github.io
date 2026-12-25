@@ -17,13 +17,13 @@ From **week 3 (25 January) to week 11 (28 March)**, every week brings one new Mi
 {% for w in site.data.pc_training.weeks %}{% if w.kind != "eval" %}<tr>
 <td class="ls-num">{{ w.n }}</td><td>{{ w.when_en }}</td><td>{{ w.what_en }}</td>
 <td>{% if w.page %}<a href="{{ w.page }}">Contest page</a>{% else %}—{% endif %}</td>
-<td>{% if w.solutions %}<a href="{{ w.solutions }}">Solutions</a>{% endif %}{% if w.results %}{% if w.solutions %} · {% endif %}<a href="{{ w.results }}">Results</a>{% endif %}{% unless w.solutions or w.results %}—{% endunless %}</td>
+<td><a href="/purple-comet-training/solutions?paper=WEEK{{ w.n }}">Solutions</a> · <a href="/purple-comet-training/results">Results</a></td>
 </tr>{% endif %}
 {% endfor %}</tbody>
 </table>
 </div>
 
-Each week runs from Monday 00:00 to Sunday 23:59 in your own time zone. Every team week uses the same [contest page](/purple-comet-training/team-contest), which opens the week's papers automatically; the solutions and results links appear on the Monday after.
+Each week runs from Monday 00:00 to Sunday 23:59 in your own time zone. Every team week uses the same [contest page](/purple-comet-training/team-contest), which opens the week's papers automatically; the solutions and the results appear on the Monday after the week, at 06:00 Vancouver time.
 
 ## Forming a team
 
@@ -46,7 +46,7 @@ The steps are on the main page ([how a sitting works](/purple-comet-training#how
 
 ## After the week
 
-On Monday the contest page shows the official answers, the full solutions and your team's report: the team's number of correct answers, and each member's section, problems attempted, problems correct and percentage correct. The week's results go on the [Hall of Fame](/purple-comet-training/results).
+On the Monday after the week, at 06:00 Vancouver time (13:00 UTC, 20:00 in Vietnam), the contest page shows the official answers, the full solutions and your team's report: the team's number of correct answers, and each member's section, problems attempted, problems correct and percentage correct. The week's results go on the [Hall of Fame](/purple-comet-training/results).
 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt (click to expand)</summary>
@@ -71,6 +71,6 @@ Từ **tuần 3 (25/1) đến tuần 11 (28/3)**, mỗi tuần có một đề M
 
 **Mỗi em làm mỗi đề của tuần một lần**, với đội em chọn: đội có thể thay đổi từ tuần này sang tuần khác, nhưng không ai làm cùng một đề hai lần. Học sinh Middle School được làm cả đề Middle School và đề High School của một tuần (hai đề khác nhau), với cùng một đội hoặc hai đội khác nhau.
 
-**Sau mỗi tuần:** thứ Hai trang thi hiện đáp án chính thức, lời giải đầy đủ và báo cáo của đội: số câu đúng của đội, và với từng thành viên là phần đã làm, số bài đã trả lời, số bài đúng và tỉ lệ đúng. Kết quả của tuần lên [Bảng vàng](/purple-comet-training/results).
+**Sau mỗi tuần:** 6:00 sáng thứ Hai giờ Vancouver (20:00 giờ Việt Nam), trang thi hiện đáp án chính thức, lời giải đầy đủ và báo cáo của đội: số câu đúng của đội, và với từng thành viên là phần đã làm, số bài đã trả lời, số bài đúng và tỉ lệ đúng. Kết quả của tuần lên [Bảng vàng](/purple-comet-training/results).
 
 </details>

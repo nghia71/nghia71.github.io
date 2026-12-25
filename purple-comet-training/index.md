@@ -6,6 +6,10 @@ description: The club's Purple Comet training, January to March 2027
 
 # Purple Comet training
 
+{% include pc-now.html here="hub" %}
+
+**New here?** The [quick guide with pictures](/purple-comet-training/guide) shows a whole sitting step by step. · *Lần đầu? Xem [hướng dẫn nhanh có hình](/purple-comet-training/guide).*
+
 From January to March 2027 the club trains for the [Purple Comet! Math Meet](https://purplecomet.org), which runs from **6 to 15 April 2027**. Every week the club publishes **one new Middle School set and one new High School set**, built from variations of real Purple Comet problems, and sat on the club's contest page. Answers only, exactly like the real contest.
 
 The training has three parts, each with its own page:
@@ -24,7 +28,7 @@ Official answers and full solutions of every week are on the [solutions](/purple
 * **Format.** Middle School: **20 problems in 60 minutes**. High School: **30 problems in 90 minutes**. Every answer is a whole number (0, 1, 2, …).
 * **New problems every week**, each a variation of a real Purple Comet problem from the same position in a real paper: the same tools, topics and rising difficulty, but with changed settings and numbers, so the published answers do not apply. No problem appears in both the Middle School and the High School set.
 * **Any time in the week.** A training week runs **Monday 00:00 to Sunday 23:59, in your own time zone**. You sit the week's set once, when it suits you.
-* **After each week** (on Monday): official answers and solutions, your report, and the results.
+* **After each week**, on **Monday at 06:00 Vancouver time** (13:00 UTC, 20:00 in Vietnam, the same all season): official answers and solutions, your report, and the results. The box at the top of this page shows the time in your own time zone.
 
 ## Calendar
 
@@ -41,7 +45,7 @@ Official answers and full solutions of every week are on the [solutions](/purple
 </table>
 </div>
 
-Each Monday from 18 January, the previous week's results and solutions are published and the new week's sets open. The clock changes in March do not matter: every team chooses its own time within the week.
+Each new week's sets open at 00:00 on Monday in your own time zone; the previous week's results and solutions follow on that Monday at 06:00 Vancouver time. The clock change in some countries in March does not matter: every team chooses its own time within the week.
 
 ## Middle School or High School?
 
@@ -126,7 +130,7 @@ Chương trình gồm ba phần, mỗi phần một trang riêng:
 
 Đáp án chính thức và lời giải của mọi tuần nằm ở trang [lời giải](/purple-comet-training/solutions).
 
-**Tóm tắt.** Tự nguyện, không cần đăng ký: mọi học sinh của câu lạc bộ đều có thể tham gia, đăng nhập trang thi bằng mã học sinh và mã PIN, tự chọn hạng thi của mình. Middle School **20 bài trong 60 phút**, High School **30 bài trong 90 phút**; mọi đáp số là số nguyên không âm. Mỗi tuần một đề mới; đề MS và HS không trùng bài nào. Mỗi tuần tính từ **0:00 thứ Hai đến 23:59 Chủ nhật, theo giờ địa phương**; mỗi em làm đề của tuần một lần, vào giờ tiện cho mình. Sau mỗi tuần (thứ Hai): đáp án, lời giải, báo cáo và kết quả.
+**Tóm tắt.** Tự nguyện, không cần đăng ký: mọi học sinh của câu lạc bộ đều có thể tham gia, đăng nhập trang thi bằng mã học sinh và mã PIN, tự chọn hạng thi của mình. Middle School **20 bài trong 60 phút**, High School **30 bài trong 90 phút**; mọi đáp số là số nguyên không âm. Mỗi tuần một đề mới; đề MS và HS không trùng bài nào. Mỗi tuần tính từ **0:00 thứ Hai đến 23:59 Chủ nhật, theo giờ địa phương**; mỗi em làm đề của tuần một lần, vào giờ tiện cho mình. Sau mỗi tuần, vào **6:00 sáng thứ Hai giờ Vancouver** (20:00 giờ Việt Nam): đáp án, lời giải, báo cáo và kết quả. Ô vàng đầu trang ghi giờ theo nơi em ở.
 
 **Lịch.** 25/12 – 10/1: bài thi thử. 10/1/2027: bắt đầu học kỳ 2. Tuần 1 (11–17/1) và tuần 2 (18–24/1): hai vòng đánh giá. Tuần 3–9 (25/1 – 14/3): thi đội. Tuần 10–11 (15–28/3): tổng duyệt. 29/3: kết quả cuối cùng, các đội thống nhất giờ thi. **6–15/4: Purple Comet 2027.** Tháng 3 đổi giờ không ảnh hưởng, vì mỗi đội tự chọn giờ trong tuần.
 
