@@ -12,11 +12,11 @@ The year has two semesters: **September to December**, ending with the [semester
 
 ## How to join
 
-1. **Check the footing.** This programme is not for absolute beginners: LPS VI and LPS VII assume a student has already worked through Beast Academy or the AoPS Introductory series. Read [Programs](./programs.md) and [Books](./books.md) first.
+1. **Check the footing.** This programme is not for absolute beginners: LPS VI and LPS VII assume a student has already worked through Beast Academy or the AoPS Introductory series. Read [Programs](./programs.md) and [Books](./books.md) first. For a younger student (usually Grades 4–6) who is not ready for T1 yet, see **[First Taste (T0)](./first-taste.md)** instead: please write to its coordinator, Mr. Nam, and don't use the registration form below.
 2. **Form your team.** Students work in teams of two, and the team must already be formed when you register: two students at a similar level who can find a shared time to work and to sit tests. See [Teams](./programs.md#teams) for why.
 3. **Register.** Each student fills in the **[registration form](https://forms.gle/DjDYW6dfRiYKCRET8)** separately. Under "Gmail address", give the student's own Gmail: **that account is the student's login for every test**, so it must be one they can sign in with. At the end of the form, give your teammate's full name, the level you are aiming at (T1–T4), two dates for the entrance test (Test Date 1 and Test Date 2, at least one day apart) and, if you like, a team name. Both teammates must name each other and give the same level and dates. Questions? Write to the Parents' Association — your region's coordinator, or anyone below you already know.
 4. **Sit the entrance test.** Once both teammates have registered, the team's two test days are scheduled automatically. On each date the team, signed in with the Gmail given at registration, opens its paper through the [Test Paper Open/Submit Form](https://docs.google.com/forms/d/e/1FAIpQLSdrDdmflJ9K6IR7BCAlTU_7ziffSilCjkywuVJT_MoEoDFPGg/viewform), works it together, and submits one solution, exactly like a chapter test. The two scores are averaged; the pass mark is 51 out of 100. Results appear on this page, by Student ID. See [Entrance and reassessment](./programs.md#entrance-and-reassessment).
-5. **Get started.** Order the [books](./books.md); your coordinator sets up your team's level, testing pace, and first test date, and from there the [testing system](./programs.md#how-a-cycle-works) runs on its own.
+5. **Get started.** Order the [books](./books.md); your coordinator sets up your team's level, and the team gets its own **[Family Pacing](./family-pacing.md)** sheet, where the family chooses the testing pace and the test dates, reads every graded test and finds the students' Student IDs and PINs. From there the [testing system](./programs.md#how-a-cycle-works) runs on its own.
 
 **Membership is $100 for twelve months, counted from the month you join**, the same across every track. Books are not included. If the fee creates real difficulty for a family, please ask for a reduction or a waiver.
 
@@ -49,11 +49,11 @@ Teams that joined during the year, newest first. Each team sits two papers on it
 
 **Cách tham gia:**
 
-1. **Kiểm tra nền tảng.** Chương trình không dành cho người mới bắt đầu hoàn toàn: LPS VI và LPS VII giả định các em đã học qua Beast Academy hoặc bộ AoPS Introductory.
+1. **Kiểm tra nền tảng.** Chương trình không dành cho người mới bắt đầu hoàn toàn: LPS VI và LPS VII giả định các em đã học qua Beast Academy hoặc bộ AoPS Introductory. Các em nhỏ hơn (thường lớp 4–6) chưa sẵn sàng cho T1 xin xem chương trình **[First Taste (T0)](./first-taste.md)** và liên hệ điều phối viên Mr. Nam, không dùng form đăng ký dưới đây.
 2. **Lập đội.** Các em học theo đội hai người, và đội phải lập sẵn khi đăng ký: hai bạn cùng trình độ, có giờ học và giờ thi chung.
 3. **Đăng ký.** Mỗi em điền một **[form đăng ký](https://forms.gle/DjDYW6dfRiYKCRET8)** riêng. Ở ô "Gmail address", ghi địa chỉ Gmail của chính em: **đây là tài khoản em dùng để đăng nhập mỗi lần thi**, nên phải là tài khoản em đăng nhập được. Ở cuối form, ghi họ tên đầy đủ của bạn cùng đội, level muốn vào (T1–T4), hai ngày thi đầu vào (Test Date 1 và Test Date 2, cách nhau ít nhất một ngày) và, nếu muốn, tên đội. Hai bạn phải ghi tên nhau, cùng level và cùng hai ngày thi. Có thắc mắc, xin liên hệ Hội Phụ huynh — người phụ trách khu vực của mình, hoặc bất kỳ ai dưới đây mà gia đình quen.
 4. **Thi đầu vào.** Khi cả hai bạn đã đăng ký, hai ngày thi của đội được lên lịch tự động. Vào mỗi ngày thi, đội đăng nhập bằng Gmail đã ghi khi đăng ký và mở đề qua [Test Paper Open/Submit Form](https://docs.google.com/forms/d/e/1FAIpQLSdrDdmflJ9K6IR7BCAlTU_7ziffSilCjkywuVJT_MoEoDFPGg/viewform), làm bài chung và nộp một bài, như bài thi chương. Lấy điểm trung bình hai ngày; đạt từ 51/100 điểm. Kết quả hiện trên trang này, theo mã học sinh (Student ID).
-5. **Bắt đầu học.** Đặt [sách](./books.md); người phụ trách khu vực cài đặt level, nhịp độ thi và ngày thi đầu tiên cho đội, sau đó hệ thống tự vận hành.
+5. **Bắt đầu học.** Đặt [sách](./books.md); người phụ trách khu vực cài đặt level cho đội, và đội có một bảng **[Family Pacing](./family-pacing.md)** riêng, nơi gia đình chọn nhịp độ thi và ngày thi, đọc mọi bài thi đã chấm và xem mã học sinh, mã PIN của các em. Sau đó hệ thống tự vận hành.
 
 **Phí hội viên $100 cho mười hai tháng, tính từ tháng tham gia**, như nhau cho mọi level, chưa gồm sách. Gia đình gặp khó khăn về phí có thể xin giảm hoặc miễn.
 

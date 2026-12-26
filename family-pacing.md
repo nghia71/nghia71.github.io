@@ -6,6 +6,8 @@ title: Family Pacing
 
 From semester 2, each team has its own **Family Pacing** sheet: a Google Sheet where the team's students and parents choose when the next chapter test is and how often the team tests, read their graded tests and see every change made to their schedule. Nobody has to e-mail a coordinator to book or move a test.
 
+**On the day of a test** the team opens and hands in its paper with the [Test Paper Open/Submit Form](./current-standings.md#the-one-form-you-need); the public dates and scores are on the [Public Roster](./current-standings.md#the-public-roster). How the tests work is on [Tests](./tests.md), and who your coordinator is on [Organization](./organization.md). *Tiếng Việt: xem [cuối trang](#tieng-viet).*
+
 ## Team sheets
 
 Find your team and open its sheet. Each sheet opens **only for the Google accounts of that team's students and parents** (as registered with the club) and for its coordinator; for anyone else Google shows "You need access". If that happens with your own team's sheet, you are signed in with another Google account: switch accounts, or ask your coordinator which address is registered. Please do not click *Request access*.
@@ -62,7 +64,7 @@ Changes are applied within the hour. Then the **Last change** line says *Accepte
 **You can change the date at any time, as often as you need, and your change has the final word.** A change is not accepted only when:
 
 - the date is today or in the past (choose from tomorrow on), or more than 12 months ahead;
-- the date is a club no-test day: the semester exam weekend or a semester break;
+- the date is a club no-test day: the semester exam weekend or a semester break (see the [calendar](./calendar.md));
 - the test has already started (the paper has been opened), or its test day has already begun;
 - it is an entrance test: your coordinator sets those dates.
 - your team still has the semester exam to pass: chapter tests are paused until then (see below).
@@ -72,7 +74,7 @@ When a change is not accepted, the cell goes back to the current date and the re
 
 ## Semester exam
 
-The **Semester exam** line on the Pacing tab shows your team's semester exam status. It is for information only.
+The **Semester exam** line on the Pacing tab shows your team's semester exam status. It is for information only. How the [semester exam](./tests.md#the-semester-exam) works is on the Tests page.
 
 A team that did not pass the semester exam, or did not sit it, takes it again. **The family decides when:** first make sure the students are ready, then choose a date and e-mail it to your coordinator and Mr. Nghia ([nghia71@gmail.com](mailto:nghia71@gmail.com)). Semester exams are scheduled separately by the club, not in this sheet.
 
@@ -88,7 +90,7 @@ As a rule, such a team should take a break of a few months to rebuild its founda
 
 A test appears on the Public Roster (Exams tab) **4 weeks before its date**, so everybody can see and plan ahead. You can still move it after that, until its test day begins.
 
-The rules on the day itself are unchanged. Open the paper with the Test Paper Open/Submit Form on your test day and hand it in on time. A test day that passes without a submission counts as a **missed attempt**.
+The rules on the day itself are unchanged. Open the paper with the [Test Paper Open/Submit Form](./current-standings.md#the-one-form-you-need) on your test day and hand it in on time. A test day that passes without a submission counts as a **missed attempt**.
 
 ## Your results
 
@@ -111,7 +113,7 @@ The **Change log** tab lists every real change to your schedule:
 
 ## In an emergency
 
-If something can't be done in the sheet, for example a test day has already begun and you can't sit, **e-mail your coordinator** at once. Coordinators can change the Public Roster in an emergency.
+If something can't be done in the sheet, for example a test day has already begun and you can't sit, **e-mail your [coordinator](./organization.md)** at once. Coordinators can change the Public Roster in an emergency.
 
 ## For coordinators
 
@@ -120,3 +122,26 @@ If something can't be done in the sheet, for example a test day has already begu
 - A family's change overrides yours. Check the Family Changes tab before changing a date a family has chosen.
 - Emergencies, such as a test day that has begun or a missed test to excuse, can still be handled by you on the Public Roster, as before, if you wish.
 - Every team's sheet is linked in the [Team sheets](#team-sheets) table above. A new team gets its sheet, and a row in the table, when it is registered (Nghia).
+
+<details class="vn" id="tieng-viet" markdown="1">
+<summary>🇻🇳 Tiếng Việt — Family Pacing (click to expand)</summary>
+
+Từ học kỳ 2, mỗi đội có một bảng **Family Pacing** riêng (một Google Sheet). Ở đó học sinh và phụ huynh của đội chọn ngày thi chương kế tiếp và nhịp độ thi, đọc các bài thi đã chấm và xem mọi thay đổi trong lịch thi của đội. Không cần e-mail cho quản lý vùng để đặt hay dời một bài thi.
+
+**Mở bảng.** Tìm đội của mình trong bảng [Team sheets](#team-sheets) ở trên và bấm *Open*. Bảng chỉ mở được với **tài khoản Google của học sinh và phụ huynh của đội** (đã đăng ký với câu lạc bộ) và của quản lý vùng. Nếu Google báo "You need access", em đang đăng nhập bằng tài khoản khác: đổi tài khoản, hoặc hỏi quản lý vùng địa chỉ nào đã đăng ký. Xin đừng bấm *Request access*.
+
+**Thẻ Sign-in** có **mã học sinh và mã PIN** của từng em cho các trang thi của câu lạc bộ ([luyện thi Purple Comet](/purple-comet-training) và đề thi thử AMC 8). Xin giữ kín mã PIN.
+
+**Chọn ngày thi và nhịp độ.** Trong thẻ **Pacing**, chỉ hai **ô vàng** sửa được: **Next test date** (ngày thi kế tiếp) và **Test every (weeks)** (thi mỗi 1, 2 hoặc 3 tuần). Thay đổi được áp dụng trong vòng một giờ; dòng **Last change** sẽ ghi *Accepted* hoặc *Not accepted*, kèm lý do. Gia đình đổi được ngày bao nhiêu lần cũng được, và **thay đổi của gia đình là quyết định cuối cùng**. Thay đổi không được nhận khi: ngày là hôm nay, ngày đã qua hoặc xa hơn 12 tháng; ngày rơi vào ngày nghỉ thi của câu lạc bộ (cuối tuần thi học kỳ hoặc kỳ nghỉ, xem [lịch](./calendar.md)); bài thi đã bắt đầu; đó là bài thi đầu vào; đội còn phải thi lại học kỳ; hoặc đội chưa đạt một chương sau ba lần thi.
+
+**Thi học kỳ.** Đội chưa đạt hoặc chưa dự [thi học kỳ](./tests.md#the-semester-exam) sẽ thi lại. **Gia đình quyết định khi nào:** khi các em đã sẵn sàng, chọn ngày và e-mail cho quản lý vùng và thầy Nghĩa ([nghia71@gmail.com](mailto:nghia71@gmail.com)). Cho đến khi đạt thi học kỳ, đội không thi chương.
+
+**Một chương không đạt sau ba lần thi.** Đội ngừng thi chương. Gia đình và các em lập một kế hoạch cụ thể để học tiếp và e-mail cho quản lý vùng và thầy Nghĩa. Thường đội nên nghỉ vài tháng để củng cố nền tảng rồi thi lại chương đó.
+
+**Ngày thi.** Bài thi hiện trên [Public Roster](./current-standings.md#the-public-roster) **4 tuần trước ngày thi**; vẫn dời được cho đến khi ngày thi bắt đầu. Vào ngày thi, đội mở đề và nộp bài qua [Test Paper Open/Submit Form](./current-standings.md#the-one-form-you-need). Một ngày thi trôi qua mà không nộp bài được tính là **một lần thi**.
+
+**Kết quả.** Thẻ **Results** liệt kê các bài đã chấm, mới nhất ở trên: điểm, kết quả (Pass hoặc Fail), nhận xét chung và nhận xét từng bài, và đường dẫn tới lời giải. Kết quả có sau khi thầy công bố, thường trong vài ngày sau bài thi. Thẻ **Change log** ghi mọi thay đổi thật trong lịch thi: lúc nào, ai, thay đổi gì và kết quả.
+
+**Khẩn cấp.** Nếu có việc không làm được trong bảng, ví dụ ngày thi đã bắt đầu mà đội không thi được, xin **e-mail ngay cho [quản lý vùng](./organization.md)**.
+
+</details>

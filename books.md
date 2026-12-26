@@ -67,7 +67,22 @@ Khi đặt xin nhắn cho câu lạc bộ — nếu có mã giảm giá chúng t
 
 </div>
 
-## 2. Starting out — *100 Math Problems for Absolute Beginners*
+## 2. Before T1 — *Your First Taste of Problem Solving* (T0, Grades 4–6)
+
+**Being written now.** The book of the club's new **[First Taste (T0)](./first-taste.md)** program, for students, usually in Grades 4–6, who are not yet ready for T1. Three friends, Mai, Leo and Zara, live on an island with dragons and knights; every chapter teaches **one tool** for starting a problem, with a story, examples with pictures, exercises with hints and full solutions, a game for two and many puzzles. 32 chapters in four parts are planned.
+
+<a class="btn" href="./first-taste-book/sample-chapters-1-3.pdf">Read the foreword and Chapters 1–3 (PDF)</a>
+<a class="btn secondary" href="./first-taste.md">About First Taste</a>
+
+When the book is complete, the link to buy it will be here. Every First Taste student needs it, because the whole program follows it.
+
+<div class="vn" markdown="1">
+
+**Đang được viết.** Sách của chương trình mới **[First Taste (T0)](./first-taste.md)**, dành cho các em, thường lớp 4–6, chưa sẵn sàng cho T1. Mỗi chương dạy **một công cụ** để bắt đầu giải một bài toán, với câu chuyện, ví dụ có hình, bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; dự kiến 32 chương trong bốn phần. Khi sách hoàn thành, đường dẫn mua sách sẽ có ở đây. Mỗi học sinh First Taste cần có sách này, vì cả chương trình học theo sách.
+
+</div>
+
+## 3. Starting out — *100 Math Problems for Absolute Beginners*
 
 **This is not the main course book.** It is for students who are just beginning, or who have been with the club a year or less — the book that comes *before* LPS VI, not instead of it.
 
@@ -105,7 +120,7 @@ Tôi khuyên nên chọn bản in, vì đây là cuốn sách được thiết k
 
 </div>
 
-## 3. Stories and puzzles — *Four Roads* {#four-roads}
+## 4. Stories and puzzles — *Four Roads* {#four-roads}
 
 **The club's award book.** Mira, Bao, Tavi and Suri set out on four roads across Highmere. Past river landings, workshops and strange lands, every question opens a new road. Read straight through to follow the story, or stop with the characters and try each puzzle yourself. The puzzles use mathematics, logic and everyday science; hints and full solutions are in the book. For readers aged 10 and up.
 
@@ -151,17 +166,17 @@ The leaflet is one two-sided page for families. The sample holds the first four 
 
 </div>
 
-## 4. The tests and the yearbook
+## 5. The tests and the yearbook
 
 Every chapter closes with its own test, and those tests are collected into the third book of the set — **226 papers and over 1,350 problems**, across all four levels. At the end of the year comes the yearbook, written together with the students.
 
 [How testing works, and what goes in the yearbook →](./tests.md)
 
-## 5. Free online: The Online Mathematics Laboratory
+## 6. Free online: The Online Mathematics Laboratory
 
 **[TOML](./toml.html)** teaches mathematics investigated with a programming tool: explore a problem computationally, explain what you see, then establish it with a proof. Bilingual, with runnable Python on every page — copy it to your machine or run it in the browser. Free, with no book to buy.
 
-## 6. Earlier volumes
+## 7. Earlier volumes
 
 The Learning Problem Solving series began well before Volume VI. Volumes 1–3 and the Toolbox remain available, along with the annual school-year books.
 

@@ -32,7 +32,7 @@ A free self-check for students thinking of joining MCC, in two sizes: the **full
 
 * **Nothing is sent anywhere.** No sign-in, no names; your answers stay in your browser.
 * **No calculators, no internet, no AI.** It is a check for you, so it only helps if the work is your own.
-* **Which level?** [T1](./t1.md) is the entry point to contest training, for students who have already worked through Beast Academy or the AoPS Introductory series. [T2](./t2.md): problems that need more than one idea. [T3](./t3.md): national olympiad problems. [T4](./t4.md): olympiad mastery. Not sure? Try T1 first, then the next level up.
+* **Which level?** [T1](./t1.md) is the entry point to contest training, for students who have already worked through Beast Academy or the AoPS Introductory series. [T2](./t2.md): problems that need more than one idea. [T3](./t3.md): national olympiad problems. [T4](./t4.md): olympiad mastery. Not sure? Try T1 first, then the next level up. If the T1 papers are still too hard, usually in Grades 4–6, start with **[First Taste (T0)](./first-taste.md)**, the step before T1.
 
 Neither check places a student. Placement is by the club's [two-day entrance test](./programs.md#entrance-and-reassessment), sat as a team, after [registration](./register.md).
 
@@ -60,7 +60,7 @@ Bài tự kiểm tra miễn phí cho các em muốn tham gia MCC. Chọn một l
 
 * **Không gửi đi đâu cả.** Không đăng nhập, không ghi tên; đáp số chỉ nằm trong trình duyệt của gia đình.
 * **Không dùng máy tính bỏ túi, internet hay AI.** Bài này để các em tự biết mình, nên chỉ có ích khi các em tự làm.
-* **Chọn level nào?** [T1](./t1.md) là bước đầu vào luyện toán thi đấu, cho các em đã học qua Beast Academy hoặc bộ AoPS Introductory. [T2](./t2.md): các bài cần kết hợp nhiều ý. [T3](./t3.md): bài thi olympic cấp quốc gia. [T4](./t4.md): thành thạo toán olympic. Chưa chắc? Thử T1 trước, rồi đến level cao hơn.
+* **Chọn level nào?** [T1](./t1.md) là bước đầu vào luyện toán thi đấu, cho các em đã học qua Beast Academy hoặc bộ AoPS Introductory. [T2](./t2.md): các bài cần kết hợp nhiều ý. [T3](./t3.md): bài thi olympic cấp quốc gia. [T4](./t4.md): thành thạo toán olympic. Chưa chắc? Thử T1 trước, rồi đến level cao hơn. Nếu đề T1 còn quá khó, thường với các em lớp 4–6, hãy bắt đầu từ **[First Taste (T0)](./first-taste.md)**, bước trước T1.
 * Các bài lấy từ một đề thi đầu vào cũ của MCC. Trong bài thi thật, học sinh còn phải viết lời giải đầy đủ, và các câu yêu cầu *chứng minh* hay *giải thích* được chấm trên bài viết đó. Ở đây chỉ kiểm tra đáp số.
 
 **Toàn bộ bài thi đầu vào mùa hè, miễn phí.** Ngoài bài tự kiểm tra nhanh 4 bài, đây là toàn bộ **đề thi đầu vào MCC tháng 8/2026**: mỗi level hai đề (Ngày 1 và Ngày 2), mỗi đề 6 bài, đúng như học sinh đã thi, kèm lời giải đầy đủ để so sánh.

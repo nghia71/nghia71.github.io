@@ -47,7 +47,7 @@ In the Summary view, the last four number columns show how strong a team is on a
 
 Read the rates together with the counts: a team with one test behind it can show a high rate on a small number of problems.
 
-Teams are shown by their own team name (or by their team ID if they have not chosen a name), with numbers only. Each team's detailed grading comments go to that team privately, through its coordinator.
+Teams are shown by their own team name (or by their team ID if they have not chosen a name), with numbers only. Each team's detailed grading comments go to that team privately, in the Results tab of its [Family Pacing](./family-pacing.md#your-results) sheet.
 
 <div id="live-standings" class="live-standings"></div>
 <script src="{{ '/assets/js/paper-points.js' | relative_url }}?v=13"></script>
@@ -67,7 +67,7 @@ Trong cách xem Summary, bốn cột số cuối cho thấy đội mạnh đến
 
 Nên đọc tỉ lệ cùng với con số: một đội mới thi một bài có thể có tỉ lệ cao chỉ nhờ ít bài.
 
-Trang này chỉ hiện tên đội (hoặc mã đội nếu đội chưa đặt tên) và điểm số. Nhận xét chi tiết của từng bài được gửi riêng cho đội đó, qua coordinator.
+Trang này chỉ hiện tên đội (hoặc mã đội nếu đội chưa đặt tên) và điểm số. Nhận xét chi tiết của từng bài chỉ đội đó xem được, trong tab Results của bảng [Family Pacing](./family-pacing.md#your-results) của đội.
 
 </details>
 
@@ -113,7 +113,7 @@ A first-time checklist, in order, for whichever role brings you here. Everything
 
 <div class="tc-step">
 <div class="tc-step-text">
-<strong>7.</strong> Once graded, that same row fills in the points for each problem (<code>P 1</code> to <code>P 6</code>), the <code>Total</code> and the <code>Result</code>. The grader's comments are not on this sheet: they go to your coordinator, who passes them on to your team. A Fail isn't the end of it: your team gets up to three attempts (two retakes) per chapter, and a new session for a retake is created automatically — your coordinator will reach out to arrange it.
+<strong>7.</strong> Once graded, that same row fills in the points for each problem (<code>P 1</code> to <code>P 6</code>), the <code>Total</code> and the <code>Result</code>. The grader's comments are not on this sheet: your team reads them, with the solutions, in the Results tab of its [Family Pacing](./family-pacing.md#your-results) sheet. A Fail isn't the end of it: your team gets up to three attempts (two retakes) per chapter, and a new session for a retake is created automatically — your coordinator will reach out to arrange it.
 </div>
 </div>
 
@@ -128,7 +128,7 @@ Danh sách các bước đầu tiên, theo thứ tự, cho bất kỳ vai trò n
 4. Đến ngày thi, khi thực sự sẵn sàng bắt đầu: đăng nhập bằng **email đã đăng ký của đội** (không phải email cá nhân của phụ huynh) và chọn **"I'm ready to open my test paper."** Đây là thao tác bắt đầu tính giờ và cấp quyền mở đề thi — một, hai phút sau, kiểm tra Google Drive để thấy file đề.
 5. Cùng làm bài ở nhà, rồi quay lại đúng Form đó và chọn **"Submit my solution"** — một file PDF, không gì khác. Có thể nộp lại nếu phát hiện sai sót và vẫn còn thời gian; file mới sẽ thay cho file cũ làm bài nộp chính thức.
 6. Thông báo xác nhận của Form không bao giờ cho biết thao tác vừa bấm có thành công hay không — đây là chủ ý, không phải lỗi. Muốn biết chắc, xem dòng của đội trên bảng **Exams & Standing**: *"In progress,"* *"Submitted on time,"* hoặc một trong các thông báo khác mà mục [dành cho Phụ huynh & Học sinh](#for-parents--students) liệt kê đầy đủ.
-7. Sau khi được chấm, cùng dòng đó sẽ điền điểm từng bài (`P 1` đến `P 6`), `Total` và `Result`. Nhận xét của người chấm không nằm trên bảng này: nhận xét được gửi cho quản lý vùng, và quản lý vùng sẽ chuyển lại cho đội. Một lần Fail không phải là hết: đội được tối đa ba lần thi (hai lần thi lại) cho mỗi chương, và một buổi thi lại mới sẽ được tạo tự động — quản lý vùng sẽ liên hệ để sắp xếp.
+7. Sau khi được chấm, cùng dòng đó sẽ điền điểm từng bài (`P 1` đến `P 6`), `Total` và `Result`. Nhận xét của người chấm không nằm trên bảng này: đội đọc nhận xét, cùng lời giải, trong tab Results của bảng [Family Pacing](./family-pacing.md#your-results) của đội. Một lần Fail không phải là hết: đội được tối đa ba lần thi (hai lần thi lại) cho mỗi chương, và một buổi thi lại mới sẽ được tạo tự động — quản lý vùng sẽ liên hệ để sắp xếp.
 
 </details>
 
@@ -209,7 +209,7 @@ This is for Toan and Nghia, the two people who actually grade submissions each w
 
 <div class="tc-step">
 <div class="tc-step-text">
-<strong>2.</strong> For each submission: fill in the points and the comment for each problem, the overall comment, and <code>GradedBy</code>. Comments reach the family through its coordinator. Check <code>Done</code> only once a row is genuinely finished — a half-graded row should stay unchecked, since only <code>Done</code> rows ever get pulled in.
+<strong>2.</strong> For each submission: fill in the points and the comment for each problem, the overall comment, and <code>GradedBy</code>. Comments reach the family in the Results tab of its [Family Pacing](./family-pacing.md#your-results) sheet. Check <code>Done</code> only once a row is genuinely finished — a half-graded row should stay unchecked, since only <code>Done</code> rows ever get pulled in.
 </div>
 </div>
 
@@ -225,7 +225,7 @@ This is for Toan and Nghia, the two people who actually grade submissions each w
 Phần này dành cho thầy Toàn và thầy Nghĩa, hai người trực tiếp chấm bài mỗi tuần.
 
 1. Mỗi tuần có một bảng tính chia sẻ riêng, `MCC Grading — <số tuần ISO>`, được tạo tự động khi cần lần đầu. Bấm **MCC Tools → Grader tools → Open this week's grading spreadsheet** (trên Master Registration Spreadsheet) để lấy link trực tiếp — hoặc kiểm tra mục "Shared with me" trên Drive, hoặc tìm "MCC Grading", nếu muốn.
-2. Với mỗi bài nộp: điền điểm và nhận xét cho từng bài, nhận xét chung, và `GradedBy`. Nhận xét đến tay gia đình qua quản lý vùng. Chỉ đánh dấu `Done` khi dòng đó thực sự đã chấm xong — một dòng chấm dở nên để trống, vì chỉ những dòng `Done` mới được đưa vào hệ thống.
+2. Với mỗi bài nộp: điền điểm và nhận xét cho từng bài, nhận xét chung, và `GradedBy`. Nhận xét đến tay gia đình trong tab Results của bảng [Family Pacing](./family-pacing.md#your-results) của đội. Chỉ đánh dấu `Done` khi dòng đó thực sự đã chấm xong — một dòng chấm dở nên để trống, vì chỉ những dòng `Done` mới được đưa vào hệ thống.
 3. Sau khi đã đánh dấu `Done` các dòng của mình, tự đưa kết quả vào hệ thống được rồi — mục **MCC Tools → Grader tools → Pull weekly grading** giờ dùng được cho bất kỳ người chấm bài thật nào, không chỉ riêng thầy Nghĩa. Bấm vào đó bất cứ lúc nào sau khi đánh dấu `Done` một loạt bài; điểm, `Total` và `Result` sẽ tự động chuyển vào bảng công khai, còn nhận xét sẽ vào tab Feedback của bảng Regional Pacing, chỉ quản lý vùng và người chấm mở được. Quản lý vùng sẽ chuyển nhận xét cho các đội của mình.
 
 </details>
@@ -299,7 +299,7 @@ Quick reference for terms and column names used throughout this page and the she
 | `P 1` … `P 6` / `Total` | Points for each problem, and their sum out of 100, filled in once a grader's weekly batch is pulled in. |
 | `Result` | `Pass` (51 or above) or `Fail`, computed from `Total`. |
 | `GradedBy` / `GradedUTC` | Who graded it, and when. |
-| Comments | Not on this sheet. The grader's comments go to the Feedback tab of the Regional Pacing sheet (coordinators and graders only), and your coordinator passes them on to your team. |
+| Comments | Not on this sheet. The grader's comments go to the Feedback tab of the Regional Pacing sheet (coordinators and graders only) and to the Results tab of the team's own [Family Pacing](./family-pacing.md#your-results) sheet. |
 
 *(Coordinators: `NextExamDate`, `ExamFrequencyWeeks`, `NextChapter`, `LastExamDate`, and `Active` are covered where they're used, under "Changing a team's pace or date" and "Pausing vs. skipping" below — they live on the separate Regional Pacing sheet, not Exams & Standing.)*
 
@@ -338,7 +338,7 @@ Tài liệu tham khảo nhanh cho các thuật ngữ và tên cột dùng trong 
 | `P 1` … `P 6` / `Total` | Điểm từng bài và tổng điểm (trên 100), được điền vào khi kết quả chấm bài hàng tuần được đưa vào hệ thống. |
 | `Result` | `Pass` (từ 51 điểm trở lên) hoặc `Fail`, tính từ `Total`. |
 | `GradedBy` / `GradedUTC` | Ai chấm, và chấm lúc nào. |
-| Nhận xét | Không nằm trên bảng này. Nhận xét của người chấm được đưa vào tab Feedback của bảng Regional Pacing (chỉ quản lý vùng và người chấm xem được), và quản lý vùng sẽ chuyển lại cho đội. |
+| Nhận xét | Không nằm trên bảng này. Nhận xét của người chấm được đưa vào tab Feedback của bảng Regional Pacing (chỉ quản lý vùng và người chấm xem được) và vào tab Results của bảng [Family Pacing](./family-pacing.md#your-results) riêng của đội. |
 
 *(Dành cho quản lý vùng: `NextExamDate`, `ExamFrequencyWeeks`, `NextChapter`, `LastExamDate`, và `Active` đã được giải thích ở phần "Thay đổi nhịp độ hoặc ngày thi của một đội" và "Tạm ngưng so với bỏ qua một lần" bên dưới — các cột này nằm trên bảng Regional Pacing riêng, không phải Exams & Standing.)*
 
@@ -384,6 +384,8 @@ Nếu có gì trên dòng của mình trông không đúng — tên viết sai, 
 </details>
 
 ## For Parents & Students
+
+**Your team's own sheet.** Each team also has its own **[Family Pacing](./family-pacing.md)** sheet: there you choose the test dates and the pace, read every graded test with its comments and solutions, and find the students' Student IDs and PINs for the club's contest pages. This section is about the day of a test.
 
 ### The one Form you need
 
@@ -467,6 +469,8 @@ If you've checked both and it's still not working, contact your regional coordin
 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt — Dành cho Phụ huynh & Học sinh (click to expand)</summary>
+
+**Bảng riêng của đội.** Mỗi đội có một bảng **[Family Pacing](./family-pacing.md)** riêng: ở đó gia đình chọn ngày thi và nhịp độ, đọc mọi bài thi đã chấm cùng nhận xét và lời giải, và xem mã học sinh, mã PIN của các em cho các trang thi của câu lạc bộ. Phần này nói về ngày thi.
 
 ### Mẫu (Form) duy nhất cần dùng
 
@@ -694,8 +698,8 @@ on the row. What happens to `NextChapter` depends on the result:
 Grading comments are not on the public sheet. They go to the
 **Feedback** tab of the Regional Pacing sheet (one row per test, with
 the comment for each problem and the overall comment), which only
-coordinators and graders can open. Please pass them on to the students
-and parents of your own teams.
+coordinators and graders can open. The family reads the same comments
+in the Results tab of its own [Family Pacing](./family-pacing.md#your-results) sheet.
 
 ### A new Standings tab shows progress at a glance
 
@@ -723,7 +727,7 @@ This is turned off by default — click it and you may see *"Self-service reset 
 
 ### Changing a team's pace or date
 
-Two fields, two separate effects:
+**Families now do this themselves** in their [Family Pacing](./family-pacing.md#choosing-your-test-date-and-pace) sheet, and a family's change overrides yours: check the Family Changes tab of Regional Pacing before changing a date a family has chosen. Edit Regional Pacing only when a family asks you to. Two fields, two separate effects:
 
 * **`ExamFrequencyWeeks`** only affects tests *after* the next one — it's the cadence going forward.
 * **`NextExamDate`** is the literal next test date, and you can move it freely — **right up until it locks** (inside the one-week window and a test occurrence has been created for it). After that, editing `NextExamDate` no longer moves that specific, already-locked test.
@@ -800,7 +804,7 @@ Khi một kết quả bài thi được ghi nhận — thầy Toàn/thầy Nghĩ
 * **Không đạt, còn lượt thi lại** — `NextChapter` giữ nguyên, và một buổi thi mới cho CÙNG chương đó (lần thi kế tiếp) được tạo tự động. Dòng của đội trên bảng Exams & Standing sẽ hiện thông báo dạng *"Not passed — Attempt 1 of 3. Contact your coordinator to schedule a retake"* — đây là dấu hiệu để quản lý vùng chủ động liên hệ gia đình; hệ thống không tự gửi email cho ai cả. Mỗi chương, một đội được tối đa ba lần thi (hai lần thi lại).
 * **Không đạt, ở lần thi thứ 3 (cuối cùng)** — `NextChapter` giữ nguyên và không có buổi thi lại nào được tạo thêm. Dòng của đội sẽ hiện *"...This chapter needs your coordinator's decision"* — từ đây là quyết định của quản lý vùng: cho thi lại chương đó bằng tay, vẫn cho đội tiến lên, hay tùy theo hoàn cảnh gia đình. Hệ thống cố tình không tự đoán.
 
-Nhận xét của người chấm không nằm trên bảng công khai. Nhận xét được đưa vào tab **Feedback** của bảng Regional Pacing (mỗi bài thi một dòng, có nhận xét từng bài và nhận xét chung), chỉ quản lý vùng và người chấm mở được. Quản lý vùng xin chuyển nhận xét cho học sinh và phụ huynh của các đội mình phụ trách.
+Nhận xét của người chấm không nằm trên bảng công khai. Nhận xét được đưa vào tab **Feedback** của bảng Regional Pacing (mỗi bài thi một dòng, có nhận xét từng bài và nhận xét chung), chỉ quản lý vùng và người chấm mở được. Gia đình đọc chính các nhận xét đó trong tab Results của bảng [Family Pacing](./family-pacing.md#your-results) của đội.
 
 ### Tab Standings mới — nhìn nhanh tiến độ tất cả các đội
 
@@ -822,7 +826,7 @@ Tính năng này mặc định đang tắt — bấm vào có thể thấy *"Sel
 
 ### Thay đổi nhịp độ hoặc ngày thi của một đội
 
-Hai cột, hai tác dụng riêng biệt:
+**Giờ đây gia đình tự làm việc này** trong bảng [Family Pacing](./family-pacing.md#choosing-your-test-date-and-pace) của đội, và thay đổi của gia đình được ưu tiên hơn của quản lý vùng: xem tab Family Changes của Regional Pacing trước khi đổi một ngày gia đình đã chọn. Chỉ sửa Regional Pacing khi gia đình nhờ. Hai cột, hai tác dụng riêng biệt:
 
 * **`ExamFrequencyWeeks`** chỉ ảnh hưởng đến các bài thi *sau* bài kế tiếp — đây là nhịp độ về sau.
 * **`NextExamDate`** là ngày thi kế tiếp thật, có thể thay đổi tự do — **cho đến khi bị khóa** (vào trong tuần cuối và buổi thi đã được tạo). Sau đó, sửa `NextExamDate` không còn ảnh hưởng đến buổi thi cụ thể đã bị khóa đó nữa.

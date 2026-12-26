@@ -6,6 +6,8 @@ title: Programs
 
 MCC runs four team training tracks, **T1 to T4**. Every track uses the same rhythm and the same test structure; what changes is the difficulty of the material and the length of the test.
 
+**Younger students** (usually Grades 4–6) who are not yet ready for T1 start with **[First Taste (T0)](./first-taste.md)**, the club's new step before T1, with its own book and a test for every chapter. It starts in semester 2, in 2027.
+
 **Questions?** The [Q&A](./qa.md) answers the questions parents, students and coordinators ask most often, in English and Vietnamese.
 
 <div class="cards" markdown="0">
@@ -41,7 +43,7 @@ MCC runs four team training tracks, **T1 to T4**. Every track uses the same rhyt
 </div>
 
 <div class="note" markdown="1">
-**This programme is not for absolute beginners.** LPS VI and LPS VII assume a student has already worked through Beast Academy or the Art of Problem Solving Introductory series. A student who is far from that footing will find the material exhausting rather than rewarding, and will make faster progress by building the foundation first. Screening honestly at the door is how we protect both the student and the family from that.
+**This programme is not for absolute beginners.** LPS VI and LPS VII assume a student has already worked through Beast Academy or the Art of Problem Solving Introductory series. A student who is far from that footing will find the material exhausting rather than rewarding, and will make faster progress by building the foundation first. Screening honestly at the door is how we protect both the student and the family from that. For a younger student, [First Taste (T0)](./first-taste.md) is that foundation.
 </div>
 
 ## The school year
@@ -56,16 +58,16 @@ Every track runs on the same **weekly study rhythm**: study the chapter, work th
 
 Testing runs on its own schedule, separate from the study rhythm above — see [Choose your own testing pace](#choose-your-own-testing-pace) below for how a team's pace is set.
 
-**Taking a test is now fully automated, start to finish.** Each team's next test date is computed automatically from its chosen pace and updates itself the moment the previous test is graded, so nobody has to remember to book one. When a test is due, a student opens the club's one permanent **Test Paper Open/Submit Form**, signs in with the email their team registered with, and chooses "I'm ready to open my test paper." The system checks that a test really is due, then grants the team time-boxed access directly to that test's paper — no coordinator has to send anything by hand. The team works the paper together at home, then returns to the same form to submit their solution; access to the paper closes automatically the moment they do (or once the time limit and its grace period run out, whichever comes first). If a test isn't passed, a retake is scheduled automatically too — a genuinely different paper on the same chapter, up to two retakes, three attempts in total — so a fail is never something a family has to chase down on its own.
+**Taking a test is now fully automated, start to finish.** Each team's next test date is computed automatically from its chosen pace and updates itself the moment the previous test is graded, so nobody has to remember to book one. The family sees that date, and can move it, in the team's own **[Family Pacing](./family-pacing.md)** sheet. When a test is due, a student opens the club's one permanent **Test Paper Open/Submit Form**, signs in with the email their team registered with, and chooses "I'm ready to open my test paper." The system checks that a test really is due, then grants the team time-boxed access directly to that test's paper — no coordinator has to send anything by hand. The team works the paper together at home, then returns to the same form to submit their solution; access to the paper closes automatically the moment they do (or once the time limit and its grace period run out, whichever comes first). If a test isn't passed, a retake is scheduled automatically too — a genuinely different paper on the same chapter, up to two retakes, three attempts in total — so a fail is never something a family has to chase down on its own.
 
 See [Current Standings](./current-standings.md#for-parents--students) for the form's link and exactly how it works, and [Grading](#grading) below for what happens after a test is submitted.
 
 ## Choose your own testing pace
 
-Learning without testing does not stick. Each family chooses how often their team sits a test — weekly, every two weeks, or every three weeks — and can change that choice during the year by asking their regional coordinator. See [Tests](./tests.md#choosing-your-pace) for the full options and the thinking behind them.
+Learning without testing does not stick. Each family chooses how often their team sits a test — weekly, every two weeks, or every three weeks — and can change that choice, and the date of the next test, at any time in the team's own **[Family Pacing](./family-pacing.md)** sheet, without e-mailing anyone. See [Tests](./tests.md#choosing-your-pace) for the full options and the thinking behind them.
 
 <div class="note" markdown="1">
-**How registration and testing work.** Each family registers its chosen level and testing pace with its **regional coordinator** (see [Organization](./organization.md) for who that is), who enters it into the system. From there everything described above runs on its own: the system schedules the next test from the pace on file, opens and closes access to the paper, and records when the team started and submitted. The assigned teacher grades the submission and results are published (see [Grading](#grading) below); your regional coordinator can see your team's status at any time and will follow up if something looks off.
+**How registration and testing work.** After the entrance test, the **regional coordinator** (see [Organization](./organization.md) for who that is) enters the team's level into the system, and the team gets its own **[Family Pacing](./family-pacing.md)** sheet. There the family chooses the testing pace and the test dates, reads every graded test with its comments, and finds the students' Student IDs and PINs for the club's contest pages. From there everything described above runs on its own: the system schedules the next test from the pace on file, opens and closes access to the paper, and records when the team started and submitted. The assigned teacher grades the submission and results are published (see [Grading](#grading) below); your regional coordinator can see your team's status at any time and will follow up if something looks off.
 </div>
 
 ## Grading

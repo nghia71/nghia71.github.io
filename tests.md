@@ -196,7 +196,7 @@ Những kết quả thi học kỳ xuất sắc nhất sẽ có giải.
 
 ## Choosing your pace
 
-Each family chooses how often their team tests, and may change the choice during the year:
+Each family chooses how often their team tests, and may change the choice at any time in the team's **[Family Pacing](./family-pacing.md)** sheet:
 
 * **Weekly** — the fastest pace. Exercises are not submitted; the test carries the load.
 * **Every two weeks** — the standard pace, matching the study cycle.
@@ -204,10 +204,10 @@ Each family chooses how often their team tests, and may change the choice during
 
 There are no extra tests: a team moves on by passing each chapter test, and a failed test is retaken (up to two retakes per chapter).
 
-The aim is that a student who can go fast is not held back, and a student who needs to go slowly knows precisely why. Both need their regional coordinator's support to work.
+The aim is that a student who can go fast is not held back, and a student who needs to go slowly knows precisely why. Both still need the regional coordinator's support to work.
 
 <div class="note" markdown="1">
-**Finalised.** Each family registers its chosen level and testing pace with its **regional coordinator**; see [Programs](./programs.md#grading) for the full registration and grading workflow, and [Organization](./organization.md) for who to contact.
+**In your Family Pacing sheet.** The family sets the pace (every 1, 2 or 3 weeks) and the date of the next test in the two yellow cells of the Pacing tab; the change is applied within the hour. See [Family Pacing](./family-pacing.md#choosing-your-test-date-and-pace) for when a date is not accepted, [Programs](./programs.md#grading) for the grading workflow, and [Organization](./organization.md) for who to contact.
 </div>
 
 ## Submitting work
@@ -230,7 +230,7 @@ All assignments and tests are graded with comments — briefly on assignments, i
 
 **Results are published on the site rather than emailed.** Every graded test appears on the [Current Standings](./current-standings.md#team-standings) page — the points, pass or fail, and each team's progress through the chapters — for everyone to see. That is a real change and worth being direct about: a team that is struggling will see it, and so will everyone else. The reason for doing it anyway is that a mark in an inbox tells you almost nothing, while a page you can return to shows a team where it stands among its peers and, more importantly, how it has moved over time. Knowing your child's actual position — rather than the one you hope for — is what makes it possible to help them.
 
-**The written evaluation of each paper is private to the team.** It says what each problem was testing, what went wrong and why, and how to fix it. Every team at a level sits the same paper at a different time, so an evaluation is never made public: it goes to the students and parents of that team only, through their coordinator.
+**The written evaluation of each paper is private to the team.** It says what each problem was testing, what went wrong and why, and how to fix it. Every team at a level sits the same paper at a different time, so an evaluation is never made public: it goes to the students and parents of that team only, in the **Results** tab of their [Family Pacing](./family-pacing.md#your-results) sheet.
 
 Selected teams present their solutions as part of the club's Sunday session (see [Programs](./programs.md#the-weekly-sunday-session)), or send a recording if both members are away.
 
