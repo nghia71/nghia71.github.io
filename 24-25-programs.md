@@ -22,7 +22,7 @@ Important links (note that you have to be a registered member of our club in ord
 
 ## [2024-2025 Team Standings](./24-25-team-standings.md)
 
-## [2024-2025 Club Operation Organizers](#b-club-operation-organizers)
+## 2024-2025 Club Operation Organizers
 
 1. The group representative (FR) was the first contact for any question about the club, and for families willing to volunteer.
 

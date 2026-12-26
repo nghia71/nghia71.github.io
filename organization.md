@@ -19,6 +19,7 @@ Because MCC families are spread across many time zones, the Parents' Association
 | France (FR) | Ms. Thoa | [thoamai.nguyen84@gmail.com](mailto:thoamai.nguyen84@gmail.com) |
 | US / Canada, East Coast (EC) | Mr. Son | [sonhho@gmail.com](mailto:sonhho@gmail.com) |
 | US / Canada, West Coast (WC) | Ms. Ngoc Anh | [tranngocanh0910@gmail.com](mailto:tranngocanh0910@gmail.com) |
+| [First Taste (T0)](./first-taste.md), all regions | Mr. Nam | [hainam@gmail.com](mailto:hainam@gmail.com) |
 
 **Please contact your own regional coordinator first** for questions about schedules or test registration, rather than writing directly to Mr. Nghia or Mr. Toan. For a question about a grade, write to your coordinator or to the teacher who graded the test, whichever you prefer.
 
@@ -32,10 +33,10 @@ See [Programs](./programs.md#grading) for the full registration and grading work
 
 ## The Sunday session
 
-Sunday is the club's one shared session for everyone, regardless of each team's own testing pace. It runs on a two-week cycle:
+Sunday is the club's one shared session for everyone, regardless of each team's own testing pace. The dates are in the [Calendar](./calendar.md).
 
 * **Math Sunday:** a lecture on a math topic or on the recent test solutions. Students who solved a problem perfectly may present their own solution.
-* **Coding Sunday, the week after:** the TOML coding contest (see [TOML](./toml.html)).
+* **Coding Sunday:** in the first semester only; the [TOML](./toml.html) coding contests ended on 29 November 2026. From January the club runs [Purple Comet training](./purple-comet-training) instead.
 
 Official solutions are recorded and posted to the club's YouTube channel, so no one is locked out by time zone.
 
@@ -62,6 +63,7 @@ Vì học sinh MCC ở nhiều múi giờ khác nhau, Hội PH được chia th�
 | Pháp (FR) | Cô Thoa | [thoamai.nguyen84@gmail.com](mailto:thoamai.nguyen84@gmail.com) |
 | Bờ Đông Mỹ/Canada (EC) | Anh Sơn | [sonhho@gmail.com](mailto:sonhho@gmail.com) |
 | Bờ Tây Mỹ/Canada (WC) | Cô Ngọc Anh | [tranngocanh0910@gmail.com](mailto:tranngocanh0910@gmail.com) |
+| [First Taste (T0)](./first-taste.md), mọi khu vực | Mr. Nam | [hainam@gmail.com](mailto:hainam@gmail.com) |
 
 **Xin liên hệ đúng người phụ trách khu vực của gia đình mình trước tiên** cho các câu hỏi về lịch học và đăng ký thi, thay vì liên hệ trực tiếp với Thầy Nghĩa hoặc Anh Toàn. Nếu có thắc mắc về điểm, gia đình có thể viết cho người phụ trách khu vực hoặc cho thầy đã chấm bài, tùy ý.
 
@@ -75,10 +77,10 @@ Xem [Programs](./programs.md#grading) để biết đầy đủ quy trình đăn
 
 ## Sinh hoạt Chủ nhật
 
-Chủ nhật là buổi sinh hoạt chung duy nhất cho toàn câu lạc bộ, không phụ thuộc vào nhịp độ kiểm tra riêng của từng đội. Sinh hoạt theo chu kỳ hai tuần:
+Chủ nhật là buổi sinh hoạt chung duy nhất cho toàn câu lạc bộ, không phụ thuộc vào nhịp độ kiểm tra riêng của từng đội. Xem các ngày trong [Lịch câu lạc bộ](./calendar.md).
 
 * **Chủ nhật Toán:** giảng một chuyên đề toán học hoặc lời giải các bài thi gần đây. Học sinh có lời giải đạt điểm tối đa có thể tự trình bày lời giải của mình.
-* **Chủ nhật Lập trình, tuần kế tiếp:** cuộc thi lập trình TOML (xem [TOML](./toml.html)).
+* **Chủ nhật Lập trình:** chỉ có trong học kỳ 1; các cuộc thi lập trình [TOML](./toml.html) đã kết thúc ngày 29/11/2026. Từ tháng 1, câu lạc bộ chuyển sang [luyện thi Purple Comet](./purple-comet-training).
 
 Lời giải chính thức được quay video và đăng lên kênh YouTube của câu lạc bộ, để không ai bị giới hạn bởi múi giờ.
 

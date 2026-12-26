@@ -4,13 +4,20 @@ title: Programs
 
 # Programs
 
-MCC runs four team training tracks, **T1 to T4**. Every track uses the same rhythm and the same test structure; what changes is the difficulty of the material and the length of the test.
+MCC has five levels, **T0 to T4**. **T1 to T4** are team training tracks with the same rhythm and the same test structure; what changes is the difficulty of the material and the length of the test.
 
-**Younger students** (usually Grades 4–6) who are not yet ready for T1 start with **[First Taste (T0)](./first-taste.md)**, the club's new step before T1, with its own book and a test for every chapter. It starts in the week of 4–10 January 2027; please register by 31 December 2026.
+**Younger students** (usually Grades 4–6) who are not yet ready for T1 start with **[First Taste (T0)](./first-taste.md)**. There each student works alone, with a test after every chapter and an exam after every part of the book. It has its own rules, on [its own page](./first-taste.md); the rest of this page is about T1–T4. First Taste starts in the week of 4–10 January 2027; please register by 31 December 2026.
 
 **Questions?** The [Q&A](./qa.md) answers the questions parents, students and coordinators ask most often, in English and Vietnamese.
 
-<div class="cards" markdown="0">
+<div class="cards five" markdown="0">
+
+  <div class="card">
+    <span class="tag">New · Grades 4–6</span>
+    <h3><a href="./first-taste">T0 — First Taste</a></h3>
+    <p>The step before T1: one tool in every chapter for starting a problem, and first written solutions.</p>
+    <p><strong>Textbook:</strong> Your First Taste of Problem Solving<br><strong>Pace:</strong> 1 to 3 years<br><strong>Test:</strong> 4 problems, 60 min</p>
+  </div>
 
   <div class="card">
     <span class="tag">Entry</span>

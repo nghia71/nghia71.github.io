@@ -25,7 +25,7 @@ We teach problem solving, not formulas. Our students learn to read a problem car
 
 <div class="note" markdown="1">
 
-The 2026-2027 school year began on **8 September 2026**, and **new members can join at any point during the school year**. Each team follows its own personalised pace through the curriculum, with **[LPS VI and LPS VII](./books.md)** as the two textbooks, so a team that joins mid-year simply starts at Chapter 1.
+The 2026-2027 school year began on **8 September 2026**, and **new members can join at any point during the school year**. Each team follows its own personalised pace through the curriculum, with **[its own textbook](./books.md)** for each level, so a team that joins mid-year simply starts at Chapter 1. **Younger students (Grades 4–6)** start with the new program **[First Taste (T0)](./first-taste.md)**.
 
 Day-to-day organisation — team assignments, regional contacts, the testing workflow, and the Sunday session — is run by the **Parents' Association**, under Ms. Minh Thu.
 
@@ -37,7 +37,7 @@ Day-to-day organisation — team assignments, regional contacts, the testing wor
 
 <div class="vn" markdown="1">
 
-**📣 MCC nhận thành viên mới quanh năm.** Năm học 2026-2027 đã khai giảng ngày **8 tháng 9 năm 2026**, và **các em có thể tham gia vào bất kỳ thời điểm nào trong năm học**. Mỗi đội học theo nhịp độ cá nhân hóa riêng qua bộ giáo trình **[LPS VI và LPS VII](./books.md)**, nên một đội vào giữa năm chỉ đơn giản bắt đầu từ chương 1.
+**📣 MCC nhận thành viên mới quanh năm.** Năm học 2026-2027 đã khai giảng ngày **8 tháng 9 năm 2026**, và **các em có thể tham gia vào bất kỳ thời điểm nào trong năm học**. Mỗi đội học theo nhịp độ cá nhân hóa riêng với **[giáo trình riêng](./books.md)** cho từng level, nên một đội vào giữa năm chỉ đơn giản bắt đầu từ chương 1. **Các em nhỏ hơn (lớp 4–6)** bắt đầu với chương trình mới **[First Taste (T0)](./first-taste.md)**.
 
 Việc tổ chức hằng ngày — phân đội, đầu mối liên lạc theo khu vực, quy trình đăng ký học/thi, và buổi sinh hoạt Chủ nhật — do **Hội Phụ huynh** phụ trách, dưới sự điều phối của Cô Minh Thu.
 
@@ -101,11 +101,18 @@ MS ONE and MS TWO both scored a perfect 20/20 and HS ONE a perfect 30/30, each t
 [The 2026 teams and student profiles](./purple-comet-2026.md){: .btn}
 [Our results since 2019](./history.md){: .btn .secondary}
 
-## The four training tracks
+## The five training levels
 
-Students work in pairs, moving through the curriculum at their own pace: study a chapter, submit a team assignment, review the official solutions, then sit a team test — as often as weekly, or as seldom as once every three weeks. Every track follows the same rhythm; what changes is the difficulty and the length of the test.
+The club has five levels, **T0 to T4**. In T0 each student works alone; from T1 on, students work in pairs. All move through the curriculum at their own pace. In T1–T4 that means: study a chapter, submit a team assignment, review the official solutions, then sit a team test — as often as weekly, or as seldom as once every three weeks. What changes from T1 to T4 is the difficulty and the length of the test.
 
-<div class="cards" markdown="0">
+<div class="cards five" markdown="0">
+
+  <div class="card">
+    <span class="tag">New · Grades 4–6</span>
+    <h3><a href="./first-taste">T0 — First Taste</a></h3>
+    <p>The step before T1, for younger students who like puzzles. One tool in every chapter for starting a problem, and first written solutions.</p>
+    <p><strong>Your First Taste of Problem Solving</strong> · 1 to 3 years · 60-minute tests</p>
+  </div>
 
   <div class="card">
     <span class="tag">Entry</span>
@@ -139,10 +146,12 @@ Students work in pairs, moving through the curriculum at their own pace: study a
 
 ## The curriculum
 
+One book for each stage: *Your First Taste* for T0, LPS VI for T1 and T2, LPS VII for T3 and T4. Free sample chapters of every book are on the [Books](./books.md) page.
+
 <div class="cards" markdown="0">
 
   <div class="card">
-    <span class="tag">New · Grades 4–6</span>
+    <span class="tag">New · T0</span>
     <a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover" src="./img/first-taste-cover.jpg?v=2" alt="Your First Taste of Problem Solving"></a>
     <h3>Your First Taste of Problem Solving</h3>
     <p>32 chapters in 4 parts, <strong>503 problems</strong>, 32 games for two and 4 adventures. 326 pages, A4. The textbook for First Taste (T0).</p>
@@ -150,7 +159,15 @@ Students work in pairs, moving through the curriculum at their own pace: study a
   </div>
 
   <div class="card">
-    <span class="tag">Middle School</span>
+    <span class="tag">Starting out</span>
+    <a href="./books"><img class="cover" src="./img/100-en-cover.jpg" alt="100 Math Problems for Absolute Beginners"></a>
+    <h3>100 Math Problems for Absolute Beginners</h3>
+    <p>50 chapters, each with 2 worked examples and 3 exercises. To read at home before LPS VI, for students who are just starting. English and Vietnamese editions.</p>
+    <p><a href="./books#100-problems">Details and ordering →</a></p>
+  </div>
+
+  <div class="card">
+    <span class="tag">Middle School · T1–T2</span>
     <a href="https://www.lulu.com/shop/nghia-doan/learning-problem-solving-vi/hardcover/product-m2ezqjj.html"><img class="cover" src="./img/lps6-cover.jpg" alt="Learning Problem Solving VI"></a>
     <h3>LPS VI — From Foundations to Insight</h3>
     <p>54 chapters in 5 parts, 217 themed sections, <strong>1,395 problems</strong> — 998 worked examples and 397 exercises. 672 pages, A4. The textbook for T1 and T2.</p>
@@ -158,33 +175,50 @@ Students work in pairs, moving through the curriculum at their own pace: study a
   </div>
 
   <div class="card">
-    <span class="tag">High School</span>
+    <span class="tag">High School · T3–T4</span>
     <a href="https://www.lulu.com/shop/nghia-doan/learning-problem-solving-vii/hardcover/product-2mnpyy4.html"><img class="cover" src="./img/lps7-cover.jpg" alt="Learning Problem Solving VII"></a>
     <h3>LPS VII — From Insight to Mastery</h3>
     <p>55 chapters in 5 parts, 216 themed sections, <strong>1,326 problems</strong> — 922 worked examples and 404 exercises. 648 pages, A4. The textbook for T3 and T4.</p>
     <p><a href="https://www.lulu.com/shop/nghia-doan/learning-problem-solving-vii/hardcover/product-2mnpyy4.html">Order from Lulu →</a></p>
   </div>
 
+</div>
+
+## Testing
+
+Learning without testing does not stick, so every chapter of the textbooks has its own test. Each family chooses the pace.
+
+<div class="cards three" markdown="0">
+
   <div class="card">
-    <span class="tag">Starting out</span>
-    <a href="./books"><img class="cover" src="./img/100-en-cover.jpg" alt="100 Math Problems for Absolute Beginners"></a>
-    <h3>100 Math Problems for Absolute Beginners</h3>
-    <p>Not the course book — the one that comes before it. For students just starting, or with the club a year or less. English and Vietnamese editions.</p>
-    <p><a href="./books">Details and ordering →</a></p>
+    <span class="tag">After every chapter</span>
+    <h3>Chapter tests</h3>
+    <p><strong>T0:</strong> each student alone, 4 problems, 60 minutes.<br>
+       <strong>T1–T4:</strong> in teams of two, 6 problems, 90 to 180 minutes.<br>
+       Always 100 points; the pass mark is 51.</p>
+    <p><a href="./tests">How testing works →</a></p>
   </div>
 
   <div class="card">
-    <span class="tag">Tests</span>
-    <h3>Tests</h3>
-    <p>226 papers and over 1,350 problems across four levels — and, at the end of the year, the yearbook the students write with us.</p>
-    <p><a href="./tests">How testing works →</a></p>
+    <span class="tag">The big exams</span>
+    <h3>Part exams and semester exams</h3>
+    <p><strong>T0:</strong> an exam after each of the four parts of the book.<br>
+       <strong>T1–T4:</strong> the semester exam, the club&rsquo;s internal olympiad.</p>
+    <p><a href="./first-taste">T0 exams →</a> &nbsp; <a href="./tests#the-semester-exam">Semester exam →</a></p>
+  </div>
+
+  <div class="card">
+    <span class="tag">The papers</span>
+    <h3>Exam volume and yearbook</h3>
+    <p><strong>226 papers and over 1,350 problems</strong> for T1–T4, and at the end of the year the yearbook, which the students write with us.</p>
+    <p><a href="./tests#the-yearbook">The yearbook →</a></p>
   </div>
 
 </div>
 
-## The Coding Programme
+## The coding programme
 
-**[TOML](./toml.html)** is now the home of the club's coding programme, open to Middle School and High School students alike: three problems a week at your level, solved and submitted online with feedback on each one, plus a coding contest every other Sunday, alternating with the Math Sunday session.
+**[TOML](./toml.html)**, the club's coding programme, ran in the first semester and ended with its fifth contest on 29 November 2026. Everything stays online for you to use: the lessons, the Toolkit, the videos, and the contest papers with their solutions. From January the club runs [Purple Comet training](/purple-comet-training) instead.
 
 ## The club in 2026-2027
 
@@ -216,20 +250,24 @@ Find your regional contact on the **[Organization](./organization.md)** page.
 
 ## How to join
 
-**You can join at any time during the school year (September to June).** Form a team of two, then write to the Parents' Association — your regional coordinator, or anyone you already know: [Ms. Minh Thu](mailto:tpham151st@gmail.com), [Ms. Ha](mailto:halai2709@gmail.com), [Ms. Thoa](mailto:thoamai.nguyen84@gmail.com), [Mr. Son](mailto:sonhho@gmail.com), or [Ms. Ngoc Anh](mailto:tranngocanh0910@gmail.com). An entrance test is prepared for you when your registration arrives. You can also join the [MCC mailing list](https://groups.google.com/g/mcc-school-year-2026-2027).
+**For First Taste (T0, Grades 4–6)**, please write to its coordinator, [Mr. Nam](mailto:hainam@gmail.com); no team is needed. Registration for the start in January closes on 31 December 2026.
+
+**For T1–T4, you can join at any time during the school year (September to June).** Form a team of two, then write to the Parents' Association — your regional coordinator, or anyone you already know: [Ms. Minh Thu](mailto:tpham151st@gmail.com), [Ms. Ha](mailto:halai2709@gmail.com), [Ms. Thoa](mailto:thoamai.nguyen84@gmail.com), [Mr. Son](mailto:sonhho@gmail.com), or [Ms. Ngoc Anh](mailto:tranngocanh0910@gmail.com). An entrance test is prepared for you when your registration arrives. You can also join the [MCC mailing list](https://groups.google.com/g/mcc-school-year-2026-2027).
 
 [How to join](./register.md){: .btn}
 
-*Muốn tham gia?* Các em có thể tham gia vào bất kỳ thời điểm nào trong năm học (tháng 9 đến tháng 6). Lập đội hai người, rồi liên hệ Hội Phụ huynh — người phụ trách khu vực, hoặc bất kỳ ai gia đình quen: [Cô Minh Thu](mailto:tpham151st@gmail.com), [Cô Hà](mailto:halai2709@gmail.com), [Cô Thoa](mailto:thoamai.nguyen84@gmail.com), [Anh Sơn](mailto:sonhho@gmail.com), [Cô Ngọc Anh](mailto:tranngocanh0910@gmail.com). Đề thi đầu vào sẽ được soạn khi nhận được đăng ký. Có thể tham gia thêm [Danh sách thư MCC](https://groups.google.com/g/mcc-school-year-2026-2027).
+*Muốn tham gia?* **First Taste (T0, lớp 4–6):** xin liên hệ điều phối viên [Mr. Nam](mailto:hainam@gmail.com), không cần lập đội; hạn đăng ký cho đợt tháng 1 là 31/12/2026. **T1–T4:** các em có thể tham gia vào bất kỳ thời điểm nào trong năm học (tháng 9 đến tháng 6). Lập đội hai người, rồi liên hệ Hội Phụ huynh — người phụ trách khu vực, hoặc bất kỳ ai gia đình quen: [Cô Minh Thu](mailto:tpham151st@gmail.com), [Cô Hà](mailto:halai2709@gmail.com), [Cô Thoa](mailto:thoamai.nguyen84@gmail.com), [Anh Sơn](mailto:sonhho@gmail.com), [Cô Ngọc Anh](mailto:tranngocanh0910@gmail.com). Đề thi đầu vào sẽ được soạn khi nhận được đăng ký. Có thể tham gia thêm [Danh sách thư MCC](https://groups.google.com/g/mcc-school-year-2026-2027).
 
 ## Everything else
 
 * [**Organization**](./organization.md) — the Parents' Association, regional contacts, and how the year is run.
 * [**Programs**](./programs.md) — how the year works, entrance and reassessment, the calendar, awards.
-* [**Books**](./books.md) — the full curriculum and how to order it.
+* [**First Taste (T0)**](./first-taste.md) — the new program for Grades 4–6: the book, the pace, the tests and how to join.
+* [**Books**](./books.md) — the full curriculum, free sample chapters and how to order.
 * [**Video Lectures**](./video-lectures.md) — one recorded lecture per chapter of LPS VI and LPS VII, for club members.
 * [**Tests**](./tests.md) — the test format, submission rules, grading, and the yearbook.
 * [**Purple Comet training**](/purple-comet-training) — the trial, the evaluation rounds and the team weeks for Purple Comet 2027.
+* [**Contests**](/contests) — problems of the 2026 math contests around the world, with the club's own solutions.
 * [**Purple Comet 2026**](./purple-comet-2026.md) — teams, results, and student profiles.
 * [**Competition history**](./history.md) — our Purple Comet results, 2019 to 2026.
 * [**Join MCC**](./register.md) — how to join at any time during the school year, and who to write to.

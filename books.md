@@ -225,7 +225,7 @@ Khi đặt xin nhắn cho câu lạc bộ — nếu có mã giảm giá chúng t
 
 ## 4. The tests and the yearbook
 
-Every chapter closes with its own test, and those tests are collected into the third book of the set — **226 papers and over 1,350 problems**, across all four levels. At the end of the year comes the yearbook, written together with the students.
+Every chapter of LPS VI and VII closes with its own test, and those tests are collected into the third book of the set — **226 papers and over 1,350 problems** for T1–T4. At the end of the year comes the yearbook, written together with the students.
 
 [How testing works, and what goes in the yearbook →](./tests.md)
 
