@@ -37,12 +37,19 @@
       {% for item in site.nav %}
         {% if item.children %}
           {% assign group_active = false %}
-          {% for c in item.children %}{% assign cu = c.url | remove: '.html' %}{% if cu == here %}{% assign group_active = true %}{% endif %}{% endfor %}
+          {% for c in item.children %}{% if c.url %}{% assign cu = c.url | remove: '.html' %}{% if cu == here %}{% assign group_active = true %}{% endif %}{% endif %}{% for r in c.row %}{% if r.url == here %}{% assign group_active = true %}{% endif %}{% endfor %}{% endfor %}
           <div class="nav-group{% if group_active %} active{% endif %}">
             <button type="button" class="nav-group-btn" aria-expanded="false">{{ item.title }}</button>
             <div class="nav-menu">
-              {% for c in item.children %}{% assign cu = c.url | remove: '.html' %}
+              {% for c in item.children %}
+                {% if c.heading %}
+                <div class="nav-heading">{{ c.heading }}</div>
+                {% elsif c.row %}
+                <div class="nav-row">{% for r in c.row %}<a href="{{ r.url | relative_url }}" aria-label="{{ r.label }}" title="{{ r.label }}"{% if r.url == here %} class="active" aria-current="page"{% endif %}>{{ r.title }}</a>{% endfor %}</div>
+                {% else %}
+                {% assign cu = c.url | remove: '.html' %}
                 <a href="{{ c.url | relative_url }}"{% if cu == here %} class="active" aria-current="page"{% endif %}>{{ c.title }}</a>
+                {% endif %}
               {% endfor %}
             </div>
           </div>

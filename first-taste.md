@@ -11,7 +11,7 @@ description: First Taste is the club's new T0 program for students in Grades 4�
 <img src="./img/first-taste-cast.jpg" alt="Mai, Leo, Zara and three dragons from the book" style="display:block;width:100%;max-width:760px;margin:1em auto">
 
 <a class="btn" href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html">Order the book from Lulu</a>
-<a class="btn secondary" href="./first-taste-book/sample-chapters-1-3.pdf">Read the forewords and Chapters 1–3 (PDF)</a>
+<a class="btn secondary" href="./first-taste-book/sample-chapters-1-3.pdf?v=2">Read the forewords and Chapters 1–3 (PDF)</a>
 <a class="btn secondary" href="mailto:hainam@gmail.com?subject=First%20Taste%20(T0)">Write to Mr. Nam</a>
 
 <div class="note" markdown="1">
@@ -32,7 +32,7 @@ Students also learn to **write a solution**. A correct answer is a good beginnin
 
 ## The book
 
-<a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover-inline" src="./img/first-taste-cover.jpg" alt="Your First Taste of Problem Solving"></a>
+<a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover-inline" src="./img/first-taste-cover.jpg?v=2" alt="Your First Taste of Problem Solving"></a>
 
 ***Your First Taste of Problem Solving*** by Nghia Doan **is out now**. Three friends, Mai, Leo and Zara, live on an island with dragons, knights and a very slow tortoise, and they get into one problem after another. The forewords for students and parents are in English and in Vietnamese; the book itself is in English.
 
@@ -112,7 +112,7 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 
 ## How to join
 
-1. **Read the first three chapters** with your child: [forewords and Chapters 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf). Let your child try one or two problems.
+1. **Read the first three chapters** with your child: [forewords and Chapters 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf?v=2). Let your child try one or two problems.
 2. **Write to Mr. Nam**, the coordinator of First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Tell him your child's grade, your country, and what your child likes in mathematics.
 3. **Create a Google account for your child**, if there is none yet. Every student opens the tests and hands in the solutions with their own account, so a parent's account can't be used.
 4. **Get the book.** Every student needs *Your First Taste of Problem Solving*, because the whole program follows it. You can [order it from Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html).
@@ -123,7 +123,7 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 
 **First Taste** là chương trình mới của câu lạc bộ, dành cho các em **lớp 4–6** thích câu đố và muốn học cách giải toán. Đây là bước chuẩn bị trước [T1](./t1.md). Các em không cần kinh nghiệm thi toán; điều quan trọng là em làm được gì, không phải em học lớp mấy.
 
-**Cuốn sách.** *Your First Taste of Problem Solving* của Nghia Doan **đã phát hành**: 32 chương trong bốn phần, 503 bài toán, 326 trang A4, bìa cứng bọc vải, in màu. Mỗi chương dạy **một công cụ**, với một câu chuyện, bốn ví dụ có hình, bốn bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; cuối mỗi phần có một cuộc phiêu lưu. Sách và bài kiểm tra bằng tiếng Anh; lời nói đầu cho học sinh và phụ huynh có cả tiếng Việt. [Đặt sách từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html). Gia đình có thể đọc thử [lời nói đầu và Chương 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf).
+**Cuốn sách.** *Your First Taste of Problem Solving* của Nghia Doan **đã phát hành**: 32 chương trong bốn phần, 503 bài toán, 326 trang A4, bìa cứng bọc vải, in màu. Mỗi chương dạy **một công cụ**, với một câu chuyện, bốn ví dụ có hình, bốn bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; cuối mỗi phần có một cuộc phiêu lưu. Sách và bài kiểm tra bằng tiếng Anh; lời nói đầu cho học sinh và phụ huynh có cả tiếng Việt. [Đặt sách từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html). Gia đình có thể đọc thử [lời nói đầu và Chương 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf?v=2).
 
 **Bài kiểm tra chương.** Mỗi chương có một bài kiểm tra, em làm **một mình** trong **60 phút**: 4 bài toán, tổng 100 điểm, đạt từ **51 điểm**. Không dùng sách, máy tính bỏ túi hay sự giúp đỡ của người khác. Dự kiến mỗi tuần một chương, nhưng gia đình có thể chọn nhịp chậm hơn. Không có thi lại: em đọc lời giải, rút kinh nghiệm và học tiếp chương sau. Điểm được cho cả các bước đúng và lý lẽ tốt, không chỉ cho đáp số.
 

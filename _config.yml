@@ -28,7 +28,8 @@ defaults:
     values:
       layout: default
 
-# Navigation shown in the header of every page.
+# Navigation shown in the header of every page. Inside children, "heading" is a
+# small title above a group of links, and "row" puts short links side by side.
 nav:
   - title: Home
     url: /
@@ -37,33 +38,43 @@ nav:
       - { title: Programs and levels, url: /programs }
       - { title: Readiness check, url: /readiness }
       - { title: Join MCC, url: /register }
+      - { title: How tests work, url: /tests }
       - { title: Family Pacing, url: /family-pacing }
       - { title: Calendar, url: /calendar }
   - title: Learn
     children:
-      - { title: "First Taste (T0, Grades 4–6)", url: /first-taste }
+      - heading: The club's levels
+      - { title: "T0 · First Taste (Grades 4–6)", url: /first-taste }
+      - row:
+          - { title: T1, url: /t1, label: "T1 Foundations" }
+          - { title: T2, url: /t2, label: "T2 Foresight" }
+          - { title: T3, url: /t3, label: "T3 Combat" }
+          - { title: T4, url: /t4, label: "T4 Mastery" }
+      - { title: "Chapter lectures for T1–T4", url: /video-lectures }
       - { title: Books, url: /books }
+      - heading: Competition training
       - { title: Purple Comet training, url: /purple-comet-training }
-      - { title: The Mystical Egg Puzzle Cup, url: /mystical-egg-cup }
+      - { title: Purple Comet training solutions, url: /purple-comet-training/solutions }
+      - { title: AMC 8 mock tests, url: /amc8.html }
+      - { title: Contest problems and solutions, url: /contests }
+      - heading: Coding and puzzles
       - { title: The Online Mathematics Laboratory (TOML), url: /toml.html }
-      - { title: Chapter lectures (LPS VI & VII), url: /video-lectures }
       - { title: TOML lessons on video, url: /lessons.html }
+      - { title: The Mystical Egg Puzzle Cup, url: /mystical-egg-cup }
   - title: Results
     children:
-      - { title: Tests, url: /tests }
-      - { title: AMC 8 mock tests, url: /amc8.html }
+      - heading: This school year
       - { title: Current standings, url: /current-standings }
       - { title: Semester 1 results, url: /semester-1-results }
-      - { title: Contests, url: /contests }
-      - { title: Purple Comet training results, url: /purple-comet-training/compare }
-      - { title: Purple Comet training solutions, url: /purple-comet-training/solutions }
+      - heading: Purple Comet
+      - { title: Training results, url: /purple-comet-training/compare }
       - { title: Purple Comet 2026, url: /purple-comet-2026 }
+      - { title: All years, url: /history }
   - title: About
     children:
       - { title: Organization, url: /organization }
       - { title: Q&A, url: /qa }
       - { title: From our students, url: /from-students }
-      - { title: Competition history, url: /history }
       - { title: Archive, url: /archive }
 
 # Gold button at the right end of the menu.

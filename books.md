@@ -75,12 +75,12 @@ Khi đặt xin nhắn cho câu lạc bộ — nếu có mã giảm giá chúng t
 
   <div class="card">
     <span class="tag">New · Grades 4–6 · T0</span>
-    <a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover" src="./img/first-taste-cover.jpg" alt="Your First Taste of Problem Solving"></a>
+    <a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover" src="./img/first-taste-cover.jpg?v=2" alt="Your First Taste of Problem Solving"></a>
     <h3>Your First Taste of Problem Solving</h3>
     <p><strong>32 chapters</strong> in four parts, <strong>503 problems</strong>, 32 games for two and 4 adventures.<br>
        <strong>326 pages, A4, linen hardcover, full colour.</strong></p>
     <p><a class="btn" href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html">Order from Lulu</a></p>
-    <p><a class="btn secondary" href="./first-taste-book/sample-chapters-1-3.pdf">Forewords and Chapters 1–3 (PDF)</a>
+    <p><a class="btn secondary" href="./first-taste-book/sample-chapters-1-3.pdf?v=2">Forewords and Chapters 1–3 (PDF)</a>
        <a class="btn secondary" href="/first-taste">About First Taste</a></p>
   </div>
 
