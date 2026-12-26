@@ -6,7 +6,7 @@ description: First Taste is the club's new T0 program for students in Grades 4�
 
 # 🐉 First Taste: the T0 program
 
-**For students in Grades 4–6 who like puzzles and want to learn how to solve them.** First Taste is the step before [T1](./t1.md). It has its own new book, *Your First Taste of Problem Solving*, a test for every chapter, and semester exams like all our other levels.
+**For students in Grades 4–6 who like puzzles and want to learn how to solve them.** First Taste is the step before [T1](./t1.md). It has its own new book, *Your First Taste of Problem Solving*, a test for every chapter, an exam after every part, and semester exams like all our other levels.
 
 <img src="./img/first-taste-cast.jpg" alt="Mai, Leo, Zara and three dragons from the book" style="display:block;width:100%;max-width:760px;margin:1em auto">
 
@@ -15,7 +15,11 @@ description: First Taste is the club's new T0 program for students in Grades 4�
 <a class="btn secondary" href="mailto:hainam@gmail.com?subject=First%20Taste%20(T0)">Write to Mr. Nam</a>
 
 <div class="note" markdown="1">
-**Would you like to join?** Please write to **Mr. Nam**, the coordinator of First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. He answers all questions about the program and the registration. **First Taste starts in Semester 2, in 2027.** Please don't use the registration form for T1–T4.
+**Would you like to join?** Please write to **Mr. Nam**, the coordinator of First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. He answers all questions about the program and the registration. Please don't use the registration form for T1–T4.
+
+**First Taste starts in the week of 4–10 January 2027.** The first regular test days are **Saturday 9 and Sunday 10 January**.
+
+**Please register by 31 December 2026.** We need the days before the start to check that the test system and the messages between families, coordinator and club work well. We will look at later registrations after that.
 </div>
 
 ## Who it is for
@@ -86,6 +90,18 @@ At the end of each part an **adventure** in six stages is waiting, and there nob
 | **3. Find the Reason** | Cross Out, See Who Is Left · Count It Twice, Get It Once · Give the Unknown a Name · Different Steps, Same Meeting Point · Fold It, Turn It, See It Again · Too Many Pigeons, Too Few Holes · Keep the Shares, Change the Size · Go Around, Keep What Is Left |
 | **4. Prove It!** | Colour the Board, Catch the Impossible · Draw Every Move, Find the Way · Think Ahead, Win the Game · Same Time, Different Distance · Chase the Angle, Step by Step · Find the Beat, Jump Ahead · Unfold the Box, See Every Side · Everything Moves, One Thing Stays |
 
+## How long it takes
+
+The book is made for **Grades 4, 5 and 6**, so there is time. Every family chooses its own pace:
+
+| Pace | For whom | Plan |
+|---|---|---|
+| **2 years** (our advice) | Most students | About 16 chapters a year |
+| **1 year** | Students who can concentrate on it | 14 chapters in each semester and 4 in the summer holidays |
+| **3 years** | Busy families, for example with several children | About 11 chapters a year |
+
+After each chapter there is a **chapter test**. After each part (8 chapters) the student registers for the **part exam**. First Taste students are members of the club like all others, and they follow the [club calendar](./calendar.md).
+
 ## Chapter tests
 
 Each chapter has its own test. The problems are new, they are not in the book, and they use the tool of the chapter.
@@ -97,10 +113,14 @@ Each chapter has its own test. The problems are new, they are not in the book, a
 | **Points** | 100 in total; **the pass mark is 51** |
 | **Time** | 60 minutes |
 | **Allowed** | Pencil, ruler, compass and empty paper; no book, no calculator, no help |
-| **How often** | Planned as one chapter a week; a family can choose a slower pace |
+| **How often** | After each chapter, at the pace the family has chosen |
 | **Retakes** | None. Read the solutions, learn from them and go on to the next chapter |
 
 Points are given for good steps and good reasons, not only for the final answer. Every student gets written comments and the full solutions after the grading.
+
+## Part exams
+
+The book has four parts with 8 chapters each. When a student has finished a part, the family registers the student for the **exam of that part**. So there are four part exams on the way through the book.
 
 ## Semester exams
 
@@ -123,11 +143,21 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 
 **First Taste** là chương trình mới của câu lạc bộ, dành cho các em **lớp 4–6** thích câu đố và muốn học cách giải toán. Đây là bước chuẩn bị trước [T1](./t1.md). Các em không cần kinh nghiệm thi toán; điều quan trọng là em làm được gì, không phải em học lớp mấy.
 
+**Bắt đầu và hạn đăng ký.** Học sinh T0 cũng là thành viên của câu lạc bộ nên học theo lịch chung: năm học bắt đầu vào **tuần 4–10/1/2027**, và những ngày kiểm tra định kỳ đầu tiên là **thứ Bảy 9/1 và Chủ nhật 10/1**. Xin gia đình đăng ký **chậm nhất là ngày 31/12/2026**, để câu lạc bộ còn kiểm tra phần mềm quản lý học và thi, cùng việc thông báo giữa gia đình, điều phối viên và câu lạc bộ. Đăng ký muộn hơn sẽ được xem xét sau.
+
+**Học trong bao lâu?** Sách là giáo trình cho ba năm lớp 4, 5 và 6; mỗi gia đình tự chọn nhịp học:
+
+* **2 năm:** câu lạc bộ khuyến khích nhịp này, khoảng 16 chương mỗi năm.
+* **1 năm:** nếu em học tập trung, 14 chương mỗi học kỳ và 4 chương trong hè.
+* **3 năm:** nếu gia đình bận, ví dụ nhà đông con, khoảng 11 chương mỗi năm.
+
+Học xong mỗi chương, em làm **bài kiểm tra chương**. Học xong mỗi phần (8 chương), gia đình đăng ký cho em **thi hết học phần**; cả cuốn sách có bốn phần.
+
 **Cuốn sách.** *Your First Taste of Problem Solving* của Nghia Doan **đã phát hành**: 32 chương trong bốn phần, 503 bài toán, 326 trang A4, bìa cứng bọc vải, in màu. Mỗi chương dạy **một công cụ**, với một câu chuyện, bốn ví dụ có hình, bốn bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; cuối mỗi phần có một cuộc phiêu lưu. Sách và bài kiểm tra bằng tiếng Anh; lời nói đầu cho học sinh và phụ huynh có cả tiếng Việt. [Đặt sách từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html). Gia đình có thể đọc thử [lời nói đầu và Chương 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf?v=2).
 
-**Bài kiểm tra chương.** Mỗi chương có một bài kiểm tra, em làm **một mình** trong **60 phút**: 4 bài toán, tổng 100 điểm, đạt từ **51 điểm**. Không dùng sách, máy tính bỏ túi hay sự giúp đỡ của người khác. Dự kiến mỗi tuần một chương, nhưng gia đình có thể chọn nhịp chậm hơn. Không có thi lại: em đọc lời giải, rút kinh nghiệm và học tiếp chương sau. Điểm được cho cả các bước đúng và lý lẽ tốt, không chỉ cho đáp số.
+**Bài kiểm tra chương.** Mỗi chương có một bài kiểm tra, em làm **một mình** trong **60 phút**: 4 bài toán, tổng 100 điểm, đạt từ **51 điểm**. Không dùng sách, máy tính bỏ túi hay sự giúp đỡ của người khác. Em làm bài sau khi học xong mỗi chương, theo nhịp gia đình đã chọn. Không có thi lại: em đọc lời giải, rút kinh nghiệm và học tiếp chương sau. Điểm được cho cả các bước đúng và lý lẽ tốt, không chỉ cho đáp số.
 
 **Thi học kỳ.** Cuối mỗi học kỳ, các em dự thi học kỳ như mọi học sinh khác của câu lạc bộ, trong phạm vi các chương đã học.
 
-**Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Chương trình bắt đầu từ **học kỳ 2, năm 2027**. Mỗi em cần có **tài khoản Google riêng** để mở đề và nộp bài (không dùng tài khoản của phụ huynh), và cần có **cuốn sách của chương trình** ([đặt từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html)). Xin không dùng form đăng ký của T1–T4.
+**Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Hạn đăng ký là **31/12/2026**. Mỗi em cần có **tài khoản Google riêng** để mở đề và nộp bài (không dùng tài khoản của phụ huynh), và cần có **cuốn sách của chương trình** ([đặt từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html)). Xin không dùng form đăng ký của T1–T4.
 </div>

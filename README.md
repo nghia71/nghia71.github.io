@@ -53,9 +53,9 @@ Việc tổ chức hằng ngày — phân đội, đầu mối liên lạc theo 
 
 <a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover-inline" src="./img/first-taste-cover.jpg?v=2" alt="Your First Taste of Problem Solving"></a>
 
-Three friends, a huge door with a lock, and an eye behind the keyhole. The club's new book is for students in **Grades 4–6** who like puzzles and want to learn how to solve them: 32 chapters, and in each one **one tool** for starting a problem. It is the book of **[First Taste (T0)](./first-taste.md)**, the club's new program before T1, which starts in Semester 2, in 2027.
+Three friends, a huge door with a lock, and an eye behind the keyhole. The club's new book is for students in **Grades 4–6** who like puzzles and want to learn how to solve them: 32 chapters, and in each one **one tool** for starting a problem. It is the book of **[First Taste (T0)](./first-taste.md)**, the club's new program before T1, which starts in the week of 4–10 January 2027. **Please register by 31 December.**
 
-*Sách mới của câu lạc bộ dành cho các em **lớp 4–6**: 32 chương, mỗi chương một công cụ để bắt đầu giải một bài toán. Sách viết bằng tiếng Anh, lời nói đầu có cả tiếng Việt. Đây là sách của chương trình **[First Taste (T0)](./first-taste.md)**, bắt đầu từ học kỳ 2, năm 2027.*
+*Sách mới của câu lạc bộ dành cho các em **lớp 4–6**: 32 chương, mỗi chương một công cụ để bắt đầu giải một bài toán. Sách viết bằng tiếng Anh, lời nói đầu có cả tiếng Việt. Đây là sách của chương trình **[First Taste (T0)](./first-taste.md)**, bắt đầu vào tuần 4–10/1/2027. Hạn đăng ký: 31/12/2026.*
 
 [Order from Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html){: .btn}
 [Read Chapters 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf?v=2){: .btn .secondary}

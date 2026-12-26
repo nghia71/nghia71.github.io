@@ -6,7 +6,7 @@ title: Programs
 
 MCC runs four team training tracks, **T1 to T4**. Every track uses the same rhythm and the same test structure; what changes is the difficulty of the material and the length of the test.
 
-**Younger students** (usually Grades 4–6) who are not yet ready for T1 start with **[First Taste (T0)](./first-taste.md)**, the club's new step before T1, with its own book and a test for every chapter. It starts in semester 2, in 2027.
+**Younger students** (usually Grades 4–6) who are not yet ready for T1 start with **[First Taste (T0)](./first-taste.md)**, the club's new step before T1, with its own book and a test for every chapter. It starts in the week of 4–10 January 2027; please register by 31 December 2026.
 
 **Questions?** The [Q&A](./qa.md) answers the questions parents, students and coordinators ask most often, in English and Vietnamese.
 
