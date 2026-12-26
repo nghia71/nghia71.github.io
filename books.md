@@ -41,6 +41,7 @@ The club has **one book for each stage of its program**: *Your First Taste of Pr
       <tr><th>Language</th><td>English</td></tr>
     </table>
     <p class="links"><a class="btn" href="https://www.lulu.com/shop/nghia-doan/learning-problem-solving-vi/hardcover/product-m2ezqjj.html">Order from Lulu</a>
+       <a class="btn secondary" href="./book-samples/lps6-sample.pdf">Forewords and Chapter 1 (PDF)</a>
        <a class="btn secondary" href="/video-lectures">Chapter lectures</a></p>
   </div>
 
@@ -57,6 +58,7 @@ The club has **one book for each stage of its program**: *Your First Taste of Pr
       <tr><th>Language</th><td>English</td></tr>
     </table>
     <p class="links"><a class="btn" href="https://www.lulu.com/shop/nghia-doan/learning-problem-solving-vii/hardcover/product-2mnpyy4.html">Order from Lulu</a>
+       <a class="btn secondary" href="./book-samples/lps7-sample.pdf">Forewords and Chapter 1 (PDF)</a>
        <a class="btn secondary" href="/video-lectures">Chapter lectures</a></p>
   </div>
 
@@ -113,7 +115,8 @@ Together the two volumes are a complete four-year programme: **109 chapters, 433
       <tr><th>Format</th><td>E-book (PDF); print copies from the club</td></tr>
       <tr><th>Language</th><td>English</td></tr>
     </table>
-    <p class="links"><a class="btn" href="https://www.lulu.com/shop/nghia-doan/100-math-problems-for-absolute-beginners/ebook/product-p69y785.html">E-book from Lulu</a></p>
+    <p class="links"><a class="btn" href="https://www.lulu.com/shop/nghia-doan/100-math-problems-for-absolute-beginners/ebook/product-p69y785.html">E-book from Lulu</a>
+       <a class="btn secondary" href="./book-samples/100-sample-en.pdf">Chapters 1–3 (PDF)</a></p>
   </div>
 
   <div class="card book" id="100-bai-toan">
@@ -128,7 +131,8 @@ Together the two volumes are a complete four-year programme: **109 chapters, 433
       <tr><th>Khổ sách</th><td>E-book (PDF); bản in liên hệ câu lạc bộ</td></tr>
       <tr><th>Ngôn ngữ</th><td>Tiếng Việt</td></tr>
     </table>
-    <p class="links"><a class="btn" href="https://www.lulu.com/shop/nghia-doan/100-b%C3%A0i-to%C3%A1n-d%C3%A0nh-cho-ng%C6%B0%E1%BB%9Di-m%E1%BB%9Bi-b%E1%BA%AFt-%C4%91%E1%BA%A7u/ebook/product-rm68v54.html">E-book từ Lulu</a></p>
+    <p class="links"><a class="btn" href="https://www.lulu.com/shop/nghia-doan/100-b%C3%A0i-to%C3%A1n-d%C3%A0nh-cho-ng%C6%B0%E1%BB%9Di-m%E1%BB%9Bi-b%E1%BA%AFt-%C4%91%E1%BA%A7u/ebook/product-rm68v54.html">E-book từ Lulu</a>
+       <a class="btn secondary" href="./book-samples/100-sample-vi.pdf">Đọc thử chương 1–3 (PDF)</a></p>
   </div>
 
   <div class="card book" id="four-roads-en">
