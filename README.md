@@ -47,6 +47,23 @@ Việc tổ chức hằng ngày — phân đội, đầu mối liên lạc theo 
 
 </div>
 
+## 📣 New book: Your First Taste of Problem Solving
+
+<div class="note" markdown="1">
+
+<a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover-inline" src="./img/first-taste-cover.jpg" alt="Your First Taste of Problem Solving"></a>
+
+Three friends, a huge door with a lock, and an eye behind the keyhole. The club's new book is for students in **Grades 4–6** who like puzzles and want to learn how to solve them: 32 chapters, and in each one **one tool** for starting a problem. It is the book of **[First Taste (T0)](./first-taste.md)**, the club's new program before T1, which starts in Semester 2, in 2027.
+
+*Sách mới của câu lạc bộ dành cho các em **lớp 4–6**: 32 chương, mỗi chương một công cụ để bắt đầu giải một bài toán. Sách viết bằng tiếng Anh, lời nói đầu có cả tiếng Việt. Đây là sách của chương trình **[First Taste (T0)](./first-taste.md)**, bắt đầu từ học kỳ 2, năm 2027.*
+
+[Order from Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html){: .btn}
+[Read Chapters 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf){: .btn .secondary}
+
+<div style="clear:both"></div>
+
+</div>
+
 ## 📣 Purple Comet training: the trial is open
 
 <div class="note" markdown="1">
@@ -123,6 +140,14 @@ Students work in pairs, moving through the curriculum at their own pace: study a
 ## The curriculum
 
 <div class="cards" markdown="0">
+
+  <div class="card">
+    <span class="tag">New · Grades 4–6</span>
+    <a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover" src="./img/first-taste-cover.jpg" alt="Your First Taste of Problem Solving"></a>
+    <h3>Your First Taste of Problem Solving</h3>
+    <p>32 chapters in 4 parts, <strong>503 problems</strong>, 32 games for two and 4 adventures. 326 pages, A4. The textbook for First Taste (T0).</p>
+    <p><a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html">Order from Lulu →</a></p>
+  </div>
 
   <div class="card">
     <span class="tag">Middle School</span>

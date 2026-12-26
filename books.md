@@ -69,16 +69,34 @@ Khi đặt xin nhắn cho câu lạc bộ — nếu có mã giảm giá chúng t
 
 ## 2. Before T1 — *Your First Taste of Problem Solving* (T0, Grades 4–6)
 
-**Being written now.** The book of the club's new **[First Taste (T0)](./first-taste.md)** program, for students, usually in Grades 4–6, who are not yet ready for T1. Three friends, Mai, Leo and Zara, live on an island with dragons and knights; every chapter teaches **one tool** for starting a problem, with a story, examples with pictures, exercises with hints and full solutions, a game for two and many puzzles. 32 chapters in four parts are planned.
+**New, out now.** The book of the club's new **[First Taste (T0)](./first-taste.md)** program, for students, usually in Grades 4–6, who are not yet ready for T1. Every First Taste student needs it, because the whole program follows it. It is also a book for any family that likes puzzles.
 
-<a class="btn" href="./first-taste-book/sample-chapters-1-3.pdf">Read the foreword and Chapters 1–3 (PDF)</a>
-<a class="btn secondary" href="/first-taste">About First Taste</a>
+<div class="cards wide" markdown="0">
 
-When the book is complete, the link to buy it will be here. Every First Taste student needs it, because the whole program follows it.
+  <div class="card">
+    <span class="tag">New · Grades 4–6 · T0</span>
+    <a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover" src="./img/first-taste-cover.jpg" alt="Your First Taste of Problem Solving"></a>
+    <h3>Your First Taste of Problem Solving</h3>
+    <p><strong>32 chapters</strong> in four parts, <strong>503 problems</strong>, 32 games for two and 4 adventures.<br>
+       <strong>326 pages, A4, linen hardcover, full colour.</strong></p>
+    <p><a class="btn" href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html">Order from Lulu</a></p>
+    <p><a class="btn secondary" href="./first-taste-book/sample-chapters-1-3.pdf">Forewords and Chapters 1–3 (PDF)</a>
+       <a class="btn secondary" href="/first-taste">About First Taste</a></p>
+  </div>
+
+  <div class="card">
+    <span class="tag">The back cover</span>
+    <a href="https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html"><img class="cover" src="./img/first-taste-back.jpg" alt="Behind the same door, three dragons are holding their breath"></a>
+    <h3>Who is more afraid?</h3>
+    <p>Three friends, Mai, Leo and Zara, live on an island with dragons and knights. Every chapter gives them, and you, <strong>one tool</strong> for starting a problem: a story, examples with pictures, exercises with hints and full solutions, a game and puzzles.</p>
+    <p>The forewords for students and parents are in English and Vietnamese.</p>
+  </div>
+
+</div>
 
 <div class="vn" markdown="1">
 
-**Đang được viết.** Sách của chương trình mới **[First Taste (T0)](./first-taste.md)**, dành cho các em, thường lớp 4–6, chưa sẵn sàng cho T1. Mỗi chương dạy **một công cụ** để bắt đầu giải một bài toán, với câu chuyện, ví dụ có hình, bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; dự kiến 32 chương trong bốn phần. Khi sách hoàn thành, đường dẫn mua sách sẽ có ở đây. Mỗi học sinh First Taste cần có sách này, vì cả chương trình học theo sách.
+**Sách mới, đã phát hành.** Sách của chương trình mới **[First Taste (T0)](./first-taste.md)**, dành cho các em, thường lớp 4–6, chưa sẵn sàng cho T1. Mỗi chương dạy **một công cụ** để bắt đầu giải một bài toán, với câu chuyện, ví dụ có hình, bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố. Sách có 32 chương trong bốn phần, 503 bài toán, 32 trò chơi và 4 cuộc phiêu lưu; 326 trang A4, bìa cứng bọc vải, in màu. Sách viết bằng tiếng Anh, riêng lời nói đầu cho học sinh và phụ huynh có cả tiếng Việt. [Đặt sách từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html). Mỗi học sinh First Taste cần có sách này, vì cả chương trình học theo sách.
 
 </div>
 
