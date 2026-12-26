@@ -72,7 +72,7 @@ Khi đặt xin nhắn cho câu lạc bộ — nếu có mã giảm giá chúng t
 **Being written now.** The book of the club's new **[First Taste (T0)](./first-taste.md)** program, for students, usually in Grades 4–6, who are not yet ready for T1. Three friends, Mai, Leo and Zara, live on an island with dragons and knights; every chapter teaches **one tool** for starting a problem, with a story, examples with pictures, exercises with hints and full solutions, a game for two and many puzzles. 32 chapters in four parts are planned.
 
 <a class="btn" href="./first-taste-book/sample-chapters-1-3.pdf">Read the foreword and Chapters 1–3 (PDF)</a>
-<a class="btn secondary" href="./first-taste.md">About First Taste</a>
+<a class="btn secondary" href="/first-taste">About First Taste</a>
 
 When the book is complete, the link to buy it will be here. Every First Taste student needs it, because the whole program follows it.
 
