@@ -49,7 +49,7 @@ These hold from November to mid-March 2027. The [Purple Comet training](./purple
 | Spring 2027, before Easter | 🥚 The Mystical Egg, for ingenuity on puzzle-style problems |
 | April 2027 | 🌍 Purple Comet! Math Meet, 6–15 April, for the teams of the [Purple Comet training](./purple-comet-training) ([last year](./purple-comet-2026.md)) |
 | June 2027 | End of year: the MCC Championship, Top Perfect-Scorers and special recognition ([Awards](./programs.md#awards-through-the-year)) |
-| July – August | No club activity |
+| July – August | No club activity; [First Taste (T0)](./first-taste.md) students can still take chapter tests |
 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt — Lịch câu lạc bộ (click to expand)</summary>
@@ -74,7 +74,7 @@ Mọi mốc chung của câu lạc bộ ở một chỗ. Ngày thi chương củ
 
 **Giờ ở các nơi** (từ tháng 11 đến giữa tháng 3/2027): Chủ nhật Toán 7:00–8:30 sáng PST = 8:00–9:30 sáng Victoria = 10:00–11:30 sáng Toronto = 4:00–5:30 chiều Paris = 10:00–11:30 tối Việt Nam. Luyện thi Purple Comet không có giờ cố định: mỗi đội làm đề của tuần vào lúc nào cũng được.
 
-**Trong năm học:** học kỳ 1 từ tháng 9 đến tháng 12, kết thúc bằng thi học kỳ; học kỳ 2 từ tháng 1 đến tháng 6; chương trình mới [First Taste (T0)](./first-taste.md) cho các em lớp 4–6 bắt đầu vào tuần 4–10/1/2027. Chủ nhật Toán vào các ngày Chủ nhật; học kỳ 1 có thêm thi lập trình TOML. Từ 25/12 đến 28/3, [luyện thi Purple Comet](./purple-comet-training): bài thi thử, hai vòng đánh giá, rồi mỗi tuần một đề, làm lúc nào trong tuần cũng được. Đội mới đăng ký và thi đầu vào hai ngày bất cứ lúc nào trong năm học. 🥚 The Mystical Egg vào mùa xuân, trước lễ Phục sinh. 🌍 Purple Comet! Math Meet từ 6 đến 15/4/2027, cho các đội của chương trình luyện thi Purple Comet. Cuối năm (tháng 6): MCC Championship, Top Perfect-Scorers và các giải đặc biệt. Tháng 7 và tháng 8 câu lạc bộ nghỉ.
+**Trong năm học:** học kỳ 1 từ tháng 9 đến tháng 12, kết thúc bằng thi học kỳ; học kỳ 2 từ tháng 1 đến tháng 6; chương trình mới [First Taste (T0)](./first-taste.md) cho các em lớp 4–6 bắt đầu vào tuần 4–10/1/2027. Chủ nhật Toán vào các ngày Chủ nhật; học kỳ 1 có thêm thi lập trình TOML. Từ 25/12 đến 28/3, [luyện thi Purple Comet](./purple-comet-training): bài thi thử, hai vòng đánh giá, rồi mỗi tuần một đề, làm lúc nào trong tuần cũng được. Đội mới đăng ký và thi đầu vào hai ngày bất cứ lúc nào trong năm học. 🥚 The Mystical Egg vào mùa xuân, trước lễ Phục sinh. 🌍 Purple Comet! Math Meet từ 6 đến 15/4/2027, cho các đội của chương trình luyện thi Purple Comet. Cuối năm (tháng 6): MCC Championship, Top Perfect-Scorers và các giải đặc biệt. Tháng 7 và tháng 8 câu lạc bộ nghỉ; riêng học sinh [First Taste (T0)](./first-taste.md) vẫn làm bài kiểm tra chương được.
 
 </details>
 

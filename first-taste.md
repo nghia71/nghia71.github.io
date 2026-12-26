@@ -1,12 +1,12 @@
 ---
 title: First Taste (T0), Grades 4–6
 permalink: /first-taste
-description: First Taste is the club's new T0 program for students in Grades 4–6, with its own book, chapter tests and semester exams. The book is out now; read the first three chapters here.
+description: First Taste is the club's new T0 program for students in Grades 4–6, with its own book, chapter tests and part exams. The book is out now; read the first three chapters here.
 ---
 
 # 🐉 First Taste: the T0 program
 
-**For students in Grades 4–6 who like puzzles and want to learn how to solve them.** First Taste is the step before [T1](./t1.md). It has its own new book, *Your First Taste of Problem Solving*, a test for every chapter, an exam after every part, and semester exams like all our other levels.
+**For students in Grades 4–6 who like puzzles and want to learn how to solve them.** First Taste is the step before [T1](./t1.md). It has its own new book, *Your First Taste of Problem Solving*, a test for every chapter, and an exam after every part.
 
 <img src="./img/first-taste-cast.jpg" alt="Mai, Leo, Zara and three dragons from the book" style="display:block;width:100%;max-width:760px;margin:1em auto">
 
@@ -113,18 +113,14 @@ Each chapter has its own test. The problems are new, they are not in the book, a
 | **Points** | 100 in total; **the pass mark is 51** |
 | **Time** | 60 minutes |
 | **Allowed** | Pencil, ruler, compass and empty paper; no book, no calculator, no help |
-| **How often** | After each chapter, at the pace the family has chosen |
+| **How often** | After each chapter, at the pace the family has chosen; also in the summer |
 | **Retakes** | None. Read the solutions, learn from them and go on to the next chapter |
 
 Points are given for good steps and good reasons, not only for the final answer. Every student gets written comments and the full solutions after the grading.
 
 ## Part exams
 
-The book has four parts with 8 chapters each. When a student has finished a part, the family registers the student for the **exam of that part**. So there are four part exams on the way through the book.
-
-## Semester exams
-
-First Taste students also take the **semester exam** at the end of each semester, like all other students of the club. It covers the chapters that the student has studied. The pass mark is again 51.
+The book has four parts with 8 chapters each. When a student has finished a part, the family registers the student for the **exam of that part**. So there are four part exams on the way through the book. For First Taste they take the place of the semester exams of T1–T4.
 
 ## After First Taste
 
@@ -151,13 +147,11 @@ Students who finish First Taste have met many ideas that T1 builds on: counting 
 * **1 năm:** nếu em học tập trung, 14 chương mỗi học kỳ và 4 chương trong hè.
 * **3 năm:** nếu gia đình bận, ví dụ nhà đông con, khoảng 11 chương mỗi năm.
 
-Học xong mỗi chương, em làm **bài kiểm tra chương**. Học xong mỗi phần (8 chương), gia đình đăng ký cho em **thi hết học phần**; cả cuốn sách có bốn phần.
+Học xong mỗi chương, em làm **bài kiểm tra chương**. Học xong mỗi phần (8 chương), gia đình đăng ký cho em **thi hết học phần**; cả cuốn sách có bốn phần. Với T0, thi hết học phần thay cho thi học kỳ. Trong hè các em vẫn làm bài kiểm tra chương được.
 
 **Cuốn sách.** *Your First Taste of Problem Solving* của Nghia Doan **đã phát hành**: 32 chương trong bốn phần, 503 bài toán, 326 trang A4, bìa cứng bọc vải, in màu. Mỗi chương dạy **một công cụ**, với một câu chuyện, bốn ví dụ có hình, bốn bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; cuối mỗi phần có một cuộc phiêu lưu. Sách và bài kiểm tra bằng tiếng Anh; lời nói đầu cho học sinh và phụ huynh có cả tiếng Việt. [Đặt sách từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html). Gia đình có thể đọc thử [lời nói đầu và Chương 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf?v=2).
 
 **Bài kiểm tra chương.** Mỗi chương có một bài kiểm tra, em làm **một mình** trong **60 phút**: 4 bài toán, tổng 100 điểm, đạt từ **51 điểm**. Không dùng sách, máy tính bỏ túi hay sự giúp đỡ của người khác. Em làm bài sau khi học xong mỗi chương, theo nhịp gia đình đã chọn. Không có thi lại: em đọc lời giải, rút kinh nghiệm và học tiếp chương sau. Điểm được cho cả các bước đúng và lý lẽ tốt, không chỉ cho đáp số.
-
-**Thi học kỳ.** Cuối mỗi học kỳ, các em dự thi học kỳ như mọi học sinh khác của câu lạc bộ, trong phạm vi các chương đã học.
 
 **Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Hạn đăng ký là **31/12/2026**. Mỗi em cần có **tài khoản Google riêng** để mở đề và nộp bài (không dùng tài khoản của phụ huynh), và cần có **cuốn sách của chương trình** ([đặt từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html)). Xin không dùng form đăng ký của T1–T4.
 </div>
