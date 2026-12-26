@@ -1,5 +1,8 @@
 ---
+published: false
 title: Making Sure Testing Works
+sitemap: false
+robots: noindex
 ---
 
 # Making Sure Testing Works

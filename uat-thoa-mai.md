@@ -1,5 +1,8 @@
 ---
+published: false
 title: UAT — Thoa Mai, Toan To, Nam Phong Nguyen & Jason To
+sitemap: false
+robots: noindex
 ---
 
 # Your test suite: Thoa Mai & Toan To, with Nam Phong Nguyen & Jason To

@@ -1,5 +1,8 @@
 ---
+published: false
 title: UAT — Son Ho, Toan To, Henry Ho & Michael Le
+sitemap: false
+robots: noindex
 ---
 
 # Your test suite: Son Ho & Toan To, with Henry Ho & Michael Le

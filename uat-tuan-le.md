@@ -1,5 +1,8 @@
 ---
+published: false
 title: UAT — Tuan Le & Linh Khanh Le
+sitemap: false
+robots: noindex
 ---
 
 # Your test suite: Tuan Le, with Linh Khanh Le

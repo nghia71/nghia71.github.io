@@ -1,5 +1,8 @@
 ---
+published: false
 title: UAT — Anh Tran, Toan To & Chi Khanh Pham
+sitemap: false
+robots: noindex
 ---
 
 # Your test suite: Anh Tran & Toan To, with Chi Khanh Pham
