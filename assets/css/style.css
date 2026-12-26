@@ -320,6 +320,7 @@ tbody tr:nth-child(even) { background: #fffdf8; }
 
 /* Wider cards, for pages with only two or three of them */
 .cards.wide { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.cards.three { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 
 .card img {
   display: block;
@@ -360,6 +361,16 @@ tbody tr:nth-child(even) { background: #fffdf8; }
   border-radius: 999px;
   margin-bottom: .7em;
 }
+
+/* Book card on the Books page: the same facts in the same order for every book */
+.card.book { display: flex; flex-direction: column; }
+.card.book .tag { align-self: flex-start; }
+.card.book table.facts { display: table; width: 100%; border: 0; margin: 0 0 1em; font-size: 14.5px; }
+.card.book .facts th, .card.book .facts td { padding: 7px 0; border: 0; border-top: 1px solid var(--rule); background: none; vertical-align: top; text-align: left; font-size: 14.5px; color: var(--ink-soft); }
+.card.book .facts th { width: 7.4em; white-space: nowrap; padding-right: 10px; font-weight: 700; color: var(--brand-dark); text-transform: none; letter-spacing: 0; }
+.card.book .links { margin-top: auto; }
+.card.book .btn { font-size: 14.5px; padding: 9px 16px; }
+.card.book .btn.secondary { padding: 7px 14px; }
 
 /* Statistic strip */
 .stats {
