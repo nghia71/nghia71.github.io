@@ -1,0 +1,505 @@
+---
+title: "86th Panhellenic Mathematics Competition \"Euclid\" 2026, Grades 8-12"
+permalink: /contests/greece-euclid-2026
+description: "86th Panhellenic Mathematics Competition \"Euclid\" 2026, Grades 8-12: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>86th Panhellenic Mathematics Competition &quot;Euclid&quot; 2026, Grades 8-12</h1>
+
+<div class="ct-intro">
+<p>The 20 problems of the 86th Panhellenic Mathematics Competition &quot;Euclid&quot; 2026, Grades 8-12, each with our own solutions, hidden until you open them. 19 of them ask for an answer and 1 asks for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The Euclid round of 17 January 2026, the second round of the Greek olympiad (after Thales, before Archimedes): four problems for each of the grades 8 and 9 (Gymnasium) and 10, 11 and 12 (Lyceum). Translated from the official Greek paper of the Hellenic Mathematical Society.</p>
+</div>
+<div class="ct-credit">Problems: 86th Panhellenic Mathematics Competition &quot;Euclid&quot; 2026, Grades 8-12, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><span class="ct-toc-g">Grade 8</span><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a><a href="#p4">4</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 9</span><a href="#p5">1</a><a href="#p6">2</a><a href="#p7">3</a><a href="#p8">4</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 10</span><a href="#p9">1</a><a href="#p10">2</a><a href="#p11">3</a><a href="#p12">4</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 11</span><a href="#p13">1</a><a href="#p14">2</a><a href="#p15">3</a><a href="#p16">4</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 12</span><a href="#p17">1</a><a href="#p18">2</a><a href="#p19">3</a><a href="#p20">4</a></div></div>
+
+{% raw %}
+<h2 class="ct-group" id="grade-8">Grade 8</h2>
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Algebra &middot; LPS VI, Chapter 29: Exponents, Powers, and Growth &middot; Laws of Exponents</div>
+<div class="ct-text"><p>Compute the numerical expressions
+\[A=\bigl[(-3)^3+27-(-5)^3+10^2\bigr]\cdot\bigl(3^2-2^2\bigr),\qquad B=\frac{9\cdot\bigl(-5^3+10^2\bigr)^4}{\bigl(2^3-3\bigr)^2},\]
+and write the number $\dfrac AB$ as a power with base $5$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A=1125$, $B=140625$, $\dfrac AB=\dfrac1{125}=5^{-3}$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Direct computation</summary><div class="ct-text">
+<p>Mind the signs: $(-3)^3=-27$, $(-5)^3=-125$, while $-5^3=-(5^3)=-125$ (the exponent acts before the minus sign).</p><p><strong>The number $A$.</strong>
+\[A=\bigl[-27+27-(-125)+100\bigr]\cdot(9-4)=(125+100)\cdot5=225\cdot5=1125=3^2\cdot5^3 .\]</p><p><strong>The number $B$.</strong> Here $-5^3+10^2=-125+100=-25$, so $(-25)^4=25^4=5^8$, and $2^3-3=5$. Hence
+\[B=\frac{9\cdot5^8}{5^2}=9\cdot5^6=3^2\cdot5^6=140625 .\]</p><p><strong>The quotient.</strong>
+\[\frac AB=\frac{3^2\cdot5^3}{3^2\cdot5^6}=\frac1{5^3}=\boxed{5^{-3}} .\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 15: GCD, LCM, and Multiplicative Interaction &middot; GCD Logic</div>
+<div class="ct-text"><p>Find all values of the positive integer $a$ with $1\le a\le40$ for which the sum
+\[\gcd(a,20)+\gcd(a,40)\]</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> takes its smallest possible value;</p></li><li><p><span class="ct-lbl">(b)</span> takes its largest possible value.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) minimum $2$, for $a\in\{1,3,7,9,11,13,17,19,21,23,27,29,31,33,37,39\}$ (the $a$ that are neither even nor multiples of $5$); (b) maximum $60$, only for $a=40$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Bounding each greatest common divisor</summary><div class="ct-text">
+<p>Write $S(a)=\gcd(a,20)+\gcd(a,40)$.</p><p><strong>(a)</strong> Every greatest common divisor is at least $1$, so $S(a)\ge 2$, with equality exactly when $\gcd(a,20)=1$ and $\gcd(a,40)=1$.
+Since $20=2^2\cdot5$ and $40=2^3\cdot5$ have the same prime divisors $2$ and $5$, both conditions say the same thing: $a$ is odd and not a
+multiple of $5$. In $1\le a\le 40$ these are
+\[a\in\{1,3,7,9,11,13,17,19,21,23,27,29,31,33,37,39\},\]
+sixteen numbers, and for each of them the sum takes its smallest value $\boxed{2}$.</p><p><strong>(b)</strong> A greatest common divisor with $20$ is a divisor of $20$, so $\gcd(a,20)\le20$; similarly $\gcd(a,40)\le 40$. Hence $S(a)\le60$.
+Equality needs $\gcd(a,40)=40$, i.e. $40\mid a$, and with $1\le a\le40$ this means $a=40$. Indeed $S(40)=20+40=60$.
+So the largest value is $\boxed{60}$, attained only for $a=40$. (The next candidate, $a=20$, gives only $20+20=40$.)</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Geometry &middot; LPS VI, Chapter 8: Triangle Congruence and Rigid Geometry &middot; Isosceles and Equilateral Structure</div>
+<div class="ct-text"><p>In triangle $ABC$ the angle $C$ equals $60^\circ$. The point $D$ of side $BC$ is such that $AD$ is the bisector of angle $A=2\omega$ and $AB=AD$. For the point $E$ of side $AC$ we have $AE=AB$. The line $AD$ meets the line $BE$ at the point $Z$.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Prove that $BZ=ZE$.</p></li><li><p><span class="ct-lbl">(b)</span> Find the measure of angle $CBE$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) proof; (b) $\angle CBE=10^\circ$ (with $\omega=20^\circ$, $\angle A=40^\circ$, $\angle B=80^\circ$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Congruent triangles, then the angle sum</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:240px" src="/assets/contests/2026-27/greece-euclid-3_s1.svg" alt="Figure for the solution"></div>
+<p><strong>(a)</strong> Compare the triangles $ABZ$ and $AEZ$. They have $AB=AE$ (given), $\angle BAZ=\angle EAZ=\omega$ (because $AD$ bisects angle $A$ and
+$Z$ lies on $AD$), and the common side $AZ$. By SAS they are congruent, so $BZ=ZE$.</p><p><strong>(b)</strong> First we find $\omega$. The triangle $ABD$ is isosceles with $AB=AD$, so $\angle ABD=\angle ADB$. The angle $ADB$ is an exterior angle of
+triangle $ADC$, so
+\[\angle ADB=\angle DAC+\angle C=\omega+60^\circ .\]
+Hence $\angle B=\omega+60^\circ$, and the angle sum of triangle $ABC$ gives
+\[2\omega+(\omega+60^\circ)+60^\circ=180^\circ,\qquad\text{so}\qquad \omega=20^\circ,\quad \angle A=40^\circ,\quad \angle B=80^\circ .\]
+(Since $\angle B&gt;\angle C$, we have $AC&gt;AB$, so the point $E$ with $AE=AB$ really lies on the side $AC$.)</p><p>The triangle $ABE$ is isosceles with $AB=AE$ and apex angle $40^\circ$, so its base angles are $\angle ABE=\frac{180^\circ-40^\circ}2=70^\circ$.
+Since $E$ lies inside the angle $ABC$,
+\[\angle CBE=\angle ABC-\angle ABE=80^\circ-70^\circ=\boxed{10^\circ}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The bisector is perpendicular to BE</summary><div class="ct-text">
+<p><strong>(a)</strong> In the isosceles triangle $ABE$ ($AB=AE$) the segment $AZ$ is the bisector of the apex angle. Reflect the figure in the line $AD$:
+since $\angle BAZ=\angle EAZ$ and $AB=AE$, the reflection sends the ray $AB$ to the ray $AE$ and therefore the point $B$ to the point $E$. A point
+of the mirror line, such as $Z$, is equally far from a point and its image, so $ZB=ZE$. Moreover the segment $BE$ joins a point to its mirror
+image, so it is perpendicular to the mirror: $AZ\perp BE$, that is, $\angle BZD=90^\circ$.</p><p><strong>(b)</strong> As in Solution 1, $\angle ADB=\angle DAC+\angle C=\omega+60^\circ$ (exterior angle of triangle $ADC$) and $\angle ABD=\angle ADB$, so the
+angle sum gives $\omega=20^\circ$ and $\angle ADB=80^\circ$.</p><p>Now look at the right triangle $BZD$ (right angle at $Z$, by part (a)). Its angle at $D$ is $\angle ZDB=\angle ADB=80^\circ$, so its angle at $B$ is
+$90^\circ-80^\circ=10^\circ$. Because $Z$ lies on the segment $BE$ and $D$ on the segment $BC$, this angle is exactly $\angle CBE$. Hence
+$\angle CBE=\boxed{10^\circ}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 21: Digits, Place Value, and Decimal Structure &middot; Place-Value Decomposition</div>
+<div class="ct-text"><p>Positive integers
+\[A=\overline{abc}=100a+10b+c\qquad\text{and}\qquad B=\overline{bc}=10b+c\]
+are given, where $a\ne0$, $b\ne0$ and $c$ are digits. If $A-3B=542$, find all possible values of the number $A$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A=629$ or $A=779$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Looking at the last digit</summary><div class="ct-text">
+<p>Expand:
+\[A-3B=(100a+10b+c)-3(10b+c)=100a-20b-2c=542 .\]
+Divide by $2$: $50a-10b-c=271$. Then $50a-10b=271+c$. The left side ends in the digit $0$, so $271+c$ must end in $0$, which means $c=9$. Then $50a-10b=280$, that is,
+\[b=5a-28 .\]
+We need $1\le b\le 9$, so $29\le 5a\le37$, which leaves $a=6$ (then $b=2$) and $a=7$ (then $b=7$).
+Hence $A=\boxed{629}$ or $A=\boxed{779}$.</p><p>Check: $629-3\cdot29=629-87=542$ and $779-3\cdot79=779-237=542$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Treating B as one unknown</summary><div class="ct-text">
+<p>Since $A=100a+B$, the condition reads $100a+B-3B=542$, that is,
+\[B=50a-271 .\]
+Because $b\ne0$, the number $B=\overline{bc}$ is a two-digit number: $10\le B\le 99$. So $281\le 50a\le 370$, which gives $a=6$ or $a=7$:</p><ul class="ct-ul"><li><p>$a=6$: $B=300-271=29$ and $A=629$;</p></li><li><p>$a=7$: $B=350-271=79$ and $A=779$.</p></li></ul><p>Both have $b\ne0$, so the possible values are $A=\boxed{629}$ and $A=\boxed{779}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-9">Grade 9</h2>
+<section class="ct-problem" id="p5">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Algebra &middot; LPS VI, Chapter 29: Exponents, Powers, and Growth &middot; Laws of Exponents</div>
+<div class="ct-text"><p>If $a+4b=5$, find the value of the expression
+\[A=(3a+12b)^3-(5a+20b)^2+\left[15\cdot\left(-\frac54\right)^{-2}\right]:\left(-\frac52\right)^{-4}\]
+and write it as a power with base $5$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A=3125=5^5$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Factor out a+4b, then use negative exponents</summary><div class="ct-text">
+<p>Factor the brackets: $3a+12b=3(a+4b)=15$ and $5a+20b=5(a+4b)=25$. So
+\[(3a+12b)^3-(5a+20b)^2=15^3-25^2=3375-625=2750 .\]
+For the last term recall $\left(\frac pq\right)^{-n}=\left(\frac qp\right)^{n}$ and that an even power removes the minus sign:
+\[15\cdot\left(-\frac54\right)^{-2}=15\cdot\frac{16}{25}=\frac{48}5,\qquad \left(-\frac52\right)^{-4}=\frac{16}{625},\]
+\[\frac{48}5:\frac{16}{625}=\frac{48}5\cdot\frac{625}{16}=3\cdot125=375 .\]
+Therefore
+\[A=2750+375=3125=\boxed{5^5}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 39: Perfect Powers and Prime Exponents &middot; Adjusting to a Perfect Power</div>
+<div class="ct-text"><p>Find the smallest positive integer $n$ for which the number $A=2178\cdot n$ is the square of a positive integer and the number $B=810\cdot n$ is the cube of a positive integer.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$n=7200=2^5\cdot3^2\cdot5^2$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Prime exponents</summary><div class="ct-text">
+<p>Factor: $2178=2\cdot3^2\cdot11^2$ and $810=2\cdot3^4\cdot5$. A positive integer is a perfect square exactly when every prime exponent in it is
+even, and a perfect cube exactly when every prime exponent is a multiple of $3$.</p><p>Let $x,y,z,w\ge0$ be the exponents of $2,3,5,11$ in $n$. Then the exponents of these primes are
+\[\text{in }A:\ x+1,\ y+2,\ z,\ w+2;\qquad \text{in }B:\ x+1,\ y+4,\ z+1,\ w .\]
+For each prime we find the smallest exponent meeting both conditions:</p><ul class="ct-ul"><li><p>prime $2$: $x+1$ even and $x+1$ a multiple of $3$, so $x+1$ is a multiple of $6$; smallest $x=5$;</p></li><li><p>prime $3$: $y$ even and $y+4$ a multiple of $3$, i.e. $y$ is even and leaves remainder $2$ on division by $3$; smallest $y=2$;</p></li><li><p>prime $5$: $z$ even and $z+1$ a multiple of $3$, i.e. $z$ is even and leaves remainder $2$ on division by $3$; smallest $z=2$;</p></li><li><p>prime $11$: $w$ even and a multiple of $3$; smallest $w=0$.</p></li></ul><p>So every admissible $n$ is divisible by $2^5\cdot3^2\cdot5^2$. Conversely this number itself works (any other prime in $n$ would only enlarge it), so the smallest $n$ is
+\[n=2^5\cdot3^2\cdot5^2=\boxed{7200}.\]
+Check: $A=2^6\cdot3^4\cdot5^2\cdot11^2=(2^3\cdot3^2\cdot5\cdot11)^2=3960^2$ and $B=2^6\cdot3^6\cdot5^3=(2^2\cdot3^2\cdot5)^3=180^3$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p7">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Geometry &middot; LPS VI, Chapter 8: Triangle Congruence and Rigid Geometry &middot; Isosceles and Equilateral Structure</div>
+<div class="ct-text"><p>In triangle $ABC$ the angle $ACB$ equals $60^\circ$. The point $D$ of side $BC$ is such that $AD$ is the bisector of angle $BAC=2\omega$ and $AB=AD$. For the point $E$ of the line $AD$ we have $AE=AC$. The lines $AB$ and $CE$ meet at the point $Z$.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Find the measures of the angles $ABC$ and $BAC$ of triangle $ABC$.</p></li><li><p><span class="ct-lbl">(b)</span> Prove that $CD=CE$.</p></li><li><p><span class="ct-lbl">(c)</span> Find the measure of angle $AZC$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) $\angle ABC=80^\circ$, $\angle BAC=40^\circ$; (b) proof; (c) $\angle AZC=60^\circ$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Base angles of the isosceles triangles</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:252px" src="/assets/contests/2026-27/greece-euclid-7_s1.svg" alt="Figure for the solution"></div>
+<p>As in the figure, $E$ is the point of the ray $AD$ with $AE=AC$.</p><p><strong>(a)</strong> In the isosceles triangle $ABD$ ($AB=AD$) the apex angle is $\angle BAD=\omega$, so each base angle is
+$\angle ABD=\angle ADB=90^\circ-\frac{\omega}2$. The angle sum of triangle $ABC$ gives
+\[2\omega+\Bigl(90^\circ-\frac\omega2\Bigr)+60^\circ=180^\circ\quad\Longrightarrow\quad \frac{3\omega}2=30^\circ\quad\Longrightarrow\quad\omega=20^\circ .\]
+Hence $\angle BAC=\boxed{40^\circ}$ and $\angle ABC=90^\circ-10^\circ=\boxed{80^\circ}$.</p><p><strong>(b)</strong> Since $\angle B&gt;\angle C$, we have $AC&gt;AB=AD$, so $AE=AC&gt;AD$ and $E$ lies beyond $D$ on the ray $AD$.
+The triangle $ACE$ is isosceles ($AE=AC$) with apex angle $\angle CAE=\omega=20^\circ$, so
+\[\angle ACE=\angle AEC=\frac{180^\circ-20^\circ}2=80^\circ .\]
+At $D$, the angles $ADC$ and $ADB$ are supplementary, so $\angle ADC=100^\circ$, and since $D$ lies between $A$ and $E$,
+$\angle CDE=180^\circ-100^\circ=80^\circ$. Thus in triangle $CDE$ the angles at $D$ and $E$ are both $80^\circ$, and the triangle is isosceles:
+$CD=CE$.</p><p><strong>(c)</strong> <em>Where $Z$ is.</em> By (b), $\angle BCE=\angle ACE-\angle ACB=20^\circ$, and $E$ lies on the other side of $BC$ from $A$ (because $D$ is between $A$ and $E$). So the ray $CE$ runs on the side of $BC$ away from $A$, and there it can meet the line $AB$ only on the extension of $AB$ beyond $B$; it does meet it, because in triangle $BZC$ the angles at $B$ and $C$ would be $100^\circ$ and $20^\circ$, with sum less than $180^\circ$. Hence $Z$ lies on the ray $AB$ beyond $B$ and on the ray $CE$.</p><p>So in triangle $AZC$ we have $\angle ZAC=\angle BAC=40^\circ$ and
+$\angle ACZ=\angle ACE=80^\circ$. Therefore
+\[\angle AZC=180^\circ-40^\circ-80^\circ=\boxed{60^\circ}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Exterior angles</summary><div class="ct-text">
+<p><strong>(a)</strong> The angle $ADB$ is an exterior angle of triangle $ADC$, so $\angle ADB=\angle DAC+\angle ACD=\omega+60^\circ$. Since $AB=AD$, also
+$\angle ABC=\angle ADB=\omega+60^\circ$. The angle sum $2\omega+(\omega+60^\circ)+60^\circ=180^\circ$ gives $\omega=20^\circ$, so
+$\angle BAC=\boxed{40^\circ}$ and $\angle ABC=\boxed{80^\circ}$.</p><p><strong>(b)</strong> The triangle $ACE$ is isosceles with apex angle $20^\circ$, so $\angle ACE=\angle AEC=80^\circ$ ($E$ lies beyond $D$ because
+$AE=AC&gt;AB=AD$). Since $\angle ACD=60^\circ$, we get $\angle DCE=80^\circ-60^\circ=20^\circ$. In triangle $CDE$ the angles at $C$ and $E$ are
+$20^\circ$ and $80^\circ$, so the angle at $D$ is $180^\circ-20^\circ-80^\circ=80^\circ=\angle CED$. Equal angles face equal sides: $CE=CD$.</p><p><strong>(c)</strong> Since $E$ and $A$ lie on opposite sides of $BC$ ($D$ is between them), the ray $CE$ runs on the side of $BC$ away from $A$, so it meets the line $AB$ on the extension of $AB$ beyond $B$ (it does meet it, since the two angles found below have sum $120^\circ&lt;180^\circ$). Use triangle $BZC$. The angle $ZBC$ is the supplement of $\angle ABC$, so
+$\angle ZBC=100^\circ$; and $\angle BCZ=\angle DCE=20^\circ$. Hence
+\[\angle AZC=\angle BZC=180^\circ-100^\circ-20^\circ=\boxed{60^\circ}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p8">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 21: Digits, Place Value, and Decimal Structure &middot; Place-Value Decomposition</div>
+<div class="ct-text"><p>Positive integers
+\[A=\overline{abcd}=1000a+100b+10c+d\qquad\text{and}\qquad B=\overline{bcd}=100b+10c+d\]
+are given, where $a\ne0$, $b\ne0$, and $c$, $d$ are digits. If $A-5B=1260$, find all possible values of the number $A$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A\in\{2185,\ 3435,\ 4685,\ 5935\}$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Treating B as one unknown</summary><div class="ct-text">
+<p>Since $A=1000a+B$, the condition $A-5B=1260$ becomes $1000a-4B=1260$, that is,
+\[B=250a-315 .\]
+Because $b\ne0$, $B=\overline{bcd}$ is a three-digit number: $100\le B\le 999$. Hence $415\le 250a\le 1314$, so $a\in\{2,3,4,5\}$:
+\[a=2:\ B=185,\qquad a=3:\ B=435,\qquad a=4:\ B=685,\qquad a=5:\ B=935 .\]
+All four have a non-zero hundreds digit, so the possible numbers are
+\[A=\boxed{2185,\ 3435,\ 4685,\ 5935}.\]
+Check, e.g. $2185-5\cdot185=2185-925=1260$ and $5935-5\cdot935=5935-4675=1260$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-10">Grade 10</h2>
+<section class="ct-problem" id="p9">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 39: Perfect Powers and Prime Exponents &middot; Squares, Cubes, and Higher Powers</div>
+<div class="ct-text"><p>Prove that there are infinitely many quintuples of consecutive positive integers whose sum is a perfect square.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>proof (e.g. $5k^2-2,\dots,5k^2+2$ has sum $(5k)^2$ for every $k\ge1$)</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Choosing the middle term</summary><div class="ct-text">
+<p>Five consecutive integers can be written $n-2,\,n-1,\,n,\,n+1,\,n+2$, with middle term $n$; their sum is $5n$.
+We want $5n$ to be a perfect square. Take $n=5k^2$ with $k$ a positive integer. Then
+\[(n-2)+(n-1)+n+(n+1)+(n+2)=5n=25k^2=(5k)^2,\]
+and all five numbers are positive because $n-2=5k^2-2\ge3$. Different values of $k$ give different quintuples, so there are infinitely many.
+For example $k=1$ gives $3+4+5+6+7=25$, and $k=2$ gives $18+19+20+21+22=100$.</p><p>(In fact these are all of them: if $5n=m^2$, then $5\mid m$, say $m=5k$, and $n=5k^2$.)</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p10">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Number Theory &middot; LPS VII, Chapter 25: Diophantine Equations: Factorization and Algebraic Methods &middot; Factorization-Based Solutions</div>
+<div class="ct-text"><p>The numbers $a$, $b$ are positive integers with $0&lt;a&lt;b$. Find all possible quadratic equations in the unknown $x$ that have roots
+\[\rho_1=a^2+ab,\qquad \rho_2=ab+b^2,\]
+whose product $\rho_1\rho_2$ equals eight times their sum $\rho_1+\rho_2$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$x^2-81x+648=0$ (for $a=1$, $b=8$) and $x^2-36x+288=0$ (for $a=2$, $b=4$), up to a non-zero constant factor</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Factor the roots</summary><div class="ct-text">
+<p>Factor the roots: $\rho_1=a(a+b)$ and $\rho_2=b(a+b)$. Hence
+\[\rho_1+\rho_2=(a+b)^2,\qquad \rho_1\rho_2=ab(a+b)^2 .\]
+The condition $\rho_1\rho_2=8(\rho_1+\rho_2)$ becomes $ab(a+b)^2=8(a+b)^2$, and since $a+b&gt;0$ we get $ab=8$.
+With positive integers $a&lt;b$ this leaves $(a,b)=(1,8)$ or $(2,4)$.</p><ul class="ct-ul"><li><p>$(a,b)=(1,8)$: $\rho_1=9$, $\rho_2=72$, sum $81$, product $648$.</p></li><li><p>$(a,b)=(2,4)$: $\rho_1=12$, $\rho_2=24$, sum $36$, product $288$.</p></li></ul><p>A quadratic with roots $\rho_1,\rho_2$ is $k(x-\rho_1)(x-\rho_2)=k\bigl(x^2-(\rho_1+\rho_2)x+\rho_1\rho_2\bigr)$ with $k\ne0$. So the equations are
+\[\boxed{x^2-81x+648=0}\qquad\text{and}\qquad\boxed{x^2-36x+288=0}\]
+(or any non-zero multiple of them). Check: $648=8\cdot81$ and $288=8\cdot36$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p11">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Combinatorics &middot; LPS VI, Chapter 18: Parity, Invariants, and Monovariants &middot; Parity Arguments</div>
+<div class="ct-text"><p>Decide whether the elements of the set $A=\{1,2,3,\dots,30\}$ can be partitioned into ten subsets of three elements each such that, in each subset, one element equals the sum of the other two.</p><p><em>Note.</em> In the partition of the set $A$ every element must be used exactly once.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>No, such a partition does not exist</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Parity of the total sum</summary><div class="ct-text">
+<p>Suppose such a partition exists. In a triple $\{x,y,x+y\}$ the sum of the three elements is $x+y+(x+y)=2(x+y)$, an even number.
+Adding over the ten triples, the sum of all elements of $A$ would be even. But
+\[1+2+\dots+30=\frac{30\cdot31}2=465\]
+is odd, a contradiction. So the answer is <strong>no</strong>.</p><p><em>Remark.</em> The same obstruction can be phrased by counting odd numbers: each triple $\{x,y,x+y\}$ contains $0$ or $2$ odd elements, while $A$ contains $15$ odd numbers, an odd count. This is the same parity fact in another form, since the parity of a sum equals the parity of the number of its odd terms.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p12">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Geometry &middot; LPS VII, Chapter 7: Congruence, Rigidity, and Isometric Structure &middot; Triangle Congruence and Exact Matching</div>
+<div class="ct-text"><p>A square $ABCD$ with side $a$ is given. Let $E$ be the midpoint of side $CD$. The line through the vertex $D$ perpendicular to the line $AE$ meets it at the point $Z$, and also meets the diagonal $AC$ at the point $H$ and the side $BC$ at the point $T$. Prove that:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> $AE=DT$;</p></li><li><p><span class="ct-lbl">(b)</span> $\angle DEA=\angle CEH$;</p></li><li><p><span class="ct-lbl">(c)</span> the points $B$, $H$ and $E$ are collinear.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>proof (also: $T$ is the midpoint of $BC$, and $H$ is the point of $EB$ with $EH=\frac13EB$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Two pairs of congruent triangles</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:248px" src="/assets/contests/2026-27/greece-euclid-12_s1.svg" alt="Figure for the solution"></div>
+<p><strong>(a)</strong> In the right triangle $ADZ$ we have $\angle DAZ+\angle ADZ=90^\circ$, and at the corner $D$ of the square
+$\angle ADZ+\angle ZDC=90^\circ$. Hence $\angle DAE=\angle CDT$. The right triangles $ADE$ (right angle at $D$) and $DCT$ (right angle at $C$)
+have $AD=DC$ and the equal acute angles at $A$ and $D$ next to these sides, so they are congruent (ASA). Therefore
+\[AE=DT,\qquad CT=DE=\frac a2,\qquad \angle DTC=\angle AED .\]
+In particular $T$ is the midpoint of $BC$.</p><p><strong>(b)</strong> Compare the triangles $CEH$ and $CTH$. They have $CE=CT=\frac a2$, the common side $CH$, and $\angle ECH=\angle TCH=45^\circ$
+(the diagonal $AC$ bisects the right angle $C$). By SAS they are congruent, so
+\[\angle CEH=\angle CTH=\angle CTD=\angle AED,\]
+using that $H$ lies on the segment $DT$ and part (a).</p><p><strong>(c)</strong> The square is symmetric in the line through $E$ perpendicular to $CD$; this symmetry exchanges $A\leftrightarrow B$ and
+$D\leftrightarrow C$ and fixes $E$. Hence $\angle CEB=\angle DEA$. Together with (b), $\angle CEH=\angle CEB$. The points $H$ and $B$ lie on the
+same side of the line $CD$, so the rays $EH$ and $EB$ coincide, and $B$, $H$, $E$ are collinear.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates</summary><div class="ct-text">
+<p>Put $D=(0,0)$, $C=(a,0)$, $B=(a,a)$, $A=(0,a)$, so $E=\left(\frac a2,0\right)$.</p><p>The vector $\overrightarrow{AE}=\left(\frac a2,-a\right)$ is parallel to $(1,-2)$, so the line through $D$ perpendicular to $AE$ has direction
+$(2,1)$: it is the line $y=\frac x2$.</p><ul class="ct-ul"><li><p>It meets $BC$ (the line $x=a$) at $T=\left(a,\frac a2\right)$.</p></li><li><p>It meets $AC$ (the line $x+y=a$) where $x+\frac x2=a$, i.e. at $H=\left(\frac{2a}3,\frac a3\right)$.</p></li></ul><p><strong>(a)</strong> $AE^2=\frac{a^2}4+a^2=\frac{5a^2}4$ and $DT^2=a^2+\frac{a^2}4=\frac{5a^2}4$, so $AE=DT$.</p><p><strong>(b)</strong> Both angles are acute. In the right triangle $ADE$, $\tan\angle DEA=\frac{AD}{DE}=\frac{a}{a/2}=2$. The vector
+$\overrightarrow{EH}=\left(\frac a6,\frac a3\right)$ makes with $\overrightarrow{EC}$ (the positive $x$-direction) an angle whose tangent is
+$\frac{a/3}{a/6}=2$. Equal tangents of acute angles give $\angle DEA=\angle CEH$.</p><p><strong>(c)</strong> $\overrightarrow{EB}=\left(\frac a2,a\right)=3\left(\frac a6,\frac a3\right)=3\,\overrightarrow{EH}$, so $B$, $H$, $E$ are collinear
+(and $H$ is the point of the segment $EB$ with $EH=\frac13 EB$).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 3 &ndash; Part (c) via the centroid of triangle BCD</summary><div class="ct-text">
+<p>Parts (a) and (b) are proved as in Solution 1; in particular $CT=DE=\frac a2$, so $T$ is the midpoint of $BC$.</p><p><strong>(c)</strong> Let $O$ be the center of the square, the midpoint of the diagonal $BD$; it lies on the diagonal $AC$. In triangle $BCD$ the segments
+$CO$ and $DT$ are medians (to the sides $BD$ and $BC$). They lie on the lines $AC$ and $DT$, which meet at $H$; so $H$ is the centroid of
+triangle $BCD$. The third median of this triangle joins $B$ to the midpoint $E$ of $CD$, and all three medians pass through the centroid.
+Hence $H$ lies on $BE$: the points $B$, $H$, $E$ are collinear.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-11">Grade 11</h2>
+<section class="ct-problem" id="p13">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 7: Congruence, Rigidity, and Isometric Structure &middot; Isosceles and Equilateral Rigidity</div>
+<div class="ct-text"><p>An acute triangle $ABC$ with $AB&lt;AC$ and $\angle ACB=60^\circ$ is given. The point $D$ lies on the side $BC$ and is such that $AD$ is the bisector of angle $BAC=2\omega$ and $AB=AD$. On the extension of segment $AD$ beyond $D$ we take a point $E$ such that $AE=AC$. On the segment $AE$ we take a point $I$ such that $EI=CD$. Prove that:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> $I$ is the point of intersection of the angle bisectors of triangle $ABC$;</p></li><li><p><span class="ct-lbl">(b)</span> triangle $BIE$ is equilateral.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>proof (the triangle has $\angle A=40^\circ$, $\angle B=80^\circ$, $\angle C=60^\circ$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Angle chasing and one congruence</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:299px" src="/assets/contests/2026-27/greece-euclid-13_s1.svg" alt="Figure for the solution"></div>
+<p><strong>The angles.</strong> The angle $ADB$ is an exterior angle of triangle $ADC$, so $\angle ADB=\omega+60^\circ$; as $AB=AD$, also
+$\angle ABC=\angle ADB=\omega+60^\circ$. The angle sum $2\omega+(\omega+60^\circ)+60^\circ=180^\circ$ gives $\omega=20^\circ$, so
+\[\angle A=40^\circ,\qquad \angle B=80^\circ,\qquad \angle C=60^\circ,\qquad \angle ADB=80^\circ .\]</p><p><strong>The triangle $CDE$.</strong> The triangle $ACE$ is isosceles ($AE=AC$) with apex angle $20^\circ$, so $\angle ACE=\angle AEC=80^\circ$. Also
+$\angle CDE=\angle ADB=80^\circ$ (vertical angles). So in triangle $CDE$ the angles at $D$ and $E$ are equal, hence
+\[CE=CD .\]</p><p><strong>(a)</strong> Now $EI=CD=CE$, so the triangle $CEI$ is isosceles with apex angle $\angle CEI=\angle CEA=80^\circ$; its base angles are
+$\angle ECI=\angle EIC=50^\circ$. Since $I$ lies on the segment $AE$, the ray $CI$ lies inside the angle $ACE$, and
+\[\angle ACI=\angle ACE-\angle ICE=80^\circ-50^\circ=30^\circ=\tfrac12\angle ACB .\]
+So $I$ lies on the bisector of angle $C$. It also lies on the line $AD$, the bisector of angle $A$. Two angle bisectors of a triangle meet only at
+the incenter, so $I$ is the point of intersection of the angle bisectors of triangle $ABC$.</p><p><strong>(b)</strong> Compare the triangles $ABE$ and $ADC$: $AB=AD$, $AE=AC$, and $\angle BAE=\angle DAC=\omega$. By SAS they are congruent, so
+\[BE=DC\qquad\text{and}\qquad \angle AEB=\angle ACD=60^\circ .\]
+Hence $BE=DC=EI$, and the angle of triangle $BIE$ at $E$ is $\angle BEI=\angle BEA=60^\circ$ ($I$ lies on the segment $EA$). An isosceles triangle
+whose apex angle is $60^\circ$ has all angles equal to $60^\circ$, so triangle $BIE$ is equilateral.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The circumcircle and the incenter-excenter lemma</summary><div class="ct-text">
+<p>As in Solution 1, $\omega=20^\circ$, $\angle B=80^\circ$, and $\angle ACE=\angle AEC=80^\circ$, so $CE=CD$ (triangle $CDE$ has
+angles $80^\circ$ at $D$ and at $E$).</p><p><strong>$E$ lies on the circumcircle.</strong> The quadrilateral $ABEC$ is convex, because its diagonals $AE$ and $BC$ cross at the point $D$, which lies on
+both segments. Its angles subtending the side $BE$ are
+\[\angle BAE=20^\circ\qquad\text{and}\qquad \angle BCE=\angle ACE-\angle ACB=80^\circ-60^\circ=20^\circ .\]
+They are equal, so $ABEC$ is cyclic. Since $\angle BAE=\angle EAC$, the chords $EB$ and $EC$ subtend equal inscribed angles, so $EB=EC$.</p><p><strong>The incenter.</strong> Let $J$ be the incenter of $ABC$; it lies on the segment $AD\subset AE$. In triangle $BJE$:
+\[\angle EBJ=\angle EBC+\angle CBJ=\angle EAC+\tfrac12\angle B=20^\circ+40^\circ=60^\circ\]
+(the inscribed angles $EBC$ and $EAC$ stand on the same arc $EC$), and, as an exterior angle of triangle $ABJ$,
+\[\angle BJE=\angle BAJ+\angle ABJ=20^\circ+40^\circ=60^\circ .\]
+So triangle $BJE$ has two angles of $60^\circ$ and is equilateral; in particular $EJ=EB=EC=CD$.</p><p><strong>(a)</strong> Both $I$ and $J$ lie on the segment $EA$ at distance $CD$ from $E$, so $I=J$: the point $I$ is the incenter.</p><p><strong>(b)</strong> Then triangle $BIE=BJE$ is equilateral, as shown above.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p14">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Algebra &middot; LPS VI, Chapter 45: Inequalities and Absolute Value &middot; Absolute Value as Distance</div>
+<div class="ct-text"><p>Find the pairs of real numbers $(x,y)$ that are solutions of the system
+\[|x-3y|=2x+y-20,\qquad |2x+y|=2x+5.\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$(x,y)=(10,5)$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Cases on the signs</summary><div class="ct-text">
+<p><strong>Second equation.</strong> The first equation shows $2x+y-20=|x-3y|\ge0$, so $2x+y\ge20&gt;0$. Hence $|2x+y|=2x+y$, and the
+second equation reads $2x+y=2x+5$, i.e. $y=5$.</p><p><strong>First equation.</strong> With $y=5$ the first equation becomes $|x-15|=2x-15$, which requires $2x-15\ge0$. If $x\ge15$ it reads $x-15=2x-15$, so $x=0$, a
+contradiction. If $x&lt;15$ it reads $15-x=2x-15$, so $x=10$, which satisfies $\frac{15}2\le x&lt;15$. This gives $(10,5)$.</p><p>Check: $|10-15|=5=20+5-20$ and $|20+5|=25=20+5$. The only solution is $\boxed{(x,y)=(10,5)}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Difference of squares</summary><div class="ct-text">
+<p>For real $p,q$ we have $|p|=q$ if and only if $q\ge0$ and $p^2=q^2$, i.e. $q\ge0$ and $(p-q)(p+q)=0$.</p><p><strong>First equation</strong> ($p=x-3y$, $q=2x+y-20$): $(p-q)(p+q)=(-x-4y+20)(3x-2y-20)=0$, with the condition $2x+y-20\ge0$.</p><p><strong>Second equation</strong> ($p=2x+y$, $q=2x+5$): $(y-5)(4x+y+5)=0$, with the condition $2x+5\ge0$.</p><p>So $(x,y)$ solves one of four linear systems; we solve each and test the two conditions.</p><ul class="ct-ul"><li><p>$x+4y=20$, $y=5$: $(0,5)$; then $2x+y-20=-15&lt;0$. Rejected.</p></li><li><p>$x+4y=20$, $y=-4x-5$: $-15x=40$, $\left(-\frac83,\frac{17}3\right)$; then $2x+y-20=\frac13-20&lt;0$. Rejected.</p></li><li><p>$3x-2y=20$, $y=5$: $(10,5)$; then $2x+y-20=5\ge0$ and $2x+5=25\ge0$. Accepted.</p></li><li><p>$3x-2y=20$, $y=-4x-5$: $11x=10$, $\left(\frac{10}{11},-\frac{95}{11}\right)$; then $2x+y-20=-\frac{75}{11}-20&lt;0$. Rejected.</p></li></ul><p>The unique solution is $\boxed{(10,5)}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p15">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Combinatorics &middot; LPS VI, Chapter 18: Parity, Invariants, and Monovariants &middot; Parity Arguments</div>
+<div class="ct-text"><p>Decide whether the elements of the set $A=\{1,2,3,\dots,42\}$ can be partitioned into $14$ subsets of three elements each such that, in each subset, one element equals the sum of the other two.</p><p><em>Note.</em> In the partition of the set $A$ every element must be used exactly once.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>No, such a partition does not exist</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Parity of the total sum</summary><div class="ct-text">
+<p>Suppose such a partition exists. A triple $\{x,y,x+y\}$ has element sum $2(x+y)$, which is even, so the sum of all the elements of $A$
+would be even. But
+\[1+2+\dots+42=\frac{42\cdot43}2=903\]
+is odd. Hence the answer is <strong>no</strong>.</p><p><em>Remark.</em> Equivalently, count odd numbers: each triple $\{x,y,x+y\}$ contains $0$ or $2$ odd elements, but $A$ contains $21$ odd numbers. This is the same parity fact in another form.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p16">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 9: Polynomials and Root-Coefficient Strategy &middot; Integer and Rational Root Structure</div>
+<div class="ct-text"><p>Consider the equation
+\[x^2-(a+b)^3x+4ab(a+b)-1=0,\]
+where the parameters $a$, $b$ are positive integers. Prove that:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(i)</span> the equation has two distinct real roots;</p></li><li><p><span class="ct-lbl">(ii)</span> if the roots of the equation are rational numbers, then $a=b$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>proof (in fact $f(1)=-(a+b)(a-b)^2$ and the discriminant is $\bigl((a+b)^3-2\bigr)^2+4(a+b)(a-b)^2$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The value at x = 1</summary><div class="ct-text">
+<p>Write $s=a+b\ge2$ and $f(x)=x^2-s^3x+4abs-1$. Using $4ab=s^2-(a-b)^2$,
+\[f(1)=1-s^3+4abs-1=s(4ab-s^2)=-s(a-b)^2\le0 .\]</p><p><strong>(i)</strong> If $a\ne b$, then $f(1)&lt;0$. The parabola $y=f(x)$ opens upwards and takes a negative value, so it crosses the $x$-axis twice: there are
+two distinct real roots (one on each side of $1$). If $a=b$, then $f(1)=0$, so $x=1$ is a root, and by Vieta the other root is the product of the
+roots, $4abs-1=8a^3-1\ge7$, which is different from $1$. In every case the two real roots are distinct.</p><p><strong>(ii)</strong> $f$ is monic with integer coefficients, so by the rational root theorem every rational root is an integer. Let the roots be the
+integers $r_1,r_2$. By Vieta, $r_1+r_2=s^3&gt;0$ and $r_1r_2=4abs-1\ge7&gt;0$, so both roots are positive integers, i.e. $r_1,r_2\ge1$. Then
+\[f(1)=(1-r_1)(1-r_2)=(r_1-1)(r_2-1)\ge0 .\]
+Combined with $f(1)=-s(a-b)^2\le0$ this forces $f(1)=0$, i.e. $(a-b)^2=0$, so $a=b$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The discriminant between two consecutive squares of the same parity</summary><div class="ct-text">
+<p>Let $s=a+b\ge2$ and $d=|a-b|$. Since $16ab=4\bigl(s^2-d^2\bigr)$, the discriminant is
+\[\Delta=s^6-4(4abs-1)=s^6-4s^3+4sd^2+4=(s^3-2)^2+4sd^2 .\]</p><p><strong>(i)</strong> $s^3\ge8$, so $(s^3-2)^2&gt;0$ and $\Delta&gt;0$: two distinct real roots.</p><p><strong>(ii)</strong> The roots are $\frac{s^3\pm\sqrt\Delta}2$; they are rational exactly when $\sqrt\Delta$ is rational, and since $\Delta$ is an integer
+this means $\Delta=k^2$ for an integer $k&gt;0$. Suppose $a\ne b$, so $d\ge1$. Then:</p><ul class="ct-ul"><li><p>$k^2=\Delta&gt;(s^3-2)^2$, so $k&gt;s^3-2&gt;0$;</p></li><li><p>$\Delta\equiv(s^3-2)^2\equiv s^6\pmod 2$, so $k$ has the same parity as $s^3$, hence as $s^3-2$.</p></li></ul><p>Thus $k\ge s^3$, and
+\[4sd^2=k^2-(s^3-2)^2\ge s^6-(s^3-2)^2=4s^3-4,\qquad\text{i.e.}\qquad sd^2\ge s^3-1 .\]
+But $d=s-2\min(a,b)\le s-2$, so $sd^2\le s(s-2)^2=s^3-4s^2+4s$, and $s^3-4s^2+4s&lt;s^3-1$ because $4s^2-4s-1&gt;0$ for $s\ge2$.
+This contradiction shows $a=b$. (Then indeed $\Delta=(s^3-2)^2$ and the roots $1$ and $8a^3-1$ are integers.)</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-12">Grade 12</h2>
+<section class="ct-problem" id="p17">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 13: Systems, Symmetry, and Multi-Variable Algebra &middot; Symmetric and Cyclic Systems</div>
+<div class="ct-text"><p>Find all triples of real numbers $(x,y,z)$ satisfying all three equations
+\[\frac{12x^2}{4+9x^2}=y,\qquad\frac{12y^2}{4+9y^2}=z,\qquad\frac{12z^2}{4+9z^2}=x.\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$(x,y,z)=(0,0,0)$ and $\left(\tfrac23,\tfrac23,\tfrac23\right)$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Each variable is at most the previous one</summary><div class="ct-text">
+<p>Let $f(t)=\dfrac{12t^2}{4+9t^2}$, so the system is $y=f(x)$, $z=f(y)$, $x=f(z)$. Since $f(t)\ge0$ for all $t$, the numbers $x,y,z$
+are all non-negative. For $t\ge0$,
+\[t-f(t)=\frac{t(4+9t^2)-12t^2}{4+9t^2}=\frac{t(3t-2)^2}{4+9t^2}\ge0,\]
+with equality only for $t=0$ or $t=\frac23$. Hence
+\[y=f(x)\le x,\qquad z=f(y)\le y,\qquad x=f(z)\le z,\]
+so $x\le z\le y\le x$ and all three are equal. Then $x=f(x)$, so $x\bigl(3x-2\bigr)^2=0$ and $x\in\{0,\frac23\}$.</p><p>Both work: $f(0)=0$ and $f\left(\frac23\right)=\frac{12\cdot\frac49}{4+4}=\frac23$. The solutions are
+$\boxed{(0,0,0)}$ and $\boxed{\left(\tfrac23,\tfrac23,\tfrac23\right)}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Multiply the equations and use AM-GM</summary><div class="ct-text">
+<p>All three numbers are non-negative (each equals a fraction with non-negative numerator and positive denominator).</p><p>If one of them is $0$, then so is the next one ($x=0\Rightarrow y=0\Rightarrow z=0$, and cyclically), so all are $0$; and $(0,0,0)$ is a solution.</p><p>Otherwise $x,y,z&gt;0$. Multiplying the three equations,
+\[xyz=\frac{12^3x^2y^2z^2}{(4+9x^2)(4+9y^2)(4+9z^2)},\qquad\text{so}\qquad (4+9x^2)(4+9y^2)(4+9z^2)=12x\cdot12y\cdot12z .\]
+By AM-GM (or $(3t-2)^2\ge0$), $4+9t^2\ge12t$ for every real $t$, with equality only at $t=\frac23$. All six quantities $4+9x^2,\dots,12z$ are
+positive, so the product of the left factors is at least the product of the right ones, with equality only if $4+9x^2=12x$, $4+9y^2=12y$ and
+$4+9z^2=12z$. Hence $x=y=z=\frac23$, which is indeed a solution.</p><p>The solutions are $\boxed{(0,0,0)}$ and $\boxed{\left(\tfrac23,\tfrac23,\tfrac23\right)}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p18">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Combinatorics &middot; LPS VI, Chapter 18: Parity, Invariants, and Monovariants &middot; Parity Arguments</div>
+<div class="ct-text"><p>Decide whether the elements of the set $A=\{1,2,3,\dots,2025\}$ can be partitioned into $405$ subsets of five elements each such that, in each subset, one element equals the sum of the other four.</p><p><em>Note.</em> In the partition of the set $A$ every element must be used exactly once.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>No, such a partition does not exist</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Parity of the total sum</summary><div class="ct-text">
+<p>Suppose such a partition exists. In a block $\{x_1,x_2,x_3,x_4,x_1+x_2+x_3+x_4\}$ the sum of the five elements is
+$2(x_1+x_2+x_3+x_4)$, an even number. Adding over the $405$ blocks, the sum of all elements of $A$ would be even. But
+\[1+2+\dots+2025=\frac{2025\cdot2026}2=2025\cdot1013,\]
+a product of two odd numbers, is odd. Contradiction; the answer is <strong>no</strong>.</p><p><em>Remark.</em> Equivalently, count odd numbers: in a block $\{x_1,x_2,x_3,x_4,x_1+x_2+x_3+x_4\}$ the number of odd elements is even (the sum is odd exactly when an odd number of the $x_i$ are odd), but $A$ contains $1013$ odd numbers. This is the same parity fact in another form.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p19">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 36: Coordinate Geometry and Analytic Representation &middot; Cartesian Coordinate Setup</div>
+<div class="ct-text"><p>A rectangle $ABCD$ with $AB&lt;BC$ is given. Let $E$, $Z$ be the midpoints of the sides $AD$, $BC$ respectively. Consider a point $H$ on the side $CD$, different from $C$ and $D$, such that $CH&gt;HD$. If the lines $HE$ and $CA$ meet at the point $K$, prove that the line $EZ$ bisects the angle $KZH$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Coordinates</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:277px" src="/assets/contests/2026-27/greece-euclid-19_s1.svg" alt="Figure for the solution"></div>
+<p>Put $A=(0,0)$, $B=(p,0)$, $C=(p,q)$, $D=(0,q)$. Then $E=\left(0,\frac q2\right)$, $Z=\left(p,\frac q2\right)$, and the line $EZ$ is the horizontal
+line $y=\frac q2$. Let $H=(h,q)$; the condition $CH&gt;HD$ means $p-h&gt;h$, i.e. $0&lt;h&lt;\frac p2$.</p><p><strong>The point $K$.</strong> The line $HE$ consists of the points $\left(th,\ \frac q2+t\frac q2\right)$, $t\in\mathbb R$, and the line $CA$ is
+$y=\frac qp\,x$. At the intersection $\frac q2(1+t)=\frac qp\,th$, i.e. $p(1+t)=2ht$, so $t=\frac p{2h-p}$ (note $2h-p\ne0$) and
+\[K=\frac{h}{2h-p}\,(p,q)=\left(\frac{ph}{2h-p},\ \frac{qh}{2h-p}\right).\]</p><p><strong>The two rays from $Z$.</strong> We have $\overrightarrow{ZH}=\left(h-p,\ \frac q2\right)$ and
+\[\overrightarrow{ZK}=\left(\frac{ph}{2h-p}-p,\ \frac{qh}{2h-p}-\frac q2\right)=\left(\frac{p(p-h)}{2h-p},\ \frac{pq}{2(2h-p)}\right)
+=\frac{p}{p-2h}\left(h-p,\ -\frac q2\right).\]
+Since $\frac p{p-2h}&gt;0$, the ray $ZK$ has the direction $\left(h-p,-\frac q2\right)$, which is the mirror image of the direction
+$\left(h-p,\frac q2\right)$ of the ray $ZH$ in the horizontal line $EZ$. Both directions have negative first coordinate, so they make equal angles
+with $\overrightarrow{ZE}=(-p,0)$, one above and one below the line $EZ$. Therefore $\angle KZE=\angle EZH$: the line $EZ$ bisects the angle $KZH$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Reflection and Menelaus</summary><div class="ct-text">
+<p>Let $AB=p$, $DH=h$, so $CH=p-h&gt;h$. The line $EZ$ joins the midpoints of the opposite sides $AD$ and $BC$, so it is parallel to $AB$ and
+$DC$ and halfway between them. Hence the reflection in $EZ$ exchanges the lines $DC$ and $AB$ and maps $H$ to the point $H_1$ of segment $AB$ with
+$AH_1=DH=h$ (the foot of the perpendicular from $H$ to $AB$). The reflection maps the ray $ZH$ to the ray $ZH_1$, so it suffices to prove that
+<em>$K$ lies on the ray $ZH_1$</em>: then $\angle KZE=\angle H_1ZE=\angle EZH$.</p><p><strong>Where $K$ is.</strong> Let the line $HE$ meet the line $AB$ at $H_2$. The triangles $EDH$ and $EAH_2$ have $ED=EA$, vertical angles at $E$, and
+equal alternate angles at $D$ and $A$ ($AB\parallel DC$), so they are congruent and $AH_2=DH=h$, with $H_2$ on the extension of $BA$ beyond $A$.
+Now $AH_2\parallel CH$, and these two segments point the same way (both in the direction from $B$ to $A$), so the lines $AC$ and
+$H_2H$ meet at a point $K$ outside the segment $AC$ with
+\[\frac{KA}{KC}=\frac{AH_2}{CH}=\frac h{p-h}&lt;1 ;\]
+thus $K$ lies on the line $CA$ beyond $A$.</p><p><strong>The line $ZH_1$.</strong> Let the line $ZH_1$ meet the line $AC$ at $K'$. Menelaus' theorem for triangle $ABC$ and this line gives
+\[\frac{AH_1}{H_1B}\cdot\frac{BZ}{ZC}\cdot\frac{CK'}{K'A}=1,\qquad\text{so}\qquad \frac{K'A}{K'C}=\frac{AH_1}{H_1B}\cdot\frac{BZ}{ZC}=\frac h{p-h}\cdot1 .\]
+A line through interior points of two sides of a triangle meets the line of the third side outside that side, so $K'$ also lies on the line $CA$
+outside the segment, and beyond $A$ because $K'A&lt;K'C$. There is only one such point with a given ratio, so $K'=K$.</p><p>Hence $Z$, $H_1$, $K$ are collinear; and $K$, lying below the line $AB$, is on the same side of $Z$ as $H_1$. So $K$ is on the ray $ZH_1$, and $EZ$
+bisects the angle $KZH$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p20">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Algebra &middot; LPS VI, Chapter 45: Inequalities and Absolute Value &middot; Absolute Value as Distance</div>
+<div class="ct-text"><p>Find the pairs of real numbers $(x,y)$ that are solutions of the system
+\[|x-3y|=2x+y-a,\qquad |2x+y|=2x+b,\]
+where $a\ge0$, $b\ge0$ are real parameters.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>exactly one solution: $(x,y)=\left(\frac{a+2b}3,\ b\right)$ if $a\le7b$, and $(x,y)=(a-4b,\ b)$ if $a\ge7b$ (the two formulas agree, $(3b,b)$, when $a=7b$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Cases on the signs</summary><div class="ct-text">
+<p><strong>Second equation.</strong> Its left side is non-negative, so $2x+b\ge0$.</p><p>If $2x+y&lt;0$, the equation reads $-2x-y=2x+b$, so $2x+y=-2x-b$, and $2x+y&lt;0$ means $-2x&lt;b$. The right side of the first equation is then
+$2x+y-a=-2x-b-a$, which must be $\ge0$; so $a+b\le-2x&lt;b$, i.e. $a&lt;0$, impossible. Hence $2x+y\ge0$, and the second equation gives
+\[y=b .\]</p><p><strong>First equation</strong> with $y=b$: $|x-3b|=2x+b-a$.</p><ul class="ct-ul"><li><p>If $x\ge3b$: $x-3b=2x+b-a$, so $x=a-4b$; the assumption $x\ge3b$ becomes $a\ge7b$. Then the right side equals $2(a-4b)+b-a=a-7b\ge0$,
+and $2x+y=2a-7b\ge a\ge0$, so everything is consistent.</p></li><li><p>If $x&lt;3b$: $3b-x=2x+b-a$, so $x=\frac{a+2b}3$; the assumption $x&lt;3b$ becomes $a&lt;7b$. Then the right side equals $3b-x&gt;0$, and
+$2x+y=\frac{2a+7b}3\ge0$, so this is consistent too.</p></li></ul><p><strong>Answer.</strong> For all $a,b\ge0$ the system has exactly one solution:
+\[\boxed{(x,y)=\left(\frac{a+2b}3,\ b\right)\ \text{ if } a&lt;7b,\qquad (x,y)=(a-4b,\ b)\ \text{ if } a\ge7b.}\]
+(At $a=7b$ both formulas give $(3b,b)$; for $a=b=0$ the solution is $(0,0)$; for $a=20$, $b=5$ we recover $(10,5)$ of Grade 11, Problem 2.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Difference of squares</summary><div class="ct-text">
+<p>Use $|p|=q\iff\bigl(q\ge0$ and $(p-q)(p+q)=0\bigr)$. The system becomes
+\[(x+4y-a)(3x-2y-a)=0,\quad 2x+y-a\ge0;\qquad (y-b)(4x+y+b)=0,\quad 2x+b\ge0 .\]
+Write $q_1=2x+y-a$ and $q_2=2x+b$. Four linear systems:</p><ul class="ct-ul"><li><p>$x+4y=a$, $y=b$: $(x,y)=(a-4b,b)$, $q_1=a-7b$, $q_2=2a-7b$. Valid iff $a\ge7b$.</p></li><li><p>$x+4y=a$, $y=-4x-b$: $(x,y)=\left(-\frac{a+4b}{15},\frac{4a+b}{15}\right)$, $q_1=-\frac{13a+7b}{15}$. Valid only if $a=b=0$, giving $(0,0)$.</p></li><li><p>$3x-2y=a$, $y=b$: $(x,y)=\left(\frac{a+2b}3,b\right)$, $q_1=\frac{7b-a}3$, $q_2=\frac{2a+7b}3\ge0$. Valid iff $a\le7b$.</p></li><li><p>$3x-2y=a$, $y=-4x-b$: $(x,y)=\left(\frac{a-2b}{11},-\frac{4a+3b}{11}\right)$, $q_1=-\frac{13a+7b}{11}$. Valid only if $a=b=0$, giving $(0,0)$.</p></li></ul><p>The two degenerate cases give $(0,0)$, which is also what the first and third systems give for $a=b=0$. Hence the solution is
+$\left(\frac{a+2b}3,b\right)$ when $a\le 7b$ and $(a-4b,b)$ when $a\ge7b$; for $a=7b$ these coincide.</p>
+</div></details>
+</section>
+{% endraw %}

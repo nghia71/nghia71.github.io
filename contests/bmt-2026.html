@@ -1,0 +1,584 @@
+---
+title: "Berkeley Math Tournament 2026 (selection)"
+permalink: /contests/bmt-2026
+description: "Berkeley Math Tournament 2026 (selection): problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>Berkeley Math Tournament 2026 (selection)</h1>
+
+<div class="ct-intro">
+<p>The 29 problems of the Berkeley Math Tournament 2026 (selection), each with our own solutions, hidden until you open them. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>Berkeley Math Tournament, 14 November 2026: a selection of 29 short-answer problems from the Algebra, Discrete, Geometry, General and Guts tests and the tiebreakers.</p>
+</div>
+<div class="ct-credit">Problems: Berkeley Math Tournament 2026 (selection), from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><span class="ct-toc-g">Algebra</span><a href="#p1">3</a><a href="#p2">4</a><a href="#p3">5</a><a href="#p4">7</a><a href="#p5">8</a><a href="#p6">9</a></div><div class="ct-toc-row"><span class="ct-toc-g">Discrete</span><a href="#p7">3</a><a href="#p8">4</a><a href="#p9">5</a><a href="#p10">7</a><a href="#p11">9</a><a href="#p12">10</a></div><div class="ct-toc-row"><span class="ct-toc-g">Geometry</span><a href="#p13">4</a><a href="#p14">5</a><a href="#p15">6</a><a href="#p16">8</a><a href="#p17">9</a><a href="#p18">10</a></div><div class="ct-toc-row"><span class="ct-toc-g">General</span><a href="#p19">9</a><a href="#p20">10</a><a href="#p21">13</a><a href="#p22">24</a></div><div class="ct-toc-row"><span class="ct-toc-g">Guts</span><a href="#p23">13</a><a href="#p24">14</a><a href="#p25">16</a><a href="#p26">22</a></div><div class="ct-toc-row"><span class="ct-toc-g">Algebra Tiebreaker</span><a href="#p27">3</a></div><div class="ct-toc-row"><span class="ct-toc-g">Discrete Tiebreaker</span><a href="#p28">2</a></div><div class="ct-toc-row"><span class="ct-toc-g">Geometry Tiebreaker</span><a href="#p29">3</a></div></div>
+
+{% raw %}
+<h2 class="ct-group" id="algebra">Algebra</h2>
+<section class="ct-problem" id="p1">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Algebra &middot; LPS VI, Chapter 13: Rates, Motion, and Work &middot; Relative Motion &middot; also General, Problem 16</div>
+<div class="ct-text"><p>Viraj, Jessica, and Jonathan are traveling from the start to the end of a trail. Everyone walks at $7$ mph. They also have a tandem bike that moves at $35$ mph when ridden but requires exactly two people to ride it. Starting together, Jonathan walks along the trail while Viraj and Jessica ride the tandem bike. After some time, Viraj and Jessica stop riding, and Jessica walks forward while Viraj walks with the bike back toward Jonathan, who is still walking. Once Viraj meets Jonathan, they then ride the bike together toward the end of the trail. If all three of them reach the end of the trail simultaneously, what is Jonathan's average speed during the trip, in mph?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$14$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Setting up the distances</summary><div class="ct-text">
+<p>Let the trail have length $L$. Jessica rides the bike from the start to the point at distance $x$ and then walks the remaining $L-x$. Jonathan walks a distance $y$, is picked up there by Viraj, and rides the remaining $L-y$. Viraj rides to $x$, walks the bike back from $x$ to $y$, and rides from $y$ to the end with Jonathan, so he arrives together with Jonathan.</p><p><strong>Jessica and Jonathan walk equally far.</strong> Their travel times are
+\[\frac{x}{35}+\frac{L-x}{7}\qquad\text{and}\qquad \frac{y}{7}+\frac{L-y}{35}.\]
+Their difference is $\dfrac{x+y-L}{35}+\dfrac{L-x-y}{7}=(L-x-y)\left(\dfrac17-\dfrac1{35}\right)$, which is $0$ only if $y=L-x$.</p><p><strong>The meeting.</strong> The bike reaches $x$ at time $\dfrac{x}{35}$. Viraj then walks back the distance $x-y$ and meets Jonathan at time $\dfrac{x}{35}+\dfrac{x-y}{7}$. Jonathan reaches $y$ at time $\dfrac{y}{7}$, so
+\[\frac{x}{35}+\frac{x-y}{7}=\frac{y}{7}\iff \frac{6x}{35}=\frac{2y}{7}\iff y=\frac{3x}{5}.\]
+Together with $y=L-x$ this gives $L=\frac{8x}{5}$, so $x=\frac58L$ and $y=\frac38L$.</p><p><strong>Jonathan's speed.</strong> Jonathan walks $\frac38L$ at $7$ mph and rides $\frac58L$ at $35$ mph, so his travel time is
+\[\frac{3L}{8\cdot 7}+\frac{5L}{8\cdot 35}=\frac{3L}{56}+\frac{L}{56}=\frac{L}{14}.\]
+His average speed is $L\big/\frac{L}{14}=\boxed{14}$ mph.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Following the gap</summary><div class="ct-text">
+<p>Each traveller other than Viraj spends part of the trail on foot and the rest on the bike, and a person who walks a distance $w$ needs time $\frac{w}{7}+\frac{L-w}{35}$, which increases with $w$. Since Jessica and Jonathan finish together, they walk the same distance.</p><p>Let the first ride cover a distance $x$. The bike is $5$ times as fast as walking, so meanwhile Jonathan walks $\frac x5$, and the gap between him and the bike is $\frac{4x}{5}$. Viraj and Jonathan now walk towards each other at the same speed, so each covers half the gap, $\frac{2x}{5}$. Hence Jonathan walks $\frac x5+\frac{2x}5=\frac{3x}{5}$ in total, while Jessica walks $L-x$. Equal walking distances give $L-x=\frac{3x}{5}$, that is, $x=\frac58L$: each of them walks $\frac38$ of the trail and rides $\frac58$ of it.</p><p>Jonathan's average speed is the total distance over the total time:
+\[\frac{1}{\frac{3/8}{7}+\frac{5/8}{35}}=\frac{1}{\frac{15}{280}+\frac{5}{280}}=\frac{280}{20}=\boxed{14}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 17: Sequences, Recurrences, and Discrete Dynamics &middot; Linear Recurrences &middot; also General, Problem 18</div>
+<div class="ct-text"><p>Let $a_1,a_2,\dots$ and $b_1,b_2,\dots$ be geometric sequences of real numbers. The first four terms of the sequence $c_1,c_2,\dots$, defined by $c_n=a_n+b_n$ for all positive integers $n$, are $1$, $12$, $124$, and $1248$. Compute $c_6$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$124992$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; A two-term recurrence</summary><div class="ct-text">
+<p>Write $a_n=a\,r^{n-1}$ and $b_n=b\,s^{n-1}$. The numbers $r$ and $s$ are the roots of $t^2-pt-q=0$ with $p=r+s$ and $q=-rs$, so $r^{n+1}=pr^n+qr^{n-1}$ and similarly for $s$. Multiplying by $a$ and $b$ and adding,
+\[c_{n+2}=p\,c_{n+1}+q\,c_n\qquad\text{for all } n\ge1.\]
+(This also holds if $r=s$, or if a ratio or a first term is $0$.) Using $n=1$ and $n=2$:
+\[124=12p+q,\qquad 1248=124p+12q.\]
+The determinant of this system is $12\cdot12-124=20\neq0$, so $p$ and $q$ are determined. From the first equation $q=124-12p$, and then $1248=124p+1488-144p$, so $p=12$ and $q=-20$. Therefore
+\[c_5=12\cdot1248-20\cdot124=12496,\qquad c_6=12\cdot12496-20\cdot1248=\boxed{124992}.\]
+Such sequences do exist: $a_n=\frac54\cdot10^{n-1}$ and $b_n=-\frac14\cdot2^{n-1}$ give $c_1,\dots,c_4=1,12,124,1248$ (here $r+s=12$ and $rs=20$, as found).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Spotting the ratios $10$ and $2$</summary><div class="ct-text">
+<p>The data satisfy $12=10\cdot1+2$, $124=10\cdot12+4$ and $1248=10\cdot124+8$, which suggests the ratios $10$ and $2$. We show that this pattern is forced.</p><p>Let $a_n=a r^{n-1}$, $b_n=b s^{n-1}$. If $r=s$, then $c_n=(a+b)r^{n-1}$ is geometric, which is false since $12^2\neq1\cdot124$. So $r\neq s$. Put $d_n=c_{n+1}-10c_n$; then $d_n=a(r-10)r^{n-1}+b(s-10)s^{n-1}$ and $d_1,d_2,d_3=2,4,8$. Put $e_n=d_{n+1}-2d_n=A r^{n-1}+B s^{n-1}$ with $A=a(r-10)(r-2)$ and $B=b(s-10)(s-2)$. Then $e_1=e_2=0$, that is, $A+B=0$ and $Ar+Bs=0$, so $A(r-s)=0$, hence $A=B=0$ and $e_n=0$ for every $n$.</p><p>Thus $d_{n+1}=2d_n$ for all $n$, so $d_n=2^n$, and $c_{n+1}=10c_n+2^n$ for all $n$. Hence
+\[c_5=10\cdot1248+16=12496,\qquad c_6=10\cdot12496+32=\boxed{124992}.\]
+(Indeed $c_n=\frac54\cdot10^{n-1}-\frac14\cdot2^{n-1}$, and $c_6=125000-8$.)</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 9: Polynomials and Root-Coefficient Strategy &middot; Power Sums and Newton-Type Relations</div>
+<div class="ct-text"><p>Let $r$, $s$, and $t$ denote the three distinct complex roots of the polynomial $P(x)=x^3+ax^2-ax-a$ for some real number $a$. If $r^3+s^3+t^3=0$, compute $(r-s)^2+(s-t)^2+(t-r)^2$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$6$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Newton-type identity</summary><div class="ct-text">
+<p>By Vieta's formulas, $e_1=r+s+t=-a$, $e_2=rs+st+tr=-a$ and $e_3=rst=a$. The identity
+\[r^3+s^3+t^3=e_1^3-3e_1e_2+3e_3\]
+gives $0=-a^3-3a^2+3a=-a(a^2+3a-3)$. If $a=0$, then $P(x)=x^3$ has a triple root, which is excluded. Hence $a^2+3a=3$. (For the two roots $a=\frac{-3\pm\sqrt{21}}2$ of this equation the roots of $P$ really are distinct: the discriminant of $P$ is $a^2(a-1)(5a+27)\neq0$.)</p><p>Now
+\[(r-s)^2+(s-t)^2+(t-r)^2=2(r^2+s^2+t^2)-2e_2=2(e_1^2-2e_2)-2e_2=2e_1^2-6e_2=2a^2+6a=\boxed{6}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Using the equation for each root</summary><div class="ct-text">
+<p>Each root satisfies $x^3=-ax^2+ax+a$. Adding these three equations,
+\[r^3+s^3+t^3=-a(r^2+s^2+t^2)+a(r+s+t)+3a.\]
+By Vieta, $r+s+t=-a$ and $rs+st+tr=-a$, so $r^2+s^2+t^2=(r+s+t)^2-2(rs+st+tr)=a^2+2a$. The condition becomes
+\[0=-a(a^2+2a)-a^2+3a=-a(a^2+3a-3).\]
+As in Solution 1, $a\neq0$ (otherwise $P=x^3$), so $a^2+3a=3$. For three numbers, $(r-s)^2+(s-t)^2+(t-r)^2=3(r^2+s^2+t^2)-(r+s+t)^2$, so the requested value is
+\[3(a^2+2a)-a^2=2a^2+6a=2\cdot3=\boxed{6}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 7</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 42: Polynomial Reconstruction and Interpolation &middot; Interpolation from Data Points</div>
+<div class="ct-text"><p>A polynomial $f$ is <em>digit-loving</em> if each of $f(1)$, $f(2)$, and $f(3)$ is an integer between $0$ and $9$, inclusive. Compute the sum of the constant terms of all of the digit-loving polynomials with real coefficients, degree $3$, and leading coefficient $1$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$-1500$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Lagrange interpolation</summary><div class="ct-text">
+<p>Let $u=f(1)$, $v=f(2)$, $w=f(3)$. If $f$ is monic of degree $3$, then $f(x)-(x-1)(x-2)(x-3)$ has degree at most $2$ and takes the values $u,v,w$ at $1,2,3$, so it is the Lagrange polynomial
+\[L(x)=u\,\frac{(x-2)(x-3)}{2}-v\,(x-1)(x-3)+w\,\frac{(x-1)(x-2)}{2}.\]
+Conversely, for every triple $(u,v,w)$ the polynomial $f=(x-1)(x-2)(x-3)+L$ is monic of degree $3$ with these values. So the digit-loving polynomials correspond exactly to the $10^3$ triples $(u,v,w)\in\{0,1,\dots,9\}^3$.</p><p>The constant term is
+\[f(0)=-6+L(0)=-6+3u-3v+w.\]
+Summing over all triples, each of $u,v,w$ runs over $0,\dots,9$ (sum $45$) once for each of the $100$ choices of the other two:
+\[\sum f(0)=-6\cdot1000+(3-3+1)\cdot45\cdot100=-6000+4500=\boxed{-1500}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A third difference and a pairing</summary><div class="ct-text">
+<p>For any polynomial $g$, put $\Delta g=g(3)-3g(2)+3g(1)-g(0)$. This expression is $0$ for $g=1$, $x$, $x^2$ (it equals $1-3+3-1$, $3-6+3$, $9-12+3$) and equals $27-24+3=6$ for $g=x^3$. Hence every monic cubic satisfies $\Delta f=6$, that is,
+\[f(0)=3f(1)-3f(2)+f(3)-6.\]
+As in Solution 1, the digit-loving polynomials correspond one-to-one to the triples $(u,v,w)=(f(1),f(2),f(3))\in\{0,\dots,9\}^3$, and $f(0)=3u-3v+w-6$.</p><p>Pair the triple $(u,v,w)$ with $(9-u,9-v,9-w)$. No triple is paired with itself ($9-u=u$ is impossible), and the constant terms of a pair add up to
+\[(3u-3v+w-6)+(3(9-u)-3(9-v)+(9-w)-6)=9-12=-3.\]
+There are $500$ pairs, so the sum is $500\cdot(-3)=\boxed{-1500}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p5">
+<h3>Problem 8</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 1: Inequalities: Core Classical Methods &middot; Cauchy-Schwarz and Titu&#x27;s Lemma</div>
+<div class="ct-text"><p>Let $a$, $b$, and $c$ be positive real numbers such that $a+b+c=1$. Find the greatest possible value of
+\[\sqrt{a+2b}+\sqrt{2b+3c}+\sqrt{3c+4a}.\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\sqrt{15}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Weighted Cauchy-Schwarz</summary><div class="ct-text">
+<p>Put $u=a+2b$, $v=2b+3c$, $w=3c+4a$. By the Cauchy-Schwarz inequality for the vectors $(1,\sqrt2,\sqrt2)$ and $\left(\sqrt u,\sqrt{v/2},\sqrt{w/2}\right)$,
+\[\left(\sqrt u+\sqrt v+\sqrt w\right)^2\le(1+2+2)\left(u+\frac v2+\frac w2\right).\]
+The weights were chosen so that the bracket is a multiple of $a+b+c$:
+\[u+\frac v2+\frac w2=a+2b+b+\frac{3c}2+\frac{3c}2+2a=3(a+b+c)=3.\]
+Hence $\sqrt u+\sqrt v+\sqrt w\le\sqrt{15}$.</p><p>Equality holds when $\sqrt u:\sqrt{v/2}:\sqrt{w/2}=1:\sqrt2:\sqrt2$, that is, $v=w=4u$. Then $w=v$ gives $b=2a$, and $v=4u$ gives $4a+3c=20a$, so $c=\frac{16a}{3}$; with $a+b+c=1$ we get $(a,b,c)=\left(\frac3{25},\frac6{25},\frac{16}{25}\right)$, all positive. There $u=\frac35$, $v=w=\frac{12}5$ and the sum is $5\sqrt{3/5}=\sqrt{15}$. The greatest value is $\boxed{\sqrt{15}}$.</p><p>(How to find the weights: at a maximum, Lagrange multipliers or a numerical search suggest $u:v:w=1:4:4$; the weights are then proportional to $\sqrt u,\sqrt v,\sqrt w$.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Tangent-line bounds (AM-GM)</summary><div class="ct-text">
+<p>For $k&gt;0$ and $z\ge0$, AM-GM gives $\sqrt z=\dfrac{\sqrt{zk}}{\sqrt k}\le\dfrac{z+k}{2\sqrt k}$, with equality when $z=k$. With $u,v,w$ as in Solution 1 and the expected equality values $u=\frac35$, $v=w=\frac{12}5$, put $m=\sqrt{3/5}$, so that $\sqrt{12/5}=2m$:
+\[\sqrt u\le\frac{u+\frac35}{2m},\qquad \sqrt v\le\frac{v+\frac{12}5}{4m},\qquad \sqrt w\le\frac{w+\frac{12}5}{4m}.\]
+Adding,
+\[\sqrt u+\sqrt v+\sqrt w\le\frac{2u+v+w+\frac65+\frac{24}5}{4m}=\frac{6(a+b+c)+6}{4m}=\frac{12}{4m}=\frac3m=\sqrt{15},\]
+because $2u+v+w=2a+4b+2b+3c+3c+4a=6(a+b+c)=6$. Equality holds for $(a,b,c)=\left(\frac3{25},\frac6{25},\frac{16}{25}\right)$, so the maximum is $\boxed{\sqrt{15}}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 9</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Algebra &middot; LPS VII, Chapter 46: Functional Equations: Iteration, Rigidity, and Deep Structure &middot; Fixed Points and Invariant Inputs</div>
+<div class="ct-text"><p>For how many ordered pairs of integers $(a,b)$, with $1\le a\le75$ and $1\le b\le200$, does there exist a nonzero polynomial $P$ with real coefficients and at least two distinct real roots such that
+\[P(x)P(x+1)=P(x^2+ax+b)\]
+for every real number $x$?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$11111$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Shift to $y^2+y+c$, then the largest real root</summary><div class="ct-text">
+<p><strong>A shift.</strong> Let $k=\frac{1-a}{2}$ and $R(y)=P(y+k)$. Putting $x=y+k$ in the equation and using $2k+a=1$,
+\[R(y)R(y+1)=P\big(y^2+y+k^2+ak+b\big)=R\big(y^2+y+c\big),\qquad c=k^2+(a-1)k+b=b-\frac{(a-1)^2}{4}.\]
+$P$ and $R$ have the same number of distinct real roots, so we must decide for which $c$ some nonzero $R$ with at least two distinct real roots satisfies $R(y)R(y+1)=R(y^2+y+c)$.</p><p><strong>If $c&lt;0$, such an $R$ exists.</strong> Take $R(y)=y^2+c$, whose roots $\pm\sqrt{-c}$ are real and distinct. Writing $Q=y^2+c$,
+\[R(y)R(y+1)=Q\,(Q+2y+1)=Q^2+(2y+1)Q,\]
+\[R(y^2+y+c)=(Q+y)^2+c=Q^2+2yQ+y^2+c=Q^2+(2y+1)Q.\]</p><p><strong>If $c\ge0$, no such $R$ exists.</strong> If $R(z)=0$, then $x=z$ and $x=z-1$ in the equation give
+\[R(z^2+z+c)=0\qquad\text{and}\qquad R(z^2-z+c)=0.\]
+Suppose $R$ has a real root, and let $r$ be the largest one. Then $r^2+r+c$ is a real root and $r^2+r+c\ge r$, so $r^2+r+c=r$, i.e. $r^2+c=0$. With $c\ge0$ this forces $c=0$ and $r=0$. If $s&lt;0$ were another real root, then $s^2-s+c=s^2-s&gt;0$ would be a real root larger than $r=0$, which is impossible. So $R$ has at most one distinct real root.</p><p><strong>Counting.</strong> Hence the pairs that work are exactly those with $c&lt;0$, that is, $(a-1)^2&gt;4b$. Put $j=a-1\in\{0,\dots,74\}$; the number of $b\ge1$ with $4b&lt;j^2$ is $\left\lfloor\frac{j^2-1}{4}\right\rfloor$ (for $j\ge1$; none for $j=0$), capped at $200$.</p><ul class="ct-ul"><li><p>$j\ge29$: $\frac{j^2-1}4\ge210$, so all $200$ values of $b$ work: $46\cdot200=9200$ pairs.</p></li><li><p>$j=2i$ with $1\le i\le14$: $i^2-1$ values, in total $\sum_{i=1}^{14}i^2-14=1015-14=1001$.</p></li><li><p>$j=2i+1$ with $0\le i\le13$: $i^2+i$ values, in total $\sum_{i=0}^{13}(i^2+i)=819+91=910$.</p></li></ul><p>The answer is $9200+1001+910=\boxed{11111}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="discrete">Discrete</h2>
+<section class="ct-problem" id="p7">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Combinatorics &middot; LPS VI, Chapter 6: Casework, Complement, and Constructive Counting &middot; Exhaustive Casework &middot; also General, Problem 15</div>
+<div class="ct-text"><p>Call a set of numbers <em>sumptuous</em> if the sum of its numbers is contained in the set. For example, the set $\{-3,-1,2,4\}$ is sumptuous because $(-3)+(-1)+2+4=2$ is in the set. The set $\{3\}$ is also sumptuous because the sum of its elements is $3$, which is in the set. How many non-empty subsets of $\{-4,-2,-1,1,2,4\}$ are sumptuous?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$24$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; A zero-sum part plus the sum</summary><div class="ct-text">
+<p>Let $S$ be a sumptuous set with sum $\sigma\in S$. Then $T=S\setminus\{\sigma\}$ has sum $0$. Conversely, if $T$ has sum $0$ and $x\notin T$, then $T\cup\{x\}$ has sum $x$ and is sumptuous. Since $x$ is the sum of the set, it is determined by the set, so sumptuous sets correspond one-to-one to pairs $(T,x)$ with $\sum T=0$ and $x\notin T$ ($T$ may be empty).</p><p><strong>Zero-sum subsets.</strong> Split $T$ into its positive part $A\subseteq\{1,2,4\}$ and its negative part $-B$ with $B\subseteq\{1,2,4\}$. The sum is $0$ exactly when $A$ and $B$ have the same sum. The subsets of $\{1,2,4\}$ have the distinct sums $0,1,\dots,7$ (binary representation), so this means $B=A$. Thus the zero-sum subsets are $T=A\cup(-A)$ for the $8$ subsets $A\subseteq\{1,2,4\}$, and $|T|=2|A|$.</p><p>For each such $T$ there are $6-2|A|$ choices of $x$. Over the $8$ subsets $A$ the sizes $|A|$ add up to $12$, so the total is
+\[8\cdot6-2\cdot12=\boxed{24}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Casework on the size</summary><div class="ct-text">
+<p>Let $S$ have $k$ elements. As in Solution 1, $S$ is sumptuous exactly when removing one element (namely the sum) leaves a set with sum $0$. A nonempty zero-sum subset of $\{\pm1,\pm2,\pm4\}$ has even size (its positive and negative parts must be $A$ and $-A$ for the same $A\subseteq\{1,2,4\}$, because the subsets of $\{1,2,4\}$ have distinct sums), so $k$ is odd or $k-1=0$.</p><ul class="ct-ul"><li><p>$k=1$: every singleton $\{x\}$ works: $6$ sets.</p></li><li><p>$k=3$: the zero-sum pair is $\{1,-1\}$, $\{2,-2\}$ or $\{4,-4\}$, and the third element is any of the other $4$ numbers: $3\cdot4=12$ sets.</p></li><li><p>$k=5$: the zero-sum quadruple is $\{\pm1,\pm2\}$, $\{\pm1,\pm4\}$ or $\{\pm2,\pm4\}$, and the fifth element is one of the remaining $2$: $6$ sets.</p></li><li><p>$k=2,4,6$: impossible ($k-1$ would be odd; for $k=6$ the sum $0$ is not in the set).</p></li></ul><p>Total: $6+12+6=\boxed{24}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p8">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Combinatorics &middot; LPS VII, Chapter 23: Recurrence and Combinatorial Construction &middot; State-Based Construction</div>
+<div class="ct-text"><p>Ylann the Yak starts at vertex $A$ of a cube. On each move, he picks any edge incident to his current vertex and walks along it to the other end, but he never walks along the same edge twice in a row. How many different sequences of $6$ moves bring Ylann back to $A$?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$30$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Words in three letters</summary><div class="ct-text">
+<p>Place the cube with $A=(0,0,0)$ and vertices at the points with coordinates $0$ or $1$. Each move changes exactly one coordinate, and from a given vertex the edge is determined by the coordinate changed. Using the same edge twice in a row means changing the same coordinate in two consecutive moves. So the walks are the words of length $6$ in the letters $x,y,z$ (the coordinate changed) with no two equal neighbouring letters, and the walk returns to $A$ exactly when every letter occurs an even number of times.</p><p>The letter counts are a permutation of $(6,0,0)$, $(4,2,0)$ or $(2,2,2)$. Six equal letters are adjacent. Four copies of one letter need at least $3$ other letters between them, but only $2$ are available. So each letter occurs exactly twice.</p><p>Count the arrangements of $xxyyzz$ with no two equal letters adjacent by inclusion-exclusion. There are $\frac{6!}{2!2!2!}=90$ arrangements; for a given letter, $\frac{5!}{2!2!}=30$ have that pair adjacent; for two given letters, $\frac{4!}{2!}=12$ have both pairs adjacent; and $3!=6$ have all three pairs adjacent. Hence
+\[90-3\cdot30+3\cdot12-6=\boxed{30}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Fixing the first two moves</summary><div class="ct-text">
+<p>Use the words of Solution 1: each of $x,y,z$ occurs exactly twice and no two equal letters are adjacent. The first letter can be chosen in $3$ ways and the second in $2$ ways; by symmetry assume the word starts with $xy$. The last four letters are $x,y,z,z$ in some order, with the third letter not $y$ and the two $z$'s not adjacent.</p><p>There are $\frac{4!}{2!}=12$ orders of $x,y,z,z$, and $3!=6$ of them have the $z$'s adjacent, leaving $6$. Among these, the ones starting with $y$ are $y$ followed by an order of $x,z,z$ with the $z$'s apart, and only $zxz$ works. So $6-1=5$ completions, and the total is $3\cdot2\cdot5=\boxed{30}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p9">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Number Theory &middot; LPS VI, Chapter 15: GCD, LCM, and Multiplicative Interaction &middot; GCD Logic &middot; also General, Problem 20</div>
+<div class="ct-text"><p>Harsh and Michelle are playing a game. Before the game begins, Harsh picks a secret integer $n$ between $1$ and $40$, inclusive. On each turn, Michelle guesses a positive integer $m\le40$. If the guess is equal to $n$, Michelle wins. Otherwise, Harsh tells her the value of the greatest common divisor of $m$ and $n$. What is the minimum number of guesses, including the final correct guess, that Michelle needs to guarantee a win?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$10$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Ten classes no guess can share, and a strategy</summary><div class="ct-text">
+<p><strong>At least $10$ guesses are needed.</strong> Consider the $11$ numbers $1,5,7,11,13,17,19,23,29,31,37$, split into $10$ classes
+\[\{1\},\ \{5,7\},\ \{11\},\ \{13\},\ \{17\},\ \{19\},\ \{23\},\ \{29\},\ \{31\},\ \{37\}.\]
+Say that a guess $m$ <em>touches</em> a class if for some $n$ in the class, $n=m$ or $\gcd(m,n)&gt;1$. Every guess touches at most one class: $m=1$ touches only $\{1\}$; a guess $m&gt;1$ never touches $\{1\}$, and it cannot be divisible by two of the primes $11,\dots,37$, nor by one of them together with $5$ or $7$, since such products exceed $40$.</p><p>Fix any strategy for Michelle and follow the play in which every answer is $1$; let $m_1,m_2,\dots,m_9$ be its first nine guesses. They touch at most $9$ classes, so some class is untouched; take $n$ in it. For this secret $n$ we have $n\neq m_i$ and $\gcd(m_i,n)=1$ for $i\le9$, so the actual game is exactly this play and Michelle has not won after $9$ guesses.</p><p><strong>Ten guesses suffice.</strong> Michelle plays as follows.</p><ul class="ct-parts"><li><p><span class="ct-lbl">1.</span> Guess $34=2\cdot17$. Answer $17$: $n=17$. Answer $2$: $n$ is even and $n\ne34$; see below. Answer $1$: $n$ is odd and $n\neq17$.</p></li><li><p><span class="ct-lbl">2.</span> (Odd case.) Guess $39=3\cdot13$. Answer $13$: $n=13$. Answer $3$: $n\in\{3,9,15,21,27,33\}$; guess these one by one, finishing by guess $8$.</p></li><li><p><span class="ct-lbl">3.</span> Guess $35=5\cdot7$. Answer $5$: $n\in\{5,25\}$. Answer $7$: $n=7$. Answer $1$: $n\in\{1,11,19,23,29,31,37\}$.</p></li><li><p><span class="ct-lbl">4.</span> Guess $22$. Answer $11$: $n=11$. Answer $1$: $n\in\{1,19,23,29,31,37\}$; guess these one by one. The last one is guess number $10$.</p></li></ul><p>Even case (after guess $1$): guess $32$; the answer is $2^{v}$ where $2^v$ is the exact power of $2$ dividing $n$ (as $n\le40$, $v\le5$). Answer $16$: $n=16$. Answer $8$: $n\in\{8,24,40\}$. Answer $4$: $n\in\{4,12,20,28,36\}$, guessed one by one by guess $7$. Answer $2$: $n\in\{2,6,10,14,18,22,26,30,38\}$; guess $30$: answer $10$ gives $n=10$, answer $6$ gives $n\in\{6,18\}$, answer $2$ gives $n\in\{2,14,22,26,38\}$, finished by guess $8$.</p><p>In every branch Michelle wins within $10$ guesses, so the minimum is $\boxed{10}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p10">
+<h3>Problem 7</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Number Theory &middot; LPS VI, Chapter 11: Divisors and Arithmetic Functions of a Number &middot; Counting Divisors</div>
+<div class="ct-text"><p>For each positive integer $n$, let $d(n)$ denote the number of positive divisors of $n$. Find the least positive integer $n$ such that $d(n^4)=15\,d(n)$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$2^{26}\cdot3^{20}$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Exactly two primes, then a factorisation</summary><div class="ct-text">
+<p>Let $n=p_1^{e_1}\cdots p_k^{e_k}$ with $e_i\ge1$. Then $d(n)=\prod(e_i+1)$ and $d(n^4)=\prod(4e_i+1)$, so the condition is
+\[\prod_{i=1}^k\frac{4e_i+1}{e_i+1}=15.\]
+Each factor $\frac{4e+1}{e+1}=4-\frac{3}{e+1}$ lies in $\left[\frac52,4\right)$. So $k=1$ is impossible ($4&lt;15$), and $k\ge3$ is impossible because $\left(\frac52\right)^3=\frac{125}{8}&gt;15$. Hence $k=2$, with exponents $a,b$:
+\[(4a+1)(4b+1)=15(a+1)(b+1)\iff ab-11a-11b-14=0\iff (a-11)(b-11)=135.\]
+If both factors were negative, then $1\le a,b\le10$ and $|a-11|,|b-11|\le10$, so their product would be at most $100&lt;135$. So both are positive divisors of $135=3^3\cdot5$, and up to order
+\[\{a,b\}=\{12,146\},\ \{14,56\},\ \{16,38\},\ \{20,26\}.\]
+To make $n$ small, use the primes $2$ and $3$ with the larger exponent on $2$. Comparing the candidates,
+\[2^{26}3^{20}&lt;2^{38}3^{16}\iff3^4&lt;2^{12},\qquad 2^{38}3^{16}&lt;2^{56}3^{14}\iff3^2&lt;2^{18},\qquad 2^{56}3^{14}&lt;2^{146}3^{12}\iff3^2&lt;2^{90},\]
+all true. The least $n$ is $\boxed{2^{26}\cdot3^{20}}$. (Check: $d(n)=27\cdot21=567$ and $d(n^4)=105\cdot81=8505=15\cdot567$.)</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p11">
+<h3>Problem 9</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Number Theory &middot; LPS VII, Chapter 12: Exponential Congruences and Order Structure &middot; Lifting and Refinement of Congruences</div>
+<div class="ct-text"><p>Find the number of positive integers $n$ less than or equal to $2026$ such that $6^n+3^n+2^n-1$ is divisible by $125$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$527$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Everything as a power of $2$</summary><div class="ct-text">
+<p>Let $N(n)=6^n+3^n+2^n-1$. Since $2^7=128\equiv3\pmod{125}$, we have $3^n\equiv2^{7n}$ and $6^n\equiv2^{8n}$. With $x=2^n$,
+\[N(n)\equiv g(x)=x^8+x^7+x-1\pmod{125}.\]
+<strong>Modulo $5$.</strong> As $x^4\equiv1$, $g(x)\equiv x^3+x=x(x^2+1)$, so we need $x\equiv2$ or $3\pmod5$. The powers $2^n$ run through $2,4,3,1$ modulo $5$, so $x\equiv3$ iff $n\equiv3\pmod4$, and $x\equiv2$ iff $n\equiv1\pmod4$.</p><p><strong>Case $x\equiv3\pmod5$.</strong> Write $x=3+5t$. Since $g$ has integer coefficients, $g(3+h)=g(3)+g'(3)h+\frac{g''(3)}2h^2+h^3(\dots)$ with integer coefficients, and with $h=5t$ the last part is divisible by $125$. Here
+\[g(3)=8750=125\cdot70,\qquad g'(3)=8\cdot3^7+7\cdot3^6+1=22600=25\cdot904,\]
+\[\tfrac12g''(3)=28\cdot3^6+21\cdot3^5=25515=5\cdot5103,\]
+so all three terms are divisible by $125$. Hence <em>every</em> $n\equiv3\pmod4$ works.</p><p><strong>Case $x\equiv2\pmod5$.</strong> Write $x=2+5t$. Now $g(2)=385$ and $g'(2)=1473$, so modulo $25$, $g(2+5t)\equiv385+5\cdot1473\,t\equiv10+15t$, which vanishes iff $t\equiv1\pmod5$, i.e. $x\equiv7\pmod{25}$. Write $x=7+25s$; modulo $125$, $g(x)\equiv g(7)+25s\,g'(7)$ with $g'(7)\equiv g'(2)\equiv3\pmod5$, so exactly one $s$ modulo $5$ works: there is exactly one root $x_0$ modulo $125$ with $x_0\equiv2\pmod5$. It is $x_0=57$: indeed $57^2=3249\equiv-1$, so $57^8\equiv1$ and $57^7\equiv57^{-1}\equiv-57$, giving $g(57)\equiv1-57+57-1=0$.</p><p>Now $2^{10}=1024\equiv24$, $2^{20}\equiv24^2=576\equiv76$, so $2^{25}\equiv76\cdot32=2432\equiv57$. Also $2^{40}\equiv76^2\equiv26$ and $2^{50}\equiv26\cdot24=624\equiv-1$, so $2^{100}\equiv1$ while $2^{50},2^{20}\not\equiv1$ and $2^4=16\not\equiv1$; the order of $2$ divides $100$ but not $50$ or $20$, so it is $100$. Hence $2^n\equiv57=2^{25}$ iff $n\equiv25\pmod{100}$.</p><p><strong>Counting.</strong> The valid $n$ are those with $n\equiv3\pmod4$ (that is $3,7,\dots,2023$: $506$ numbers) and those with $n\equiv25\pmod{100}$ ($25,125,\dots,2025$: $21$ numbers). The answer is $506+21=\boxed{527}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Binomial expansions</summary><div class="ct-text">
+<p>Let $N(n)=6^n+3^n+2^n-1$.</p><p><strong>$n$ must be odd.</strong> Modulo $5$, $N(n)\equiv3^n+2^n$. If $n=2m$, this is $9^m+4^m\equiv2(-1)^m\not\equiv0$. Also $N(1)=10$, so we may assume $n\ge3$ odd.</p><p><strong>Expansions.</strong> Modulo $125$,
+\[6^n=(1+5)^n\equiv1+5n+25\binom n2,\qquad 3^n=(5-2)^n\equiv-2^n+5n\,2^{n-1}-25\binom n2 2^{n-2},\]
+where we used that $n$ is odd (so $(-2)^n=-2^n$, $(-2)^{n-1}=2^{n-1}$, $(-2)^{n-2}=-2^{n-2}$) and that the remaining terms contain $5^3$. Therefore
+\[N(n)\equiv5\left[n\left(1+2^{n-1}\right)+5\binom n2\left(1-2^{n-2}\right)\right]\pmod{125},\]
+and we need the bracket $h$ to be divisible by $25$.</p><p><strong>$n\equiv3\pmod4$.</strong> Put $m=\frac{n-1}2$, which is odd. Then $2^{n-1}=4^m=(5-1)^m\equiv-1+5m\pmod{25}$, so $1+2^{n-1}\equiv5m$. Also $n-2\equiv1\pmod4$, so $2^{n-2}\equiv2\pmod5$ and $1-2^{n-2}\equiv-1\pmod5$. Hence
+\[h\equiv5mn-5\cdot\frac{n(n-1)}2=5mn-5nm=0\pmod{25}.\]
+So every $n\equiv3\pmod4$ works.</p><p><strong>$n\equiv1\pmod4$.</strong> Now $2^{n-1}=16^{(n-1)/4}\equiv1\pmod5$, so $1+2^{n-1}\equiv2\pmod5$ and $h\equiv2n\pmod5$: we need $5\mid n$. Then $5\mid\binom n2$, the second term of $h$ is divisible by $25$, and $h\equiv n(1+2^{n-1})\pmod{25}$ with $1+2^{n-1}$ prime to $5$; so we need $25\mid n$. Thus $n\equiv1\pmod4$ works iff $25\mid n$, i.e. $n\equiv25\pmod{100}$.</p><p><strong>Counting.</strong> As in Solution 1: $506$ values $n\equiv3\pmod4$ and $21$ values $n\equiv25\pmod{100}$, in total $\boxed{527}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p12">
+<h3>Problem 10</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 18: Invariants and Monovariants &middot; Monovariants and Directional Change</div>
+<div class="ct-text"><p>There are $2026$ switches in a row labeled with the integers from $1$ to $2026$ in order. Each switch is either on or off. In a move, Satvik chooses switches $i$ and $j$ such that $i&lt;j$, switch $i$ is on, and switch $j$ is off, and then flips all switches between $i$ and $j$, inclusive. Across all possible on/off starting configurations, what is the maximum number of moves Satvik can make before there are no possible moves left?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$3\cdot2^{1012}-2$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Counting how often each switch can be an endpoint</summary><div class="ct-text">
+<p>Write $n=2026=2m$ with $m=1013$. For a sequence of moves, let $u_k$ be the number of moves whose left switch is $k$ (the switch $i$), and $v_k$ the number of moves whose right switch is $k$ (the switch $j$).</p><p><strong>Lemma 1. $u_k\le2^{k-1}$.</strong> A move with left switch $k$ turns switch $k$ off. Switch $k$ can be turned off at most once more than it is turned on. It is turned on only by a move whose flipped block contains $k$ and whose left switch is some $l&lt;k$ (the left switch itself is turned off, not on). Hence $u_k\le1+\sum_{l&lt;k}u_l$, and by induction $u_k\le1+\sum_{l&lt;k}2^{l-1}=2^{k-1}$.</p><p><strong>Lemma 2. $v_k\le2^{n-k}$.</strong> Symmetrically, a move with right switch $k$ turns switch $k$ on; switch $k$ is turned on at most once more than it is turned off, and it is turned off only by moves with right switch $l&gt;k$. So $v_k\le1+\sum_{l&gt;k}v_l$, and by induction from the right, $v_k\le2^{n-k}$.</p><p><strong>Upper bound.</strong> Split the moves according to the left switch $i$. Moves with $i\le m$ number at most $\sum_{k\le m}2^{k-1}=2^m-1$. A move with $i\ge m+1$ has right switch $j\ge m+2$, so these moves number at most $\sum_{k\ge m+2}v_k\le\sum_{k\ge m+2}2^{n-k}=2^{n-m-1}-1=2^{m-1}-1$. Hence the number of moves is at most
+\[2^m+2^{m-1}-2=3\cdot2^{m-1}-2=3\cdot2^{1012}-2.\]</p><p><strong>Construction.</strong> Start with switches $1,\dots,m$ on and $m+1,\dots,2m$ off. Write $(i,j)$ for a move. Define move sequences $S_1=(m,m+1)$ and
+\[S_t=S_{t-1},\ (m-t+1,\,m),\ (m+1,\,m+t),\ S_{t-1}\qquad(2\le t\le m).\]
+<em>Claim: if the $2t$ middle switches $m-t+1,\dots,m+t$ read $1^t0^t$, then $S_t$ can be performed and turns them into $0^t1^t$, without touching other switches.</em> For $t=1$ this is the move $(m,m+1)$ on $10$. For $t\ge2$, the middle $2t$ switches read $1\,1^{t-1}0^{t-1}\,0$. The first $S_{t-1}$ gives $1\,0^{t-1}1^{t-1}\,0$. The move $(m-t+1,m)$ is legal (switch $m-t+1$ is on, switch $m$ is off) and gives $0\,1^{t-1}1^{t-1}\,0$. The move $(m+1,m+t)$ is legal and gives $0\,1^{t-1}0^{t-1}\,1$. The second $S_{t-1}$ gives $0\,0^{t-1}1^{t-1}\,1=0^t1^t$.</p><p>The length of $S_t$ satisfies $|S_1|=1$ and $|S_t|=2|S_{t-1}|+2$, so $|S_t|+2=3\cdot2^{t-1}$. Thus $S_m$ consists of $3\cdot2^{m-1}-2$ moves, after which the switches read $0^m1^m$ and no move is possible.</p><p>The maximum is $\boxed{3\cdot2^{1012}-2}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="geometry">Geometry</h2>
+<section class="ct-problem" id="p13">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Geometry &middot; LPS VI, Chapter 16: Special Segments and Triangle Centers &middot; Altitudes, Perpendicular Bisectors, and Orthogonal Structure &middot; also General, Problem 17</div>
+<div class="ct-text"><p>Given an equilateral triangle with side length $1$, what is the maximum possible distance between any point inside or on the triangle and the nearest altitude?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac16$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Six small triangles and an angle bisector</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:332px" src="/assets/contests/2026-27/bmt-13_s1.svg" alt="Figure for the solution"></div>
+<p>Let the triangle be $ABC$ with centre $G$, and let $D,E,F$ be the midpoints of $BC,CA,AB$; the altitudes are $AD$, $BE$, $CF$. Every point of the triangle projects onto the line $AD$ inside the segment $AD$ (the vertex $A$ projects to $A$, and $B,C$ project to $D$), so the distance to an altitude equals the distance to its line; the same holds for $BE$ and $CF$.</p><p>The altitudes cut the triangle into six congruent right triangles such as $AFG$, with $\angle AFG=90^\circ$, $\angle FAG=30^\circ$, $\angle AGF=60^\circ$, and $AF=\frac12$, $FG=\frac13CF=\frac{\sqrt3}6$. By symmetry it suffices to consider a point $Z$ of triangle $AFG$. Its distance to the nearest altitude is at most the smaller of its distances to the lines $AG$ and $GF$.</p><p>Let the bisector of $\angle AGF$ meet $AF$ at $X$. Then $XF=FG\tan30^\circ=\frac{\sqrt3}{6}\cdot\frac1{\sqrt3}=\frac16$, and $X$ is at distance $\frac16$ from both lines $GF$ and $GA$ (bisector property; $Y$ in the figure is the foot on $AG$). The distance to a fixed line is a linear function along a segment, so on a triangle it is largest at a vertex. If $Z$ lies in triangle $GXF$, its distance to line $GF$ is at most the largest of the values at $G,X,F$, namely $\frac16$; if $Z$ lies in triangle $GXA$, its distance to line $GA$ is at most $\frac16$ for the same reason. So every point is within $\frac16$ of some altitude.</p><p>The point $X$ (on $AB$ with $AX=\frac13$) attains $\frac16$: its distances to $AD$ and $CF$ are $\frac16$, and its distance to $BE$ is $BX\sin30^\circ=\frac23\cdot\frac12=\frac13$. The maximum is $\boxed{\frac16}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates</summary><div class="ct-text">
+<p>Put $A=(0,0)$, $B=(1,0)$, $C=\left(\frac12,\frac{\sqrt3}2\right)$. As in Solution 1, distances to the altitudes equal distances to their lines, and by symmetry we may take the point $Z=(x,y)$ in the right triangle with vertices $A$, $F=\left(\frac12,0\right)$, $G=\left(\frac12,\frac{\sqrt3}6\right)$, where $0\le x\le\frac12$ and $0\le y\le\frac{x}{\sqrt3}$.</p><p>The altitude from $C$ is the line $x=\frac12$, at distance $\frac12-x$. The altitude from $A$ is the line $x-\sqrt3y=0$, at distance $\frac{x-\sqrt3y}{2}\le\frac x2$. Hence the distance to the nearest altitude is at most
+\[\min\left(\frac12-x,\ \frac x2\right)\le\frac16,\]
+because if $x\le\frac13$ then $\frac x2\le\frac16$, and if $x&gt;\frac13$ then $\frac12-x&lt;\frac16$. At $Z=\left(\frac13,0\right)$ the distances to the three altitudes are $\frac16$, $\frac16$ and $\frac13$, so the maximum is $\boxed{\frac16}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p14">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 32: Trigonometric Geometry and Metric Conversion &middot; Metric Geometry via Trigonometric Reformulation &middot; also General, Problem 21</div>
+<div class="ct-text"><p>A semicircle with diameter $\overline{AB}$ is drawn. Points $C$ and $D$ are on the arc of the semicircle such that $AD=28$ and $BC=CD=18$. Inside the semicircle, a smaller semicircle with diameter lying on $\overline{AB}$ is drawn so that it is tangent to segments $\overline{AC}$ and $\overline{BD}$. Compute the radius of the smaller semicircle.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac{252}{23}$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Two pairs of similar right triangles</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:366px" src="/assets/contests/2026-27/bmt-14_s1.svg" alt="Figure for the solution"></div>
+<p>Let $O$ be the centre and $r$ the radius of the small semicircle, touching $AC$ at $K$ and $BD$ at $L$, so $OK\perp AC$, $OL\perp BD$ and $OK=OL=r$. Since $AB$ is a diameter, $\angle ACB=\angle ADB=90^\circ$.</p><p>Triangles $AKO$ and $ACB$ are similar (right angles at $K$ and $C$, common angle at $A$), so
+\[\frac{OK}{AO}=\frac{BC}{AB}\quad\Longrightarrow\quad AO=\frac{r\cdot AB}{BC}.\]
+Triangles $BLO$ and $BDA$ are similar (right angles at $L$ and $D$, common angle at $B$), so
+\[\frac{OL}{BO}=\frac{AD}{AB}\quad\Longrightarrow\quad BO=\frac{r\cdot AB}{AD}.\]
+Since $AO+BO=AB$,
+\[r\left(\frac1{BC}+\frac1{AD}\right)=1,\qquad r=\frac{AD\cdot BC}{AD+BC}=\frac{28\cdot18}{46}=\boxed{\frac{252}{23}}.\]
+<strong>The configuration exists.</strong> The condition $CD=18$ is not used in the computation; it fixes the size of the big semicircle. Let $AB=2R$, $\alpha=\angle ABD$ and $\beta=\angle BAC$ (inscribed angles on the arcs $AD$ and $BC$), so $AD=2R\sin\alpha=28$ and $BC=2R\sin\beta=18$. Since $BC=CD$, the arcs $BC$ and $CD$ are equal, so the central angles satisfy $2\alpha+4\beta=180^\circ$, i.e. $\alpha=90^\circ-2\beta$. Then $2R\cos2\beta=28$, and with $\cos2\beta=1-2\sin^2\beta$ this gives $R-\frac{162}{R}=14$, so $R=7+\sqrt{211}\approx21.53$. Now $AO=\frac{r\cdot AB}{BC}\approx26.2$, so $O$ lies on $AB$ at distance about $4.68$ from the centre, the small semicircle (radius about $10.96$) lies inside the big one, and the feet $K$, $L$ fall inside the segments $AC$ and $BD$ (because $AK=AO\cos\beta&lt;AC$ and $BL=BO\cos\alpha&lt;BD$, as $AO,BO&lt;AB$).</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p15">
+<h3>Problem 6</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Geometry &middot; LPS VI, Chapter 38: Probability and Expected Value &middot; Classical Probability &middot; also General, Problem 25</div>
+<div class="ct-text"><p>Equilateral triangle $\triangle ABC$ is inscribed in a circle, and a point $P$ is chosen uniformly at random from the interior of the circle. Find the probability that the chord of the circle with $P$ as its midpoint intersects $\triangle ABC$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac12+\dfrac{3\sqrt3}{8\pi}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Polar coordinates</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:255px" src="/assets/contests/2026-27/bmt-15_s1.svg" alt="Figure for the solution"></div>
+<p>Let the circle have centre $O$ and radius $1$, and let $P\neq O$ (the point $O$ has probability $0$). The chord with midpoint $P$ lies on the line $\ell$ through $P$ perpendicular to $OP$. Let $u$ be the unit vector along $\overrightarrow{OP}$ and $\rho=OP$; then $\ell=\{X:\ X\cdot u=\rho\}$ (vectors from $O$).</p><p>The triangle lies inside the disc, so it meets the chord iff it meets $\ell$. The centre $O$ is inside the triangle and on the side $X\cdot u&lt;\rho$ of $\ell$; since the triangle is convex, it meets $\ell$ iff some vertex $V$ satisfies $V\cdot u\ge\rho$. So $P$ is favourable iff $\rho\le h(u)=\max_V V\cdot u$.</p><p>If the direction of $u$ makes an angle $t$ with the direction of the nearest vertex, then $|t|\le60^\circ$ and $h=\cos t$. In polar coordinates the favourable area is
+\[\int_0^{2\pi}\frac{h^2}{2}\,d\theta=3\int_{-\pi/3}^{\pi/3}\frac{\cos^2t}{2}\,dt=\frac32\left[\frac t2+\frac{\sin2t}4\right]_{-\pi/3}^{\pi/3}=\frac32\left(\frac\pi3+\frac{\sqrt3}4\right)=\frac\pi2+\frac{3\sqrt3}8.\]
+Dividing by the area $\pi$ of the disc, the probability is $\boxed{\dfrac12+\dfrac{3\sqrt3}{8\pi}}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Three small discs</summary><div class="ct-text">
+<p>Use the criterion of Solution 1: $P$ is favourable iff some vertex $V$ satisfies $V\cdot u\ge OP$. Multiplying by $OP$, this is $V\cdot P\ge P\cdot P$, i.e. $\left|P-\frac V2\right|^2\le\frac{|V|^2}4$: the point $P$ lies in the closed disc with diameter $OV$ (equivalently, $\angle OPV\ge90^\circ$). So the favourable region is the union of the three discs with diameters $OA$, $OB$, $OC$, each of radius $\frac12$ (radius of the circle $=1$).</p><p>No point other than $O$ lies in all three discs: adding $A\cdot P\ge|P|^2$, $B\cdot P\ge|P|^2$, $C\cdot P\ge|P|^2$ and using $A+B+C=0$ gives $|P|^2\le0$.</p><p>The discs on $OA$ and $OB$ meet at $O$ and at the midpoint $M$ of $AB$ (where $\angle OMA=\angle OMB=90^\circ$), and $OM=\frac12$. In each of these discs the chord $OM$ has length equal to the radius, so it subtends a central angle of $60^\circ$ and cuts off a segment of area $\frac12\cdot\frac14\left(\frac\pi3-\frac{\sqrt3}2\right)$. The lens common to the two discs is two such segments: $\frac\pi{12}-\frac{\sqrt3}8$. By inclusion-exclusion the union has area
+\[3\cdot\frac\pi4-3\left(\frac\pi{12}-\frac{\sqrt3}8\right)=\frac\pi2+\frac{3\sqrt3}8,\]
+and the probability is $\dfrac{\pi/2+3\sqrt3/8}{\pi}=\boxed{\dfrac12+\dfrac{3\sqrt3}{8\pi}}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p16">
+<h3>Problem 8</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 15: Circles, Power, and Radical Structure &middot; Tangency and Tangent Geometry</div>
+<div class="ct-text"><p>Triangle $\triangle ABC$ has $\angle ABC=2\angle ACB$. The $A$-excircle of $\triangle ABC$ is tangent to lines $AB$, $AC$, and $BC$ at points $P$, $Q$, and $R$ respectively. Let $M$ be the midpoint of $\overline{QR}$. The angle bisector of $\angle CPM$ intersects the $A$-excircle again at $N$. Given that $\angle CNQ=95^\circ$, find the measure of $\angle ABC$, in degrees.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$40^\circ$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; An Apollonius circle</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:241px" src="/assets/contests/2026-27/bmt-16_s1.svg" alt="Figure for the solution"></div>
+<p>Let $I$ be the centre and $\rho$ the radius of the $A$-excircle $\omega$, and write $\gamma=\angle ACB$. The tangents $CQ$ and $CR$ are equal, so $CI$ bisects $\angle QCR$ and is the perpendicular bisector of $QR$; in particular $M$ lies on $CI$ and $CI\perp QR$. Let $N_0$ be the point where segment $CI$ meets $\omega$. The figure is not drawn to the data of the problem (it shows $\angle C=100^\circ$, since in the true configuration $C$, $M$, $N$ crowd together); the argument does not use $\angle B=2\angle C$ until the last line.</p><p><strong>Step 1: $N=N_0$.</strong> In the right triangle $IQC$ (right angle at $Q$), $M$ is the foot of the altitude from $Q$, so $IM\cdot IC=IQ^2=\rho^2$. For any point $X$ of $\omega$, the triangles $IXM$ and $ICX$ are therefore similar ($IM:IX=IX:IC$ with the common angle at $I$), whence
+\[\frac{XM}{XC}=\frac{IX}{IC}=\frac{\rho}{IC}.\]
+So $\frac{XC}{XM}$ is the same for all $X\in\omega$; in particular $\frac{PC}{PM}=\frac{N_0C}{N_0M}$. As $IM&lt;\rho&lt;IC$, the point $N_0$ lies between $C$ and $M$, so by the converse of the angle bisector theorem $PN_0$ bisects $\angle CPM$. The point $P$ is not on line $CI$: otherwise the tangent $AB$ at $P$ would be perpendicular to the external bisector $CI$, i.e. parallel to the internal bisector at $C$, which meets $AB$. Hence the bisector of $\angle CPM$ meets $\omega$ again at $N_0$, and $N=N_0$.</p><p><strong>Step 2: the angle.</strong> In the right triangle $IQC$, $\angle QCI=\frac12\angle QCR=\frac12(180^\circ-\gamma)=90^\circ-\frac\gamma2$, so $\angle QIC=\frac\gamma2$. Triangle $IQN$ is isosceles ($IQ=IN=\rho$) with apex angle $\angle QIN=\frac\gamma2$, so $\angle IQN=90^\circ-\frac\gamma4$ and $\angle NQC=90^\circ-\angle IQN=\frac\gamma4$. In triangle $CNQ$, $\angle NCQ=90^\circ-\frac\gamma2$, so
+\[\angle CNQ=180^\circ-\left(90^\circ-\frac\gamma2\right)-\frac\gamma4=90^\circ+\frac\gamma4.\]
+From $90^\circ+\frac\gamma4=95^\circ$ we get $\gamma=20^\circ$, and $\angle ABC=2\gamma=\boxed{40^\circ}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Median and symmedian</summary><div class="ct-text">
+<p>Keep the notation of Solution 1. The excircle $\omega$ is the circumcircle of triangle $PQR$, and $C$ is the intersection of the tangents to it at $Q$ and $R$. Hence $PC$ is the $P$-symmedian of triangle $PQR$, while $PM$ is its $P$-median. The median and the symmedian are isogonal: they are symmetric with respect to the bisector of $\angle QPR$. Therefore the bisector of $\angle QPR$ also bisects $\angle MPC$.</p><p>The bisector of $\angle QPR$ meets $\omega$ again at the midpoint of the arc $QR$ not containing $P$. The point $P$ is not on the arc $QR$ facing $C$: the tangent at a point of that arc meets line $BC$ between $C$ and $R$, but the tangent at $P$ (the line $AB$) meets it at $B$, and $R$ lies between $B$ and $C$. So the bisector passes through the midpoint of the arc $QR$ facing $C$, which is the point $N_0$ where $CI$ meets $\omega$ (the perpendicular bisector $CI$ of $QR$ passes through both arc midpoints). Hence $N=N_0$.</p><p>The computation of Step 2 of Solution 1 now gives $\angle CNQ=90^\circ+\frac14\angle ACB$; so $\angle ACB=20^\circ$ and $\angle ABC=\boxed{40^\circ}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p17">
+<h3>Problem 9</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 48: Inversion and Circle-Preserving Transformation &middot; Tangency and Inversion Cleanup</div>
+<div class="ct-text"><p>Circle $\omega_1$ has diameter $\overline{AB}$. Point $C$ is located on segment $\overline{AB}$, and circles $\omega_2$ and $\omega_3$ with respective diameters $\overline{AC}$ and $\overline{BC}$ are drawn. Circle $\omega_4$ is drawn so that it is internally tangent to $\omega_1$ at point $D$, externally tangent to circle $\omega_2$ at point $E$, and externally tangent to circle $\omega_3$. Given that $AD=\sqrt{13}$ and $AE=\sqrt{10}$, find $AC^2$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac{325}{32}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Inversion that swaps $B$ and $C$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:355px" src="/assets/contests/2026-27/bmt-17_s1.svg" alt="Figure for the solution"></div>
+<p>Put $s=AB$, $t=AC$ and $q=CB=s-t$. Invert about $A$ with power $st$, and write $X'$ for the image of $X$. Points on ray $AB$ map to points on the same ray, with $AX\cdot AX'=st$; so $B'=C$ and $C'=B$.</p><ul class="ct-ul"><li><p>$\omega_1$ passes through $A$ and $B$ and is symmetric about $AB$, so its image is the line $\ell_1$ through $B'=C$ perpendicular to $AB$.</p></li><li><p>Likewise $\omega_2$ maps to the line $\ell_2$ through $C'=B$ perpendicular to $AB$.</p></li><li><p>$\omega_3$ does not pass through $A$, is symmetric about $AB$ and passes through $B$ and $C$, so its image is the circle through $C$ and $B$ symmetric about $AB$: $\omega_3$ itself.</p></li><li><p>The inside of $\omega_1$ maps to the half-plane beyond $\ell_1$ and the outside of $\omega_2$ to the half-plane before $\ell_2$, so $\omega_4'$ lies in the strip between $\ell_1$ and $\ell_2$, touching both lines and touching $\omega_3$ from outside.</p></li></ul><p>The strip has width $q$, so $\omega_4'$ has radius $\frac q2$; its centre is above the centre of $\omega_3$ at distance $\frac q2+\frac q2=q$. Taking $AB$ as the $x$-axis with $A$ at the origin, $D'=(t,q)$ on $\ell_1$ and $E'=(s,q)$ on $\ell_2$. Hence
+\[AD^2=\frac{(st)^2}{AD'^2}=\frac{s^2t^2}{t^2+q^2}=13,\qquad AE^2=\frac{s^2t^2}{s^2+q^2}=10.\]
+Dividing, $10(s^2+q^2)=13(t^2+q^2)$. With $s=t+q$ this becomes $3t^2-20tq-7q^2=0$, i.e. $(3t+q)(t-7q)=0$, so $t=7q$ and $s=8q$. Then
+\[13=\frac{64q^2\cdot49q^2}{50q^2}=\frac{3136\,q^2}{50},\qquad q^2=\frac{650}{3136},\qquad AC^2=49q^2=\frac{650}{64}=\boxed{\frac{325}{32}}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates of the tangent circle</summary><div class="ct-text">
+<p>Put $A=(0,0)$, $C=(2a,0)$, $B=(2a+2b,0)$; the centres of $\omega_1,\omega_2,\omega_3$ are $(a+b,0)$, $(a,0)$, $(2a+b,0)$ with radii $a+b$, $a$, $b$. Let $\omega_4$ have centre $(h,k)$ and radius $r$:
+\[(h-a-b)^2+k^2=(a+b-r)^2,\quad (h-a)^2+k^2=(a+r)^2,\quad (h-2a-b)^2+k^2=(b+r)^2.\]
+Subtracting the first equation from the other two (differences of squares) gives the linear equations $bh=(2a+b)r$ and $ah=2a(a+b)-(a+2b)r$, whence
+\[r=\frac{ab(a+b)}{a^2+ab+b^2},\qquad h=\frac{a(a+b)(2a+b)}{a^2+ab+b^2}.\]
+<em>Lemma.</em> If $X$ lies on a circle with diameter $AY$ on the $x$-axis ($A$ at the origin), then $AX^2=AY\cdot x_X$ (the leg $AX$ of the right triangle $AXY$ is the geometric mean of the hypotenuse and its projection).</p><p>$D$ lies on the ray from $(a+b,0)$ through $(h,k)$ at distance $a+b$, so $x_D=(a+b)+(a+b)\frac{h-a-b}{a+b-r}$. Here $h-a-b=\frac{(a+b)(a^2-b^2)}{a^2+ab+b^2}$ and $a+b-r=\frac{(a+b)(a^2+b^2)}{a^2+ab+b^2}$, so $x_D=\frac{2a^2(a+b)}{a^2+b^2}$ and, by the lemma with $AY=AB=2(a+b)$,
+\[AD^2=\frac{4a^2(a+b)^2}{a^2+b^2}.\]
+Similarly $E$ lies on the ray from $(a,0)$ through $(h,k)$ at distance $a$: $x_E=a+a\frac{h-a}{a+r}$ with $h-a=\frac{a^2(a+2b)}{a^2+ab+b^2}$ and $a+r=\frac{a(a^2+2ab+2b^2)}{a^2+ab+b^2}$, so $x_E=\frac{2a(a+b)^2}{a^2+2ab+2b^2}$ and, with $AY=AC=2a$,
+\[AE^2=\frac{4a^2(a+b)^2}{a^2+2ab+2b^2}.\]
+Now $\frac{AD^2}{AE^2}=\frac{a^2+2ab+2b^2}{a^2+b^2}=\frac{13}{10}$ gives $3a^2-20ab-7b^2=0$, i.e. $(3a+b)(a-7b)=0$, so $a=7b$. Then $AD^2=\frac{4\cdot49b^2\cdot64b^2}{50b^2}=13$ gives $b^2=\frac{650}{12544}$, and $AC^2=4a^2=196b^2=\boxed{\frac{325}{32}}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p18">
+<h3>Problem 10</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 36: Coordinate Geometry and Analytic Representation &middot; Cartesian Coordinate Setup</div>
+<div class="ct-text"><p>Triangle $\triangle ABC$ has a right angle at $B$. Circle $\omega_1$ has center $B$ and radius $14$, and circle $\omega_2$ has center $C$ and radius $4$. Circles $\omega_1$ and $\omega_2$ intersect segment $\overline{AC}$ at the same point $P$. Extend $\overline{AB}$ past $B$ to meet $\omega_1$ at point $D$, and extend $\overline{AC}$ past $C$ to meet $\omega_2$ at point $E$. The tangent to $\omega_1$ at $D$ and the tangent to $\omega_2$ at $E$ meet at point $T$. Given $AP=PT$, find the area of quadrilateral $BPCT$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$80\sqrt3$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Coordinates along $AC$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:273px" src="/assets/contests/2026-27/bmt-18_s1.svg" alt="Figure for the solution"></div>
+<p>Let $L=AC$ and $\alpha=\angle BAC$, and write $c=\cos\alpha$, $s=\sin\alpha$. Since $BP=BD=14$ and $CP=CE=4$, the point $P$ is on segment $AC$ with $CP=4$, and $E$ is on ray $AC$ with $CE=4$, so $PE=8$.</p><p>Take $A$ as the origin and $AC$ as the positive $x$-axis, with $B$ below it. Then
+\[P=(L-4,0),\quad E=(L+4,0),\quad B=Lc\,(c,-s),\quad D=(Lc+14)(c,-s),\]
+because $AB=L\cos\alpha$ and $AD=AB+14$. The tangent to $\omega_2$ at $E$ is perpendicular to $AC$, i.e. the line $x=L+4$, so $T=(L+4,-\tau)$ for some $\tau$. The tangent to $\omega_1$ at $D$ is perpendicular to $AD$: it consists of the points $X$ with $X\cdot(c,-s)=AD$. For $X=T$:
+\[(L+4)c+\tau s=Lc+14,\qquad\text{i.e.}\qquad \tau s=14-4c.\tag{1}\]
+The condition $AP=PT$ gives, since $PT^2=PE^2+ET^2$,
+\[(L-4)^2=64+\tau^2.\tag{2}\]
+Finally $BP=14$: from $BP^2=(Lc^2-L+4)^2+L^2c^2s^2=(4-Ls^2)^2+L^2c^2s^2=16-8Ls^2+L^2s^2$,
+\[s^2L(L-8)=180.\tag{3}\]
+By (2) and (3), $\tau^2=L^2-8L-48=\frac{180}{s^2}-48$; multiplying by $s^2$ and using (1),
+\[180-48s^2=(14-4c)^2.\]
+With $s^2=1-c^2$ this is $132+48c^2=196-112c+16c^2$, i.e. $2c^2+7c-4=0$, i.e. $(2c-1)(c+4)=0$. So $c=\frac12$, $\alpha=60^\circ$; then (3) gives $L(L-8)=240$, $L=20$, and (1) gives $\tau=8\sqrt3$.</p><p><strong>The area.</strong> Now $AB=10$, $BC=10\sqrt3$ and $\angle ACB=30^\circ$. In coordinates with $B=(0,0)$, $C=(10\sqrt3,0)$, $A=(0,10)$ we get $P=C+4(-\cos30^\circ,\sin30^\circ)=(8\sqrt3,2)$, $E=(12\sqrt3,-2)$ and $T=(8\sqrt3,-14)$: indeed $T$ is on the tangent $y=-14$ at $D=(0,-14)$, and $(T-E)\cdot\left(\frac{\sqrt3}2,-\frac12\right)=(-4\sqrt3)\frac{\sqrt3}2+(-12)\left(-\frac12\right)=0$, so $T$ is on the perpendicular to $AC$ at $E$. (As a check, $PT=16=AP$.) The points $P$ and $T$ lie on opposite sides of $BC$, so
+\[[BPCT]=[BPC]+[BCT]=\frac12\cdot10\sqrt3\cdot2+\frac12\cdot10\sqrt3\cdot14=10\sqrt3+70\sqrt3=\boxed{80\sqrt3}.\]</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="general">General</h2>
+<section class="ct-problem" id="p19">
+<h3>Problem 9</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Combinatorics &middot; LPS VI, Chapter 22: Pigeonhole Principle and Guaranteed Existence &middot; Basic Pigeonhole Arguments</div>
+<div class="ct-text"><p>Some of the vertices of a regular octagon are painted red such that no four red vertices are the vertices of a rectangle. What is the greatest number of vertices that could have been painted red?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$5$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Rectangles are pairs of diameters</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/bmt-19_s1.svg" alt="Figure for the solution"></div>
+<p>All eight vertices lie on the circumscribed circle. A rectangle inscribed in a circle has its diagonals as diameters (each right angle stands on a diameter). Conversely, any two diameters joining opposite vertices are the diagonals of a rectangle (they bisect each other and have equal length). So four vertices form a rectangle exactly when they are two full pairs of opposite vertices.</p><p>The $8$ vertices form $4$ pairs of opposite vertices. If $6$ or more vertices are red, at most $2$ pairs contain fewer than two red vertices, so at least $6-4=2$ pairs are completely red, and they form a rectangle. Hence at most $5$ vertices are red.</p><p>Five consecutive vertices work: they contain only one complete opposite pair (the first and the fifth), so no rectangle is red. The answer is $\boxed{5}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p20">
+<h3>Problem 10</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Number Theory &middot; LPS VI, Chapter 27: Base Systems and Positional Arithmetic &middot; Digit Patterns Across Bases</div>
+<div class="ct-text"><p>Oliver has a single cell of a newly discovered species of bacteria in his petri dish. Once per minute, he can perform one of two actions: making the population in the dish double, or killing exactly one cell. What is the smallest number of actions he needs to take to get exactly $2026$ cells in his petri dish?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$14$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Doublings and binary digits</summary><div class="ct-text">
+<p><strong>Fourteen actions suffice:</strong>
+\[1\to2\to4\to\dots\to128\to127\to254\to508\to507\to1014\to1013\to2026,\]
+that is, $7$ doublings, then kill, double, double, kill, double, kill, double: $7+7=14$ actions.</p><p><strong>Fewer is impossible.</strong> Suppose a sequence uses $d$ doublings and $k$ kills. A kill performed when $e$ doublings are still to come lowers the final number by exactly $2^e$, so
+\[2026=2^d-\left(2^{e_1}+2^{e_2}+\dots+2^{e_k}\right)\qquad(0\le e_i\le d).\]
+The population never exceeds $2^d$, so $2^d\ge2026$ and $d\ge11$. Also, writing a positive integer as a sum of $k$ powers of $2$ (repetitions allowed) needs $k$ at least the number of ones in its binary expansion: two equal powers can be merged into one, so a shortest representation has distinct powers, which is the binary one.</p><ul class="ct-ul"><li><p>$d=11$: $2048-2026=22=10110_2$ has three ones, so $k\ge3$ and $d+k\ge14$.</p></li><li><p>$d=12$: $4096-2026=2070=100000010110_2$ has four ones, so $d+k\ge16$.</p></li><li><p>$d=13$: $8192-2026=6166$ has five ones, so $d+k\ge18$.</p></li><li><p>$d\ge14$: $2^d\neq2026$, so $k\ge1$ and $d+k\ge15$.</p></li></ul><p>The minimum is $\boxed{14}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p21">
+<h3>Problem 13</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Number Theory &middot; LPS VI, Chapter 19: Modular Arithmetic and Remainder Tracking &middot; Strategic Residues</div>
+<div class="ct-text"><p>The number $141$ can be written as the sum of $3$ distinct whole numbers with units digit $7$:
+\[141=7+27+107.\]
+The number $2026$ can be written as the sum of $n$ distinct whole numbers with units digit $7$. Find the greatest possible value of $n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$18$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Units digit and the smallest possible sum</summary><div class="ct-text">
+<p><strong>A congruence.</strong> A sum of $n$ numbers ending in $7$ is $\equiv7n\pmod{10}$, so $7n\equiv6\pmod{10}$. Multiplying by $3$ (the inverse of $7$ modulo $10$) gives $n\equiv18\equiv8\pmod{10}$.</p><p><strong>A size bound.</strong> $n$ distinct whole numbers ending in $7$ are at least $7,17,\dots,10n-3$, whose sum is $\sum_{i=0}^{n-1}(10i+7)=5n(n-1)+7n=5n^2+2n$. For $n=20$ this is $2040&gt;2026$, and the minimum sum increases with $n$, so $n\le19$; with $n\equiv8\pmod{10}$ we get $n\in\{8,18\}$.</p><p><strong>$n=18$ works.</strong> The numbers $7,17,\dots,167$ have sum $5\cdot18^2+2\cdot18=1656$; replacing $167$ by $167+370=537$ keeps the numbers distinct and ending in $7$ and raises the sum to $2026$. The greatest value is $\boxed{18}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p22">
+<h3>Problem 24</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 4: Divisibility and Prime Structure &middot; Prime Factorization and Structure</div>
+<div class="ct-text"><p>For a positive integer $n$ with prime factorization $n=p_1^{a_1}p_2^{a_2}\cdots p_k^{a_k}$, we define the <em>primordial</em> of $n$ to be
+\[\rho(n)=a_1p_1+a_2p_2+\dots+a_kp_k.\]
+Find the minimum value of $\dfrac{\rho(n)}{n}$ for any $n$ between $2$ and $2026$ inclusive.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac{7}{648}$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Comparing every prime with $3$</summary><div class="ct-text">
+<p><strong>Lemma.</strong> Every prime satisfies $p\le3^{p/3}$, with equality only for $p=3$. Indeed $2^3=8&lt;9=3^2$, and for $p\ge5$, $p^3&lt;3^p$ ($125&lt;243$, and passing from $p$ to $p+1$ multiplies the left side by $(1+\frac1p)^3\le\frac{216}{125}&lt;3$). Consequently, for $n=\prod p^{a_p}$,
+\[n\le\prod 3^{a_pp/3}=3^{\rho(n)/3}.\]
+Let $s=\rho(n)\ge2$. The candidate $n=1944=2^3\cdot3^5$ has $\rho=6+15=21$ and ratio $\frac{21}{1944}=\frac7{648}\approx0.010802$. We show nothing smaller occurs.</p><ul class="ct-ul"><li><p>$s\ge22$: $\frac{\rho(n)}n\ge\frac{22}{2026}$, and $22\cdot648=14256&gt;14182=7\cdot2026$, so the ratio exceeds $\frac7{648}$.</p></li><li><p>$s\le20$: $\frac{\rho(n)}n\ge\frac{s}{3^{s/3}}$. For $s=2$ this is $\frac{2}{3^{2/3}}&gt;\frac12$. For $s\ge3$ the function $s\mapsto s/3^{s/3}$ decreases (the ratio of consecutive values is $\frac{s+1}{s}\cdot3^{-1/3}&lt;1$ because $(\frac43)^3=\frac{64}{27}&lt;3$), so for $3\le s\le20$ the ratio is at least $\frac{20}{3^{20/3}}$. Finally $\frac{20}{3^{20/3}}&gt;\frac{7}{648}$, because $3^{20/3}&lt;1517&lt;1851&lt;\frac{20\cdot648}{7}$.</p></li><li><p>$s=21$: the ratio is $\frac{21}n$, so we need the largest $n\le2026$ with $\rho(n)=21$. If $n$ has a prime factor $p\ge5$, then replacing the bound for that factor gives $n\le3^{(21-p)/3}\cdot p=3^7\cdot\frac{p}{3^{p/3}}\le2187\cdot\frac{5}{3^{5/3}}&lt;2187\cdot0.81&lt;1772$ (the factor $p/3^{p/3}$ decreases for $p\ge3$). Otherwise $n=2^a3^b$ with $2a+3b=21$, so $a\in\{0,3,6,9\}$ and $n\in\{2187,1944,1728,1536\}$; $2187&gt;2026$, so the largest is $1944$.</p></li></ul><p>The minimum value is $\boxed{\dfrac{7}{648}}$, attained at $n=1944$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="guts">Guts</h2>
+<section class="ct-problem" id="p23">
+<h3>Problem 13</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 7: Congruence, Rigidity, and Isometric Structure &middot; Triangle Congruence and Exact Matching</div>
+<div class="ct-text"><p>Call an ordered pair $(m,n)$ of positive integers <em>rigid</em> if both of the following conditions hold:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(i)</span> There exists a nondegenerate triangle $\triangle ABC$ with $\angle A=30^\circ$, $AB=m$, and $BC=n$.</p></li><li><p><span class="ct-lbl">(ii)</span> Any two triangles satisfying the conditions in (i) are congruent.</p></li></ul><p>Find the smallest positive integer $N$ for which there are more than $2026$ rigid pairs $(m,n)$ with $n\le N$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$63$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; The ambiguous SSA case</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:340px" src="/assets/contests/2026-27/bmt-23_s1.svg" alt="Figure for the solution"></div>
+<p>Fix $A$, the ray $AC$, and $B$ with $AB=m$ and $\angle BAC=30^\circ$. Let $H$ be the foot of the perpendicular from $B$ to line $AC$; then $BH=m\sin30^\circ=\frac m2$ and $AH=\frac{\sqrt3}2m$. The point $C$ must lie on the ray from $A$, other than $A$, at distance $n$ from $B$, i.e. on the circle with centre $B$ and radius $n$. Triangles with the same $m,n$ are congruent exactly when they give the same $AC$.</p><ul class="ct-ul"><li><p>$n&lt;\frac m2$: the circle misses the line, no triangle.</p></li><li><p>$n=\frac m2$: one point, $C=H$ (right angle at $C$): exactly one triangle.</p></li><li><p>$\frac m2&lt;n&lt;m$: the circle meets the line at two points $C_1,C_2$ symmetric about $H$, both on the ray beyond $A$ (because $n&lt;m$ means $A$ is outside the circle), giving two non-congruent triangles.</p></li><li><p>$n=m$: the intersection points are $A$ (degenerate) and one point on the ray: exactly one triangle.</p></li><li><p>$n&gt;m$: $A$ is inside the circle, so exactly one intersection point lies on the ray: one triangle.</p></li></ul><p>So $(m,n)$ is rigid iff $m=2n$ or $m\le n$. For each $n$ there are $n+1$ such $m$ (namely $1,\dots,n$ and $2n$), so the number of rigid pairs with $n\le N$ is
+\[\sum_{n=1}^N(n+1)=\frac{N(N+3)}{2}.\]
+For $N=62$ this is $2015\le2026$, and for $N=63$ it is $2079&gt;2026$. The answer is $\boxed{63}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p24">
+<h3>Problem 14</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 13: Systems, Symmetry, and Multi-Variable Algebra &middot; Symmetric and Cyclic Systems</div>
+<div class="ct-text"><p>Over all ordered triples $(x,y,z)$ of real numbers satisfying
+\[x^2+y+z=1,\qquad x+y^2+z=1,\qquad x+y+z^2=1,\]
+find the sum of all positive values of $y$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\sqrt2$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Factor the differences</summary><div class="ct-text">
+<p>Subtracting the second equation from the first gives $x^2-x-y^2+y=0$, i.e. $(x-y)(x+y-1)=0$. In the same way
+\[(y-z)(y+z-1)=0,\qquad(x-z)(x+z-1)=0.\]
+<strong>All equal.</strong> If $x=y=z$, then $x^2+2x-1=0$ and $x=-1\pm\sqrt2$.</p><p><strong>Not all equal.</strong> Say $x\neq y$ (the system is symmetric, so the other cases are permutations of this one). Then $x+y=1$. If also $z\neq y$, then $y+z=1$, so $z=x$. Hence $z=y$ or $z=x$.
+If $z=y$, the third equation gives $x+y+z^2=1+z^2=1$, so $z=y=0$ and $x=1$: the triple $(1,0,0)$. If $z=x$, the second equation gives $2x+y^2=1$, and with $y=1-x$ this is $1+x^2=1$, so $x=z=0$ and $y=1$: the triple $(0,1,0)$.
+Thus the solutions are $(-1\pm\sqrt2)(1,1,1)$ and the permutations of $(1,0,0)$.</p><p>The values of $y$ are $-1-\sqrt2$, $-1+\sqrt2$, $0$, $1$; the positive ones are $\sqrt2-1$ and $1$, with sum $\boxed{\sqrt2}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; One quadratic for all three unknowns</summary><div class="ct-text">
+<p>Let $S=x+y+z$. The first equation reads $x^2-x+S=1$, and similarly $y^2-y+S=1$, $z^2-z+S=1$. So $x,y,z$ are roots of the same quadratic $w^2-w-(1-S)=0$, whose two roots are $\alpha$ and $1-\alpha$ for some $\alpha$. Hence, up to order, either $x=y=z=\alpha$, or two of the unknowns equal $\alpha$ and the third equals $1-\alpha\neq\alpha$.</p><ul class="ct-ul"><li><p>$x=y=z=\alpha$: $S=3\alpha$ and $\alpha^2-\alpha=1-3\alpha$, so $\alpha^2+2\alpha-1=0$, $\alpha=-1\pm\sqrt2$.</p></li><li><p>Two equal to $\alpha$, one equal to $1-\alpha$: $S=\alpha+1$ and $\alpha^2-\alpha=-\alpha$, so $\alpha=0$; the triple is a permutation of $(0,0,1)$.</p></li></ul><p>Both cases give solutions (direct check). The positive values of $y$ are $\sqrt2-1$ and $1$; their sum is $\boxed{\sqrt2}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p25">
+<h3>Problem 16</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 39: Graph Theory and Structural Combinatorics &middot; Extremal Graph Structure</div>
+<div class="ct-text"><p>In a tournament, $11$ players play a sequence of two-player matches in order. Each player plays against each other exactly once. Call a match <em>balanced</em> if, at that moment in time, the two players in the match have played the same number of matches. What is the greatest possible number of balanced matches in the tournament?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$50$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; One unpaired player per level; Hamiltonian cycles</summary><div class="ct-text">
+<p><strong>Upper bound.</strong> Each player plays $10$ matches, so for each $k=0,1,\dots,9$ every player makes exactly one step from $k$ to $k+1$ matches played. A balanced match in which both players have played $k$ matches uses the $k$-th step of two players. Since $11$ is odd, at most $5$ balanced matches occur at each level $k$, so there are at most $10\cdot5=50$ balanced matches.</p><p><strong>Construction.</strong> The complete graph $K_{11}$ splits into $5$ Hamiltonian cycles (Walecki's construction: with vertices $\infty$ and $0,1,\dots,9$ modulo $10$, take the cycles $\infty,i,i+1,i-1,i+2,i-2,i+3,i-3,i+4,i-4,i+5,\infty$ for $i=0,1,2,3,4$). Play the cycles one after another. Inside a cycle $v_0v_1\dots v_{10}v_0$, if all eleven players have played the same number $2t$ of matches beforehand, play</p><ul class="ct-parts"><li><p><span class="ct-lbl">1.</span> the five matches $v_1v_2,\ v_3v_4,\ \dots,\ v_9v_{10}$: all balanced, and afterwards $v_0$ has played $2t$ matches and the others $2t+1$;</p></li><li><p><span class="ct-lbl">2.</span> the match $v_0v_{10}$: unbalanced; now $v_{10}$ has $2t+2$ and the others $2t+1$;</p></li><li><p><span class="ct-lbl">3.</span> the five matches $v_0v_1,\ v_2v_3,\ \dots,\ v_8v_9$: all balanced; afterwards everyone has played $2t+2$ matches.</p></li></ul><p>Each cycle contributes $10$ balanced matches, and the condition "everyone has played the same number" is restored after each cycle. All $55$ matches are played, $50$ of them balanced. The answer is $\boxed{50}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p26">
+<h3>Problem 22</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 50: Algebraic Modeling Beyond Standard Forms &middot; Algebra from Geometry or Number Structure</div>
+<div class="ct-text"><p>Let $x$, $y$ be positive real numbers such that
+\[\sqrt{x^2-2x+65}=\sqrt{x^2-y^2}+\sqrt{65-y^2}\]
+and
+\[x=\sqrt{y^2-4}+\sqrt{x^2-y^2-4}.\]
+Compute $x+y$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$5+2\sqrt5$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Two triangles with a common altitude</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:398px" src="/assets/contests/2026-27/bmt-26_s1.svg" alt="Figure for the solution"></div>
+<p>The square roots require $y^2\ge4$ and $x^2-y^2\ge4$, so $x&gt;y\ge2$; also $y^2\le65$.</p><p><strong>The picture.</strong> Draw a segment $AH=y$ and, on the line through $H$ perpendicular to it, points $B$ and $C$ on opposite sides of $H$ with $HB=\sqrt{x^2-y^2}$ and $HC=\sqrt{65-y^2}$. Then $AB=x$, $AC=\sqrt{65}$, and the first equation says $BC=\sqrt{x^2-2x+65}$. By the law of cosines in triangle $ABC$, $BC^2=x^2+65-2x\sqrt{65}\cos A$, so $\cos A=\frac1{\sqrt{65}}$ and $\sin A=\frac8{\sqrt{65}}$. Computing the area in two ways,
+\[\tfrac12\,x\sqrt{65}\sin A=4x=\tfrac12\,BC\cdot y,\qquad\text{so}\qquad y\cdot BC=8x.\]
+<strong>The second equation.</strong> In the right triangle $AHB$ (hypotenuse $AB=x$), let $K$ be the foot of the altitude from $H$, with $HK=\eta$. Then $AK=\sqrt{y^2-\eta^2}$, $KB=\sqrt{x^2-y^2-\eta^2}$ and $AK+KB=x$. The function $h\mapsto\sqrt{y^2-h^2}+\sqrt{x^2-y^2-h^2}$ is strictly decreasing, and the second equation says that its value at $h=2$ is also $x$; hence $\eta=2$. Computing the area of $AHB$ in two ways, $y\cdot HB=2x$.</p><p><strong>Solving.</strong> Subtracting, $y\cdot HC=y\cdot BC-y\cdot HB=6x$, so $HC=3\,HB$, i.e. $65-y^2=9(x^2-y^2)$. With $Y=y^2$:
+\[x^2=\frac{65+8Y}{9},\qquad x^2-Y=\frac{65-Y}9,\qquad Y\cdot\frac{65-Y}9=4\cdot\frac{65+8Y}9\]
+(the last from $y^2\,HB^2=4x^2$). So $Y^2-33Y+260=0$, $Y\in\{13,20\}$.</p><ul class="ct-ul"><li><p>$Y=13$, $x=\frac{13}3$: then $HB=\frac{2\sqrt{13}}3$, $HC=2\sqrt{13}$, so $HB+HC=\frac{8\sqrt{13}}3$, while $\sqrt{x^2-2x+65}=\frac{26}3$. The first equation fails. (This triangle has $\cos A=-\frac1{\sqrt{65}}$; the area argument cannot see the sign.)</p></li><li><p>$Y=20$, $x=5$: $\sqrt{25-10+65}=4\sqrt5=\sqrt5+3\sqrt5$ and $5=\sqrt{16}+\sqrt1$. Both equations hold.</p></li></ul><p>So $x=5$, $y=2\sqrt5$ and $x+y=\boxed{5+2\sqrt5}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Squaring</summary><div class="ct-text">
+<p>As in Solution 1, $x&gt;y\ge2$ and $y^2\le65$. Put $p=\sqrt{x^2-y^2}$, $q=\sqrt{65-y^2}$.</p><p>Squaring the first equation: $x^2-2x+65=p^2+q^2+2pq=x^2+65-2y^2+2pq$, so $pq=y^2-x$. Squaring again and expanding,
+\[(y^2-x)^2=(x^2-y^2)(65-y^2)\iff y^4-2xy^2+x^2=65x^2-x^2y^2-65y^2+y^4\iff y^2(x^2-2x+65)=64x^2.\]
+So $y\sqrt{x^2-2x+65}=8x$, and by the first equation $y(p+q)=8x$.</p><p>Squaring the second equation: $x^2=(y^2-4)+(x^2-y^2-4)+2\sqrt{(y^2-4)(x^2-y^2-4)}$, so $(y^2-4)(x^2-y^2-4)=16$, which expands to $y^2(x^2-y^2)=4x^2$, i.e. $yp=2x$.</p><p>Hence $yq=6x=3yp$, so $q=3p$, and the computation finishes as in Solution 1: $Y=y^2$ satisfies $Y^2-33Y+260=0$; the root $Y=13$ (with $x=\frac{13}3$) fails the original first equation, since squaring lost the information $p+q=\sqrt{x^2-2x+65}$ (here $p+q=\frac{8\sqrt{13}}3\neq\frac{26}3$); the root $Y=20$ gives $x=5$, which satisfies both equations. Therefore $x+y=\boxed{5+2\sqrt5}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="algebra-tiebreaker">Algebra Tiebreaker</h2>
+<section class="ct-problem" id="p27">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 9: Polynomials and Root-Coefficient Strategy &middot; Remainder, Factor, and Evaluation Logic</div>
+<div class="ct-text"><p>Two of the real roots of the quintic polynomial $x^5-5x^4+8x^3-6x^2+3x+3$ sum to $2$. Find the lesser of the two.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$1-\sqrt2$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; A quadratic factor</summary><div class="ct-text">
+<p>Let the two roots be $r$ and $2-r$. They are different, because $r=1$ is not a root ($P(1)=1-5+8-6+3+3=4$). So $x^2-2x+c$ with $c=r(2-r)$ divides $P(x)=x^5-5x^4+8x^3-6x^2+3x+3$:
+\[P(x)=(x^2-2x+c)(x^3+ux^2+vx+w).\]
+Comparing coefficients of $x^4,x^3,x^2,x,1$:
+\[u-2=-5,\quad v-2u+c=8,\quad w-2v+cu=-6,\quad -2w+cv=3,\quad cw=3.\]
+So $u=-3$, $v=2-c$, $w=c-2$; then $-2(c-2)+c(2-c)=3$ gives $c^2=1$, and $c(c-2)=3$ gives $c\in\{3,-1\}$. Hence $c=-1$, and indeed
+\[P(x)=(x^2-2x-1)(x^3-3x^2+3x-3).\]
+The two roots are $1\pm\sqrt2$, and the lesser is $\boxed{1-\sqrt2}$. (The cubic factor is $(x-1)^3-2$ with the single real root $1+\sqrt[3]2$, which pairs with neither $1\pm\sqrt2$ to give sum $2$.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Shift by $1$</summary><div class="ct-text">
+<p>Put $x=y+1$. A direct expansion gives
+\[P(y+1)=y^5-2y^3-2y^2+4=:Q(y).\]
+Two roots of $P$ with sum $2$ correspond to two roots $y_0$ and $-y_0$ of $Q$ ($y_0\neq0$, as $Q(0)=4$). Then
+\[0=Q(y_0)-Q(-y_0)=2y_0^3(y_0^2-2),\qquad 0=Q(y_0)+Q(-y_0)=-4y_0^2+8,\]
+so $y_0^2=2$, and conversely $Q(\pm\sqrt2)=4\sqrt2\cdot(\pm1)-4\sqrt2\cdot(\pm1)-4+4=0$. Hence the two roots are $1\pm\sqrt2$, and the lesser is $\boxed{1-\sqrt2}$. (In fact $Q(y)=(y^2-2)(y^3-2)$.)</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="discrete-tiebreaker">Discrete Tiebreaker</h2>
+<section class="ct-problem" id="p28">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 39: Graph Theory and Structural Combinatorics &middot; Graph Coloring and Labeling</div>
+<div class="ct-text"><p>Elaine has $20$ cards numbered with the integers $1$ through $20$. She divides the cards into groups so that every card is in exactly one group, no two cards in the same group have a digit in common, and there are as few groups as possible. In how many different ways can she do this?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$810000000$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; The eleven cards with a $1$</summary><div class="ct-text">
+<p>The $11$ cards $1,10,11,\dots,19$ all contain the digit $1$, so they lie in $11$ different groups; hence at least $11$ groups are needed. With exactly $11$ groups (which will turn out to be possible), each group contains exactly one of these cards, and we may name each group after its card. It remains to place the other $9$ cards $2,3,\dots,9,20$.</p><p>The only conflicts involving these $9$ cards are:</p><ul class="ct-ul"><li><p>card $k\in\{2,\dots,9\}$ cannot join the group of $1k$ (common digit $k$);</p></li><li><p>card $20$ cannot join the group of $10$ (digit $0$) or of $12$ (digit $2$);</p></li><li><p>cards $2$ and $20$ cannot be in the same group (digit $2$).</p></li></ul><p>(Single-digit cards do not conflict with each other or with the card $1$, and $20$ shares no digit with $3,\dots,9$ or with $1,11,13,\dots,19$.)</p><p>Card $20$ has $11-2=9$ possible groups. Card $2$ cannot go to the group of $12$ or to the group of $20$; these are different groups (card $20$ is not with $12$), so card $2$ has $9$ choices. Each of the cards $3,\dots,9$ has $10$ choices. All choices are independent, so the number of ways is
+\[9\cdot9\cdot10^7=\boxed{810000000}.\]
+In particular $11$ groups are possible, so $11$ is the minimum.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="geometry-tiebreaker">Geometry Tiebreaker</h2>
+<section class="ct-problem" id="p29">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 15: Circles, Power, and Radical Structure &middot; Power of a Point</div>
+<div class="ct-text"><p>Triangle $\triangle ABC$ has side lengths $AB=5$, $BC=7$, and $CA=8$. Circle $\Omega_1$ passes through points $A$ and $B$ and is tangent to $BC$ at $B$. Circle $\Omega_2$ passes through points $B$ and $C$ and is tangent to $CA$ at $C$. The two circles intersect at a point $P$ that is different from $B$. The circumcircle of triangle $\triangle APC$ intersects $BC$ at point $Q$ different from $C$. Find $AQ$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac{40}{7}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; $P$ is a Brocard point; power of $B$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:376px" src="/assets/contests/2026-27/bmt-29_s1.svg" alt="Figure for the solution"></div>
+<p>By the tangent-chord angle, $\Omega_1$ (tangent to $BC$ at $B$, through $A$ and $P$) gives $\angle PBC=\angle PAB$, and $\Omega_2$ (tangent to $CA$ at $C$, through $B$ and $P$) gives $\angle PCA=\angle PBC$. So
+\[\angle PAB=\angle PBC=\angle PCA\]
+($P$ is the first Brocard point of the triangle). Let $\Gamma$ be the circle through $A$, $P$, $C$. The equality $\angle PAB=\angle PCA$ says, again by the tangent-chord angle (converse), that $AB$ is tangent to $\Gamma$ at $A$.</p><p>The power of $B$ with respect to $\Gamma$ is therefore $BA^2=25$. Line $BC$ meets $\Gamma$ at $C$ and $Q$, so $BQ\cdot BC=25$ and $BQ=\frac{25}7$. Then $\frac{BQ}{BA}=\frac{BA}{BC}=\frac57$ and the angle at $B$ is common, so triangles $BQA$ and $BAC$ are similar and
+\[AQ=CA\cdot\frac{BA}{BC}=8\cdot\frac57=\boxed{\frac{40}7}.\]
+(Check with the law of cosines: $\cos B=\frac{25+49-64}{70}=\frac17$, so $AQ^2=25+\frac{625}{49}-2\cdot5\cdot\frac{25}7\cdot\frac17=\frac{1600}{49}$.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; An angle chase</summary><div class="ct-text">
+<p>As in Solution 1, $\angle PAB=\angle PBC=\angle PCA=\varphi$. By the law of cosines $\cos\angle BAC=\frac{25+64-49}{80}=\frac12$, so $\angle BAC=60^\circ$. In triangle $APC$,
+\[\angle APC=180^\circ-\angle PAC-\angle PCA=180^\circ-(60^\circ-\varphi)-\varphi=120^\circ.\]
+Here $P$ is inside the triangle: it lies on the arc of $\Omega_1$ inside angle $ABC$, and the equal angles $\varphi$ are angles inside the triangle.</p><p>Now locate $Q$. Since $\cos B=\frac{25+49-64}{70}=\frac17$, we have $\angle B&gt;60^\circ$, so $\angle C=120^\circ-\angle B&lt;60^\circ$. Let $Q'$ be the point of segment $BC$ with $\angle AQ'B=60^\circ$; it exists because the required angle $\angle BAQ'=180^\circ-60^\circ-\angle B=\angle C$ is smaller than $\angle BAC=60^\circ$. Then $\angle AQ'C=120^\circ=\angle APC$, and $P$ and $Q'$ lie on the same side of $AC$, so $Q'$ is on the circle through $A$, $P$, $C$. As $Q'\neq C$, we get $Q'=Q$. Hence $\angle AQB=60^\circ=\angle BAC$, and triangles $BQA$ and $BAC$ are similar (common angle $B$). Therefore $\frac{AQ}{AC}=\frac{AB}{BC}$ and $AQ=\frac{8\cdot5}{7}=\boxed{\frac{40}{7}}$.</p>
+</div></details>
+</section>
+{% endraw %}

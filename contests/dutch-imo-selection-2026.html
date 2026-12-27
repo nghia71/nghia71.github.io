@@ -1,0 +1,279 @@
+---
+title: "Netherlands IMO Team Selection Tests I-III 2026"
+permalink: /contests/dutch-imo-selection-2026
+description: "Netherlands IMO Team Selection Tests I-III 2026: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>Netherlands IMO Team Selection Tests I-III 2026</h1>
+
+<div class="ct-intro">
+<p>The 12 problems of the Netherlands IMO Team Selection Tests I-III 2026, each with our own solutions, hidden until you open them. 7 of them ask for an answer and 5 ask for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The three IMO selection tests of the Netherlands, 3, 4 and 5 June 2026, four problems each (4 hours per test). The March test of the same selection is on the Dutch TSTST 2026 page. Translated from the official Dutch papers.</p>
+</div>
+<div class="ct-credit">Problems: Netherlands IMO Team Selection Tests I-III 2026, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><span class="ct-toc-g">Test I</span><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a><a href="#p4">4</a></div><div class="ct-toc-row"><span class="ct-toc-g">Test II</span><a href="#p5">1</a><a href="#p6">2</a><a href="#p7">3</a><a href="#p8">4</a></div><div class="ct-toc-row"><span class="ct-toc-g">Test III</span><a href="#p9">1</a><a href="#p10">2</a><a href="#p11">3</a><a href="#p12">4</a></div></div>
+
+{% raw %}
+<h2 class="ct-group" id="test-i">Test I</h2>
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 19: Triangle Centers and Classical Triangle Geometry &middot; Centroid, Incenter, Circumcenter, and Orthocenter</div>
+<div class="ct-text"><p>Let $H$ be the orthocentre of an acute triangle $ABC$ and let $D$ be the foot of the altitude from $A$. The circle with centre $A$ and radius $|AD|$ is called $\Omega$. We draw the tangents from $B$ and from $C$ to $\Omega$ other than $BC$, and define $P$ as their point of intersection. Prove that the inradius of triangle $BCP$ is equal to $|HD|$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The incentre of $BCP$ is the reflection of $H$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/dutch-imo-selection-1_s1.svg" alt="Figure for the solution"></div>
+<p>Let $\alpha,\beta,\gamma$ be the angles of triangle $ABC$ at $A,B,C$; all are acute.</p><p><em>The shape of triangle $BCP$.</em> The reflection in line $BA$ fixes the centre $A$ of $\Omega$, so it maps $\Omega$ to itself and the tangent $BC$ to another tangent through $B$; this is the second tangent from $B$ (it differs from $BC$ because $\beta\ne90^\circ$). So the second tangent from $B$ is the reflection of line $BC$ in $BA$: on the side of $BC$ containing $A$ it makes the angle $2\beta$ with ray $BC$, and on the other side it makes the angle $180^\circ-2\beta$ with ray $BC$. Likewise the second tangent from $C$ makes the angle $2\gamma$ with ray $CB$ on $A$'s side and $180^\circ-2\gamma$ on the other side. The two tangents cannot meet on $A$'s side of $BC$, since a triangle with base angles $2\beta$ and $2\gamma$ would have angle sum $&gt;2\beta+2\gamma=360^\circ-2\alpha&gt;180^\circ$. Hence $P$ lies on the other side of $BC$, and
+\[\angle PBC=180^\circ-2\beta,\qquad \angle PCB=180^\circ-2\gamma,\qquad \angle BPC=2\alpha .\]</p><p><em>The incentre.</em> Let $I$ be the incentre of triangle $BCP$. Then $\angle IBC=\tfrac12\angle PBC=90^\circ-\beta$, and $I$ lies on the side of $BC$ opposite to $A$. Therefore
+\[\angle ABI=\angle ABC+\angle CBI=\beta+(90^\circ-\beta)=90^\circ,\]
+so $BI\perp AB$. As $CH\perp AB$ as well, $BI\parallel CH$. In the same way $\angle ACI=\gamma+(90^\circ-\gamma)=90^\circ$, so $CI\perp AC$ and $CI\parallel BH$.</p><p>So the quadrilateral $BHCI$ has both pairs of opposite sides parallel: it is a parallelogram, and its diagonals $HI$ and $BC$ bisect each other. Thus $I$ is the reflection of $H$ in the midpoint $M$ of $BC$. A point reflection in a point of line $BC$ preserves the distance to $BC$, so
+\[r_{BCP}=\operatorname{dist}(I,BC)=\operatorname{dist}(H,BC)=|HD|,\]
+because $H$ lies on the altitude $AD\perp BC$. This is what we had to prove.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Computing both lengths</summary><div class="ct-text">
+<p>Keep the notation $\alpha,\beta,\gamma$, $a=|BC|$, $c=|AB|$, and use from Solution 1 only the angles of triangle $BCP$: $\angle PBC=180^\circ-2\beta$ and $\angle PCB=180^\circ-2\gamma$.</p><p><em>The inradius.</em> Let the incircle of $BCP$ (radius $r$, centre $I$) touch $BC$ at $T$. In the right triangles $BTI$ and $CTI$ we get $|BT|=r\cot\tfrac{\angle PBC}{2}=r\cot(90^\circ-\beta)=r\tan\beta$ and $|CT|=r\tan\gamma$. Since $T$ lies on segment $BC$,
+\[a=r(\tan\beta+\tan\gamma)=r\,\frac{\sin(\beta+\gamma)}{\cos\beta\cos\gamma}=r\,\frac{\sin\alpha}{\cos\beta\cos\gamma},\qquad\text{so}\qquad r=\frac{a\cos\beta\cos\gamma}{\sin\alpha}.\]</p><p><em>The length $HD$.</em> In the right triangle $ABD$, $|BD|=c\cos\beta$. In the right triangle $BDH$ the angle at $B$ is $\angle HBC=90^\circ-\gamma$ (because $BH\perp AC$), so
+\[|HD|=|BD|\tan(90^\circ-\gamma)=\frac{c\cos\beta\cos\gamma}{\sin\gamma}.\]
+By the law of sines $\frac{c}{\sin\gamma}=\frac{a}{\sin\alpha}$, hence $|HD|=\frac{a\cos\beta\cos\gamma}{\sin\alpha}=r$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 17: Sequences, Recurrences, and Discrete Dynamics &middot; Nonlinear Recurrences</div>
+<div class="ct-text"><p>A positive integer $d$ is given. Define the sequence $a_1,a_2,a_3,\dots$ by $a_1=1$ and
+\[a_{n+1}=n\left\lfloor\frac{a_n}{n}\right\rfloor+d\qquad\text{for all } n\ge1.\]
+Prove that there exists a positive integer $M$ such that $a_M,a_{M+1},a_{M+2},\dots$ is an arithmetic sequence.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; A bounded nondecreasing sequence of integers</summary><div class="ct-text">
+<p>For $n\ge2$ put $q_n=\left\lfloor\frac{a_{n-1}}{n-1}\right\rfloor$. The recurrence (with $n-1$ in place of $n$) says
+\[a_n=(n-1)q_n+d\qquad(n\ge2),\qquad\text{and}\qquad q_{n+1}=\left\lfloor\frac{a_n}{n}\right\rfloor .\]
+Note $q_2=\lfloor a_1/1\rfloor=1$.</p><p><em>Claim: $1\le q_n\le d$ and $q_{n+1}\ge q_n$ for all $n\ge2$.</em> We use induction; $q_2=1$ satisfies $1\le q_2\le d$. If $1\le q_n\le d$, then
+\[\frac{a_n}{n}=\frac{(n-1)q_n+d}{n}=q_n+\frac{d-q_n}{n},\qquad 0\le\frac{d-q_n}{n}\le d-q_n .\]
+Hence $q_n\le\frac{a_n}{n}\le q_n+(d-q_n)=d$, and taking the floor (the left end $q_n$ and the right end $d$ are integers) gives $q_n\le q_{n+1}\le d$. This proves the claim.</p><p>So $(q_n)_{n\ge2}$ is a nondecreasing sequence of integers bounded by $d$. It can increase at most $d-1$ times, so from some index $M\ge2$ on it is constant, say $q_n=q$ for all $n\ge M$. Then $a_n=(n-1)q+d$ for all $n\ge M$, and
+\[a_{n+1}-a_n=nq-(n-1)q=q\qquad(n\ge M),\]
+so $a_M,a_{M+1},a_{M+2},\dots$ is an arithmetic sequence (with difference $q$).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; An explicit starting index: $M=d$</summary><div class="ct-text">
+<p>As in Solution 1 write $a_n=(n-1)q_n+d$ with $q_n=\lfloor a_{n-1}/(n-1)\rfloor$ for $n\ge2$, so that $q_{n+1}=\lfloor a_n/n\rfloor$. By induction, $1\le q_n\le d$: indeed $q_2=1$, and if $1\le q_n\le d$ then $q_n\le\frac{a_n}{n}=q_n+\frac{d-q_n}{n}\le d$, so $1\le q_n\le q_{n+1}\le d$. For $n\ge d$ we have
+\[\frac{a_n}{n}=q_n+\frac{d-q_n}{n}\qquad\text{with}\qquad 0\le d-q_n\le d-1&lt;n,\]
+so the fraction $\frac{d-q_n}{n}$ lies in $[0,1)$ and $q_{n+1}=\lfloor a_n/n\rfloor=q_n$. Hence, if $d\ge2$, $q_d=q_{d+1}=q_{d+2}=\cdots=:q$, and $a_n=(n-1)q+d$ for all $n\ge d$; consecutive differences are $nq-(n-1)q=q$. So $M=d$ works. If $d=1$ the recurrence gives $a_2=2$, then inductively $a_{n+1}=n\lfloor n/n\rfloor+1=n+1$, so $a_n=n$ is arithmetic from $M=1$.</p><p>For example, for $d=10$ the sequence is $1,11,20,28,38,45,52,59,66,\dots$: from $a_5=38$ on the difference is $7$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Number Theory &middot; LPS VII, Chapter 49: Combinatorial Number Theory and Structure &middot; Hybrid Combinatorial-Arithmetic Arguments</div>
+<div class="ct-text"><p>Let $n\ge3$ be a given integer, and let $S\ge1$ be a multiple of $10^n-3$. Suppose that the decimal representation of $S$ consists of $m$ digits for some $n&lt;m&lt;2n-1$. Prove that the decimal representation of $S$ contains at least $3$ different digits.</p><p><em>For example, $10^4-3=9997$ consists of only $2$ different digits.</em></p></div>
+<details class="ct-sol"><summary>Show the solution &ndash; Split $S$ into $k-1$ and $10^n-3k$; last digits and divisibility by 3</summary><div class="ct-text">
+<p>Let $N=10^n-3$ and $S=kN$ with $k$ a positive integer.</p><p><em>Size of $k$.</em> As $S$ has $m\ge n+1$ digits, $S\ge10^n&gt;N$, so $k\ge2$. As $m\le2n-2$, $S&lt;10^{2n-2}$. If $k\ge10^{n-2}+1$, then
+\[S\ge(10^{n-2}+1)(10^n-3)=10^{2n-2}+97\cdot10^{n-2}-3&gt;10^{2n-2},\]
+which is impossible. So $2\le k\le10^{n-2}$.</p><p><em>The case $k=10^{n-2}$.</em> Then $S=(10^n-3)\cdot10^{n-2}$ is written as $n-1$ nines, a $7$ and $n-2\ge1$ zeros: three different digits.</p><p><em>The case $2\le k&lt;10^{n-2}$.</em> Put $u=k-1\ge1$ and $L=10^n-3k$. Then
+\[S=k\cdot10^n-3k=u\cdot10^n+L,\qquad 97\cdot10^{n-2}&lt;L&lt;10^n,\]
+because $0&lt;3k&lt;3\cdot10^{n-2}$. So $L$ has exactly $n$ digits and its first digit is $9$. Consequently the decimal representation of $S$ is the representation of $u$ followed by the $n$ digits of $L$; in particular $9$ is a digit of $S$.</p><p>Suppose that $S$ has at most two different digits: $9$ and a digit $x$ (take $x=9$ if $9$ is the only digit). Then all digits of $u$ and of $L$ lie in $\{9,x\}$. Consider
+\[V=\underbrace{99\ldots9}_{n}-L=(10^n-1)-(10^n-3k)=3k-1=3u+2 .\]
+Subtracting an $n$-digit number from $99\ldots9$ involves no borrowing, so the digits of $V$ (written with exactly $n$ digits, leading zeros allowed) are $9$ minus the digits of $L$; they lie in $\{0,y\}$, where $y=9-x$.</p><p>Now compare last digits. Let $e\in\{9,x\}$ be the last digit of $u$; the last digit of $V=3u+2$ is the last digit of $3e+2$, and it must be $0$ or $y$.</p><ul class="ct-ul"><li><p>If $e=9$: the last digit of $29$ is $9$, so $9\in\{0,y\}$, which forces $y=9$.</p></li><li><p>If $e=x$: for $x=0,1,\dots,9$ the last digit of $3x+2$ is $2,5,8,1,4,7,0,3,6,9$, while $y=9-x$ is $9,8,7,6,5,4,3,2,1,0$. The last digit equals $0$ only for $x=6$, i.e. $y=3$, and it never equals $9-x$ (that would mean $4x\equiv7\pmod{10}$, impossible as $4x$ is even). So $y=3$.</p></li></ul><p>In both cases $y$ is a multiple of $3$, so every digit of $V$ is a multiple of $3$ and therefore $3\mid V$. But $V=3u+2\equiv2\pmod3$, a contradiction. Hence $S$ has at least three different digits.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 44: Combinatorial Games and Strategy &middot; Invariant-Based Game Analysis</div>
+<div class="ct-text"><p>Kees and Lars play the following game, in which they paint the points of the interval $[0,1]$ white or black. Each turn consists of two phases: first one player chooses a number $\ell\in[0,1]$, then the other player chooses an interval $[a,b]$ of length $b-a=\ell$ inside $[0,1]$ and paints every point of it in the colour opposite to its current colour. In the next turn the roles are swapped.</p><p>Initially the whole interval $[0,1]$ is white. Kees starts by choosing a number $\ell$, and after $2026$ turns the total length $W$ of the white intervals is computed. If $W\le\frac12$ then Kees wins, and if $W&gt;\frac12$ then Lars wins. Who has a winning strategy?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>Lars has a winning strategy.</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Two invariants: white length $\ne\frac12$, and the colours at the ends</summary><div class="ct-text">
+<p><em>Answer: Lars wins.</em> Turns $1,3,5,\dots$ are those in which Kees chooses $\ell$ (and Lars places the interval); in turns $2,4,\dots,2026$ Lars chooses $\ell$ and Kees places. So the last choice of a length is Lars's.</p><p><em>Conventions.</em> After every turn the black set is a finite union of intervals, since a flip creates at most two new boundary points. Finitely many points do not change lengths, so we ignore single points; in particular a flip with $\ell=0$ changes nothing. The colour of the points of $(0,\varepsilon)$ for small $\varepsilon&gt;0$ is called the colour of the <em>left end</em>; similarly for the right end. $W$ always denotes the current white length.</p><p><em>Two observations.</em></p><ul class="ct-parts"><li><p><span class="ct-lbl">1.</span> A flip with $\ell=1$ swaps all colours: $W$ becomes $1-W$ and both end colours change. A flip with $\ell&lt;1$ changes the colour of at most one end; if the placer chooses $[a,b]$ with $0&lt;a$ and $b&lt;1$ (an <em>inner</em> placement, possible whenever $\ell&lt;1$), no end colour changes.</p></li><li><p><span class="ct-lbl">2.</span> <em>Long intervals.</em> Suppose both ends are white and the interval is not entirely white. Let $t_1$ and $t_2$ be the leftmost and rightmost boundary points between colours; $0&lt;t_1\le t_2&lt;1$. Put $L_0=\max(t_2,1-t_1)&lt;1$ and take $\ell\in[L_0,1)$. Every interval $[s,s+\ell]\subseteq[0,1]$ satisfies $s\le1-\ell\le t_1$ and $s+\ell\ge\ell\ge t_2$, so it contains all boundary points and everything outside it is white. It therefore contains white length $W-(1-\ell)$, and after the flip the white length is
+\[W-\bigl(W-1+\ell\bigr)+\bigl(\ell-(W-1+\ell)\bigr)=2-W-\ell,\]
+whichever interval is chosen. If $W=\frac12$, this is $\frac32-\ell&gt;\frac12$.</p></li></ul><p><em>Two kinds of positions.</em> Call a position</p><ul class="ct-ul"><li><p>of <em>type $\Lambda$</em> if $W\ne\frac12$, or $W=\frac12$ and both ends are white;</p></li><li><p>of <em>type $\Sigma$</em> if $W\ne\frac12$ and the two ends are not both black.</p></li></ul><p>Every $\Sigma$-position is a $\Lambda$-position. Lars plays so that after each odd turn the position is of type $\Lambda$, and after each even turn other than the last it is of type $\Sigma$. At the start everything is white: $W=1$ and both ends are white, a $\Sigma$-position.</p><p><em>(A) An odd turn from a $\Sigma$-position.</em> Kees chooses $\ell$; Lars places.</p><ul class="ct-ul"><li><p>If some interval of length $\ell$ produces $W\ne\frac12$, Lars takes it; the result is of type $\Lambda$.</p></li><li><p>Otherwise every placement produces $W=\frac12$. Then $0&lt;\ell&lt;1$, because $\ell=0$ keeps $W$ and $\ell=1$ gives $1-W$, and $W\ne\frac12$ before the turn. If both ends are white, Lars uses an inner placement: the ends stay white and $W=\frac12$. If exactly one end is black, Lars places the interval with that end as an endpoint, i.e. $[0,\ell]$ or $[1-\ell,1]$: this end becomes white, and since $\ell&lt;1$ the other (white) end is untouched. Both cases give a $\Lambda$-position. (Both ends black does not occur in a $\Sigma$-position.)</p></li></ul><p><em>(B) An even turn, not the last, from a $\Lambda$-position.</em> Lars chooses $\ell$; Kees places.</p><ul class="ct-ul"><li><p>$W\ne\frac12$ and the ends are not both black: Lars chooses $\ell=0$. Nothing changes; type $\Sigma$.</p></li><li><p>$W\ne\frac12$ and both ends black: Lars chooses $\ell=1$ (Kees must flip $[0,1]$). Now $W$ becomes $1-W\ne\frac12$ and both ends are white; type $\Sigma$.</p></li><li><p>$W=\frac12$ and both ends white: the interval is not all white, so Lars can choose $\ell\in[L_0,1)$ as in Observation 2. Whatever Kees does, $W$ becomes $\frac32-\ell\ne\frac12$, and Kees's interval has length $&lt;1$, so at least one end stays white; type $\Sigma$.</p></li></ul><p><em>(C) The last turn.</em> After turn $2025$ the position is of type $\Lambda$. If $W&gt;\frac12$, Lars chooses $\ell=0$; if $W&lt;\frac12$, he chooses $\ell=1$ and the final white length is $1-W&gt;\frac12$; if $W=\frac12$ and both ends are white, he chooses $\ell\in[L_0,1)$ and by Observation 2 the final white length is $\frac32-\ell&gt;\frac12$. In every case $W&gt;\frac12$ at the end, so Lars wins.</p><p><em>Remark.</em> Lars must really use his choices: if he always chose $\ell=0$, Kees would choose $\ell=\frac12$ in turn $1$ (every placement then gives $W=\frac12$) and $\ell=0$ afterwards, and the final white length would be $\frac12$. Also, the condition `both ends white' in type $\Lambda$ cannot be dropped: if $W=\frac12$ and both ends are black (say black ends and a white middle of length $\frac12$), then for every $\ell$ Kees can flip an interval that is at least half white (for $\ell\le\frac12$ one inside the white part, for $\ell&gt;\frac12$ one containing the whole white part), so the final $W$ is at most $\frac12$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="test-ii">Test II</h2>
+<section class="ct-problem" id="p5">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 13: Systems, Symmetry, and Multi-Variable Algebra &middot; Symmetric and Cyclic Systems</div>
+<div class="ct-text"><p>Five real numbers stand in a circle. Each number is $1$ less than the product of its two neighbours. The sum of the five numbers is $0$. What are the possible values of the product of the five numbers?</p><p>You may assume that at least one such circle of numbers exists.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$3$ (the only possible value)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The product is always the sum plus $3$</summary><div class="ct-text">
+<p>Call the numbers $x_1,\dots,x_5$ in order around the circle. The conditions are
+\[x_1x_3=x_2+1,\quad x_2x_4=x_3+1,\quad x_3x_5=x_4+1,\quad x_4x_1=x_5+1,\quad x_5x_2=x_1+1 .\]
+Let $P=x_1x_2x_3x_4x_5$ and $S=x_1+\dots+x_5$. Using the first two relations, then the fifth and third, then the second again:
+\[P=(x_1x_3)(x_2x_4)x_5=(x_2+1)(x_3+1)x_5=x_2x_3x_5+x_2x_5+x_3x_5+x_5,\]
+\[x_2x_5=x_1+1,\qquad x_3x_5=x_4+1,\qquad x_2x_3x_5=x_2(x_4+1)=x_2x_4+x_2=x_3+1+x_2 .\]
+Adding up, $P=(x_2+x_3+1)+(x_1+1)+(x_4+1)+x_5=S+3$. Since $S=0$, the product is $\boxed{3}$.</p><p>(Such circles exist, as the problem allows us to assume; for example $-4,\ 3-2\sqrt3,\ -1+\tfrac{\sqrt3}{2},\ -1-\tfrac{\sqrt3}{2},\ 3+2\sqrt3$.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The five-periodic recurrence</summary><div class="ct-text">
+<p><em>No number is $0$.</em> If, say, $x_1=0$, then $x_2+1=x_1x_3=0$ and $x_5+1=x_4x_1=0$, so $x_2=x_5=-1$; also $x_3+1=x_2x_4=-x_4$, so $x_3+x_4=-1$. Then the sum is $0-1-1-1=-3\ne0$. So all numbers are nonzero.</p><p><em>Everything in terms of $a=x_1$ and $b=x_2$.</em> From $x_{i-1}x_{i+1}=x_i+1$ we get $x_{i+1}=\frac{x_i+1}{x_{i-1}}$:
+\[x_3=\frac{b+1}{a},\qquad x_4=\frac{x_3+1}{b}=\frac{a+b+1}{ab},\qquad x_5=\frac{x_4+1}{x_3}=\frac{(a+1)(b+1)}{ab}\cdot\frac{a}{b+1}=\frac{a+1}{b}.\]
+(Indeed then $x_5x_2=a+1=x_1+1$ and $x_4x_1=\frac{a+b+1}{b}=x_5+1$, so all five relations hold.) Now
+\[ab\,P=(a+1)(b+1)(a+b+1)=a^2b+ab^2+a^2+b^2+3ab+2a+2b+1,\]
+\[ab\,S=a^2b+ab^2+b(b+1)+(a+b+1)+a(a+1)=a^2b+ab^2+a^2+b^2+2a+2b+1 .\]
+Subtracting, $ab(P-S)=3ab$, and since $ab\ne0$, $P=S+3=\boxed{3}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 49: Combinatorial Number Theory and Structure &middot; Counting Integer Configurations</div>
+<div class="ct-text"><p>Let $n$ be a positive integer. We call a set $A$ of positive integers <em>fivish</em> if the following properties hold:</p><ul class="ct-ul"><li><p>all numbers in $A$ have $n$ digits in their decimal representation;</p></li><li><p>the numbers in $A$ contain no digits $0$ and no digits $5$ in their decimal representation;</p></li><li><p>for all pairs $a,b\in A$ with $b&gt;a$, the number $b-a$ always contains a digit $5$ in its decimal representation.</p></li></ul><p>What is the largest possible number of elements of a fivish set (in terms of $n$)?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$2^n$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Low and high digits</summary><div class="ct-text">
+<p>Call the digits $1,2,3,4$ <em>low</em> and $6,7,8,9$ <em>high</em>. The <em>pattern</em> of a number in $A$ is the sequence telling, place by place, whether its digit is low or high; there are $2^n$ patterns.</p><p><em>Upper bound.</em> Let $a&lt;b$ be two $n$-digit numbers without digits $0$ and $5$ having the same pattern. Write $a_i,b_i$ for their digits at place $i$ (units are place $0$). In each place both digits are low or both are high, so $d_i=b_i-a_i\in\{-3,\dots,3\}$. Compute $b-a$ by the usual subtraction from right to left with borrows $c_i\in\{0,1\}$ ($c_0=0$): in place $i$ we form $t_i=d_i-c_i\in\{-4,\dots,3\}$; the digit written is $t_i$ if $t_i\ge0$ and $t_i+10$ if $t_i&lt;0$. So every digit of $b-a$ lies in $\{0,1,2,3\}\cup\{6,7,8,9\}$; in particular $b-a$ has no digit $5$. Hence the numbers of a fivish set have pairwise different patterns, and a fivish set has at most $2^n$ elements.</p><p><em>Construction.</em> Let $A$ be the set of the $2^n$ numbers whose $n$ digits are all $1$ or $6$. Take $a&lt;b$ in $A$. Each digit difference is $b_i-a_i\in\{-5,0,5\}$, so
+\[b-a=\sum_{i}5\varepsilon_i10^i,\qquad \varepsilon_i\in\{-1,0,1\},\ \text{not all }0 .\]
+Let $k$ be the smallest place with $\varepsilon_k\ne0$. Each term with $i&gt;k$ is $5\varepsilon_i10^i=10^k\cdot5\cdot10^{i-k}\varepsilon_i$, a multiple of $10^{k+1}$. So $b-a=10^k(5\varepsilon_k+10t)$ for an integer $t$, and the factor $5\varepsilon_k+10t$ is positive and $\equiv5\pmod{10}$ (as $\pm5\equiv5$). Its last digit is $5$, i.e. the digit of $b-a$ in place $k$ is $5$. So $A$ is fivish.</p><p>Therefore the largest fivish set has $\boxed{2^n}$ elements.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p7">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 52: Advanced Combinatorial Structure and Hybrid Methods &middot; Hybrid Counting and Structure</div>
+<div class="ct-text"><p>Let $n$ be a positive integer. On an $n\times n$ board there are $n$ stones, each stone occupying one square and each square holding at most one stone. For which $n$ is it possible that, for all $1\le i,j\le n$, the number of stones in the $i$-th row is divisible by $i$ and the number of stones in the $j$-th column is divisible by $j$?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>All $n$ except $n=2,5,9$.</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; The stones fill rows and columns $1,\dots,k$; a staircase construction</summary><div class="ct-text">
+<p>Write $r_i$ and $c_j$ for the numbers of stones in row $i$ and column $j$, and $T_k=1+2+\dots+k=\frac{k(k+1)}2$.</p><p><em>Structure.</em> Let $R$ be the set of rows and $C$ the set of columns containing a stone, $|R|=a$, $|C|=b$. A row $i\in R$ has $r_i\ge i$ (a positive multiple of $i$), and its stones lie in different columns of $C$, so $i\le r_i\le b$. Hence $R\subseteq\{1,\dots,b\}$ and $a\le b$. In the same way $C\subseteq\{1,\dots,a\}$ and $b\le a$. So $a=b=:k$ and $R=C=\{1,\dots,k\}$: all stones are in the top-left $k\times k$ square, every row $i\le k$ has $i\le r_i\le k$ stones, and $n=r_1+\dots+r_k$.</p><p><em>$n=2,5,9$ are impossible.</em> Here $r_1\le k$, $r_2\in\{2,4,\dots\}$ with $r_2\le k$, and $r_i\ge i$.</p><ul class="ct-ul"><li><p>$k=1$ gives $n=r_1=1$; $k\ge2$ gives $n\ge T_2=3$. So $n\ne2$.</p></li><li><p>$k=2$ gives $r_1\le2$, $r_2=2$, so $n\le4$; $k\ge3$ gives $n\ge T_3=6$. So $n\ne5$.</p></li><li><p>$k=3$ gives $r_1\le3$, $r_2=2$, $r_3=3$, so $n\le8$; $k\ge4$ gives $n\ge T_4=10$. So $n\ne9$.</p></li></ul><p><em>Construction for all other $n$.</em> Number the cells $(i,j)$ (row $i$, column $j$). For $k\ge1$ let the <em>staircase</em> $Z_k$ consist of the cells with $i,j\le k$ and $i+j\ge k+1$: row $i\le k$ contains $i$ stones (columns $k+1-i,\dots,k$) and column $j\le k$ contains $j$ stones. For $2\le j\le k-1$ define the move $O_j$: <em>remove the stone from $(k+1-j,j)$ and put stones on $(1,j)$ and $(k+1-j,1)$.</em> In $Z_k$ the cell $(k+1-j,j)$ is occupied ($i+j=k+1$) and $(1,j)$, $(k+1-j,1)$ are empty ($i+j\le k$ for both). The move $O_j$ adds one stone to row $1$ and one to column $1$, and leaves every other row and column count unchanged (row $k+1-j$ and column $j$ lose one stone and gain one). Different moves use different cells: the added cells lie in row $1$ or column $1$ with the other coordinate between $2$ and $k-1$, and the removed cells have both coordinates at least $2$.</p><p>Now let $n\notin\{2,5,9\}$ and choose $k$ with $T_k\le n&lt;T_{k+1}$; put $x=n-T_k\in\{0,1,\dots,k\}$. Clearly $k\le n$.</p><ul class="ct-ul"><li><p>If $x\le k-1$: take $Z_k$, add a stone on $(1,1)$ if $x\ge1$, and apply $O_2,\dots,O_x$. Then $r_1=c_1=1+x$, and $r_i=c_i=i$ for $2\le i\le k$.</p></li><li><p>If $x=k$: then $k\ge4$, since $(k,x)=(1,1),(2,2),(3,3)$ would give $n=2,5,9$. Take $Z_k$, add stones on the four empty cells $(1,1),(1,2),(2,1),(2,2)$ (empty because $2+2\le k$), and apply $O_3,\dots,O_{k-2}$ (these do not touch the four cells). Then $r_1=c_1=1+2+(k-4)=k-1$, $r_2=c_2=2+2=4$, and $r_i=c_i=i$ for $3\le i\le k$.</p></li></ul><p>In both cases the total is $T_k+x=n$, row and column $i\le k$ hold a multiple of $i$ stones, and all other rows and columns are empty. For example, $n=14$ ($k=4$, $x=4$) uses all cells of the top-left $4\times4$ square except $(1,3)$ and $(3,1)$: the rows and the columns contain $3,4,3,4$ stones.</p><p>So the arrangement is possible exactly for $\boxed{n\notin\{2,5,9\}}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p8">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 11: Similarity, Homothety, and Ratio Geometry &middot; Homothety Centers and Image Tracking</div>
+<div class="ct-text"><p>Let $ABC$ be an acute triangle and $D$ a point on segment $BC$. Consider points $E$ and $F$ on line $AD$ such that $EB\perp AB$ and $FC\perp AC$, and consider points $G$ and $H$ on line $BC$ such that $EG$ is parallel to $AC$ and $FH$ is parallel to $AB$. The circumcircle of triangle $BGE$ meets line $AB$ a second time at $M$, and the circumcircle of triangle $CHF$ meets $AC$ a second time at $N$.</p><p>Prove that $MG$, $NH$ and $AD$ pass through one point.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Diameters, then the intercept theorem</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:318px" src="/assets/contests/2026-27/dutch-imo-selection-8_s1.svg" alt="Figure for the solution"></div>
+<p><em>Step 1: $MG\perp AC$ and $NH\perp AB$.</em> Let $E^\ast$ be the point of the circle $(BGE)$ diametrically opposite to $E$. If $E^\ast\ne B$, then $\angle EBE^\ast=90^\circ$, so $E^\ast$ lies on the line through $B$ perpendicular to $BE$, which is $AB$; hence $E^\ast=M$. (If $E^\ast=B$, then $BE$ is a diameter, $AB\perp BE$ is tangent at $B$, and again $M=B=E^\ast$.) So $EM$ is a diameter. Here $G\ne B$ (otherwise $EB\parallel AC$, i.e. $AB\perp AC$), so $G\ne M$ ($G$ is on $BC$, $M$ on $AB$); and $G\ne E$ because $E\notin BC$ ($E=D$ would give $\angle ABD=90^\circ$). Hence $\angle EGM=90^\circ$. As $EG\parallel AC$, we get $MG\perp AC$. In the same way $FN$ is a diameter of $(CHF)$, $\angle FHN=90^\circ$, and $NH\perp AB$ because $FH\parallel AB$.</p><p><em>Step 2: where $MG$ meets $AD$.</em> Note that $D$ is not an endpoint of $BC$: for $D=B$ we would get $E=B$ and for $D=C$ we would get $F=C$, and the circle $(BGE)$ or $(CHF)$ would not exist. Since $D$ lies inside segment $BC$, $\angle DAC&lt;\angle BAC&lt;90^\circ$, so $AD$ is not perpendicular to $AC$ and meets $MG$ in a point $Q$. All lengths below are signed lengths measured from $D$ along the lines $DA$ and $DC$ (the intercept theorem holds for signed lengths).</p><ul class="ct-ul"><li><p>$EG\parallel AC$, with $E$ on line $DA$ and $G$ on line $DC$: $\ \dfrac{DE}{DA}=\dfrac{DG}{DC}$.</p></li><li><p>$QG\parallel FC$ (both are perpendicular to $AC$), with $Q,F$ on line $DA$: $\ \dfrac{DQ}{DF}=\dfrac{DG}{DC}$.</p></li></ul><p>Hence $DQ=\dfrac{DE\cdot DF}{DA}$.</p><p><em>Step 3: the same for $NH$.</em> Let $Q'$ be the intersection of $NH$ and $AD$. Now $FH\parallel AB$ gives $\dfrac{DF}{DA}=\dfrac{DH}{DB}$, and $Q'H\parallel EB$ (both perpendicular to $AB$) gives $\dfrac{DQ'}{DE}=\dfrac{DH}{DB}$. Hence $DQ'=\dfrac{DF\cdot DE}{DA}=DQ$.</p><p>So $Q'=Q$: the lines $MG$, $NH$ and $AD$ all pass through $Q$. (In other words: the homothety with centre $D$ and ratio $DE/DA$ maps $A\mapsto E$, $C\mapsto G$ and the line $CF$ onto $MG$; the one with ratio $DF/DA$ maps $A\mapsto F$, $B\mapsto H$ and the line $BE$ onto $NH$; both images meet $AD$ at the same point because the two ratios multiply in either order.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Altitudes of triangle $AMN$</summary><div class="ct-text">
+<p>We use directed angles $\measuredangle(m,n)$ between lines, taken modulo $180^\circ$. Let $\Gamma$ be the circumcircle of $ABC$ and $P\ne A$ the second intersection of line $AD$ with $\Gamma$ ($AD$ is a chord, as $D$ lies inside segment $BC$). Let $\omega_1=(BGE)$ and $\omega_2=(CHF)$. By Step 1 of Solution 1, $EM$ and $FN$ are diameters of $\omega_1$ and $\omega_2$, and $MG\perp AC$, $NH\perp AB$.</p><p><em>$P$ lies on $\omega_1$ and $\omega_2$.</em> As $GB$ is the line $BC$ and $GE\parallel CA$, $\measuredangle(GB,GE)=\measuredangle(CB,CA)$. As $E$ lies on line $PA$, the inscribed angle theorem in $\Gamma$ gives $\measuredangle(PB,PE)=\measuredangle(PB,PA)=\measuredangle(CB,CA)$. So $\measuredangle BGE=\measuredangle BPE$ and $B,G,E,P$ are concyclic. In the same way $P\in\omega_2$.</p><p><em>$M$ and $N$ lie on the perpendicular $t$ to $AD$ at $P$.</em> If $P\ne E$: $P$ lies on $\omega_1$, whose diameter is $EM$, so $\angle EPM=90^\circ$ (or $P=M$), i.e. $M\in t$. If $P=E$: then $\measuredangle(EA,EG)=\measuredangle(AP,AC)=\measuredangle(BP,BC)=\measuredangle(BE,BG)$ (the middle step is the inscribed angle theorem in $\Gamma$), so by the tangent-chord angle line $AD$ is tangent to $\omega_1$ at $E$, and the diameter $EM$ is perpendicular to $AD$; again $M\in t$. The same argument with $F$ and $\omega_2$ gives $N\in t$.</p><p><em>$M\ne A$ and $N\ne A$.</em> If $A$ were on $\omega_1$, the three points $A,E,P$ of line $AD$ would lie on $\omega_1$; as $A\ne E$ and $A\ne P$, this forces $P=E$, but then $AD$ is tangent to $\omega_1$ at $E$ and contains no other point of $\omega_1$. So $M\ne A$, and likewise $N\ne A$.</p><p><em>Conclusion.</em> Thus $AMN$ is a triangle ($M\in AB$, $N\in AC$, both different from $A$). In it, $MG$ is the altitude from $M$ (it is perpendicular to $AC=AN$), $NH$ is the altitude from $N$, and $AD$ is the altitude from $A$, because $MN=t\perp AD$. The three altitudes pass through the orthocentre of $AMN$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="test-iii">Test III</h2>
+<section class="ct-problem" id="p9">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Combinatorics &middot; LPS VII, Chapter 39: Graph Theory and Structural Combinatorics &middot; Paths, Cycles, and Connectivity</div>
+<div class="ct-text"><p>A set $S$ is called <em>annual</em> if it consists of $2026$ positive integers. For each annual set $S$ let $d(S)$ be the number of (distinct) powers of two with positive integer exponent that can be written as the sum of two distinct elements of $S$. Determine the largest possible value of $d(S)$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$2025$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The chosen pairs form a forest</summary><div class="ct-text">
+<p><em>Upper bound.</em> For each power of two counted in $d(S)$ choose one pair of distinct elements of $S$ with that sum. Draw the graph $\mathcal G$ whose vertices are the $2026$ elements of $S$ and whose edges are the chosen pairs; it has $d(S)$ edges, labelled by pairwise different powers of two.</p><p>$\mathcal G$ has no cycle. Suppose it had one, and let $uv$ be the edge of the cycle with the largest label $2^k$. As $u\ne v$ and $u+v=2^k$, one of them, say $u$, is larger than $2^{k-1}$. The other cycle edge at $u$, say $uw$, has a smaller label $2^j$, so $2^j\le2^{k-1}&lt;u$ and $w=2^j-u&lt;0$, a contradiction.</p><p>A graph on $2026$ vertices without cycles (a forest) has at most $2025$ edges, so $d(S)\le2025$.</p><p><em>Construction.</em> Let $x_k=\frac{2^{k+1}+(-1)^k}{3}$ for $k=1,\dots,2026$: $x_1=1,x_2=3,x_3=5,x_4=11,x_5=21,\dots$. These are positive integers ($2^{k+1}\equiv(-1)^{k+1}\pmod 3$), strictly increasing since $x_{k+1}-x_k=\frac{2^{k+1}-2(-1)^k}{3}&gt;0$, and
+\[x_k+x_{k+1}=\frac{2^{k+1}+2^{k+2}}{3}=2^{k+1}.\]
+So the $2025$ powers $2^2,2^3,\dots,2^{2026}$ are sums of two distinct elements, and $d(S)=2025$ is attained. The answer is $\boxed{2025}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Remove the largest element</summary><div class="ct-text">
+<p>We show $d(S)\le|S|-1$ for every finite set $S$ of positive integers by induction on $|S|$; for $|S|=1$ we have $d(S)=0$.</p><p>Let $x$ be the largest element of $S$ and $S'=S\setminus\{x\}$. A power of two that is a sum of two distinct elements of $S$ but not of two elements of $S'$ has the form $2^k=x+y$ with $y\in S'$, so $1\le y&lt;x$ and $x&lt;2^k&lt;2x$. The open interval $(x,2x)$ contains at most one power of two: if $2^j&lt;2^k$ both lay in it, then $2^k\ge2\cdot2^j&gt;2x$. Hence $d(S)\le d(S')+1\le(|S|-2)+1=|S|-1$.</p><p>For $|S|=2026$ this gives $d(S)\le2025$, and the chain $1,3,5,11,21,\dots$ of Solution 1 (each element is a power of two minus the previous one, with increasing powers) attains it. The answer is $\boxed{2025}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p10">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 51: Spiral Similarity and Advanced Transformational Geometry &middot; Spiral Similarity Centers</div>
+<div class="ct-text"><p>Let $ABC$ be a triangle with $\angle BAC=90^\circ$ and $|AB|&lt;|AC|$. The midpoints of $BC$, $CA$ and $AB$ are $D$, $E$ and $F$ respectively. The foot of the altitude from $A$ to $BC$ is $P$. A line $\ell$ through $A$ meets the interior of segment $BC$. Suppose that $\ell$ meets the lines $DE$ and $DF$ at $X$ and $Y$ respectively.</p><p>Prove that $\angle XPY=90^\circ$ if and only if $\ell$ is the bisector of $\angle BAC$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Similar triangles $PEX$ and $PFY$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/dutch-imo-selection-10_s1.svg" alt="Figure for the solution"></div>
+<p><em>Setting.</em> $AEDF$ is a rectangle: $DE\parallel AB$, $DF\parallel AC$ and $\angle BAC=90^\circ$. Its circumcircle $\omega$ has diameter $AD$; since $\angle APD=90^\circ$, $P$ lies on $\omega$. In the right triangle $APC$ the midpoint $E$ of the hypotenuse satisfies $|EP|=|EA|$; likewise $|FP|=|FA|$. Because $\ell$ runs inside the angle $BAC$, $X$ lies on ray $ED$ and $Y$ lies on ray $FD$. Finally $P\ne D$ (as $|AB|\ne|AC|$), so $P$ lies on neither line $DE$ nor line $DF$ (each meets line $BC$ only at $D$).</p><p><em>Equal angles at $E$ and $F$.</em> The points $E$ and $F$ lie on $\omega$ on the same side of the chord $PD$ (the line $BC$). So the inscribed angles $\angle PED$ and $\angle PFD$ are equal, and the rotations taking ray $EP$ to ray $ED$ and ray $FP$ to ray $FD$ have the same sense. As $X\in$ ray $ED$ and $Y\in$ ray $FD$: $\angle PEX=\angle PFY$, with the same orientation.</p><p><em>Claim: $\angle XPY=90^\circ$ if and only if $\dfrac{|EX|}{|FY|}=\dfrac{|EP|}{|FP|}$.</em></p><p>If the ratio condition holds, triangles $PEX$ and $PFY$ are similar (SAS) with the same orientation. So the spiral similarity with centre $P$ that maps $E$ to $F$ also maps $X$ to $Y$, and it rotates by $\angle EPF=90^\circ$ ($EF$ is a diameter of $\omega$). Hence $\angle XPY=90^\circ$.</p><p>Conversely, let $\angle XPY=90^\circ$, and let $Y^\ast$ be the point on ray $FD$ with $|FY^\ast|=|EX|\cdot\frac{|FP|}{|EP|}$. By the first part, $\angle XPY^\ast=90^\circ$. Both $Y$ and $Y^\ast$ lie on line $DF$ and on the line through $P$ perpendicular to $PX$; these lines are different because $P\notin DF$, so $Y=Y^\ast$ and the ratio condition holds.</p><p><em>Translating the condition.</em> As $|EP|=|EA|$ and $|FP|=|FA|$, the condition reads $\frac{|EX|}{|EA|}=\frac{|FY|}{|FA|}$. Triangles $AEX$ and $AFY$ are right-angled at $E$ and $F$ ($EX\parallel AB\perp AE$ and $FY\parallel AC\perp AF$), so the condition says that they are similar, i.e. $\angle EAX=\angle FAY$. Since $\angle EAX+\angle FAY=\angle CAB=90^\circ$, this means $\angle EAX=\angle FAY=45^\circ$, i.e. $\ell$ is the bisector of $\angle BAC$.</p><p>Hence $\angle XPY=90^\circ$ if and only if $\ell$ bisects $\angle BAC$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates</summary><div class="ct-text">
+<p>Put $A=(0,0)$, $B=(2u,0)$, $C=(0,2v)$ with $0&lt;u&lt;v$. Then $D=(u,v)$, $E=(0,v)$, $F=(u,0)$; line $DE$ is $y=v$ and line $DF$ is $x=u$. Line $BC$ is $vx+uy=2uv$, so with $s=u^2+v^2$ the foot of the perpendicular from $A$ is $P=\bigl(\frac{2uv^2}{s},\frac{2u^2v}{s}\bigr)$.</p><p>A line through $A$ meeting the interior of $BC$ is $y=tx$ with $t&gt;0$, and the bisector is $t=1$. Then $X=(v/t,\,v)$ and $Y=(u,\,tu)$, and
+\[\overrightarrow{PX}=\Bigl(\frac vt-\frac{2uv^2}{s},\ \frac{v(v^2-u^2)}{s}\Bigr),\qquad \overrightarrow{PY}=\Bigl(\frac{u(u^2-v^2)}{s},\ tu-\frac{2u^2v}{s}\Bigr).\]
+Hence
+\[\overrightarrow{PX}\cdot\overrightarrow{PY}=\frac{v^2-u^2}{s}\Bigl(-\frac{uv}{t}+\frac{2u^2v^2}{s}+tuv-\frac{2u^2v^2}{s}\Bigr)=\frac{uv\,(v^2-u^2)\,(t^2-1)}{t\,(u^2+v^2)} .\]
+Since $u,v,t&gt;0$ and $v\ne u$, this vanishes if and only if $t=1$. (Also $X\ne P\ne Y$, because $P$ lies on neither $y=v$ nor $x=u$ when $u\ne v$.) So $\angle XPY=90^\circ$ exactly when $\ell$ is the bisector.</p><p><em>Remark.</em> The hypothesis $|AB|&lt;|AC|$ only serves to exclude $u=v$: for an isosceles right triangle every such line gives $\angle XPY=90^\circ$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p11">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 18: Invariants and Monovariants &middot; Monovariants and Directional Change</div>
+<div class="ct-text"><p>For a pair $(a,b)$ of real numbers we define a <em>move</em> as</p><ul class="ct-ul"><li><p>choosing four nonnegative real numbers $p_1,p_2,q_1,q_2$ with $p_1+p_2=q_1+q_2=1$, and then</p></li><li><p>changing $(a,b)$ into the pair $\bigl(p_1b+q_2(1-b),\ q_1a+p_2(1-a)\bigr)$.</p></li></ul><p>Now suppose that we have four distinct real numbers $a,b,c,d$ such that $(a,b)$ can be changed into $(c,d)$ by a sequence of moves, and $(c,d)$ can also be changed back into $(a,b)$ by a sequence of moves. Find all possible values of $a+b+c+d$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$2$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; The monovariant $|a+b-1|$</summary><div class="ct-text">
+<p>Write $p=p_1$, $q=q_1$, so $p_2=1-p$, $q_2=1-q$ with $p,q\in[0,1]$. A move sends $(a,b)$ to
+\[a'=pb+(1-q)(1-b),\qquad b'=qa+(1-p)(1-a).\]
+Adding and simplifying,
+\[a'+b'-1=(p+q-1)(a+b-1).\]
+Let $r=p+q-1\in[-1,1]$. Thus the quantity $|a+b-1|$ is multiplied by $|r|\le1$ in every move.</p><p>Now go from $(a,b)$ to $(c,d)$ and back. Multiplying the factors of all moves of the round trip gives $a+b-1=R\,(a+b-1)$, where $R$ is the product of the values $r$ of these moves, and $|c+d-1|\le|a+b-1|$.</p><p><em>Case $a+b=1$.</em> Then $c+d-1$ is a multiple of $a+b-1=0$, so $c+d=1$ and $a+b+c+d=2$.</p><p><em>Case $a+b\ne1$.</em> Then $R=1$ with every factor of absolute value at most $1$, so every move of the round trip has $|r|=1$, i.e. $p=q=1$ or $p=q=0$. These moves are
+\[(a,b)\mapsto(b,a)\quad(p=q=1),\qquad (a,b)\mapsto(1-b,1-a)\quad(p=q=0).\]
+Starting from $(a,b)$, such moves only produce the four pairs $(a,b),(b,a),(1-b,1-a),(1-a,1-b)$, so $(c,d)$ is one of them. Since $a,b,c,d$ are distinct, $(c,d)\ne(a,b),(b,a)$; in the remaining two cases $c+d=2-a-b$. Again $a+b+c+d=2$.</p><p><em>The value $2$ occurs.</em> For $(a,b)=(0,\frac15)$ the move with $p=q=0$ gives $(\frac45,1)$, and the same move takes $(\frac45,1)$ back to $(0,\frac15)$; the numbers $0,\frac15,\frac45,1$ are distinct.</p><p>So the only possible value is $\boxed{2}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p12">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Number Theory &middot; LPS VII, Chapter 4: Divisibility and Prime Structure &middot; Divisibility Chains and Factor Relations</div>
+<div class="ct-text"><p>Determine all positive integers $n$ with the following property: there exists a positive integer $a$ such that $d+a\mid n+a$ for all positive divisors $d$ of $n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$n=1$, $n=p$ and $n=p^2$ for odd primes $p$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; The largest proper divisor and the divisor $1$</summary><div class="ct-text">
+<p><em>These $n$ work.</em> For $n=1$ any $a$ works. For an odd prime $p$ and $n=p$ take $a=p-2\ge1$: $1+a=p-1$ divides $p+a=2(p-1)$. For $n=p^2$ take $a=p$: $1+p\mid p^2+p=p(p+1)$ and $2p\mid p(p+1)$ because $p+1$ is even. The divisor $d=n$ is always fine.</p><p><em>Lemma.</em> If $d\mid n$ and $d+a\mid n+a$, then $d+a\mid\bigl(\tfrac nd-1\bigr)\gcd(a,d)$.</p><p>Indeed $n+a-\frac nd(d+a)=-\bigl(\frac nd-1\bigr)a$ and $n+a-(d+a)=n-d=\bigl(\frac nd-1\bigr)d$, so $d+a$ divides both $(\frac nd-1)a$ and $(\frac nd-1)d$, hence their greatest common divisor $(\frac nd-1)\gcd(a,d)$.</p><p><em>Only these $n$ work.</em> Let $n&gt;1$ and $a$ have the property; let $p$ be the smallest prime factor of $n$ and $m=n/p$. Every prime factor of $m$ is at least $p$.</p><p><em>Divisor $d=m$.</em> With $g=\gcd(a,m)$, $a=ga'$, $m=gm'$, the lemma gives $g(m'+a')\mid(p-1)g$, i.e.
+\[m'+a'\mid p-1 .\]
+So $p-1\ge m'+a'\ge2$, i.e. $p$ is odd, and $m'\le p-2&lt;p$. But $m'$ divides $m$, so all its prime factors are at least $p$; hence $m'=1$. Thus $m\mid a$: write $a=a'm$ with $a'\ge1$.</p><p><em>Divisor $d=1$.</em> The lemma gives $1+a'm\mid pm-1$. Since
+\[a'(pm-1)=p(a'm+1)-(p+a'),\]
+also $1+a'm\mid p+a'$. As $p+a'&gt;0$, we get $1+a'm\le p+a'$, so $a'(m-1)\le p-1$ and, as $a'\ge1$, $m\le p$. A number $m\le p$ whose prime factors are all at least $p$ is $1$ or $p$. Hence $n=p$ or $n=p^2$ with $p$ an odd prime.</p><p>The answer is $\boxed{n=1,\ n=p,\ n=p^2\ (p\text{ an odd prime})}$.</p>
+</div></details>
+</section>
+{% endraw %}

@@ -316,7 +316,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Challenger">Challenger</span><span class="ct-count" data-one="contest" data-many="contests">10 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Challenger">Challenger</span><span class="ct-count" data-one="contest" data-many="contests">12 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/big-red-2026' | relative_url }}">Big Red Math 2026</a></h3>
@@ -324,9 +324,19 @@ The contests are grouped from primary school to the International Mathematical O
     <p>19 problems. Cornell Big Red Math Competition 2026: a selection of 19 problems.</p>
   </div>
   <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/bmt-2026' | relative_url }}">BMT 2026 (selection)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Challenger">Challenger</span></div>
+    <p>29 problems. Berkeley Math Tournament 2026: a selection of 29 problems.</p>
+  </div>
+  <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/caltech-mm-2026' | relative_url }}">Caltech Math Meet 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Challenger">Challenger</span></div>
     <p>9 problems. Caltech Math Meet 2026: a selection of 9 problems.</p>
+  </div>
+  <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/duke-math-meet-2026' | relative_url }}">Duke Math Meet 2026 (selection)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Challenger">Challenger</span></div>
+    <p>27 problems. Duke Math Meet 2026: a selection of 27 problems.</p>
   </div>
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/gim-yale-2026' | relative_url }}">Girls in Math at Yale 2026</a></h3>
@@ -463,7 +473,16 @@ The contests are grouped from primary school to the International Mathematical O
 <h2 id="national-olympiads">National olympiads</h2>
 <p>National olympiads and their rounds. Most problems ask for a proof; where a problem has a final answer, it is shown separately.</p>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">33 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Challenger">Challenger</span><span class="ct-count" data-one="contest" data-many="contests">1 contest</span></p>
+<div class="cards ct-cards">
+  <div class="card" data-lo="8" data-hi="12">
+    <h3><a href="{{ '/contests/greece-thales-2026' | relative_url }}">Greece Thales Round 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Challenger">Challenger</span></div>
+    <p>15 problems. Greece: Thales round 2026 (87th Panhellenic competition, first round), grades 8 to 12, 15 problems.</p>
+  </div>
+</div></div>
+<div class="ct-bandwrap">
+<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">36 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/iran-alborz-mo-2026' | relative_url }}">Alborz MO 2026</a></h3>
@@ -501,6 +520,11 @@ The contests are grouped from primary school to the International Mathematical O
     <p>6 problems. Colombian national olympiad: two days, three problems each.</p>
   </div>
   <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/dutch-mo-final-2026' | relative_url }}">Dutch MO Final 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>6 problems. Dutch Mathematical Olympiad 2026, final round: 6 problems.</p>
+  </div>
+  <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/euler-olympiad-2026' | relative_url }}">Euler Olympiad 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>16 problems. Euler Olympiad 2026 (Georgia, Free University of Tbilisi), Rounds 1 and 2: 16 problems.</p>
@@ -514,6 +538,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/bundeswettbewerb-2026' | relative_url }}">Germany Bundeswettbewerb 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>8 problems. German Bundeswettbewerb Mathematik: two rounds, four problems each.</p>
+  </div>
+  <div class="card" data-lo="8" data-hi="12">
+    <h3><a href="{{ '/contests/greece-euclid-2026' | relative_url }}">Greece Euclid Round 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>20 problems. Greece: Euclid round 2026 (86th Panhellenic competition, second round), grades 8 to 12, 20 problems.</p>
   </div>
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/indonesia-regional-2026' | relative_url }}">Indonesia Regional MO 2026</a></h3>
@@ -630,9 +659,14 @@ The contests are grouped from primary school to the International Mathematical O
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>5 problems. Uzbek national olympiad, final round: five problems.</p>
   </div>
+  <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/vu-mif-olympiad-2026' | relative_url }}">VU MIF Olympiad 2026 (Lithuania)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>9 problems. Lithuania: Vilnius University MIF olympiad 2026, grades 9 to 12, 9 problems.</p>
+  </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">27 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">29 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/austria-mo-2026' | relative_url }}">Austria MO 2026 (National Round)</a></h3>
@@ -679,6 +713,11 @@ The contests are grouped from primary school to the International Mathematical O
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>6 problems. German national olympiad (final round): two days, three problems each.</p>
   </div>
+  <div class="card" data-lo="8" data-hi="12">
+    <h3><a href="{{ '/contests/greece-archimedes-2026' | relative_url }}">Greece MO Archimedes 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>8 problems. Greece: Archimedes 2026 (43rd national olympiad), junior and senior papers, 8 problems.</p>
+  </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/india-mo-2026' | relative_url }}">India MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
@@ -703,6 +742,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/kazakhstan-mo-2026' | relative_url }}">Kazakhstan MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>12 problems. Kazakh national olympiad.</p>
+  </div>
+  <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/lithuania-mo-2026' | relative_url }}">Lithuania MO 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>7 problems. Lithuania MO 2026 (74th national olympiad), grades 9-10 and 11-12, 7 problems.</p>
   </div>
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/mexico-mo-2026' | relative_url }}">Mexico MO 2026</a></h3>
@@ -991,7 +1035,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">18 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">20 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/argentina-ibero-tst-2026' | relative_url }}">Argentina Ibero TST 2026</a></h3>
@@ -1012,6 +1056,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/belarus-tst-2026' | relative_url }}">Belarus TST 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>20 problems. Belarus Team Selection Test 2026: 20 problems.</p>
+  </div>
+  <div class="card" data-lo="10" data-hi="12">
+    <h3><a href="{{ '/contests/dutch-imo-selection-2026' | relative_url }}">Dutch IMO Selection 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>12 problems. Netherlands IMO Selection Tests 2026 (Tests I-III): 12 problems.</p>
   </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/egypt-tst-2026' | relative_url }}">Egypt TST 2026</a></h3>
@@ -1037,6 +1086,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/kosovo-tsts-2026' | relative_url }}">Kosovo TSTs 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>14 problems. Kosovo Team Selection Tests 2026 (IMO, EGMO and EMO): 14 problems.</p>
+  </div>
+  <div class="card" data-lo="10" data-hi="12">
+    <h3><a href="{{ '/contests/lithuania-tst-2026' | relative_url }}">Lithuania IMO Selection 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>6 problems. Lithuanian IMO Selection Test 2026: 6 problems.</p>
   </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/macedonia-bmo-tst-2026' | relative_url }}">Macedonia BMO TST 2026</a></h3>

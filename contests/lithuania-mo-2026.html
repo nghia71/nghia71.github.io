@@ -1,0 +1,243 @@
+---
+title: "74th Lithuanian Mathematical Olympiad 2026"
+permalink: /contests/lithuania-mo-2026
+description: "74th Lithuanian Mathematical Olympiad 2026: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>74th Lithuanian Mathematical Olympiad 2026</h1>
+
+<div class="ct-intro">
+<p>The 7 problems of the 74th Lithuanian Mathematical Olympiad 2026, each with our own solutions, hidden until you open them. 5 of them ask for an answer and 2 ask for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The 74th Lithuanian Mathematical Olympiad for school students, 3 April 2026, Kaunas: papers for grades 9-10 and 11-12, four problems each, Problem 4 common to both. Translated from the official Lithuanian paper.</p>
+</div>
+<div class="ct-credit">Problems: 74th Lithuanian Mathematical Olympiad 2026, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><span class="ct-toc-g">Grades 9-10</span><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a></div><div class="ct-toc-row"><a href="#p4">4</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grades 11-12</span><a href="#p5">1</a><a href="#p6">2</a><a href="#p7">3</a></div></div>
+
+{% raw %}
+<h2 class="ct-group" id="grades-9-10">Grades 9-10</h2>
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 5: Polynomial Structure and Algebraic Identities &middot; Symmetric and Cyclic Polynomial Forms</div>
+<div class="ct-text"><p>Three distinct positive real numbers $x$, $y$, $z$ are written on a board such that the numbers $xy$, $yz$, $zx$ and $x^n+y^n+z^n$ are rational. Determine whether all three numbers $x$, $y$, $z$ are necessarily rational when</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> $n=4$;</p></li><li><p><span class="ct-lbl">(b)</span> $n=3$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) no; (b) yes</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; All three are rational multiples of one number</summary><div class="ct-text">
+<p><strong>A common observation.</strong> Since $xy$, $yz$, $zx$ are rational and positive,
+\[x^2=\frac{(xy)(zx)}{yz}\]
+is rational, and in the same way $y^2$ and $z^2$ are rational. Moreover $\frac yx=\frac{xy}{x^2}$ and $\frac zx=\frac{zx}{x^2}$ are rational; write $y=\alpha x$, $z=\beta x$ with positive rationals $\alpha,\beta$.</p><p><strong>(a) $n=4$: not necessarily.</strong> Take $x=\sqrt2$, $y=2\sqrt2$, $z=3\sqrt2$, three distinct positive reals. Then $xy=4$, $yz=12$, $zx=6$ and $x^4+y^4+z^4=4+64+324=392$ are rational, but $x$ is irrational. (In fact $x^4+y^4+z^4=(x^2)^2+(y^2)^2+(z^2)^2$ is <em>always</em> rational here, so the condition for $n=4$ adds nothing.)</p><p><strong>(b) $n=3$: yes.</strong> We have
+\[x^3+y^3+z^3=x^3\,(1+\alpha^3+\beta^3).\]
+The left side is rational by assumption, and $1+\alpha^3+\beta^3$ is a positive rational, so $x^3$ is rational. Then $x=\dfrac{x^3}{x^2}$ is a quotient of two rationals, hence rational, and so are $y=\alpha x$ and $z=\beta x$.</p><p>So the answer is: (a) no; (b) yes.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Multiply the sum of cubes by x</summary><div class="ct-text">
+<p><strong>(a)</strong> Not necessarily: $x=\sqrt2$, $y=2\sqrt2$, $z=3\sqrt2$ give rational $xy=4$, $yz=12$, $zx=6$, $x^4+y^4+z^4=392$, with $x$ irrational.</p><p><strong>(b)</strong> Since $xy,yz,zx$ are rational and positive, $x^2=\frac{(xy)(zx)}{yz}$ is rational, and likewise $y^2$, $z^2$; hence so is $x^4=(x^2)^2$. Let $S=x^3+y^3+z^3$, a positive rational. Then
+\[xS=x^4+(xy)\,y^2+(xz)\,z^2\]
+is a sum of products of rationals, hence rational, and $x=\frac{xS}{S}$ is rational. By symmetry $y$ and $z$ are rational too. So the answer is (a) no, (b) yes.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 11: Similarity, Homothety, and Ratio Geometry &middot; Direct Similarity</div>
+<div class="ct-text"><p>On side $BC$ of triangle $ABC$ a point $D$ is marked such that $AB=AD$ (here $D\ne B$). The segment $AD$ is an angle bisector of triangle $ABC$. It lies on a longer segment $AE$ such that $\angle ABD+\angle ABE=180^\circ$. Prove that $AB\cdot CE=AE\cdot BD$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Two pairs of similar triangles</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:252px" src="/assets/contests/2026-27/lithuania-mo-2_s1.svg" alt="Figure for the solution"></div>
+<p>Write $\angle BAC=2\varphi$, so $\angle BAD=\angle DAC=\varphi$ ($AD$ is the bisector of angle $A$). Since $E$ lies on the ray $AD$ beyond $D$, also $\angle BAE=\angle CAE=\varphi$.</p><p><strong>Step 1: $AE=AC$.</strong> Triangle $ABD$ is isosceles with $AB=AD$, so $\angle ADB=\angle ABD$, and the angle $ADC$, adjacent to $\angle ADB$, equals $180^\circ-\angle ABD$. By hypothesis $\angle ABE=180^\circ-\angle ABD$ as well. So triangles $ABE$ and $ADC$ have
+\[\angle BAE=\angle DAC=\varphi,\qquad \angle ABE=\angle ADC,\]
+and they are similar (in this order of vertices). Hence $\dfrac{AE}{AC}=\dfrac{AB}{AD}=1$, that is, $AE=AC$.</p><p><strong>Step 2.</strong> Now triangles $ABD$ and $ACE$ are both isosceles ($AB=AD$, $AC=AE$) with the same apex angle $\varphi$, so they are similar, and
+\[\frac{BD}{CE}=\frac{AB}{AC}=\frac{AB}{AE}.\]
+Cross-multiplying gives $AB\cdot CE=AE\cdot BD$, as required.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Trigonometry</summary><div class="ct-text">
+<p>Let $\angle BAC=2\varphi$. Since $AD$ bisects angle $A$ and $E$ lies on ray $AD$, $\angle BAD=\angle DAC=\angle BAE=\angle CAE=\varphi$.</p><p>In the isosceles triangle $ABD$ (apex angle $\varphi$) the base angles are $\angle ABD=\angle ADB=90^\circ-\frac\varphi2$, and $BD=2\,AB\sin\frac\varphi2$. Hence the angles of triangle $ABC$ are $2\varphi$, $90^\circ-\frac\varphi2$ and
+\[\angle C=180^\circ-2\varphi-\Bigl(90^\circ-\frac\varphi2\Bigr)=90^\circ-\frac{3\varphi}2 .\]
+In triangle $ABE$: $\angle BAE=\varphi$ and $\angle ABE=180^\circ-\angle ABD=90^\circ+\frac\varphi2$, so $\angle AEB=90^\circ-\frac{3\varphi}2=\angle C$. The law of sines in triangles $ABE$ and $ABC$ gives
+\[AE=\frac{AB\sin(90^\circ+\frac\varphi2)}{\sin\angle AEB}=\frac{AB\cos\frac\varphi2}{\sin C},\qquad
+AC=\frac{AB\sin B}{\sin C}=\frac{AB\sin(90^\circ-\frac\varphi2)}{\sin C}=\frac{AB\cos\frac\varphi2}{\sin C}.\]
+So $AE=AC$, triangle $ACE$ is isosceles with apex angle $\varphi$, and $CE=2\,AC\sin\frac\varphi2=2\,AE\sin\frac\varphi2$. Therefore
+\[AB\cdot CE=2\,AB\cdot AE\sin\tfrac\varphi2=AE\cdot BD .\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Combinatorics &middot; LPS VII, Chapter 44: Combinatorial Games and Strategy &middot; Winning and Losing Positions</div>
+<div class="ct-text"><p>The number $1$ is written on a board. Having chosen a positive integer $n$, players $A$ and $B$ play the following game. They move alternately: $A$ makes his first move, then $B$ makes his first move, and so on. On his $k$-th move ($k=1,2,3,\dots$) a player must choose a number $b$, any one of the numbers $1,2,3,\dots,2k$, erase the number $a$ currently on the board and write the sum $a+b$ in its place. Each time player $B$ has made his $k$-th move with $k=10,11,12,\dots$, player $A$ decides whether to stop the game. Player $A$ must stop the game no later than after the $100$th move of player $B$. If, when the game is stopped, the number on the board is the $n$-th power of an integer, then $B$ wins; otherwise $A$ wins. Determine which player has a winning strategy when</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> $n=2$;</p></li><li><p><span class="ct-lbl">(b)</span> $n=3$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) $B$ wins; (b) $A$ wins</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Complete a square each round; cubes grow too fast</summary><div class="ct-text">
+<p>Call A's $k$-th move followed by B's $k$-th move <em>round $k$</em>. In round $k$ both players add a number from $\{1,2,\dots,2k\}$. A may stop the game after round $k$ for any $k$ with $10\le k\le100$, so B wins exactly when he can make the number on the board an $n$-th power after <em>every</em> round $k=10,11,\dots,100$ (otherwise A stops at the first round where it is not).</p><p><strong>(a) $n=2$: B wins.</strong> B's strategy: in round $k$, if A has added $a$, B adds $b=2k+1-a$. Since $1\le a\le 2k$, we have $1\le b\le 2k$, so this move is legal. Each round therefore adds exactly $2k+1=(k+1)^2-k^2$. The board starts with $1=1^2$, so by induction after round $k$ the number is $(k+1)^2$ for every $k$. Whenever A stops, the number is a perfect square, and B wins.</p><p><strong>(b) $n=3$: A wins.</strong> A plays arbitrarily, and after rounds $10$, $11$, $12$ stops the game as soon as the number is not a cube. We show that the number cannot be a cube after all three of these rounds.</p><p>After round $10$, twenty moves have been made, each adding at least $1$, so the number is at least $21$. If it is a cube $m^3$, then $m\ge3$. If after round $11$ it is again a cube, it is a larger cube $m_1^3$ with $m_1\ge m+1\ge4$. In round $12$ the number grows by at most $24+24=48$, but the next cube after $m_1^3$ is larger by
+\[(m_1+1)^3-m_1^3=3m_1^2+3m_1+1\ge3\cdot16+12+1=61&gt;48 .\]
+So after round $12$ the number is not a cube. Hence A stops the game at the latest after B's $12$th move with a non-cube on the board, and wins.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A copies the square strategy and stops after round 10</summary><div class="ct-text">
+<p>Call A's $k$-th move followed by B's $k$-th move round $k$; A may stop after any round $k$ with $10\le k\le100$.</p><p><strong>(a) $n=2$: B wins.</strong> In round $k$, if A adds $a$, B adds $2k+1-a\in\{1,\dots,2k\}$. Each round then adds $2k+1=(k+1)^2-k^2$, and the board starts at $1=1^2$, so it shows $(k+1)^2$ after every round: a square whenever A stops.</p><p><strong>(b) $n=3$: A wins, already after round $10$.</strong> Now A uses the same idea one half-move later. On his first move A adds $1$, so the board shows $2=1+1^2$. If on his $k$-th move B adds $b\in\{1,\dots,2k\}$, then on his $(k+1)$-th move A adds $c=2k+1-b$; this is legal, since $1\le c\le 2k&lt;2(k+1)$. Each such pair of moves adds $2k+1=(k+1)^2-k^2$, so by induction the board shows $1+(k+1)^2$ after A's $(k+1)$-th move. In particular it shows $1+10^2=101$ after A's $10$th move, and after B's $10$th move it shows a number between $101+1=102$ and $101+20=121$. Since $4^3=64$ and $5^3=125$, no number in this range is a cube, so A stops the game right after B's $10$th move and wins.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 25: Diophantine Equations: Factorization and Algebraic Methods &middot; Factorization-Based Solutions &middot; also Grades 11-12, Problem 4</div>
+<div class="ct-text"><p>Nonzero integers $a$, $b$, $c$, $d$ (not necessarily distinct) satisfy
+\[(a+b)(c+d)=17+2ad=9+2bc.\]</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Find at least one possible value of $a^2+b^2+c^2+d^2$.</p></li><li><p><span class="ct-lbl">(b)</span> Find all possible values of $a^2+b^2+c^2+d^2$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) $42$; (b) only $42$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Lagrange's identity</summary><div class="ct-text">
+<p>From $17+2ad=9+2bc$ we get
+\[bc-ad=4. \tag{1}\]
+Expanding $(a+b)(c+d)=ac+ad+bc+bd=17+2ad$ gives $ac+bd+(bc-ad)=17$, so by (1)
+\[ac+bd=13. \tag{2}\]
+By the identity $(a^2+b^2)(c^2+d^2)=(ac+bd)^2+(bc-ad)^2$,
+\[(a^2+b^2)(c^2+d^2)=13^2+4^2=185=5\cdot37 .\]
+Since $a,b,c,d$ are nonzero integers, both factors are at least $2$, so they are the divisors $5$ and $37$ of $185$ in some order (the only other factorization, $1\cdot185$, has a factor $1$). Therefore
+\[a^2+b^2+c^2+d^2=5+37=42 .\]
+This value really occurs: for $(a,b,c,d)=(2,1,6,1)$ we get $(a+b)(c+d)=3\cdot7=21$, $17+2ad=17+4=21$ and $9+2bc=9+12=21$.</p><p>So (a) $42$ is a possible value, and (b) it is the only one: the answer is $\boxed{42}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Solving for c and d</summary><div class="ct-text">
+<p>Subtracting the two given equalities $(a+b)(c+d)=17+2ad$ and $(a+b)(c+d)=9+2bc$ gives $bc-ad=4$; expanding $(a+b)(c+d)=17+2ad$ gives $ac+bd+(bc-ad)=17$, so $ac+bd=13$. Conversely these two equations give back both equalities. So the conditions are equivalent to the linear system
+\[ac+bd=13,\qquad bc-ad=4\]
+in the unknowns $c,d$. Multiply the first equation by $a$ and the second by $b$ and add; then multiply the first by $b$ and the second by $a$ and subtract:
+\[(a^2+b^2)\,c=13a+4b,\qquad (a^2+b^2)\,d=13b-4a .\]
+Squaring and adding, $(a^2+b^2)^2(c^2+d^2)=(13a+4b)^2+(13b-4a)^2=185\,(a^2+b^2)$, so
+\[c^2+d^2=\frac{185}{a^2+b^2}.\]
+Thus $a^2+b^2$ is a divisor of $185=5\cdot37$ with $a^2+b^2\ge2$ and $c^2+d^2\ge2$, which leaves $a^2+b^2\in\{5,37\}$.</p><ul class="ct-ul"><li><p>$a^2+b^2=5$: $(a,b)\in\{(\pm1,\pm2),(\pm2,\pm1)\}$, and $c=\frac{13a+4b}{5}$, $d=\frac{13b-4a}{5}$ must be nonzero integers. Checking the eight pairs gives the solutions $(a,b,c,d)=(2,1,6,1)$ and $(1,-2,1,-6)$ and their negatives $(-2,-1,-6,-1)$, $(-1,2,-1,6)$.</p></li><li><p>$a^2+b^2=37$: $(a,b)\in\{(\pm1,\pm6),(\pm6,\pm1)\}$, $c=\frac{13a+4b}{37}$, $d=\frac{13b-4a}{37}$; this gives $(1,6,1,2)$, $(6,-1,2,-1)$ and their negatives.</p></li></ul><p>In every case $a^2+b^2+c^2+d^2=5+37=42$, and solutions exist. Hence the only possible value is $\boxed{42}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grades-11-12">Grades 11-12</h2>
+<section class="ct-problem" id="p5">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 1: Inequalities: Core Classical Methods &middot; Elementary Bounding and Local Estimates</div>
+<div class="ct-text"><p>For some real number $k$ the inequality
+\[axy+byz+czx\le k(x+y+z)^2\]
+holds for all real numbers $x$, $y$, $z$, $a$, $b$, $c$ such that
+\[x,y,z&gt;0,\qquad a,b,c\in\left[0,\tfrac12\right],\qquad a+b+c=1.\]
+Find the smallest possible value of $k$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$k=\frac18$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Two largest products and AM-GM</summary><div class="ct-text">
+<p><strong>$k\ge\frac18$.</strong> Take $x=z=1$, $y=2$, $a=b=\frac12$, $c=0$. Then $axy+byz+czx=1+1=2$ and $(x+y+z)^2=16$, so $k\ge\frac2{16}=\frac18$.</p><p><strong>$k=\frac18$ works.</strong> Fix admissible $x,y,z,a,b,c$. Order the three products $xy,yz,zx$ as $P\ge Q\ge R$ and let $u,v,w$ be the coefficients attached to $P,Q,R$ (a permutation of $a,b,c$), so $u,v,w\in[0,\frac12]$ and $u+v+w=1$. Then
+\[\tfrac12P+\tfrac12Q-(uP+vQ+wR)=\bigl(\tfrac12-u\bigr)P+\bigl(\tfrac12-v\bigr)Q-wR\ge\bigl(\tfrac12-u\bigr)Q+\bigl(\tfrac12-v\bigr)Q-wR=w(Q-R)\ge0,\]
+using $\frac12-u\ge0$, $P\ge Q$ and $1-u-v=w$. So $axy+byz+czx\le\frac12(P+Q)$.</p><p>Any two of the products $xy$, $yz$, $zx$ share a variable; say $P+Q=xy+yz=y(x+z)$ (the other cases are the same with the letters renamed). By AM&ndash;GM,
+\[y(x+z)\le\Bigl(\frac{y+(x+z)}2\Bigr)^2=\frac{(x+y+z)^2}4 .\]
+Hence $axy+byz+czx\le\frac18(x+y+z)^2$. The smallest possible value is $\boxed{k=\tfrac18}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A perfect square appears</summary><div class="ct-text">
+<p>For $x=z=1$, $y=2$, $a=b=\frac12$, $c=0$ the left side is $2$ and $(x+y+z)^2=16$, so $k\ge\frac18$. For the inequality with $k=\frac18$, put $a=\frac12-a'$, $b=\frac12-b'$, $c=\frac12-c'$; then $a',b',c'\in[0,\frac12]$ and $a'+b'+c'=\frac32-1=\frac12$. We have
+\[(x+y+z)^2-8(axy+byz+czx)=x^2+y^2+z^2-2(xy+yz+zx)+8(a'xy+b'yz+c'zx).\]
+Let $m=\min(xy,yz,zx)$. Then $8(a'xy+b'yz+c'zx)\ge8(a'+b'+c')m=4m$. The inequality is symmetric under renaming the variables together with the coefficients, so we may assume that $y$ is the largest of $x,y,z$; then $m=zx$ and
+\[(x+y+z)^2-8(axy+byz+czx)\ge x^2+y^2+z^2-2xy-2yz-2zx+4zx=(y-x-z)^2\ge0 .\]
+Hence $axy+byz+czx\le\frac18(x+y+z)^2$ always, with equality for example at $y=x+z$, $c'=\frac12$ (that is $c=0$, $a=b=\frac12$). The answer is $\boxed{k=\tfrac18}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 3: Foundational Angle and Configuration Chasing &middot; Cyclic Quadrilateral Recognition</div>
+<div class="ct-text"><p>The incircle of triangle $ABC$, with centre $I$, touches the sides $BC$, $CA$ and $AB$ at the points $D$, $E$ and $F$ respectively. The line through $E$ parallel to $DF$ meets the segment $BC$ at $K$. The line through $F$ parallel to $DE$ meets the segment $BC$ at $L$. Prove that the perpendicular bisector of $EK$, the perpendicular bisector of $FL$ and the line $AI$ meet at one point.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; E, F, K, L are concyclic (directed angles)</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:349px" src="/assets/contests/2026-27/lithuania-mo-6_s1.svg" alt="Figure for the solution"></div>
+<p><strong>Reduction.</strong> We have $AE=AF$ (tangent segments) and $IE=IF$ (radii), so $AI$ is the perpendicular bisector of $EF$. Hence it suffices to show that $E$, $F$, $K$, $L$ lie on one circle: its centre then lies on the perpendicular bisectors of the chords $EK$, $FL$ and $EF$, that is, on the three given lines. (Note $K\ne E$ and $L\ne F$, since $E,F$ are not on $BC$. If $K=L$, the three lines are the perpendicular bisectors of the sides of triangle $EFK$, which concur at its circumcentre; so assume $K\ne L$. The points $E,F,K$ are not collinear, because $EK\parallel DF$ is not parallel to $EF$; likewise $E,F,L$.)</p><p>We use directed angles between lines, taken modulo $180^\circ$: $\measuredangle(\ell,m)$ is the angle through which $\ell$ must be rotated counterclockwise to become parallel to $m$. With this convention, four points $P,Q,R,S$ (no three collinear) are concyclic if and only if $\measuredangle(RP,RQ)=\measuredangle(SP,SQ)$, and the tangent&ndash;chord theorem reads: if $t$ is the tangent at $D$ to a circle through $D,E,F$, then $\measuredangle(t,DE)=\measuredangle(FD,FE)$. Directed angles make the argument independent of the position of $K$ and $L$.</p><p><strong>Concyclicity.</strong> Since $LF\parallel DE$, $LK=BC$, $EF$ is the line $FE$, and $EK\parallel DF$,
+\[\measuredangle(LF,LK)=\measuredangle(DE,BC),\qquad \measuredangle(EF,EK)=\measuredangle(FE,FD).\]
+The line $BC$ is tangent to the incircle at $D$, so by the tangent&ndash;chord theorem $\measuredangle(BC,DE)=\measuredangle(FD,FE)$, and reversing both angles,
+\[\measuredangle(DE,BC)=\measuredangle(FE,FD).\]
+Hence $\measuredangle(LF,LK)=\measuredangle(EF,EK)$: the chord $FK$ is seen from $L$ and from $E$ under the same directed angle, so $E$, $F$, $K$, $L$ are concyclic. By the reduction, the perpendicular bisectors of $EK$ and $FL$ and the line $AI$ pass through the centre of this circle.</p><p><em>Remark.</em> In the situation of the problem ($K$ and $L$ on the segment $BC$, which happens exactly when $\angle A$ is the largest angle) one can also argue with ordinary angles: $FEKL$ is convex, $\angle FLK=\angle EDC=90^\circ-\frac C2$ and $\angle FEK=180^\circ-\angle EFD=180^\circ-\angle EDC$, so $\angle FLK+\angle FEK=180^\circ$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Complex numbers with the incircle as unit circle</summary><div class="ct-text">
+<p>Since $AE=AF$ (tangent segments) and $IE=IF$ (radii), the line $AI$ is the perpendicular bisector of $EF$; so it suffices to prove that $E,F,K,L$ are concyclic, because the centre of their circle lies on the perpendicular bisectors of $EK$, $FL$ and $EF$. Use complex numbers with the incircle as the unit circle, and let $d,e,f$ be the points of tangency ($|d|=|e|=|f|=1$, so $\bar d=1/d$, etc.). The tangent at $D$ is the line $z+d^2\bar z=2d$.</p><p><strong>The point $K$.</strong> The points of the line through $E$ parallel to $DF$ are $z=e+t(d-f)$, $t\in\mathbb R$, and $\bar z=\frac1e+t\cdot\frac{f-d}{df}$. Substituting into the tangent equation,
+\[e+\frac{d^2}{e}-2d+t\,(d-f)\Bigl(1-\frac df\Bigr)=0\iff \frac{(e-d)^2}{e}=\frac{t\,(d-f)^2}{f},\]
+so $t=\dfrac{f(e-d)^2}{e(d-f)^2}$ and
+\[k-e=\frac{f(d-e)^2}{e(d-f)} .\]
+Exchanging the roles of $E$ and $F$, $\ l-f=\dfrac{e(d-f)^2}{f(d-e)}$. A direct expansion gives
+\[k-f=\frac{Q}{e(d-f)},\quad l-e=\frac{P}{f(d-e)},\qquad P=d^2e-3def+df^2+e^2f,\quad Q=d^2f+de^2-3def+ef^2 .\]
+<strong>The cross-ratio.</strong> Hence
+\[\rho=\frac{(k-e)(l-f)}{(k-f)(l-e)}=\frac{ef\,(d-e)^2(d-f)^2}{PQ}.\]
+Using $\bar d=1/d$ etc., $\overline P=\frac{Q}{d^2e^2f^2}$, $\overline Q=\frac{P}{d^2e^2f^2}$ and $\overline{(d-e)^2}=\frac{(d-e)^2}{d^2e^2}$, $\overline{(d-f)^2}=\frac{(d-f)^2}{d^2f^2}$. Therefore
+\[\overline\rho=\frac{\frac1{ef}\cdot\frac{(d-e)^2(d-f)^2}{d^4e^2f^2}}{\frac{PQ}{d^4e^4f^4}}=\frac{ef\,(d-e)^2(d-f)^2}{PQ}=\rho,\]
+so $\rho$ is real. A real cross-ratio means that $E,F,K,L$ lie on one circle or one line; they are not collinear (the line $EK$ is parallel to $DF$, hence it is not the line $EF$, so $K$ is not on $EF$). So $E,F,K,L$ are concyclic, and the centre of their circle lies on the perpendicular bisectors of $EK$, $FL$ and $EF$; the last one is $AI$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p7">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Number Theory &middot; LPS VII, Chapter 49: Combinatorial Number Theory and Structure &middot; Additive Structure and Sums of Integers</div>
+<div class="ct-text"><p>Sets $A$ and $B$ are nonempty subsets of the set $\mathbb Z$ of all integers such that:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(i)</span> every integer belongs to at least one of the sets $A$ and $B$;</p></li><li><p><span class="ct-lbl">(ii)</span> for every number $x$ in $A$, the number $x-1$ is in $B$;</p></li><li><p><span class="ct-lbl">(iii)</span> for every pair $(x,y)$ of (not necessarily distinct) numbers of $B$, the number $x+y$ is in $A$.</p></li></ul><p>Determine:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> at least one number that is certainly in $A$;</p></li><li><p><span class="ct-lbl">(b)</span> all possible such pairs of sets $(A,B)$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) for example $0\in A$; (b) $(A,B)=(\mathbb Z,\mathbb Z)$ or $(A,B)=(\{\text{even integers}\},\{\text{odd integers}\})$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Neither B nor its complement contains two consecutive integers</summary><div class="ct-text">
+<p><strong>(a)</strong> $0\in A$. Indeed, if $0\notin A$, then $0\in B$ by (i), and then $0+0=0\in A$ by (iii), a contradiction.</p><p><strong>(b)</strong> First, both pairs work. For $A=B=\mathbb Z$ all three conditions are obvious. For $A$ = even integers, $B$ = odd integers: every integer is even or odd; if $x$ is even then $x-1$ is odd; the sum of two odd numbers is even.</p><p>Now let $(A,B)$ be any pair with the properties. If $B=\mathbb Z$, then for every integer $x$ we have $x,0\in B$, so $x=x+0\in A$ by (iii); thus $A=B=\mathbb Z$.</p><p>Suppose $B\ne\mathbb Z$ and fix an integer $y\notin B$.</p><ul class="ct-parts"><li><p><span class="ct-lbl">1.</span> <em>The complement of $B$ contains no two consecutive integers.</em> If $u\notin B$, then $u\in A$ by (i), so $u-1\in B$ by (ii).</p></li><li><p><span class="ct-lbl">2.</span> <em>$y+1\in B$, and $y+1$ is not a sum of two elements of $B$.</em> If $y+1\in A$, then (ii) would give $y\in B$; so $y+1\notin A$, hence $y+1\in B$ by (i), and by (iii) $y+1$ is not of the form $b+b'$ with $b,b'\in B$.</p></li><li><p><span class="ct-lbl">3.</span> <em>$B$ contains no two consecutive integers.</em> By 2, for every $b\in B$ the number $y+1-b$ is not in $B$. If $b,b+1\in B$, then $y+1-b$ and $y-b$ would be two consecutive integers outside $B$, contradicting 1.</p></li></ul><p>By 1 and 3, along the integers the members and non-members of $B$ alternate, so $B$ is one of the two parity classes; as $y+1\in B$, $B$ is the class of $y+1$. Then $B+B$ consists of even numbers only, and contains every even number ($(y+1)+(y+1+2j)=2y+2+2j$ runs over all even integers), so by (iii) every even integer is in $A$. By (ii), $x\in A$ implies $x-1\in B$, so every element of $A$ has the parity of $y$. Since $A$ contains even numbers, $y$ is even; hence $B$ is the set of odd integers and $A$ is exactly the set of even integers.</p><p>So the possible pairs are $(\mathbb Z,\mathbb Z)$ and (even integers, odd integers).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Is 0 in B?</summary><div class="ct-text">
+<p><strong>(a)</strong> $0\in A$: otherwise $0\in B$ by (i), and then $0+0=0\in A$ by (iii), a contradiction.</p><p><strong>(b)</strong> Both pairs work: for $A=B=\mathbb Z$ all conditions are obvious; for $A$ = evens, $B$ = odds, every integer is even or odd, $x$ even gives $x-1$ odd, and odd plus odd is even. We show there are no others by asking whether $0\in B$.</p><p><strong>Case 1: $0\in B$.</strong> For every $b\in B$, (iii) gives $b=b+0\in A$; and every integer not in $B$ is in $A$ by (i). Hence $A=\mathbb Z$. Then (ii) gives $x-1\in B$ for every integer $x$, so $B=\mathbb Z$ as well.</p><p><strong>Case 2: $0\notin B$.</strong> By (a), $0\in A$, so $-1\in B$ by (ii). Also $1\notin A$ (otherwise $0\in B$ by (ii)), so $1\in B$ by (i).</p><ul class="ct-ul"><li><p><em>$B$ is closed under subtracting $2$:</em> if $b\in B$, then $b+(-1)\in A$ by (iii), so $b-2\in B$ by (ii).</p></li><li><p><em>No even number $\ge0$ is in $B$:</em> otherwise subtracting $2$ repeatedly would put $0$ in $B$. Hence all even numbers $2j\ge0$ are in $A$ by (i), and by (ii) all odd numbers $2j-1\ge-1$ are in $B$; with closure under subtracting $2$, <em>all</em> odd integers are in $B$.</p></li><li><p><em>No even number is in $B$ at all:</em> if $e&lt;0$ were an even member of $B$, then $1-e$ is a positive odd number, so in $B$, and $e+(1-e)=1\in A$ by (iii), contradicting $1\notin A$.</p></li></ul><p>So $B$ is exactly the set of odd integers, and every even integer is in $A$ by (i). Finally, no odd $x$ is in $A$, since otherwise the even number $x-1$ would be in $B$ by (ii). Thus $A$ is the set of even integers.</p><p>So the only pairs are $(\mathbb Z,\mathbb Z)$ and (even integers, odd integers).</p>
+</div></details>
+</section>
+{% endraw %}

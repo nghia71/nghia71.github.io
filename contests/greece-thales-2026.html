@@ -1,0 +1,443 @@
+---
+title: "87th Panhellenic Mathematics Competition \"Thales\" 2026, Grades 8-12"
+permalink: /contests/greece-thales-2026
+description: "87th Panhellenic Mathematics Competition \"Thales\" 2026, Grades 8-12: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>87th Panhellenic Mathematics Competition &quot;Thales&quot; 2026, Grades 8-12</h1>
+
+<div class="ct-intro">
+<p>The 15 problems of the 87th Panhellenic Mathematics Competition &quot;Thales&quot; 2026, Grades 8-12, each with our own solutions, hidden until you open them. 14 of them ask for an answer and 1 asks for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The Thales round of 6 November 2026, the first round of the 2026-27 Greek olympiad: three problems for each of the grades 8 and 9 (Gymnasium) and 10, 11 and 12 (Lyceum). Translated from the official Greek paper of the Hellenic Mathematical Society.</p>
+</div>
+<div class="ct-credit">Problems: 87th Panhellenic Mathematics Competition &quot;Thales&quot; 2026, Grades 8-12, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><span class="ct-toc-g">Grade 8</span><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 9</span><a href="#p4">1</a><a href="#p5">2</a><a href="#p6">3</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 10</span><a href="#p7">1</a><a href="#p8">2</a><a href="#p9">3</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 11</span><a href="#p10">1</a><a href="#p11">2</a><a href="#p12">3</a></div><div class="ct-toc-row"><span class="ct-toc-g">Grade 12</span><a href="#p13">1</a><a href="#p14">2</a><a href="#p15">3</a></div></div>
+
+{% raw %}
+<h2 class="ct-group" id="grade-8">Grade 8</h2>
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Algebra &middot; LPS VI, Chapter 29: Exponents, Powers, and Growth &middot; Laws of Exponents</div>
+<div class="ct-text"><p>Compute the numerical expressions
+\[A=\left(\frac{(-8)^2}{(-12)^2-(-8)^2}\right)^3-\frac{13}{5^2},\qquad B=\left((12-10)^4-(-2)^4+\frac15\right)^3-\frac{3}{5^3},\]
+and compare the numbers $A$ and $B$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A=-\dfrac1{125}$, $B=-\dfrac2{125}$, so $A&gt;B$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Direct computation</summary><div class="ct-text">
+<p>Even powers of negative numbers are positive: $(-8)^2=64$, $(-12)^2=144$, $(-2)^4=16$.</p><p><strong>The number $A$.</strong>
+\[\frac{64}{144-64}=\frac{64}{80}=\frac45,\qquad A=\left(\frac45\right)^3-\frac{13}{25}=\frac{64}{125}-\frac{65}{125}=-\frac1{125}.\]</p><p><strong>The number $B$.</strong> $(12-10)^4=2^4=16$, so the bracket is $16-16+\frac15=\frac15$ and
+\[B=\left(\frac15\right)^3-\frac3{125}=\frac1{125}-\frac3{125}=-\frac2{125}.\]</p><p><strong>Comparison.</strong> $-\frac1{125}&gt;-\frac2{125}$, so $\boxed{A&gt;B}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 15: GCD, LCM, and Multiplicative Interaction &middot; LCM Logic</div>
+<div class="ct-text"><p>The positive integers $x$, $y$ satisfy
+\[\gcd(x,y)+\operatorname{lcm}(x,y)=120\qquad\text{and}\qquad x=24.\]
+Answer the following questions, justifying your answers.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Is it possible that the positive integers $x$, $y$ are coprime?</p></li><li><p><span class="ct-lbl">(b)</span> Find the possible values of $y$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) No; (b) $y=96$ (only value)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The lcm is a multiple of 24</summary><div class="ct-text">
+<p>Write $d=\gcd(24,y)$ and $m=\operatorname{lcm}(24,y)$, so $d+m=120$.</p><p><strong>(a)</strong> If $24$ and $y$ were coprime, then $d=1$ and $m=24y$, so $1+24y=120$, i.e. $24y=119$. But $119$ is odd and $24y$ is even.
+So <strong>no</strong>, $x$ and $y$ cannot be coprime.</p><p><strong>(b)</strong> The lcm is a common multiple of $24$ and $y$, so $24\mid m=120-d$. Since $24\mid120$, this gives $24\mid d$. On the other hand $d$
+divides $24$. Hence $d=24$ and $m=120-24=96$.</p><p>Now $d=24$ means $24\mid y$, and then $\operatorname{lcm}(24,y)=y$. So $y=m=\boxed{96}$. Check: $\gcd(24,96)+\operatorname{lcm}(24,96)=24+96=120$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Trying every possible gcd</summary><div class="ct-text">
+<p><strong>(a)</strong> As in Solution 1: coprimality would give $1+24y=120$, impossible because $119$ is not a multiple of $24$.</p><p><strong>(b)</strong> Let $d=\gcd(24,y)$. Since $\gcd\cdot\operatorname{lcm}$ equals the product of the two numbers, $\operatorname{lcm}(24,y)=\frac{24y}d$, and
+the condition becomes
+\[d+\frac{24y}d=120,\qquad\text{i.e.}\qquad y=\frac{d(120-d)}{24}.\]
+The number $d$ divides $24$, so $d\in\{1,2,3,4,6,8,12,24\}$:
+\[\frac{1\cdot119}{24},\ \frac{2\cdot118}{24},\ \frac{3\cdot117}{24},\ \frac{4\cdot116}{24},\ \frac{6\cdot114}{24},\ \frac{8\cdot112}{24},\ \frac{12\cdot108}{24}=54,\ \frac{24\cdot96}{24}=96 .\]
+The first six are not integers. For $d=12$ we get $y=54$, but $\gcd(24,54)=6\ne12$, so this is rejected. For $d=24$ we get $y=96$ and indeed
+$\gcd(24,96)=24$. Hence $y=\boxed{96}$ is the only value.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Geometry &middot; LPS VI, Chapter 24: Quadrilaterals and Polygon Structure &middot; Quadrilateral Families</div>
+<div class="ct-text"><p>In the figure, the quadrilateral $ABCD$ is a square and $O$ is the point of intersection of its diagonals. The quadrilaterals $AEBO$ and $DOCZ$ are also squares. Prove that:</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> $\angle EOZ=180^\circ$;</p></li><li><p><span class="ct-lbl">(b)</span> $EC=ED$.</p></li></ul></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Angles at O, then congruent triangles</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:259px" src="/assets/contests/2026-27/greece-thales-3_s1.svg" alt="Figure for the solution"></div>
+<p>In a square the diagonals are equal, perpendicular and bisect each other, and each diagonal bisects the angles at its ends.</p><p><strong>(a)</strong> In the square $ABCD$ the diagonals meet at right angles: $\angle AOB=\angle AOD=\angle DOC=90^\circ$. In the square $AEBO$ the
+diagonal $OE$ bisects the right angle $AOB$, so $\angle EOA=45^\circ$; in the square $DOCZ$ the diagonal $OZ$ bisects the right angle $DOC$, so
+$\angle DOZ=45^\circ$. The angles $EOA$, $AOD$, $DOZ$ are adjacent (they follow each other around $O$, as in the figure), so
+\[\angle EOZ=\angle EOA+\angle AOD+\angle DOZ=45^\circ+90^\circ+45^\circ=180^\circ .\]</p><p><strong>(b)</strong> Compare the triangles $EAD$ and $EBC$. We have $EA=EB$ (sides of the square $AEBO$) and $AD=BC$ (sides of the square $ABCD$). For
+the angles, $\angle EAB=\angle EBA=45^\circ$ (a diagonal of the square $AEBO$ makes $45^\circ$ with its sides) and $\angle BAD=\angle ABC=90^\circ$,
+so
+\[\angle EAD=45^\circ+90^\circ=135^\circ=\angle EBC .\]
+By SAS the triangles are congruent, and therefore $ED=EC$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The line EZ is a mirror line</summary><div class="ct-text">
+<p><strong>(a)</strong> The angles $AOB$ and $COD$ are vertical angles, because $A,O,C$ and $B,O,D$ are collinear. The ray $OE$ bisects the angle
+$AOB$ (diagonal of the square $AEBO$) and the ray $OZ$ bisects the angle $COD$ (diagonal of the square $DOCZ$). The bisectors of two vertical
+angles are opposite rays: a half-turn about $O$ maps the angle $AOB$ onto the angle $COD$ and its bisector onto the bisector of $COD$. Hence $E$,
+$O$, $Z$ are collinear and $\angle EOZ=180^\circ$.</p><p><strong>(b)</strong> The point $O$ is equally far from $D$ and $C$ ($OD=OC$, half-diagonals), and so is $Z$ ($ZD=ZC$, sides of the square $DOCZ$). Two
+different points equidistant from $D$ and $C$ determine the perpendicular bisector of $DC$, so the line $OZ$ is the perpendicular bisector of
+$DC$. By (a), $E$ lies on the line $OZ$, so $E$ is also equidistant from $D$ and $C$: $EC=ED$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-9">Grade 9</h2>
+<section class="ct-problem" id="p4">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Algebra &middot; LPS VI, Chapter 29: Exponents, Powers, and Growth &middot; Laws of Exponents</div>
+<div class="ct-text"><p>Compute the numerical expressions
+\[A=\left(\left(-\frac{12}{5}\right)^2+\frac{(-16)^2}{5^2}\right)\cdot\frac1{17}-2,\qquad B=\frac{(-21)^5}{3^5}-\left(-\frac17\right)^{-5}-\frac{19}{18},\]
+and compare the numbers $A$ and $B$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A=-\dfrac{18}{17}$, $B=-\dfrac{19}{18}$, so $A&lt;B$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Direct computation</summary><div class="ct-text">
+<p><strong>The number $A$.</strong>
+\[\left(-\frac{12}5\right)^2+\frac{(-16)^2}{5^2}=\frac{144}{25}+\frac{256}{25}=\frac{400}{25}=16,\qquad A=\frac{16}{17}-2=-\frac{18}{17}.\]</p><p><strong>The number $B$.</strong> $\dfrac{(-21)^5}{3^5}=\left(\dfrac{-21}3\right)^5=(-7)^5$ and $\left(-\dfrac17\right)^{-5}=(-7)^5$. These cancel, so
+\[B=(-7)^5-(-7)^5-\frac{19}{18}=-\frac{19}{18}.\]</p><p><strong>Comparison.</strong> $\frac{18}{17}=1+\frac1{17}$ and $\frac{19}{18}=1+\frac1{18}$, so $\frac{18}{17}&gt;\frac{19}{18}$ and therefore
+$-\frac{18}{17}&lt;-\frac{19}{18}$, i.e. $\boxed{A&lt;B}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p5">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 21: Digits, Place Value, and Decimal Structure &middot; Place-Value Decomposition</div>
+<div class="ct-text"><p>Let $A=\overline{abcd}=1000a+100b+10c+d$ be a four-digit number. If we delete its last digit, we obtain the number $B=\overline{abc}=100a+10b+c$. If five times the number $B$ is smaller than the number $A$ by $2025$, find all possible values of the number $A$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A=4045$ or $A=4050$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The last digit is a multiple of 5</summary><div class="ct-text">
+<p>Since $A=10B+d$, the condition $A-5B=2025$ becomes
+\[5B+d=2025 .\]
+Both $5B$ and $2025$ are multiples of $5$, so $d$ is a multiple of $5$: $d=0$ or $d=5$.</p><ul class="ct-ul"><li><p>$d=0$: $B=405$, $A=4050$;</p></li><li><p>$d=5$: $B=404$, $A=4045$.</p></li></ul><p>Both are four-digit numbers. Check: $4050-5\cdot405=2025$ and $4045-5\cdot404=2025$. So $A=\boxed{4045}$ or $A=\boxed{4050}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Squeezing B</summary><div class="ct-text">
+<p>From $A=10B+d$ we get $5B+d=2025$ with $0\le d\le9$, so
+\[2016\le 5B\le 2025,\qquad 403.2\le B\le405 .\]
+Hence $B=404$ or $B=405$, with $d=2025-5B=5$ or $0$ respectively. The numbers are $A=10B+d=\boxed{4045}$ and $\boxed{4050}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Geometry &middot; LPS VI, Chapter 28: Right Triangles and the Pythagorean Framework &middot; Special Right Triangles</div>
+<div class="ct-text"><p>In the figure the triangle $ABC$ is right-angled and isosceles with $AB=AC=a$ and $\angle BAC=90^\circ$. It is given that $\angle CBD=90^\circ$ and $BC=BD$. The points $A$ and $D$ lie in different half-planes with respect to the line $BC$.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Prove that the lines $AB$ and $CD$ are parallel.</p></li><li><p><span class="ct-lbl">(b)</span> Find the area of the quadrilateral $ABDC$.</p></li><li><p><span class="ct-lbl">(c)</span> Compute the length of the altitude $CZ$ of triangle $ADC$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) proof; (b) $\dfrac{3a^2}2$; (c) $CZ=\dfrac{2a}{\sqrt5}=\dfrac{2\sqrt5}5\,a$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Right angle at C</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:248px" src="/assets/contests/2026-27/greece-thales-6_s1.svg" alt="Figure for the solution"></div>
+<p><strong>(a)</strong> The triangle $ABC$ is right-angled and isosceles, so $\angle ACB=45^\circ$. The triangle $CBD$ is also right-angled
+($\angle CBD=90^\circ$) and isosceles ($BC=BD$), so $\angle BCD=45^\circ$. Because $A$ and $D$ lie on different sides of the line $BC$, the ray
+$CB$ lies inside the angle $ACD$, and
+\[\angle ACD=\angle ACB+\angle BCD=45^\circ+45^\circ=90^\circ .\]
+So both $AB$ and $CD$ are perpendicular to $AC$, hence $AB\parallel CD$.</p><p><strong>(b)</strong> By Pythagoras $BC=\sqrt{a^2+a^2}=a\sqrt2$, so $BD=a\sqrt2$. The quadrilateral $ABDC$ is split by its diagonal $BC$ into the two right
+triangles $ABC$ and $CBD$:
+\[(ABDC)=\frac{a\cdot a}2+\frac{a\sqrt2\cdot a\sqrt2}2=\frac{a^2}2+a^2=\boxed{\frac{3a^2}2}.\]</p><p><strong>(c)</strong> In the right isosceles triangle $CBD$ the hypotenuse is $CD=BC\sqrt2=2a$. By (a) the triangle $ACD$ is right-angled at $C$, with legs
+$AC=a$, $CD=2a$ and hypotenuse $AD=\sqrt{a^2+4a^2}=a\sqrt5$. Its area can be computed with either leg as base or with $AD$ as base:
+\[\frac{AC\cdot CD}2=\frac{AD\cdot CZ}2\quad\Longrightarrow\quad CZ=\frac{a\cdot2a}{a\sqrt5}=\boxed{\frac{2a}{\sqrt5}=\frac{2\sqrt5}5\,a}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Alternate angles, a trapezoid, similar triangles</summary><div class="ct-text">
+<p><strong>(a)</strong> $\angle ABC=45^\circ$ (right isosceles triangle $ABC$) and $\angle BCD=45^\circ$ (right isosceles triangle $CBD$). These are
+alternate angles formed by the transversal $BC$ with the lines $AB$ and $CD$ ($A$ and $D$ lie on different sides of $BC$). Equal alternate angles
+give $AB\parallel CD$.</p><p><strong>(b)</strong> $CD$ is the hypotenuse of the right isosceles triangle $CBD$ with legs $a\sqrt2$, so $CD=2a$. The quadrilateral $ABDC$ is a trapezoid
+with parallel sides $AB=a$, $CD=2a$; its height is the distance between them, which is $AC=a$ (because $AC\perp AB$). So
+\[(ABDC)=\frac{(a+2a)\cdot a}2=\boxed{\frac{3a^2}2}.\]</p><p><strong>(c)</strong> Since $AB\parallel CD$ and $AB\perp AC$, the angle $ACD$ is right, and $AD=\sqrt{a^2+(2a)^2}=a\sqrt5$. The right triangles $AZC$ (right
+angle at $Z$) and $ACD$ (right angle at $C$) share the angle at $A$, so they are similar, and
+\[\frac{CZ}{DC}=\frac{AC}{AD}\quad\Longrightarrow\quad CZ=\frac{2a\cdot a}{a\sqrt5}=\boxed{\frac{2\sqrt5}5\,a}.\]</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-10">Grade 10</h2>
+<section class="ct-problem" id="p7">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 21: Digits, Place Value, and Decimal Structure &middot; Place-Value Decomposition</div>
+<div class="ct-text"><p>Let $A=\overline{abcd}=1000a+100b+10c+d$ be a four-digit number. We delete the last digit of $A$ and obtain the number $B=\overline{abc}=100a+10b+c$. If three times the number $B$ is smaller than the number $A$ by $2024$, find all possible values of the number $A$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$A=2888$ or $A=2891$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Working modulo 7</summary><div class="ct-text">
+<p>Since $A=10B+d$, where $d$ is the last digit, the condition $A-3B=2024$ becomes
+\[7B+d=2024 .\]
+Now $2024=7\cdot289+1$, so $d\equiv1\pmod 7$, and as $0\le d\le 9$ this means $d=1$ or $d=8$.</p><ul class="ct-ul"><li><p>$d=1$: $7B=2023$, $B=289$, $A=2891$;</p></li><li><p>$d=8$: $7B=2016$, $B=288$, $A=2888$.</p></li></ul><p>Check: $2891-3\cdot289=2891-867=2024$ and $2888-3\cdot288=2888-864=2024$. So $A=\boxed{2888}$ or $A=\boxed{2891}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Squeezing B</summary><div class="ct-text">
+<p>From $7B+d=2024$ with $0\le d\le9$ we get $2015\le7B\le2024$. The multiples of $7$ in this range are $7\cdot288=2016$ and
+$7\cdot289=2023$. So $B=288$ with $d=8$, or $B=289$ with $d=1$, giving $A=10B+d=\boxed{2888}$ or $\boxed{2891}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p8">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Number Theory &middot; LPS VII, Chapter 25: Diophantine Equations: Factorization and Algebraic Methods &middot; Symmetric and Polynomial Diophantine Forms</div>
+<div class="ct-text"><p>Find all triples of positive integers $(a,b,c)$ such that
+\[a+b+c=2026\qquad\text{and}\qquad a^2+b^2+c^2=ab+bc+ca+1.\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$(a,b,c)=(675,675,676)$, $(675,676,675)$, $(676,675,675)$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Sum of squared differences</summary><div class="ct-text">
+<p>Multiply the second equation by $2$ and regroup:
+\[(a-b)^2+(b-c)^2+(c-a)^2=2(a^2+b^2+c^2-ab-bc-ca)=2 .\]
+Three squares of integers with sum $2$ must be $1,1,0$ in some order. If, say, $(a-b)^2=0$, then $a=b$ and $c=a\pm1$. So two of the numbers are
+equal to some $k$ and the third is $k+1$ or $k-1$.</p><p>The sum is then $3k+1$ or $3k-1$. Since $2026=3\cdot675+1$, only $3k+1=2026$ is possible, with $k=675$. Hence the numbers are $675,675,676$ in some
+order, and conversely every such triple satisfies both equations (the squared differences are $0,1,1$). The solutions are
+\[\boxed{(675,675,676),\ (675,676,675),\ (676,675,675)}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A quadratic in one variable</summary><div class="ct-text">
+<p>Regard the second equation as a quadratic equation in $a$:
+\[a^2-(b+c)a+(b^2+c^2-bc-1)=0 .\]
+It has the real root $a$, so its discriminant is non-negative:
+\[(b+c)^2-4(b^2+c^2-bc-1)=4-3(b-c)^2\ge0,\qquad\text{so}\qquad |b-c|\le1 .\]
+The equation is symmetric, so in the same way $|a-b|\le1$ and $|c-a|\le1$: the three numbers take at most two values, $k$ and $k+1$. They are
+not all equal, since $a=b=c$ would give $0=1$. So the multiset $\{a,b,c\}$ is $\{k,k,k+1\}$ (sum $3k+1$) or $\{k,k+1,k+1\}$ (sum $3k+2$).</p><p>As $2026=3\cdot675+1$, only the first type occurs, with $k=675$, and $\{675,675,676\}$ indeed satisfies $a^2+b^2+c^2-ab-bc-ca=\frac{0+1+1}2=1$.
+The three ordered triples are $\boxed{(675,675,676),\ (675,676,675),\ (676,675,675)}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p9">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 7: Congruence, Rigidity, and Isometric Structure &middot; Isosceles and Equilateral Rigidity</div>
+<div class="ct-text"><p>Let $ABC$ be an isosceles triangle with $AB=AC$ and $\angle BAC=120^\circ$. The bisector of angle $ABC$ meets the side $AC$ at the point $D$. On the side $BC$ we take a point $E$ such that $CE=CA$, and on the segment $BD$ a point $Z$ such that $AZ=AE$. Prove that $AZ=BZ$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>proof (in fact $\angle ZAB=\angle ZBA=15^\circ$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; An auxiliary point and an equilateral triangle</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:336px" src="/assets/contests/2026-27/greece-thales-9_s1.svg" alt="Figure for the solution"></div>
+<p><strong>Angles.</strong> $\angle B=\angle C=30^\circ$, so $\angle ABD=\angle DBC=15^\circ$. The triangle $CAE$ is isosceles ($CE=CA$) with
+apex angle $30^\circ$, so $\angle CAE=\angle CEA=75^\circ$. (The point $E$ is on the side $BC$ because $CA=AB&lt;BC$.)</p><p><strong>The point $A'$.</strong> Let $A'$ be the point of the side $BC$ with $BA'=BA$. The triangle $BAA'$ is isosceles with apex angle $30^\circ$, so
+$\angle BAA'=\angle BA'A=75^\circ$. Moreover $BE=BC-CA=BC-AB&lt;AB=BA'$, because $BC&lt;AB+AC=2AB$; so the order on $BC$ is $B,E,A',C$.</p><p><strong>$AE=AA'$.</strong> In triangle $AEA'$ the angle at $E$ is $\angle AEA'=\angle AEC=75^\circ$ and the angle at $A'$ is $\angle AA'E=\angle AA'B=75^\circ$.
+So this triangle is isosceles and $AE=AA'$.</p><p><strong>The point $Z$.</strong> The bisector $BD$ of the apex angle of the isosceles triangle $BAA'$ is the perpendicular bisector of $AA'$; hence
+$ZA=ZA'$. Together with $AZ=AE=AA'$ this shows that triangle $AZA'$ is equilateral, so the ray $AZ$ makes an angle of $60^\circ$ with the ray $AA'$.
+Thus $\angle BAZ$ equals $75^\circ-60^\circ=15^\circ$ or $75^\circ+60^\circ=135^\circ$, depending on the side of $AA'$ on which $Z$ lies. But $Z$
+lies on the segment $BD$, inside the angle $BAC=120^\circ$, so $\angle BAZ\le120^\circ$ and therefore $\angle BAZ=15^\circ$.</p><p><strong>Conclusion.</strong> In triangle $ABZ$ we have $\angle ZAB=15^\circ=\angle ZBA$, so it is isosceles and $AZ=BZ$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Law of sines</summary><div class="ct-text">
+<p>As in Solution 1, $\angle B=\angle C=30^\circ$, $\angle ABZ=15^\circ$ and $\angle CAE=\angle CEA=75^\circ$. Hence in triangle $ABE$
+\[\angle BAE=120^\circ-75^\circ=45^\circ,\qquad \angle AEB=180^\circ-75^\circ=105^\circ .\]
+The law of sines in triangle $ABE$ gives
+\[AE=\frac{AB\sin30^\circ}{\sin105^\circ}=\frac{AB}{2\cos15^\circ}\qquad(\sin105^\circ=\cos15^\circ).\]
+The law of sines in triangle $ABZ$, with $AZ=AE$, gives
+\[\sin\angle AZB=\frac{AB\sin\angle ABZ}{AZ}=AB\sin15^\circ\cdot\frac{2\cos15^\circ}{AB}=\sin30^\circ=\frac12 .\]
+So $\angle AZB=30^\circ$ or $150^\circ$. In the first case $\angle BAZ=180^\circ-15^\circ-30^\circ=135^\circ$, which is impossible because $Z$ lies
+on the segment $BD$, inside the angle $BAC=120^\circ$. Hence $\angle AZB=150^\circ$ and $\angle BAZ=15^\circ=\angle ABZ$, so $AZ=BZ$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-11">Grade 11</h2>
+<section class="ct-problem" id="p10">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Algebra &middot; LPS VII, Chapter 25: Diophantine Equations: Factorization and Algebraic Methods &middot; Substitution and Algebraic Transformation</div>
+<div class="ct-text"><p>The number $x$ is a three-digit positive integer and the number $y$ is an integer different from $0$ and $-2$, and they satisfy the equation
+\[\frac xy+\frac{x+2}{y+2}=2.\]
+Find how many different values the expression
+\[A=\frac{x^2-y^2}{x^2+y^2}\]
+can take.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$901$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Clearing denominators</summary><div class="ct-text">
+<p>Multiply the equation by $y(y+2)\ne0$:
+\[x(y+2)+(x+2)y=2y(y+2)\iff 2xy+2x+2y=2y^2+4y\iff x(y+1)=y(y+1)\iff (y+1)(x-y)=0 .\]
+So either $x=y$ or $y=-1$ (and every such pair is a solution, since the steps are reversible and $y\ne0,-2$ in both cases).</p><ul class="ct-ul"><li><p>If $x=y$ (with $x$ any three-digit number), then $A=0$.</p></li><li><p>If $y=-1$, then $A=\dfrac{x^2-1}{x^2+1}=1-\dfrac2{x^2+1}$. This is strictly increasing in $x&gt;0$, so the $900$ values $x=100,\dots,999$ give
+$900$ different values of $A$, all positive.</p></li></ul><p>The value $0$ from the first case differs from all of these, so $A$ takes $900+1=\boxed{901}$ different values.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Subtracting 1 from each fraction</summary><div class="ct-text">
+<p>Write the equation as $\left(\frac xy-1\right)+\left(\frac{x+2}{y+2}-1\right)=0$, that is,
+\[\frac{x-y}y+\frac{x-y}{y+2}=0\iff (x-y)\cdot\frac{2y+2}{y(y+2)}=0 .\]
+Hence $x=y$ or $y=-1$.</p><p>For $x=y$ we get $A=0$. For $y=-1$ we get $A=\frac{x^2-1}{x^2+1}$; if two three-digit numbers $x_1\ne x_2$ gave the same value, then
+$(x_1^2-1)(x_2^2+1)=(x_2^2-1)(x_1^2+1)$, which simplifies to $2x_1^2=2x_2^2$, impossible. These $900$ values are positive, hence different from $0$.
+In total $A$ takes $\boxed{901}$ values.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p11">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 9: Polynomials and Root-Coefficient Strategy &middot; Integer and Rational Root Structure</div>
+<div class="ct-text"><p>Find all integers $n$ for which the equation
+\[x^2-nx-n-5=0\]
+has rational roots.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$n\in\{-5,-2,1\}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The discriminant must be a square</summary><div class="ct-text">
+<p>The discriminant is
+\[\Delta=n^2+4(n+5)=n^2+4n+20=(n+2)^2+16&gt;0 .\]
+The roots $\frac{n\pm\sqrt\Delta}2$ are rational exactly when $\sqrt\Delta$ is rational; since $\Delta$ is a positive integer this means
+$\Delta=m^2$ for an integer $m&gt;0$. With $k=|n+2|\ge0$,
+\[m^2-k^2=16,\qquad (m-k)(m+k)=16 .\]
+Both factors are positive integers with the same parity (their sum $2m$ is even) and $m-k\le m+k$, so $(m-k,m+k)=(2,8)$ or $(4,4)$, giving
+$k=3$ or $k=0$. Hence $n+2\in\{3,-3,0\}$, i.e. $n\in\{1,-5,-2\}$.</p><p>Check: $n=1$: $x^2-x-6=(x-3)(x+2)$; $n=-5$: $x^2+5x=x(x+5)$; $n=-2$: $x^2+2x-3=(x+3)(x-1)$. All have rational roots, so
+$\boxed{n\in\{-5,-2,1\}}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Vieta's formulas and factoring</summary><div class="ct-text">
+<p>The polynomial is monic with integer coefficients, so by the rational root theorem every rational root is an integer. If the
+roots are rational, call them $r,s\in\mathbb Z$. By Vieta, $r+s=n$ and $rs=-n-5$. Adding,
+\[rs+r+s=-5\iff (r+1)(s+1)=-4 .\]
+The unordered pairs $\{r+1,s+1\}$ of integers with product $-4$ are $\{1,-4\}$, $\{-1,4\}$, $\{2,-2\}$, which give $n=r+s=(r+1)+(s+1)-2$ equal to
+$-5$, $1$, $-2$ respectively. Conversely, for these $n$ the integers $r,s$ found are roots, because they have the right sum $n$ and product
+$-n-5$. Hence $\boxed{n\in\{-5,-2,1\}}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p12">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 32: Trigonometric Geometry and Metric Conversion &middot; Angle Expressions and Trigonometric Identities</div>
+<div class="ct-text"><p>An isosceles triangle $ABC$ with $AB=AC$ is given. Let $AD$ be an altitude and $BE$ an angle bisector of triangle $ABC$. If $BE=2\cdot AD$, find the angles of triangle $ABC$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\angle A=108^\circ$, $\angle B=\angle C=36^\circ$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Law of sines</summary><div class="ct-text">
+<p>Let $\angle B=\angle C=2\beta$, so $\angle A=180^\circ-4\beta$ and $0^\circ&lt;\beta&lt;45^\circ$. Since the triangle is isosceles, the altitude
+$AD$ falls on the midpoint of $BC$, and in the right triangle $ABD$
+\[AD=AB\sin2\beta .\]
+In triangle $ABE$ the angles are $\angle BAE=180^\circ-4\beta$, $\angle ABE=\beta$, and $\angle AEB=180^\circ-(180^\circ-4\beta)-\beta=3\beta$.
+By the law of sines
+\[BE=\frac{AB\sin(180^\circ-4\beta)}{\sin3\beta}=\frac{AB\sin4\beta}{\sin3\beta}.\]
+The condition $BE=2AD$ becomes $\sin4\beta=2\sin2\beta\sin3\beta$. Since $\sin4\beta=2\sin2\beta\cos2\beta$ and $\sin2\beta\ne0$, this is
+equivalent to
+\[\cos2\beta=\sin3\beta,\qquad\text{i.e.}\qquad \sin(90^\circ-2\beta)=\sin3\beta .\]
+Two angles have equal sines when they are equal or supplementary (up to multiples of $360^\circ$). With $0^\circ&lt;\beta&lt;45^\circ$ both $3\beta$ and
+$90^\circ-2\beta$ lie strictly between $0^\circ$ and $180^\circ$, so either $3\beta=90^\circ-2\beta$, giving $\beta=18^\circ$, or
+$3\beta=180^\circ-(90^\circ-2\beta)$, giving $\beta=90^\circ$, which is out of range. All steps were equivalences, so $\beta=18^\circ$ is the unique
+solution and
+\[\boxed{\angle B=\angle C=36^\circ,\qquad \angle A=108^\circ}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A rhombus and a trapezoid with equal diagonals</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:266px" src="/assets/contests/2026-27/greece-thales-12_s2.svg" alt="Figure for the solution"></div>
+<p>Let $\angle B=\angle C=2\beta$ ($0^\circ&lt;\beta&lt;45^\circ$), so $\angle EBC=\beta$ and, in the right triangle $ABD$,
+$\angle BAD=90^\circ-2\beta$.</p><p><strong>A rhombus.</strong> Let $A'$ be the reflection of $A$ in the line $BC$. Since $D$ is the foot of the altitude, $A'$ lies on the line $AD$ and
+$AA'=2AD=BE$. All four sides of $ABA'C$ equal $AB$, so it is a rhombus; in particular $BA'\parallel AC$, and $\angle CBA'=\angle CBA=2\beta$.</p><p><strong>The case $3\beta=90^\circ$ does not occur.</strong> Then $\angle EBA'=\beta+2\beta=90^\circ$ (see below), so $BE\perp BA'$ and the distance from $E$ to the line $BA'$ is $BE=AA'$. The distance from $A$ to that line is the same (both points lie on $AC\parallel BA'$), so $AA'$ would be perpendicular to $BA'$, i.e. $\angle AA'B=90^\circ$; but $\angle AA'B=90^\circ-2\beta=30^\circ$. So we may assume $3\beta\ne90^\circ$; then the triangle $EFB$ used below is a genuine triangle.</p><p><strong>Two right triangles.</strong> Let $F$ and $G$ be the feet of the perpendiculars from $E$ and from $A$ to the line $BA'$. Both $E$ and $A$ lie on
+the line $AC$, which is parallel to $BA'$, so $EF=AG$. The right triangles $EFB$ and $AGA'$ have equal hypotenuses $BE=AA'$ and equal legs
+$EF=AG$, so they are congruent. Hence the acute angle between the line $BE$ and the line $BA'$ equals the acute angle between $A'A$ and $A'B$.</p><p><strong>The two angles.</strong> In the isosceles triangle $ABA'$ ($BA=BA'$) the base angles are equal, so $\angle AA'B=\angle BAA'=\angle BAD=90^\circ-2\beta$,
+an acute angle. On the other side, $E$ and $A'$ lie on different sides of $BC$, so
+$\angle EBA'=\angle EBC+\angle CBA'=\beta+2\beta=3\beta$. Therefore either $3\beta=90^\circ-2\beta$ (if $3\beta&lt;90^\circ$), giving $\beta=18^\circ$,
+or $180^\circ-3\beta=90^\circ-2\beta$ (if $3\beta&gt;90^\circ$), giving $\beta=90^\circ$, impossible. So $\beta=18^\circ$.</p><p><strong>Converse.</strong> If $\beta=18^\circ$, then $\angle EBA'=54^\circ=\angle AA'B$, so the right triangles $EFB$ and $AGA'$ have equal legs $EF=AG$ and
+equal acute angles opposite them; they are congruent and $BE=AA'=2AD$.</p><p>Hence the angles are $\boxed{\angle B=\angle C=36^\circ,\ \angle A=108^\circ}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="grade-12">Grade 12</h2>
+<section class="ct-problem" id="p13">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Number Theory &middot; LPS VII, Chapter 25: Diophantine Equations: Factorization and Algebraic Methods &middot; Bounding and Size Arguments</div>
+<div class="ct-text"><p>Find the positive integers $x$, $y$ that satisfy both of the equations
+\[x^2-10y=85,\qquad y^2-6x=106.\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$(x,y)=(15,14)$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Add the equations and complete the squares</summary><div class="ct-text">
+<p>Adding the two equations gives $x^2-6x+y^2-10y=191$, that is,
+\[(x-3)^2+(y-5)^2=225 .\]
+<strong>Parity.</strong> From $x^2=85+10y$, $x^2$ is odd, so $x$ is odd and $x-3$ is even. From $y^2=106+6x$, $y^2$ is even, so $y$ is even and $y-5$ is odd.</p><p>So $(y-5)^2$ is an odd square and $(x-3)^2=225-(y-5)^2$ is an even square. Going through the odd squares $1,9,25,49,81,121,169,225$, the differences
+$224,216,200,176,144,104,56,0$ are squares only for $144$ and $0$:</p><ul class="ct-ul"><li><p>$(x-3)^2=144$, $(y-5)^2=81$: with $x,y&gt;0$ this gives $x=15$ and $y\in\{14,-4\}$, so $y=14$;</p></li><li><p>$(x-3)^2=0$, $(y-5)^2=225$: $x=3$, $y=20$.</p></li></ul><p>Adding the equations may introduce extra solutions, so we check in the original system: $(15,14)$ gives $225-140=85$ and $196-90=106$, correct;
+$(3,20)$ gives $9-200\ne85$, rejected. The only solution is $\boxed{(x,y)=(15,14)}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Last digit and size</summary><div class="ct-text">
+<p>From $x^2=85+10y$ the square $x^2$ ends in the digit $5$, so $x$ ends in $5$: $x\in\{5,15,25,\dots\}$.</p><ul class="ct-ul"><li><p>$x=5$: $10y=25-85&lt;0$, impossible.</p></li><li><p>$x=15$: $10y=225-85=140$, $y=14$; and $y^2-6x=196-90=106$. This is a solution.</p></li><li><p>$x\ge25$: then $x^2-10x-85&gt;0$, so $10y=x^2-85&gt;10x$ and $y&gt;x$. Hence $y^2-6x&gt;x^2-6x\ge25x-6x=19x\ge475&gt;106$, so the second equation fails.</p></li></ul><p>The unique solution is $\boxed{(15,14)}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 3 &ndash; Subtract the equations: a difference of squares</summary><div class="ct-text">
+<p>Subtracting the second equation from the first gives $x^2+6x-y^2-10y=-21$. Completing the squares,
+\[(x+3)^2-(y+5)^2=-37,\qquad\text{i.e.}\qquad (y+x+8)(y-x+2)=37 .\]
+Since $37$ is prime and $y+x+8$ is a positive integer larger than $y-x+2$ (as $x&gt;0$), the only possibility is $y+x+8=37$ and $y-x+2=1$. So
+$x+y=29$ and $x-y=1$, giving $(x,y)=(15,14)$. Subtracting loses information, so we check: $225-140=85$ and $196-90=106$. The unique solution is
+$\boxed{(15,14)}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p14">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Algebra &middot; LPS VII, Chapter 30: Functional Equations: Core Olympiad Methods &middot; Symmetry and Variable Exchange</div>
+<div class="ct-text"><p>The function $f:\mathbb R\to\mathbb R$ satisfies, for every real $x$,
+\[f(x)+2f(1-x)=3x.\]</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Find the formula of $f$.</p></li><li><p><span class="ct-lbl">(b)</span> Find the largest value of the product $f(x)\cdot f(1-x)$, and the value of $x$ at which it is attained.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) $f(x)=2-3x$; (b) the largest value is $\dfrac14$, attained at $x=\dfrac12$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Swap x and 1 - x; complete the square</summary><div class="ct-text">
+<p><strong>(a)</strong> The relation holds for every real $x$, so it also holds with $1-x$ in place of $x$:
+\[f(x)+2f(1-x)=3x,\qquad f(1-x)+2f(x)=3-3x .\]
+Treat this as a linear system in $u=f(x)$, $v=f(1-x)$. Doubling the second equation and subtracting the first gives
+$3u=2(3-3x)-3x=6-9x$, so
+\[f(x)=2-3x .\]
+Conversely $f(x)+2f(1-x)=(2-3x)+2(2-3+3x)=3x$, so this function satisfies the relation; it is the only one.</p><p><strong>(b)</strong> $f(x)f(1-x)=(2-3x)(3x-1)=-9x^2+9x-2=\frac14-9\left(x-\frac12\right)^2\le\frac14$, with equality exactly at $x=\frac12$.
+So the largest value is $\boxed{\frac14}$, attained at $\boxed{x=\frac12}$ (where $f(x)=f(1-x)=\frac12$).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Reduce to a homogeneous relation; a sum that is constant</summary><div class="ct-text">
+<p><strong>(a)</strong> A linear guess $f(x)=px+q$ gives $px+q+2p(1-x)+2q=-px+2p+3q=3x$, so $p=-3$, $q=2$: the function $f_0(x)=2-3x$ works.
+To see it is the only solution, let $h=f-f_0$. Subtracting the relations for $f$ and $f_0$, $h(x)+2h(1-x)=0$ for all $x$. Applying this at $1-x$
+gives $h(1-x)=-2h(x)$, and substituting back, $h(x)-4h(x)=0$, so $h\equiv0$. Hence $f(x)=2-3x$.</p><p><strong>(b)</strong> Put $u=f(x)=2-3x$ and $v=f(1-x)=3x-1$. Their sum is always $u+v=1$, and
+\[uv=\frac{(u+v)^2-(u-v)^2}4=\frac{1-(u-v)^2}4\le\frac14,\]
+with equality exactly when $u=v$, i.e. $2-3x=3x-1$, $x=\frac12$. So the maximum is $\boxed{\frac14}$, at $\boxed{x=\frac12}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p15">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 40: Vector Geometry and Affine Structure &middot; Affine Geometry of Lines and Midpoints</div>
+<div class="ct-text"><p>A parallelogram $ABCD$ and a point $E$ on its side $AD$ with $DE=2\cdot EA$ are given. Let $Z$ be the point of intersection of the lines $BE$ and $CD$, and $H$ the point of intersection of the lines $CE$ and $AB$. If $M$ is the midpoint of $HE$ and $N$ is the midpoint of $EZ$, prove that the points $A$, $M$, $N$ are collinear.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>proof (in fact $AN=4\,AM$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Vectors</summary><div class="ct-text">
+<p>Take $A$ as the origin and write $\mathbf b=\overrightarrow{AB}$, $\mathbf d=\overrightarrow{AD}$; these vectors are not parallel, and
+$\overrightarrow{AC}=\mathbf b+\mathbf d$. Since $DE=2EA$, $\overrightarrow{AE}=\frac13\mathbf d$.</p><p><strong>The point $Z$.</strong> Points of the line $BE$ are $\mathbf b+t\left(\frac13\mathbf d-\mathbf b\right)=(1-t)\mathbf b+\frac t3\mathbf d$; points of
+the line $CD$ are $\mathbf d+s\mathbf b$. Comparing the coefficients of $\mathbf d$ gives $\frac t3=1$, so $t=3$ and
+$\overrightarrow{AZ}=-2\mathbf b+\mathbf d$.</p><p><strong>The point $H$.</strong> Points of the line $CE$ are $\mathbf b+\mathbf d+u\left(\frac13\mathbf d-\mathbf b-\mathbf d\right)=(1-u)\mathbf b+\left(1-\frac{2u}3\right)\mathbf d$;
+points of the line $AB$ are multiples of $\mathbf b$. So $1-\frac{2u}3=0$, $u=\frac32$, and $\overrightarrow{AH}=-\frac12\mathbf b$.</p><p><strong>The midpoints.</strong>
+\[\overrightarrow{AM}=\frac12\left(-\frac12\mathbf b+\frac13\mathbf d\right)=-\frac14\mathbf b+\frac16\mathbf d,\qquad
+\overrightarrow{AN}=\frac12\left(\frac13\mathbf d-2\mathbf b+\mathbf d\right)=-\mathbf b+\frac23\mathbf d .\]
+Hence $\overrightarrow{AN}=4\,\overrightarrow{AM}$, so $A$, $M$, $N$ are collinear (with $M$ between $A$ and $N$ and $AN=4AM$).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Similar triangles and a half-size homothety</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:380px" src="/assets/contests/2026-27/greece-thales-15_s2.svg" alt="Figure for the solution"></div>
+<p><strong>Locating $H$ and $Z$.</strong> Let $EA=e$, so $ED=2e$, $AD=3e$, and let $AB=DC=c$.
+Since $AH\parallel DC$, the triangles $EAH$ and $EDC$ are similar (vertical angles at $E$ and alternate angles), so $AH=\frac{EA}{ED}\cdot DC=\frac c2$,
+and $H$ lies on the extension of $BA$ beyond $A$. Since $DZ\parallel AB$, the triangles $EDZ$ and $EAB$ are similar, so
+$DZ=\frac{ED}{EA}\cdot AB=2c$, and $Z$ lies on the extension of $CD$ beyond $D$. Thus $H$ and $Z$ lie on the same side of the line $AD$ (the side
+away from $B$ and $C$).</p><p><strong>An auxiliary point.</strong> Let $E'$ be the reflection of $E$ in $A$, on the extension of $DA$ beyond $A$, with $AE'=e$; then $E'D=4e$. In the
+triangles $E'AH$ and $E'DZ$:
+\[\frac{E'A}{E'D}=\frac e{4e}=\frac14=\frac{c/2}{2c}=\frac{AH}{DZ},\]
+and $\angle E'AH=\angle E'DZ$, as corresponding angles at the parallel lines $AB$ and $DC$ cut by $AD$ ($H$ and $Z$ being on the same side of $AD$).
+By SAS similarity, $\angle AE'H=\angle DE'Z$, so the rays $E'H$ and $E'Z$ coincide: $E'$, $H$, $Z$ are collinear.</p><p><strong>The homothety.</strong> The homothety with center $E$ and ratio $\frac12$ maps $H\mapsto M$, $Z\mapsto N$, and $E'\mapsto A$ (because $A$ is the
+midpoint of $EE'$). It maps the line $HZ$, which contains $E'$, onto a line containing $M$, $N$ and $A$. Hence $A$, $M$, $N$ are collinear.</p>
+</div></details>
+</section>
+{% endraw %}

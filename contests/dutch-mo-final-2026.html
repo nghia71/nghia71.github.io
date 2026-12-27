@@ -1,0 +1,202 @@
+---
+title: "Dutch Mathematical Olympiad 2026, Final Round"
+permalink: /contests/dutch-mo-final-2026
+description: "Dutch Mathematical Olympiad 2026, Final Round: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>Dutch Mathematical Olympiad 2026, Final Round</h1>
+
+<div class="ct-intro">
+<p>The 6 problems of the Dutch Mathematical Olympiad 2026, Final Round, each with our own solutions, hidden until you open them. 4 of them ask for an answer and 2 ask for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The final round of the Dutch Mathematical Olympiad, 11 September 2026, Eindhoven: three papers (klas 4 and below, klas 5, klas 6) sharing most of their five problems; the different versions are given separately. Official English version.</p>
+</div>
+<div class="ct-credit">Problems: Dutch Mathematical Olympiad 2026, Final Round, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a><a href="#p4">4 (klas 4 and klas 5)</a><a href="#p5">4 (klas 6)</a><a href="#p6">5</a></div></div>
+
+{% raw %}
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 3: Divisibility and Prime Factorization &middot; Prime Factorization</div>
+<div class="ct-text"><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Prove that there is no positive integer $n$ such that $n^3-n=1000$.</p></li><li><p><span class="ct-lbl">(b)</span> Find the smallest positive integer $n&gt;1$ such that $n^3-n$ is divisible by $1000$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) proof; (b) $n=125$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Three consecutive integers</summary><div class="ct-text">
+<p>Note that $n^3-n=(n-1)n(n+1)$ is a product of three consecutive integers.</p><p><strong>(a)</strong> Among three consecutive integers one is divisible by $3$, so $3\mid n^3-n$ for every $n$. But $1000$ is not divisible by $3$ (its digit sum is $1$). Hence $n^3-n=1000$ is impossible.</p><p><strong>(b)</strong> We need $1000=2^3\cdot5^3$ to divide $(n-1)n(n+1)$.</p><p><em>The factor $125$.</em> Any two of the numbers $n-1,n,n+1$ differ by at most $2$, so at most one of them is divisible by $5$. Hence $125\mid(n-1)n(n+1)$ holds exactly when $125$ divides one of the three numbers, i.e. when $n\equiv-1,0,1\pmod{125}$. For $n&gt;1$ the smallest such $n$ are $124,125,126$, and no $n$ with $1&lt;n&lt;124$ works.</p><p><em>The factor $8$.</em> For $n=124$ the product is $123\cdot124\cdot125$, which contains only $2^2$ (since $124=4\cdot31$ and the other factors are odd); so $8\nmid n^3-n$. For $n=125$ the product is $124\cdot125\cdot126=(4\cdot31)\cdot125\cdot(2\cdot63)$, which is divisible by $8\cdot125=1000$.</p><p>So the smallest $n&gt;1$ is $\boxed{125}$; indeed $125^3-125=1953000=1000\cdot1953$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Squeezing between consecutive values</summary><div class="ct-text">
+<p><strong>(a)</strong> For $n\ge1$ the function $f(n)=n^3-n=(n-1)n(n+1)$ is strictly increasing, because each of the three factors is nonnegative and increasing (and they are all positive for $n\ge2$). Now
+\[ f(10)=9\cdot10\cdot11=990&lt;1000&lt;1320=10\cdot11\cdot12=f(11). \]
+So $f(n)&lt;1000$ for $n\le10$ and $f(n)&gt;1000$ for $n\ge11$; no positive integer gives exactly $1000$.</p><p><strong>(b)</strong> Work with the prime powers separately. Any two of $n-1,n,n+1$ have greatest common divisor $1$ or $2$, so the factor $5^3$ cannot be split among them: $125$ must divide one of $n-1$, $n$, $n+1$. Thus $n\in\{124,125,126\}$ or $n\ge249$.</p><p>For the factor $2^3$: if $n$ is odd, then $n-1$ and $n+1$ are consecutive even numbers, one of them divisible by $4$, so $8\mid(n-1)(n+1)$. If $n$ is even, $n-1$ and $n+1$ are odd and we need $8\mid n$.</p><p>Check the candidates in order: $n=124$ is even but $8\nmid124$; $n=125$ is odd, so both conditions hold. Hence the answer is $\boxed{125}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Combinatorics &middot; LPS VI, Chapter 26: Double Counting and Combinatorial Proof &middot; Incidence Counting &middot; also Klas 4 paper, Problem 2 (in two parts)</div>
+<div class="ct-text"><p>Twenty teams are taking part in a tournament in which each team plays against every other team exactly once. Unfortunately, only ten teams per day can be invited. A team can play several matches in a single day, and each match is between two teams.</p><p>What is the minimum number of days required to hold the tournament?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$6$ days</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Count the days of one team; four groups of five</summary><div class="ct-text">
+<p><strong>At least $6$ days.</strong> On a day that a team attends, at most $9$ other teams are present, so it can meet at most $9$ opponents. Every team must meet $19$ opponents, and $2\cdot9=18&lt;19$, so every team must attend on at least $3$ days. Counting pairs (team, day it attends) in two ways: this number is at least $20\cdot3=60$, while each day contributes at most $10$. Hence at least $60/10=6$ days are needed. (In particular $5$ days are not enough, which is part (a) of the klas 4 version.)</p><p><strong>$6$ days suffice.</strong> Split the teams into four groups $G_1,G_2,G_3,G_4$ of five teams each. For each of the $\binom42=6$ pairs $\{i,j\}$ of groups hold one day to which the $10$ teams of $G_i\cup G_j$ are invited. Two teams of the same group $G_i$ are together on any day involving $G_i$; two teams of different groups $G_i,G_j$ are together on the day of $\{G_i,G_j\}$. So every match can be played, and the tournament takes $6$ days. (This is part (b) of the klas 4 version.)</p><p>The minimum number of days is $\boxed{6}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Days as sets: an intersecting family</summary><div class="ct-text">
+<p>The lower bound is the same counting argument as in Solution 1: a team present on $d$ days meets at most $9d$ opponents, so $d\ge3$ for every team; then $20$ teams need at least $60$ places, and $6$ days of $10$ places each are necessary.</p><p>For the construction, describe a schedule by giving each team the set of days on which it is invited. Two teams can play each other exactly when their sets have a common day. Number the days $1,\dots,6$ and use the ten $3$-element sets
+\[ 123,\ 124,\ 135,\ 146,\ 156,\ 236,\ 245,\ 256,\ 345,\ 346, \]
+each for two teams. One checks:</p><ul class="ct-ul"><li><p>any two of these sets meet (for two $3$-subsets of a $6$-set, being disjoint means being complementary, and the list contains no complementary pair: the complements $456,356,246,235,234,145,136,134,126,125$ are all missing);</p></li><li><p>every day lies in exactly $5$ of the sets, so exactly $2\cdot5=10$ teams are invited each day.</p></li></ul><p>Two teams with the same set obviously share a day. Hence every pair of teams shares a day, and $6$ days suffice. The minimum is $\boxed{6}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Number Theory &middot; LPS VI, Chapter 3: Divisibility and Prime Factorization &middot; Prime and Composite Structure &middot; also Klas 4 paper, Problem 3 (in two parts)</div>
+<div class="ct-text"><p>Nikki is making a sequence of numbers. The first number is $13$. She creates each subsequent number by alternately concatenating $23$ and $27$ to the right hand side of the previous number in the sequence. So the sequence starts as follows:
+\[13,\quad 1323,\quad 132327,\quad 13232723,\quad 1323272327,\quad 132327232723,\quad\dots\]
+Prove that $13$ is the only prime number in her sequence.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Append four digits at a time</summary><div class="ct-text">
+<p>Call the numbers $a_1=13$, $a_2=1323$, $a_3=132327,\dots$. Going from $a_k$ to $a_{k+2}$ we append two blocks: <em>23</em> and then <em>27</em> if $k$ is odd, <em>27</em> and then <em>23</em> if $k$ is even. Hence
+\[ a_{k+2}=10^4a_k+2327\quad(k\text{ odd}),\qquad a_{k+2}=10^4a_k+2723\quad(k\text{ even}). \]
+Now $2327=13\cdot179$ and $2723=7\cdot389$.</p><p><em>Odd positions.</em> $a_1=13$ is divisible by $13$, and if $13\mid a_k$ with $k$ odd then $13\mid10^4a_k+2327=a_{k+2}$. So by induction every $a_k$ with $k$ odd is divisible by $13$. For $k\ge3$ we have $a_k&gt;13$, so $a_k$ is composite. (This is part (a) of the klas 4 version.)</p><p><em>Even positions.</em> $a_2=1323=7\cdot189$, and if $7\mid a_k$ with $k$ even then $7\mid10^4a_k+2723=a_{k+2}$. So every $a_k$ with $k$ even is divisible by $7$ and larger than $7$, hence composite. (This is part (b) of the klas 4 version.)</p><p>Therefore $13$ is the only prime in the sequence.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Remainders, one step at a time</summary><div class="ct-text">
+<p>With $a_1=13$, the rule is $a_{k+1}=100a_k+23$ for odd $k$ and $a_{k+1}=100a_k+27$ for even $k$. We follow the remainders modulo $7$ and modulo $13$.</p><p><em>Modulo $7$:</em> $100\equiv2$, $23\equiv2$, $27\equiv6$ and $a_1=13\equiv6$. If $a_k\equiv6$ for an odd $k$, then $a_{k+1}\equiv2\cdot6+2=14\equiv0$ and $a_{k+2}\equiv2\cdot0+6=6$. So the remainders are $6,0,6,0,\dots$: every term in an even position is divisible by $7$.</p><p><em>Modulo $13$:</em> $100\equiv9$, $23\equiv10$, $27\equiv1$ and $a_1\equiv0$. If $a_k\equiv0$ for an odd $k$, then $a_{k+1}\equiv9\cdot0+10=10$ and $a_{k+2}\equiv9\cdot10+1=91=7\cdot13\equiv0$. So the remainders are $0,10,0,10,\dots$: every term in an odd position is divisible by $13$.</p><p>All terms except $a_1$ exceed $13$. So the terms in even positions are proper multiples of $7$ and those in odd positions from the third on are proper multiples of $13$; all of them are composite, and $13$ is the only prime in the sequence.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 4 (klas 4 and klas 5)</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Geometry &middot; LPS VI, Chapter 20: Similarity and Proportional Geometry &middot; Parallel Cuts and Proportional Segments</div>
+<div class="ct-text"><p>In the trapezium $ABCD$, $AB$ is parallel to $CD$. We denote the midpoint of side $BC$ by $M$. We denote the point of intersection of $AM$ and $BD$ by $P$. It is also given that $|AB|=2\cdot|CD|$.</p><p>Prove that the ratio $|BP|:|PD|$ is equal to $2:3$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Extend $AM$ to meet line $CD$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:367px" src="/assets/contests/2026-27/dutch-mo-final-4_s1.svg" alt="Figure for the solution"></div>
+<p>Let $|CD|=x$, so $|AB|=2x$. Extend $AM$ beyond $M$ until it meets the line $CD$ at $E$ (the lines meet because $AM$ is not parallel to $AB\parallel CD$).</p><p><em>Triangles $MAB$ and $MEC$ are congruent.</em> We have $|MB|=|MC|$, $\angle AMB=\angle EMC$ (vertical angles) and $\angle ABM=\angle ECM$ (alternate angles, $AB\parallel CE$). So $|CE|=|AB|=2x$.</p><p><em>Position of $E$.</em> The points $A$ and $E$ lie on opposite sides of the line $BC$ (the segment $AE$ passes through $M$), while $A$ and $D$ lie on the same side (the trapezium is convex). So $D$ and $E$ are on opposite sides of $C$ on the line $CD$, and $|DE|=|DC|+|CE|=3x$.</p><p><em>Similar triangles.</em> Since $AB\parallel DE$ and $P$ is the intersection of $AE$ and $BD$, the triangles $PAB$ and $PED$ are similar (equal alternate angles). Hence
+\[ \frac{|BP|}{|PD|}=\frac{|AB|}{|ED|}=\frac{2x}{3x}=\frac23, \]
+that is, $|BP|:|PD|=2:3$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Vectors</summary><div class="ct-text">
+<p>Put the origin at $D$ and write $\vec c=\overrightarrow{DC}$ and $\vec a=\overrightarrow{DA}$; these vectors are not parallel. Since $AB\parallel DC$, $|AB|=2|DC|$ and $ABCD$ is a trapezium (so $\overrightarrow{AB}$ and $\overrightarrow{DC}$ point the same way), $\overrightarrow{AB}=2\vec c$. Hence
+\[ B=\vec a+2\vec c,\qquad M=\tfrac12(B+C)=\tfrac12\vec a+\tfrac32\vec c . \]
+The point $P$ lies on $DB$, so $P=t(\vec a+2\vec c)$ for some $t$, and on $AM$, so $P=\vec a+s(M-\vec a)=\bigl(1-\tfrac s2\bigr)\vec a+\tfrac{3s}2\vec c$ for some $s$. Because $\vec a,\vec c$ are not parallel we may compare coefficients:
+\[ t=1-\tfrac s2,\qquad 2t=\tfrac{3s}2 . \]
+The second equation gives $s=\tfrac{4t}3$, and then $t=1-\tfrac{2t}3$, so $t=\tfrac35$. Thus $\overrightarrow{DP}=\tfrac35\overrightarrow{DB}$, i.e. $|DP|=\tfrac35|DB|$ and $|PB|=\tfrac25|DB|$. Therefore $|BP|:|PD|=2:3$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p5">
+<h3>Problem 4 (klas 6)</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Geometry &middot; LPS VI, Chapter 20: Similarity and Proportional Geometry &middot; Parallel Cuts and Proportional Segments</div>
+<div class="ct-text"><p>In the trapezium $ABCD$, $AB$ is parallel to $CD$. We denote the midpoint of side $BC$ by $M$. We denote the point of intersection of $AM$ and $BD$ by $P$. It is also given that
+\[\frac{|AB|}{|CD|}=\frac{|PD|}{|PB|}.\]
+Calculate $\dfrac{|AB|}{|CD|}$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac{|AB|}{|CD|}=\dfrac{1+\sqrt5}{2}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Extend $AM$ to meet line $CD$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:326px" src="/assets/contests/2026-27/dutch-mo-final-5_s1.svg" alt="Figure for the solution"></div>
+<p>Let $|CD|=x$ and $r=|AB|/|CD|$, so $|AB|=rx$. Extend $AM$ beyond $M$ to meet the line $CD$ at $E$.</p><p>As $|MB|=|MC|$, $\angle AMB=\angle EMC$ (vertical angles) and $\angle ABM=\angle ECM$ (alternate angles, $AB\parallel CE$), the triangles $MAB$ and $MEC$ are congruent, so $|CE|=|AB|=rx$. Moreover $A,E$ lie on opposite sides of $BC$ and $A,D$ on the same side, so $C$ lies between $D$ and $E$ and $|DE|=x+rx=(1+r)x$.</p><p>Since $AB\parallel DE$, the triangles $PAB$ and $PED$ are similar, and
+\[ \frac{|PD|}{|PB|}=\frac{|DE|}{|AB|}=\frac{(1+r)x}{rx}=\frac{1+r}{r}. \]
+The condition $\frac{|AB|}{|CD|}=\frac{|PD|}{|PB|}$ becomes $r=\frac{1+r}r$, i.e. $r^2-r-1=0$. Its positive root is
+\[ \frac{|AB|}{|CD|}=r=\boxed{\dfrac{1+\sqrt5}{2}} . \]
+Conversely, for a trapezium with this ratio the computation above gives $|PD|/|PB|=(1+r)/r=r$, so the value is attained.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Vectors</summary><div class="ct-text">
+<p>Put the origin at $D$, let $\vec c=\overrightarrow{DC}$, $\vec a=\overrightarrow{DA}$ (not parallel) and $r=|AB|/|CD|$. Then $\overrightarrow{AB}=r\vec c$, so
+\[ B=\vec a+r\vec c,\qquad M=\tfrac12(B+C)=\tfrac12\vec a+\tfrac{r+1}2\vec c . \]
+Write $P=t\,B=t\vec a+tr\vec c$ (on $DB$) and $P=\vec a+s(M-\vec a)=\bigl(1-\tfrac s2\bigr)\vec a+\tfrac{s(r+1)}2\vec c$ (on $AM$). Comparing coefficients: $t=1-\frac s2$ and $tr=\frac{s(r+1)}2$. The second gives $\frac s2=\frac{tr}{r+1}$, so $t=1-\frac{tr}{r+1}$ and
+\[ t=\frac{r+1}{2r+1}. \]
+Hence $|DP|=t|DB|$, $|PB|=(1-t)|DB|$ and
+\[ \frac{|PD|}{|PB|}=\frac{t}{1-t}=\frac{r+1}{r}. \]
+Setting this equal to $r$ gives $r^2=r+1$, so $r=\boxed{\dfrac{1+\sqrt5}2}$ (the other root is negative).</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Combinatorics &middot; LPS VII, Chapter 39: Graph Theory and Structural Combinatorics &middot; Graph Coloring and Labeling</div>
+<div class="ct-text"><p>The country of Islandia consists of $n\ge4$ islands. There is a bridge between every two islands. The Ministry of Transport has issued instructions to paint every bridge red or blue, in accordance with the following rule: for any set of three islands, out of the three bridges between these islands an odd number must be painted blue.</p><p>For all $n\ge4$, determine, in terms of $n$, the number of ways to fulfil the instructions of the Ministry.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$2^{n-1}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Everything is determined by the bridges at one island</summary><div class="ct-text">
+<p>Number the islands $1,\dots,n$ and write $x_{ij}=1$ if the bridge $ij$ is blue and $x_{ij}=0$ if it is red. The rule says that for all distinct $i,j,k$
+\[ x_{ij}+x_{jk}+x_{ik}\equiv1\pmod2 . \]
+Put $y_i=x_{1i}$ for $i=2,\dots,n$. Applying the rule to the triple $1,i,j$ gives, for $2\le i&lt;j\le n$,
+\[ x_{ij}\equiv1+y_i+y_j\pmod2 . \]
+So a valid colouring is completely determined by the colours of the $n-1$ bridges at island $1$, and there are at most $2^{n-1}$ valid colourings.</p><p>Conversely, choose $y_2,\dots,y_n\in\{0,1\}$ arbitrarily, colour the bridges $1i$ by $y_i$ and the bridges $ij$ ($i,j\ge2$) by $1+y_i+y_j$ modulo $2$. Triples containing island $1$ satisfy the rule by construction. For $2\le i&lt;j&lt;k$,
+\[ x_{ij}+x_{jk}+x_{ik}\equiv3+2(y_i+y_j+y_k)\equiv1\pmod 2 . \]
+So all $2^{n-1}$ choices give valid colourings, and the number of ways is $\boxed{2^{n-1}}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Blue bridges form at most two cliques</summary><div class="ct-text">
+<p>Call two islands <em>friends</em> if the bridge between them is blue (and call every island a friend of itself).</p><p><em>Friendship is transitive.</em> If $i,j$ are friends and $j,k$ are friends ($i,j,k$ distinct), the triangle $ijk$ has at least two blue bridges; an odd number means three, so $i,k$ are friends. Hence the islands split into classes: two islands are joined by a blue bridge exactly when they are in the same class.</p><p><em>At most two classes.</em> Three islands from three different classes would form a triangle with no blue bridge, which is not allowed.</p><p><em>Every such split works.</em> If the islands are divided into at most two classes (blue inside a class, red between classes), a triangle has either all three islands in one class (three blue bridges) or two in one class and one in the other (exactly one blue bridge). Both numbers are odd.</p><p>So valid colourings correspond exactly to unordered splittings $\{X,Y\}$ of the $n$ islands into two parts, one of which may be empty. Each such splitting corresponds to the two subsets $X$ and $Y=$ its complement, so the number of splittings is $2^n/2=\boxed{2^{n-1}}$.</p>
+</div></details>
+</section>
+{% endraw %}

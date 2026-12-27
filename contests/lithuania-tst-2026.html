@@ -1,0 +1,228 @@
+---
+title: "Lithuanian IMO Team Selection Test 2026"
+permalink: /contests/lithuania-tst-2026
+description: "Lithuanian IMO Team Selection Test 2026: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>Lithuanian IMO Team Selection Test 2026</h1>
+
+<div class="ct-intro">
+<p>The 6 problems of the Lithuanian IMO Team Selection Test 2026, each with our own solutions, hidden until you open them. 5 of them ask for an answer and 1 asks for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>Lithuanian selection test for the IMO 2026: Day 1 on 1 May and Day 2 on 2 May 2026, three problems each. Translated from the official Lithuanian paper.</p>
+</div>
+<div class="ct-credit">Problems: Lithuanian IMO Team Selection Test 2026, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><span class="ct-toc-g">Day 1</span><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a></div><div class="ct-toc-row"><span class="ct-toc-g">Day 2</span><a href="#p4">4</a><a href="#p5">5</a><a href="#p6">6</a></div></div>
+
+{% raw %}
+<h2 class="ct-group" id="day-1">Day 1</h2>
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Number Theory &middot; LPS VI, Chapter 21: Digits, Place Value, and Decimal Structure &middot; Digit Conditions and Search</div>
+<div class="ct-text"><p>For every positive integer $a$ denote by $S(a)$ the sum of the digits of its decimal representation. Determine whether there exists a positive integer $m$ such that $S(mn)$ is even for every positive integer $n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>No such $m$ exists.</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Multiply by $99\ldots9$</summary><div class="ct-text">
+<p>We show that for every positive integer $m$ some multiple of $m$ has an odd digit sum, so the answer is <strong>no</strong>.</p><p>Let $L$ be an <em>odd</em> integer with $10^L&gt;m$ (for instance the number of digits of $m$, or one more if that number is even), and take $n=10^L-1$. Then
+\[ mn=m\cdot10^L-m=(m-1)\cdot 10^L+\bigl(10^L-m\bigr). \]
+Since $0\le 10^L-m&lt;10^L$, the decimal representation of $mn$ consists of the digits of $m-1$ followed by the $L$-digit block $10^L-m$ (written with leading zeros if necessary). Hence
+\[ S(mn)=S(m-1)+S\bigl(10^L-m\bigr). \]
+Now $10^L-m=\underbrace{99\ldots9}_{L}-(m-1)$, and $m-1&lt;10^L$ has at most $L$ digits. Write $m-1$ with exactly $L$ digits (leading zeros allowed). Subtracting it from $99\ldots9$ involves no borrowing: every digit $d$ of $m-1$ becomes $9-d$. Therefore $S(10^L-m)=9L-S(m-1)$ and
+\[ S(mn)=S(m-1)+9L-S(m-1)=9L, \]
+which is odd because $L$ is odd. (For $m=1$ this reads $S(10^L-1)=9L$.) So no $m$ has the required property.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A multiple written with an odd number of ones</summary><div class="ct-text">
+<p>Again the answer is <strong>no</strong>; we build a multiple of $m$ whose digits are an odd number of ones and some zeros.</p><p>Write $m=2^x5^y m'$ with $\gcd(m',10)=1$; note that $m'$ is odd.</p><p><em>A power of $10$ that is $1$ modulo $m'$.</em> Among the $m'+1$ numbers $10^0,10^1,\dots,10^{m'}$ two have the same remainder modulo $m'$, say $10^i\equiv10^j$ with $i&lt;j$. Since $\gcd(10,m')=1$ we may cancel $10^i$ and get $10^d\equiv1\pmod{m'}$ with $d=j-i\ge1$.</p><p><em>The multiple.</em> Put
+\[ N=10^{x+y}\bigl(10^{d}+10^{2d}+\dots+10^{m'd}\bigr). \]
+Each of the $m'$ powers $10^{kd}$ is $\equiv1\pmod{m'}$, so the bracket is $\equiv m'\equiv0\pmod{m'}$. The factor $10^{x+y}$ is divisible by $2^x5^y$. As $2^x5^y$ and $m'$ are coprime, $m\mid N$; let $n=N/m$.</p><p>The exponents $x+y+kd$ ($k=1,\dots,m'$) are distinct, so $N$ is written with exactly $m'$ digits $1$ and all other digits $0$. Thus $S(mn)=S(N)=m'$, which is odd. Hence for every $m$ there is an $n$ with $S(mn)$ odd, and no such $m$ exists.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 3: Foundational Angle and Configuration Chasing &middot; Cyclic Quadrilateral Recognition</div>
+<div class="ct-text"><p>The diagonals of a cyclic quadrilateral $ABCD$ meet at $M$. The circumcircles of triangles $ABM$ and $CDM$ meet the line $BC$ again at $K\ne B$ and $L\ne C$ respectively. The points $P$ and $Q$ are the feet of the altitudes from the vertex $M$ in triangles $AKM$ and $DLM$ respectively. Prove that the lines $BC$ and $PQ$ are parallel.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; A reflection in the perpendicular from $M$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:316px" src="/assets/contests/2026-27/lithuania-tst-2_s1.svg" alt="Figure for the solution"></div>
+<p>We use directed angles between lines, taken modulo $180^\circ$: $\measuredangle(p,q)$ is the angle through which line $p$ must be rotated counterclockwise to become parallel to $q$. Four points $W,X,U,V$ (no three collinear) are concyclic exactly when $\measuredangle(UW,UX)=\measuredangle(VW,VX)$. This makes the argument independent of the shape of the figure.</p><p>Let $\ell$ be the line through $M$ perpendicular to $BC$, let $H$ be its foot on $BC$, and let $\sigma$ be the reflection in $\ell$. Then $\sigma$ fixes $M$, maps the line $BC$ onto itself, and reverses directed angles: $\measuredangle(\sigma p,\sigma q)=-\measuredangle(p,q)$.</p><p><em>Step 1: $\sigma(K)=L$.</em> Using the circles $ABKM$, $ABCD$ and $CDLM$ in turn,
+\[ \begin{aligned} \measuredangle(KM,BC)&amp;=\measuredangle(KM,KB)=\measuredangle(AM,AB)=\measuredangle(AC,AB)\\ &amp;=\measuredangle(DC,DB)=\measuredangle(DC,DM)=\measuredangle(LC,LM)=\measuredangle(BC,LM). \end{aligned} \]
+So $\measuredangle(MK,BC)=-\measuredangle(ML,BC)$. The line $\sigma(MK)$ passes through $M$ and makes the angle $-\measuredangle(MK,BC)=\measuredangle(ML,BC)$ with $\sigma(BC)=BC$; hence $\sigma(MK)=ML$. Since $K$ is the intersection of $MK$ with $BC$, $\sigma(K)$ is the intersection of $ML$ with $BC$, that is, $\sigma(K)=L$. (In particular $MK=ML$ and $H$ is the midpoint of $KL$.)</p><p><em>Step 2: $\sigma(KA)=LD$.</em> Using the circle $ABKM$, then the circle $CDLM$ and the circle $ABCD$,
+\[ \begin{aligned} \measuredangle(KA,KM)&amp;=\measuredangle(BA,BM)=\measuredangle(BA,BD),\\ \measuredangle(LD,LM)&amp;=\measuredangle(CD,CM)=\measuredangle(CD,CA)=\measuredangle(BD,BA). \end{aligned} \]
+Thus $\measuredangle(LD,LM)=-\measuredangle(KA,KM)$. The line $\sigma(KA)$ passes through $\sigma(K)=L$ and makes the angle $-\measuredangle(KA,KM)$, which equals $\measuredangle(LD,LM)$, with the line $\sigma(KM)=LM$. So $\sigma(KA)$ and $LD$ are two lines through $L$ making the same directed angle with $LM$; they coincide.</p><p><em>Conclusion.</em> The reflection $\sigma$ fixes $M$ and maps the line $KA$ onto the line $LD$. Hence it maps the foot of the perpendicular from $M$ to $KA$ onto the foot of the perpendicular from $M$ to $LD$: $\sigma(P)=Q$. Therefore $PQ$ is perpendicular to the mirror $\ell$, and since $BC\perp\ell$ as well, $PQ\parallel BC$. (The statement assumes $P\ne Q$; if $P=Q$, this point lies on $\ell$.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Equal lengths by the sine rule, then coordinates</summary><div class="ct-text">
+<p><em>Step 1: $MK=ML$.</em> A chord of a circle of radius $\rho$ has length $2\rho\sin\varphi$, where $\varphi$ is the angle under which it is seen from any other point of the circle (and $\sin\varphi=\sin(180^\circ-\varphi)$, so it does not matter which of the two angles between the lines is used).</p><p>In the circle $ABKM$ (radius $\rho_1$): $MK=2\rho_1\sin\angle MBK=2\rho_1\sin\angle DBC$ and $AB=2\rho_1\sin\angle AMB$. Hence $MK=\dfrac{AB\sin\angle DBC}{\sin\angle AMB}$.</p><p>In the circle $CDLM$ (radius $\rho_2$): $ML=2\rho_2\sin\angle MCL=2\rho_2\sin\angle ACB$ and $CD=2\rho_2\sin\angle CMD$. Hence $ML=\dfrac{CD\sin\angle ACB}{\sin\angle CMD}$.</p><p>In the circle $ABCD$ (radius $R$): $AB=2R\sin\angle ACB$ and $CD=2R\sin\angle DBC$, so
+\[ AB\sin\angle DBC=2R\sin\angle ACB\sin\angle DBC=CD\sin\angle ACB . \]
+Finally $\angle AMB=\angle CMD$ (vertical angles). Therefore $MK=ML$, and the foot $H$ of the perpendicular from $M$ to $BC$ is the midpoint of $KL$ (or $K=L=H$).</p><p><em>Step 2: the directions of $KA$ and $LD$.</em> With directed angles modulo $180^\circ$ (as in Solution 1),
+\[ \begin{aligned} \measuredangle(BC,KA)&amp;=\measuredangle(KB,KA)=\measuredangle(MB,MA)=\measuredangle(BD,AC),\\ \measuredangle(BC,LD)&amp;=\measuredangle(LC,LD)=\measuredangle(MC,MD)=\measuredangle(AC,BD), \end{aligned} \]
+using the circles $ABKM$ and $CDLM$. So if the line $KA$ makes the angle $\alpha$ with $BC$, then the line $LD$ makes the angle $-\alpha$.</p><p><em>Step 3: coordinates.</em> Take $H$ as origin and $BC$ as the $x$-axis, so $M=(0,h)$, $K=(-k,0)$, $L=(k,0)$ for some numbers $h\ne0$ and $k$. The line $KA$ has unit direction vector $u=(\cos\alpha,\sin\alpha)$ and the line $LD$ has $u'=(\cos\alpha,-\sin\alpha)$. The foot of the perpendicular from $M$ to the line through $X$ with unit direction $v$ is $X+\bigl((M-X)\cdot v\bigr)v$. Its $y$-coordinate gives
+\[ y_P=\bigl((k,h)\cdot u\bigr)\sin\alpha=(k\cos\alpha+h\sin\alpha)\sin\alpha, \]
+\[ y_Q=\bigl((-k,h)\cdot u'\bigr)(-\sin\alpha)=(-k\cos\alpha-h\sin\alpha)(-\sin\alpha)=(k\cos\alpha+h\sin\alpha)\sin\alpha. \]
+(Replacing $u$ by $-u$ changes nothing, so the choice of orientation is irrelevant.) Thus $y_P=y_Q$: the points $P$ and $Q$ are at the same signed distance from the line $BC$, and so $PQ\parallel BC$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 10: Double Counting and Counting Identities &middot; Weighted Counting</div>
+<div class="ct-text"><p>In a mathematics competition $30$ students solved $8$ problems. Afterwards, for each problem the number of students who solved it was determined. The number $a\ge0$ of the remaining students (those who did not solve that problem) is taken as the value of that problem; that is, every student who solved the problem receives $a$ points for it, and the other $a$ students receive $0$ points for it. For each student the sum of all points received is computed. The total score of student $A$ is even.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Is it possible that every student other than $A$ scored fewer points than $A$ but solved more problems than $A$?</p></li><li><p><span class="ct-lbl">(b)</span> Is it possible that every student other than $A$ scored more points than $A$ but solved fewer problems than $A$?</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) Yes. (b) No.</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; An example, and one weighted double count</summary><div class="ct-text">
+<p>Number the problems $1,\dots,8$; let $s_j$ be the number of students who solved problem $j$, so its value is $30-s_j$. For a student $i$ let $x_i$ be the number of problems solved and $p_i$ the score. Let $S_A$ be the set of problems solved by $A$.</p><p><strong>(a) Yes.</strong> Let $A$ solve exactly problems $1$ and $2$, and nobody else solve them; let each of the other $29$ students solve exactly problems $3,4,\dots,8$, and $A$ none of these. Then $s_1=s_2=1$ (value $29$) and $s_3=\dots=s_8=29$ (value $1$). Student $A$ scores $2\cdot29=58$, an even number, with $2$ problems; every other student scores $6&lt;58$ with $6&gt;2$ problems.</p><p><strong>(b) No.</strong> Two double counts:</p><ul class="ct-ul"><li><p>The solvers of problem $j$ receive $30-s_j$ points each, so $\sum_{\text{all } i}p_i=\sum_j s_j(30-s_j)$. Also $p_A=\sum_{j\in S_A}(30-s_j)$. Hence
+\[ \sum_{t\ne A}(p_t-p_A)=\sum_j s_j(30-s_j)-30p_A=\sum_{j\notin S_A}s_j(30-s_j)-\sum_{j\in S_A}(30-s_j)^2. \tag{1}\]</p></li><li><p>Counting pairs (student, solved problem): $\sum_{\text{all } i}x_i=\sum_j s_j$. Hence
+\[ \sum_{t\ne A}(x_A-x_t)=30x_A-\sum_j s_j=\sum_{j\in S_A}(30-s_j)-\sum_{j\notin S_A}s_j. \tag{2}\]</p></li></ul><p>Write $v_j=30-s_j$ for $j\in S_A$. Adding (1) and $15$ times (2):
+\[ \sum_{t\ne A}\bigl[(p_t-p_A)+15(x_A-x_t)\bigr]=\sum_{j\notin S_A}s_j(15-s_j)+\sum_{j\in S_A}v_j(15-v_j). \]
+For every integer $y$ we have $y(15-y)=56.25-(y-7.5)^2\le56$, so the right-hand side is at most $8\cdot56=448$.</p><p>Now suppose that every student $t\ne A$ scored more points than $A$ and solved fewer problems. All quantities are integers, so $p_t-p_A\ge1$ and $x_A-x_t\ge1$, and the left-hand side is at least $29(1+15)=464&gt;448$. This contradiction shows that the situation in (b) is impossible.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The same two counts, bounded separately</summary><div class="ct-text">
+<p>Use the notation and the example for (a) of Solution 1, and the identities (1) and (2) proved there. Suppose the situation of (b) occurs, and let $k=|S_A|$, $m=8-k$.</p><p>Since $x_A&gt;x_t\ge0$, $k\ge1$. If $k=8$, the right side of (1) is $-\sum(30-s_j)^2\le0$, while the hypothesis makes the left side at least $29$; so $1\le k\le7$ and $m\ge1$.</p><p>Put $V=\sum_{j\in S_A}(30-s_j)$ and $U=\sum_{j\notin S_A}s_j$. The hypothesis gives $x_A-x_t\ge1$ for all $29$ students $t\ne A$, so by (2) $V-U\ge29$. It also gives $p_t-p_A\ge1$, so by (1)
+\[ \sum_{j\notin S_A}s_j(30-s_j)-\sum_{j\in S_A}(30-s_j)^2\ge29. \]
+By the QM-AM inequality, $\sum_{j\notin S_A}s_j^2\ge U^2/m$ and $\sum_{j\in S_A}(30-s_j)^2\ge V^2/k\ge(U+29)^2/k$ (as $V\ge U+29&gt;0$). Hence
+\[ 30U-\frac{U^2}{m}-\frac{(U+29)^2}{k}\ge29 . \]
+Multiplying by $km$ and using $k+m=8$, this says $g(U)\ge0$, where
+\[ g(U)=-8U^2+m(30k-58)\,U-841m-29km. \]
+The quadratic $g$ has negative leading coefficient, so $g(U)\ge0$ has a real solution only if its discriminant $\Delta=m^2(30k-58)^2-32(841m+29km)$ is nonnegative. But for $k=1,2,\dots,7$:
+\[ \Delta=-156464,\ -172464,\ -122880,\ -60992,\ -18480,\ -5424,\ -10304 , \]
+all negative. This contradiction proves that (b) is impossible.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="day-2">Day 2</h2>
+<section class="ct-problem" id="p4">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 9: Polynomials and Root-Coefficient Strategy &middot; Vieta&#x27;s Relations</div>
+<div class="ct-text"><p>Real numbers $a$, $b$, $c$ satisfy
+\[a+b+c=0,\qquad a^2+b^2+c^2=10.\]
+Find the largest possible value of
+\[\bigl|(a-b)(b-c)(c-a)\bigr|.\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$10\sqrt5$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Work with the differences</summary><div class="ct-text">
+<p>The expression $|(a-b)(b-c)(c-a)|$ does not change when $a,b,c$ are permuted, so we may assume $a\ge b\ge c$. Put $x=a-b\ge0$ and $y=b-c\ge0$; then $a-c=x+y$ and the expression equals $E=xy(x+y)$.</p><p>Since $a+b+c=0$,
+\[ (a-b)^2+(b-c)^2+(c-a)^2=3(a^2+b^2+c^2)-(a+b+c)^2=30, \]
+that is, $x^2+y^2+(x+y)^2=30$, or $x^2+xy+y^2=15$.</p><p>Let $s=x+y$ and $p=xy$. Then $s^2-p=15$, so $p=s^2-15$ and $E=s(s^2-15)$. Since $p\ge0$ we have $s^2\ge15$, and since $p\le s^2/4$ (AM-GM) we have $s^2-15\le s^2/4$, i.e. $s^2\le20$. On $\sqrt{15}\le s\le2\sqrt5$ both factors $s$ and $s^2-15$ are nonnegative and increasing, so
+\[ E\le 2\sqrt5\,(20-15)=10\sqrt5 . \]
+Equality needs $s=2\sqrt5$ and $p=5=s^2/4$, i.e. $x=y=\sqrt5$. Then $b=a-\sqrt5$, $c=a-2\sqrt5$ and $a+b+c=0$ give $(a,b,c)=(\sqrt5,0,-\sqrt5)$, which indeed satisfies $a^2+b^2+c^2=10$ and gives $|(\sqrt5)(\sqrt5)(-2\sqrt5)|=10\sqrt5$. The largest value is $\boxed{10\sqrt5}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The discriminant of a cubic</summary><div class="ct-text">
+<p>From $a+b+c=0$ we get $ab+bc+ca=\tfrac12\bigl((a+b+c)^2-(a^2+b^2+c^2)\bigr)=-5$. Let $r=abc$. By Vieta's formulas $a,b,c$ are the roots of
+\[ t^3-5t-r . \]
+For a cubic $t^3+qt-r$ with roots $a,b,c$ (so $a+b+c=0$) the discriminant identity
+\[ (a-b)^2(b-c)^2(c-a)^2=-4q^3-27r^2 \]
+holds; it can be checked directly by substituting $c=-a-b$, $q=-(a^2+ab+b^2)$, $r=-ab(a+b)$ and expanding both sides, which both become $(a-b)^2(a+2b)^2(2a+b)^2$. With $q=-5$:
+\[ \bigl((a-b)(b-c)(c-a)\bigr)^2=500-27r^2\le500, \]
+so $|(a-b)(b-c)(c-a)|\le\sqrt{500}=10\sqrt5$, with equality exactly when $r=abc=0$. For $r=0$ the cubic is $t^3-5t=t(t^2-5)$ with real roots $0,\pm\sqrt5$, and these satisfy both conditions. The largest value is $\boxed{10\sqrt5}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p5">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 44: Combinatorial Games and Strategy &middot; Strategy Stealing and Symmetry</div>
+<div class="ct-text"><p>A $5\times5$ table, all of whose $25$ cells are initially empty, and a positive integer $n$ are given. Players $A$ and $B$ move alternately; $A$ makes the first move. On each move a player must choose a currently empty cell and write in it the number $1$ if the player is $A$, or the number $0$ if the player is $B$. When all $25$ cells are filled, for each of the nine $3\times3$ squares the sum of its nine numbers is computed, and the number $S$ is recorded: the largest of these nine sums. If $S\ge n$ then $A$ wins; otherwise $B$ wins. Find the largest value of $n$ for which player $A$ has a winning strategy.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$n=6$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Two pairing strategies</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:318px" src="/assets/contests/2026-27/lithuania-tst-5_s1.svg" alt="Figure for the solution"></div>
+<p>Number the rows $1$ to $5$ from the top and the columns $1$ to $5$ from the left; $(i,j)$ is the cell in row $i$ and column $j$. A &ldquo;square&rdquo; means one of the nine $3\times3$ squares. In total $A$ writes $13$ ones and $B$ writes $12$ zeros. We show that $A$ can force $S\ge6$ and $B$ can force $S\le6$; hence the answer is $\boxed{6}$.</p><p><strong>$B$ can force $S\le6$.</strong> Leave the centre $(3,3)$ aside and cover the other $24$ cells by the twelve dominoes of the right-hand figure (a pinwheel, unchanged by a quarter turn about the centre):
+\[ (1,1)(1,2),\ (1,3)(1,4),\ (1,5)(2,5),\ (3,5)(4,5),\ (5,4)(5,5),\ (5,2)(5,3),\ (4,1)(5,1),\ (2,1)(3,1), \]
+\[ (2,2)(2,3),\ (2,4)(3,4),\ (4,3)(4,4),\ (3,2)(4,2). \]
+Strategy of $B$: whenever $A$ writes in a cell of a domino whose other cell is empty, $B$ writes $0$ in that other cell; otherwise ($A$ wrote in the centre, or in a domino already containing a $0$) $B$ writes in any empty cell. Then no domino ever contains two ones: when a domino gets its first number, either it is a $0$, or it is a $1$ and $B$ at once puts $0$ in the other cell.</p><p>Every square contains at least three whole dominoes. By the quarter-turn symmetry it suffices to check three squares: the centre square contains the four inner dominoes; the corner square in rows $1$&ndash;$3$, columns $1$&ndash;$3$ contains $(1,1)(1,2)$, $(2,1)(3,1)$, $(2,2)(2,3)$; the square in rows $1$&ndash;$3$, columns $2$&ndash;$4$ contains $(1,3)(1,4)$, $(2,2)(2,3)$, $(2,4)(3,4)$. So every square contains at least three zeros, i.e. at most $6$ ones, and $S\le6$. Thus $A$ cannot win for $n\ge7$.</p><p><strong>$A$ can force $S\ge6$.</strong> First $A$ writes $1$ in the centre $(3,3)$. Then $A$ pairs the remaining $24$ cells as in the left-hand figure (equal letters form a pair):</p><ul class="ct-ul"><li><p>opposite corners: $a=\{(1,1),(5,5)\}$, $b=\{(1,5),(5,1)\}$;</p></li><li><p>the two cells next to the corners on each side: $c=\{(1,2),(1,4)\}$, $d=\{(2,5),(4,5)\}$, $e=\{(5,2),(5,4)\}$, $f=\{(2,1),(4,1)\}$;</p></li><li><p>opposite neighbours of the centre: $g=\{(2,3),(4,3)\}$, $h=\{(3,2),(3,4)\}$;</p></li><li><p>each <em>inner corner</em> with a side midpoint: $k=\{(2,2),(5,3)\}$, $l=\{(2,4),(3,1)\}$, $i=\{(4,4),(1,3)\}$, $j=\{(4,2),(3,5)\}$.</p></li></ul><p>This pairing is unchanged by a quarter turn about the centre. Whenever $B$ writes in a cell, $A$ writes in its partner (which is still empty, because the cells of a pair are always filled together). At the end every pair contains exactly one $0$.</p><p>Call the inner corners $c_1=(2,2)$, $c_2=(2,4)$, $c_3=(4,4)$, $c_4=(4,2)$; let $x_i=1$ if $c_i$ contains a $0$ and $x_i=0$ otherwise, and $X=x_1+x_2+x_3+x_4$. Suppose that every square contains at least $4$ zeros (that is, $S\le5$); we derive a contradiction.</p><ul class="ct-parts"><li><p><span class="ct-lbl">1.</span> <em>Centre square.</em> It contains the $1$ in the centre, the pairs $g$ and $h$ (one zero each) and the four inner corners, whose partners lie outside it. So it has $2+X$ zeros, and $X\ge2$.</p></li><li><p><span class="ct-lbl">2.</span> <em>The four corner squares together.</em> A cell of row $3$ or column $3$ other than the centre lies in two corner squares, every other cell in exactly one. Count the zeros of the four corner squares with this multiplicity. The pairs $a,b,c,d,e,f$ lie off row $3$ and column $3$ and contribute $1$ each; $g$ and $h$ lie on them and contribute $2$ each; in each of $i,j,k,l$ the side midpoint counts $2$ and the inner corner counts $1$, so the pair containing $c_i$ contributes $2-x_i$. The total is $6+4+8-X=18-X$. Four squares with at least $4$ zeros each need $18-X\ge16$, so $X\le2$. Hence $X=2$.</p></li><li><p><span class="ct-lbl">3.</span> <em>Top and bottom squares</em> (rows $1$&ndash;$3$ and rows $3$&ndash;$5$, columns $2$&ndash;$4$). Counting row $3$ twice, their zeros are: $1$ from $c$, $1$ from $e$, $2$ from $h$, $1$ from $g$, $1$ from $i$, $1$ from $k$, plus $x_2$ (from $l$, whose other cell $(3,1)$ is outside) and $x_4$ (from $j$); the pairs $a,b,d,f$ lie outside. The total $7+x_2+x_4$ must be at least $8$, so $x_2+x_4\ge1$. By the quarter-turn symmetry (applied to the left and right squares) also $x_1+x_3\ge1$.</p></li></ul><p>With $X=2$, the zeros occupy exactly one of $c_1,c_3$ and one of $c_2,c_4$: two inner corners next to each other. By the quarter-turn symmetry we may assume they are $c_1=(2,2)$ and $c_2=(2,4)$. Then $c_3=(4,4)$ and $c_4=(4,2)$ contain ones, and so does $(5,3)$, the partner of $c_1$. The bottom square (rows $3$&ndash;$5$, columns $2$&ndash;$4$) then contains ones in $(3,3)$, $(4,2)$, $(4,4)$, $(5,3)$, and at most one zero in each of the pairs $h=\{(3,2),(3,4)\}$, $e=\{(5,2),(5,4)\}$ and the cell $(4,3)$: at most $3$ zeros. This contradicts the assumption. Hence some square contains at least $6$ ones, and $A$ wins for $n=6$ (and all smaller $n$).</p><p>Therefore the largest $n$ for which $A$ has a winning strategy is $\boxed{6}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; An adaptive strategy for $A$ (method of the official solutions)</summary><div class="ct-text">
+<p>Use the coordinates of Solution 1. The bound $S\le6$ for $B$ is proved exactly as there (pairing by dominoes), so $A$ cannot win for $n\ge7$. Here is a different way for $A$ to force $S\ge6$.</p><p>$A$ writes $1$ in the centre $(3,3)$. The first $0$ of $B$ is not in the centre, so it lies in the two outermost rows or columns on some side of the board; turning the board, we may assume it lies in rows $4$&ndash;$5$. Then $A$ writes $1$ in $(2,3)$.</p><p><em>Case 1: the second $0$ of $B$ is not in $(1,3)$.</em> Then $A$ writes $1$ in $(1,3)$, so column $3$ has ones in rows $1,2,3$. At this moment rows $1$&ndash;$3$ contain at most one zero (the second one of $B$), and a cell outside column $3$ lies in at most two of the three squares in rows $1$&ndash;$3$. Hence one of these squares, $Q$, contains three ones, no zero and six empty cells. From now on $A$ always writes in an empty cell of $Q$. The six empty cells of $Q$ are filled with $B$ moving first at worst, so $A$ fills at least three of them, and $Q$ ends with at least $6$ ones.</p><p><em>Case 2: $B$ writes $0$ in $(1,3)$.</em> In rows $1$&ndash;$3$ call the columns $X,Y,Z,T,U$ (columns $1$ to $5$). Column $Z$ now holds $0,1,1$, and columns $X,Y,T$ of rows $1$&ndash;$3$ are still empty (the other zero of $B$ is in rows $4$&ndash;$5$). $A$ proceeds in three phases.</p><ul class="ct-ul"><li><p>$A$ writes in $Y$ twice. This is possible: $Y$ has three empty cells, and after the first move of $A$ in $Y$ and one reply of $B$ at least one is still empty. Now $Y$ has two ones.</p></li><li><p>$A$ writes one more $1$ in $X\cup Y$: so far $A$ made two moves and $B$ at most two moves in these six cells, so at least two are empty. Now $X\cup Y$ has at least three ones.</p></li><li><p>$A$ writes two more ones in $X\cup Y\cup T$: so far $A$ made three moves and $B$ at most three moves in these nine cells, so at least three are empty; after one more move of each player at least one is still empty. Now $X\cup Y\cup T$ has at least five ones.</p></li></ul><p>Suppose both squares $XYZ$ (columns $1$&ndash;$3$) and $YZT$ (columns $2$&ndash;$4$) had at most $5$ ones. Since $Y\cup Z$ has at least $2+2=4$ ones, $X$ has at most $1$. Then $X\cup Y\cup Z\cup T$ has at most $1+5=6$ ones. But it has at least $5+2=7$. This contradiction shows that one of the two squares has at least $6$ ones.</p><p>In both cases $S\ge6$; together with the bound $S\le6$ the answer is $\boxed{6}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 6</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 49: Combinatorial Number Theory and Structure &middot; Sequences with Arithmetic Constraints</div>
+<div class="ct-text"><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Find all positive integers $n&gt;2$ for which there exists a sequence $a_1,a_2,\dots,a_n$ in which each of the numbers $1,2,\dots,n$ occurs exactly once and the sum $a_1+a_2+\dots+a_k$ is divisible by $k$ for every $k=1,2,\dots,n$.</p></li><li><p><span class="ct-lbl">(b)</span> Determine whether there exists an infinite sequence of positive integers $a_1,a_2,a_3,\dots$ in which every positive integer occurs exactly once and the sum $a_1+a_2+\dots+a_k$ is divisible by $k$ for every positive integer $k$.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) $n=3$ only. (b) Yes, such a sequence exists.</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Congruences at the end; Chinese remainder theorem</summary><div class="ct-text">
+<p>Write $S_k=a_1+\dots+a_k$.</p><p><strong>(a)</strong> For $n=3$ the sequence $1,3,2$ works: $S_1=1$, $S_2=4$, $S_3=6$.</p><p>Let $n\ge4$. Since $S_n=\frac{n(n+1)}2$ must be divisible by $n$, the number $\frac{n+1}2$ is an integer, so $n$ is odd and $n\ge5$.</p><p><em>The last term.</em> Modulo $n-1$ we have $n\equiv1$, so $S_n=n\cdot\frac{n+1}2\equiv\frac{n+1}2$. From $(n-1)\mid S_{n-1}=S_n-a_n$ we get $a_n\equiv\frac{n+1}2\pmod{n-1}$. The numbers $\frac{n+1}2\pm(n-1)$ equal $\frac{3n-1}2&gt;n$ and $\frac{3-n}2&lt;1$, so the only possibility in $\{1,\dots,n\}$ is $a_n=\frac{n+1}2$.</p><p><em>The term before.</em> Now $S_{n-2}=S_n-a_n-a_{n-1}=\frac{(n+1)(n-1)}2-a_{n-1}$. Modulo $n-2$ (which is odd, so $2$ is invertible): $2\cdot\frac{(n+1)(n-1)}2=(n+1)(n-1)\equiv3\cdot1=3$ and $2\cdot\frac{n+1}2=n+1\equiv3$, hence $\frac{(n+1)(n-1)}2\equiv\frac{n+1}2$. From $(n-2)\mid S_{n-2}$ we get $a_{n-1}\equiv\frac{n+1}2\pmod{n-2}$. Since $n\ge5$, $\frac{n+1}2+(n-2)=\frac{3n-3}2&gt;n$ and $\frac{n+1}2-(n-2)=\frac{5-n}2&lt;1$, so $a_{n-1}=\frac{n+1}2=a_n$, a contradiction.</p><p>So the answer to (a) is $\boxed{n=3}$.</p><p><strong>(b) Yes.</strong> We build the sequence two terms at a time. Start with $a_1=1$. Suppose distinct $a_1,\dots,a_k$ with $k\mid S_k$ for all $k$ have been chosen, and let $m$ be the smallest positive integer not yet used. Since $\gcd(k+1,k+2)=1$, the Chinese remainder theorem gives a whole residue class modulo $(k+1)(k+2)$ of integers $x$ with
+\[ x\equiv-S_k\pmod{k+1},\qquad x\equiv-S_k-m\pmod{k+2}; \]
+choose such an $x$ larger than all numbers used so far and larger than $m$. Put $a_{k+1}=x$ and $a_{k+2}=m$. Then $(k+1)\mid S_k+x=S_{k+1}$ and $(k+2)\mid S_k+x+m=S_{k+2}$, and the terms remain distinct.</p><p>In every step the smallest unused positive integer is placed, so the smallest unused number strictly increases from step to step; hence every positive integer $v$ is placed after at most $v$ steps. Together with distinctness, every positive integer occurs exactly once. (The sequence begins $1,3,2,10,4,52,5,\dots$.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Bounding the averages; an explicit choice</summary><div class="ct-text">
+<p>Write $S_k=a_1+\dots+a_k$ and $c_k=S_k/k$, which must be an integer.</p><p><strong>(a)</strong> The example $1,3,2$ shows that $n=3$ works. As in Solution 1, $c_n=\frac{n+1}2$ forces $n$ to be odd; suppose $n\ge5$.</p><p>Since $1\le a_n\le n$, we have $S_n-n\le S_{n-1}\le S_n-1$, so
+\[ \frac{n}{2}=\frac{\frac{n(n+1)}2-n}{n-1}\le c_{n-1}\le\frac{\frac{n(n+1)}2-1}{n-1}=\frac{n+2}2 . \]
+As $n$ is odd, the only integer in this interval is $\frac{n+1}2$. So $S_{n-1}=\frac{(n-1)(n+1)}2$ and $a_n=S_n-S_{n-1}=\frac{n+1}2$.</p><p>Similarly $S_{n-1}-n\le S_{n-2}\le S_{n-1}-1$. Since $S_{n-1}-n=\frac{n(n-2)-1}2$ and $S_{n-1}-1=\frac{(n-2)(n+2)+1}2$,
+\[ \frac n2-\frac1{2(n-2)}\le c_{n-2}\le\frac{n+2}2+\frac1{2(n-2)} . \]
+For $n\ge5$, $\frac1{2(n-2)}&lt;\frac12$, so this interval lies strictly between $\frac{n-1}2$ and $\frac{n+3}2$ and contains only the integer $\frac{n+1}2$. Hence $S_{n-2}=\frac{(n-2)(n+1)}2$ and $a_{n-1}=S_{n-1}-S_{n-2}=\frac{n+1}2=a_n$, a contradiction. So only $\boxed{n=3}$ works.</p><p><strong>(b) Yes.</strong> Start with $a_1=1$. Given distinct $a_1,\dots,a_k$ with the property, let $m$ be the smallest unused positive integer. For a nonnegative integer $N$ put
+\[ t=m+(k+2)N,\qquad a_{k+1}=(k+1)t-S_k,\qquad a_{k+2}=m . \]
+Then $S_{k+1}=(k+1)t$ is divisible by $k+1$, and $S_{k+2}=(k+1)t+m=(k+2)t-(t-m)=(k+2)(t-N)$ is divisible by $k+2$. Taking $N$ large makes $a_{k+1}$ larger than every number used so far and than $m$, so all terms stay distinct and positive. As in Solution 1, the smallest unused number is placed at every step, so every positive integer appears, exactly once.</p>
+</div></details>
+</section>
+{% endraw %}

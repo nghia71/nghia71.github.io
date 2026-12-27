@@ -1,0 +1,504 @@
+---
+title: "Duke Math Meet 2026 (selection)"
+permalink: /contests/duke-math-meet-2026
+description: "Duke Math Meet 2026 (selection): problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>Duke Math Meet 2026 (selection)</h1>
+
+<div class="ct-intro">
+<p>The 27 problems of the Duke Math Meet 2026 (selection), each with our own solutions, hidden until you open them. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>Duke Math Meet 2026: a selection of 27 short-answer problems from the Individual, Team, Relay and Guts rounds and the tiebreaker.</p>
+</div>
+<div class="ct-credit">Problems: Duke Math Meet 2026 (selection), from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><span class="ct-toc-g">Individual</span><a href="#p1">2</a><a href="#p2">3</a><a href="#p3">5</a><a href="#p4">6</a><a href="#p5">7</a><a href="#p6">8</a><a href="#p7">10</a></div><div class="ct-toc-row"><span class="ct-toc-g">Team</span><a href="#p8">1</a><a href="#p9">3</a><a href="#p10">4</a><a href="#p11">6</a><a href="#p12">7</a><a href="#p13">9</a><a href="#p14">10</a></div><div class="ct-toc-row"><span class="ct-toc-g">Relay</span><a href="#p15">1.1</a></div><div class="ct-toc-row"><span class="ct-toc-g">Guts</span><a href="#p16">2.1</a><a href="#p17">2.2</a><a href="#p18">2.3</a><a href="#p19">3.1</a><a href="#p20">3.3</a><a href="#p21">4.2</a><a href="#p22">4.3</a><a href="#p23">5.1</a><a href="#p24">5.3</a></div><div class="ct-toc-row"><a href="#p25">Tiebreaker 1</a><a href="#p26">Tiebreaker 2</a><a href="#p27">Tiebreaker 4</a></div></div>
+
+{% raw %}
+<h2 class="ct-group" id="individual">Individual</h2>
+<section class="ct-problem" id="p1">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Geometry &middot; LPS VI, Chapter 12: Circle Angles and Cyclic Geometry &middot; Arcs, Central Angles, and Inscribed Angles</div>
+<div class="ct-text"><p>Four distinct hour marks on a standard twelve-hour clock face are chosen uniformly at random and joined in circular order to form a quadrilateral. The probability that its diagonals are perpendicular is $m/n$ in lowest terms, with $m$, $n$ positive integers. Find $m+n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$38$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The angle between two chords</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:266px" src="/assets/contests/2026-27/duke-math-meet-1_s1.svg" alt="Figure for the solution"></div>
+<p>Name the chosen marks $A,B,C,D$ in clockwise order, and measure arcs in hours, so that one hour is an arc of $30^\circ$. Let the arcs $AB,BC,CD,DA$ (not containing the other chosen points) be $a,b,c,d$ hours; these are positive integers with $a+b+c+d=12$. The diagonals $AC$ and $BD$ meet at a point $X$ inside the circle.</p><p>The angle between two chords that cross inside a circle is half the sum of the arcs they cut off. (Proof: $\angle AXB$ is an exterior angle of triangle $XBC$, so $\angle AXB=\angle XCB+\angle XBC=\angle ACB+\angle DBC$, and these inscribed angles are half the arcs $AB$ and $CD$.) Hence
+\[\angle AXB=\tfrac12\,(30a+30c)^\circ=15(a+c)^\circ .\]
+So the diagonals are perpendicular exactly when $a+c=6$, and then also $b+d=6$.</p><p><strong>Counting.</strong> Record a quadrilateral by a starting vertex $A$ (one of $12$ marks) and the arc lengths $(a,b,c,d)$ read clockwise from $A$. With $a+c=6$ and $b+d=6$ there are $5$ choices of $a\in\{1,\dots,5\}$ and $5$ choices of $b$, so $12\cdot25=300$ records. Each quadrilateral is recorded exactly $4$ times (once for each choice of starting vertex; starting at $B$ gives $(b,c,d,a)$, which again has opposite arcs summing to $6$). Hence there are $300/4=75$ good quadrilaterals among $\binom{12}{4}=495$, and
+\[\frac{75}{495}=\frac5{33},\qquad m+n=\boxed{38}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Directions of chords on the clock</summary><div class="ct-text">
+<p>Put the clock face in the complex plane as the unit circle with mark $k$ at $\omega^k$, where $\omega=e^{i\pi/6}$ (marks taken modulo $12$). For marks $p\ne q$,
+\[\omega^q-\omega^p=\omega^{(p+q)/2}\bigl(\omega^{(q-p)/2}-\omega^{-(q-p)/2}\bigr)=\omega^{(p+q)/2}\cdot 2i\sin\tfrac{(q-p)\pi}{12},\]
+and the last factor is $i$ times a nonzero real number. So the chord joining marks $p$ and $q$ has direction angle $15(p+q)^\circ+90^\circ$ (modulo $180^\circ$). Two chords $\{p,q\}$ and $\{r,s\}$ are therefore perpendicular exactly when $15\bigl((p+q)-(r+s)\bigr)\equiv 90 \pmod{180}$, that is,
+\[(p+q)-(r+s)\equiv 6\pmod{12}.\]</p><p>Every $4$-set of marks gives one quadrilateral, whose diagonals are its unique pair of crossing chords. So we count unordered pairs of crossing perpendicular chords. Fix a chord with endpoints $a&lt;c$ (labels $0,\dots,11$, with $12$ written as $0$) and let $L=c-a$. A crossing chord has one endpoint $b=a+\beta$ with $1\le\beta\le L-1$ and the other endpoint $d$ outside the closed arc from $a$ to $c$. By the criterion, $d\equiv a+c+6-b=a+L+6-\beta\pmod{12}$, so $d-a\equiv L+6-\beta$. This lies strictly between $L$ and $12$ exactly when $\beta&lt;6$ and $\beta&gt;L-6$. So the number of perpendicular chords crossing it is the number of integers $\beta$ with $\max(1,L-5)\le\beta\le\min(5,L-1)$:
+\[L=2,3,\dots,10:\qquad 1,2,3,4,5,4,3,2,1 .\]
+There are $12-L$ chords with $c-a=L$, so the number of (chord, perpendicular crossing chord) pairs is
+\[10\cdot1+9\cdot2+8\cdot3+7\cdot4+6\cdot5+5\cdot4+4\cdot3+3\cdot2+2\cdot1=150 .\]
+Each good quadrilateral is counted twice (either diagonal can be the fixed chord), so there are $75$ of them, the probability is $75/495=5/33$, and $m+n=\boxed{38}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 5: Polynomial Structure and Algebraic Identities &middot; Factorization by Structure</div>
+<div class="ct-text"><p>Four positive real numbers are written, one at each vertex of a square. Their sum is $20$. For each side, multiply the numbers at its endpoints; the sum of these four products is $96$. One vertex number is increased by $1$. What is the greatest possible sum of the four side products afterward?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$108$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Factor the side sum</summary><div class="ct-text">
+<p>Let the numbers be $a,b,c,d$ in order around the square, so the side products are $ab,bc,cd,da$ and
+\[ab+bc+cd+da=(a+c)(b+d).\]
+Put $s=a+c$; then $b+d=20-s$ and $s(20-s)=96$, that is, $s^2-20s+96=(s-8)(s-12)=0$. So the two opposite pairs have sums $8$ and $12$ in some order.</p><p>Increasing one number by $1$ increases the sum of its opposite pair by $1$, and the new side sum is again (sum of one opposite pair)$\times$(sum of the other). If the increased number lies in the pair with sum $8$, we get $9\cdot12=108$; if it lies in the pair with sum $12$, we get $8\cdot13=104$. Both cases occur for positive numbers (for example $a=c=4$, $b=d=6$). The greatest possible value is $\boxed{108}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Watch what one number contributes</summary><div class="ct-text">
+<p>Again call the numbers $a,b,c,d$ around the square. The number $a$ appears in exactly two side products, $ab$ and $da$. If $a$ becomes $a+1$, these become $(a+1)b$ and $d(a+1)$, so the side sum grows by exactly $b+d$, the sum of the two neighbours of $a$. The new sum is $96+(b+d)$.</p><p>So we must find the largest possible value of the sum of two opposite numbers. With $p=b+d$ and $q=a+c$ we have $p+q=20$ and $pq=ab+bc+cd+da=96$, so $p$ and $q$ are the roots of $t^2-20t+96=0$, namely $8$ and $12$. The neighbours of the increased number can have sum $12$ (e.g. $a=c=4$, $b=d=6$, increase $a$), and never more. The greatest sum is $96+12=\boxed{108}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Number Theory &middot; LPS VI, Chapter 54: Prime Patterns and Number-Theoretic Search &middot; Prime Restrictions by Congruence</div>
+<div class="ct-text"><p>An integer $n&gt;1$ is called <em>good</em> if both $n^2+1$ and $(n+2)^2+1$ are prime. Find the sum of the distinct remainders modulo $10$ that a good integer can have.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$6$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Work modulo 2 and modulo 5</summary><div class="ct-text">
+<p>Let $n&gt;1$ be good.</p><p><strong>Parity.</strong> If $n$ were odd, $n^2+1$ would be an even number greater than $2$, not a prime. So $n$ is even.</p><p><strong>Modulo 5.</strong> Squares are $0,1,4\pmod 5$, and $k^2+1\equiv0\pmod5$ exactly when $k\equiv2$ or $3\pmod5$. A multiple of $5$ is prime only if it equals $5$.</p><ul class="ct-ul"><li><p>If $n\equiv2$ or $3\pmod5$, then $5\mid n^2+1$, so $n^2+1=5$ and $n=2$. Indeed $n=2$ is good: $5$ and $4^2+1=17$ are prime.</p></li><li><p>If $n\equiv0$ or $1\pmod 5$, then $n+2\equiv2$ or $3$, so $5\mid(n+2)^2+1$, which is larger than $5$. Not good.</p></li><li><p>Otherwise $n\equiv4\pmod5$.</p></li></ul><p>So a good $n\neq2$ is even and $\equiv4\pmod5$, i.e. $n\equiv4\pmod{10}$; and $n=4$ is good ($17$ and $37$ are prime). The possible remainders modulo $10$ are $2$ and $4$, with sum $\boxed{6}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 6</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 47: Probabilistic Method and Random Structure &middot; Expectation Arguments</div>
+<div class="ct-text"><p>The integers $1,2,\dots,12$ are arranged uniformly at random around a circle. For each of the twelve cyclic triples of consecutive entries, its median is recorded. The expected number of distinct recorded integers is $m/n$ in lowest terms, with $m$, $n$ positive integers. Find $m+n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$41$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; When is a number never a median?</summary><div class="ct-text">
+<p>Fix a number $x$ and write the circle around it as $\dots,p,q,x,r,s,\dots$ (the two entries on each side). The three triples containing $x$ are $(p,q,x)$, $(q,x,r)$ and $(x,r,s)$. Call an entry <em>low</em> if it is less than $x$ and <em>high</em> otherwise; $x$ is the median of a triple exactly when the other two entries of the triple are one low and one high.</p><p>Suppose $x$ is the median of none of its three triples. From $(q,x,r)$, $q$ and $r$ are of the same type, say both low. Then from $(p,q,x)$, $p$ must be low as well, and from $(x,r,s)$, $s$ must be low. So $x$ is not recorded exactly when $p,q,r,s$ are all low or all high. (Conversely, then $x$ is the median of no triple.)</p><p>The set $\{p,q,r,s\}$ is a uniformly random $4$-element subset of the other $11$ numbers, and $x-1$ of them are low, $12-x$ high. Hence
+\[\Pr(x\text{ not recorded})=\frac{\binom{x-1}4+\binom{12-x}4}{\binom{11}4}.\]
+By the hockey-stick identity $\sum_{x=1}^{12}\binom{x-1}{4}=\binom{12}{5}=792$, and the same for $\sum\binom{12-x}4$. By linearity of expectation the expected number of non-recorded integers is $\dfrac{2\cdot792}{330}=\dfrac{24}5$, so the expected number of distinct recorded integers is
+\[12-\frac{24}5=\frac{36}5,\qquad m+n=\boxed{41}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Five in a row</summary><div class="ct-text">
+<p>By Solution 1's first paragraph (the low/high argument), $x$ is not a recorded median exactly when $x$ is smaller than all four of $p,q,r,s$ or larger than all four, i.e. when $x$ is the minimum or the maximum of the five consecutive entries $p,q,x,r,s$ centred at it.</p><p>Now look at the five positions centred at a fixed position. Their contents are five distinct numbers in uniformly random order, so the middle one is the smallest of the five with probability $\frac15$ and the largest with probability $\frac15$. The centred block of five positions exists for each of the $12$ positions, so by linearity the expected number of non-recorded integers is $12\cdot\frac25=\frac{24}5$, and the expected number of recorded ones is $12-\frac{24}5=\frac{36}5$. Thus $m+n=\boxed{41}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p5">
+<h3>Problem 7</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 4: Divisibility and Prime Structure &middot; GCD and LCM Structure</div>
+<div class="ct-text"><p>For integers $n$ satisfying $1\le n\le2026$, find the maximum value of
+\[\gcd\bigl(n^2+2026,\ (n+1)^2+2026\bigr).\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$1621$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Euclidean algorithm</summary><div class="ct-text">
+<p>Let $d=\gcd\bigl(n^2+2026,(n+1)^2+2026\bigr)$. Then $d$ divides the difference $(n+1)^2-n^2=2n+1$. Since $d\mid 2n+1$ we have $2n\equiv-1\pmod d$, so
+\[0\equiv4(n^2+2026)=(2n)^2+8104\equiv1+8104=8105\pmod d .\]
+Hence $d\mid 8105=5\cdot1621$, where $1621$ is prime (it is not divisible by any prime up to $\sqrt{1621}&lt;41$). Also $d\le 2n+1\le4053&lt;8105$, so $d\in\{1,5,1621\}$.</p><p>The value $1621$ is reached: take $2n+1=1621$, i.e. $n=810$. Then $1621\mid2n+1$ and $4(n^2+2026)\equiv8105\equiv0\pmod{1621}$, so $1621\mid n^2+2026$ (as $\gcd(4,1621)=1$), and then $1621$ divides $(n+1)^2+2026=(n^2+2026)+(2n+1)$ too. The maximum is $\boxed{1621}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 8</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VI scale">H</span>Combinatorics &middot; LPS VI, Chapter 38: Probability and Expected Value &middot; Sample Space Modeling</div>
+<div class="ct-text"><p>Alice and Bob independently arrive at a meeting place, each at a uniformly random time between noon and 1:00 PM. For each integer $k\ge2$, a bell rings at time $t_k=1-1/k$ hours after noon. Each person waits until the second bell after their arrival, then leaves if the other person has not arrived. The probability that they meet is $m/n$ in lowest terms, with $m$, $n$ positive integers. Find $m+n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$3$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Count the misses</summary><div class="ct-text">
+<p>Put $t_1=0$; then $t_k=1-\frac1k$ for all $k\ge1$, and the intervals $I_k=[t_k,t_{k+1})$, $k\ge1$, cover $[0,1)$, with $|I_k|=\frac1k-\frac1{k+1}=\frac1{k(k+1)}$. A person arriving at a time in $I_k$ hears the bells $t_{k+1},t_{k+2}$ next and leaves at $t_{k+2}$.</p><p>The two people miss each other exactly when the later arrival comes after the earlier person has left. For the earlier time $x\in I_k$, the later time $y$ must lie in $(t_{k+2},1]$, an interval of length $1-t_{k+2}=\frac1{k+2}$, which does not depend on where in $I_k$ the time $x$ lies. Counting both orders of arrival,
+\[\Pr(\text{miss})=2\sum_{k\ge1}|I_k|\cdot\frac1{k+2}=2\sum_{k\ge1}\frac1{k(k+1)(k+2)} .\]
+Since $\frac{1}{k(k+1)(k+2)}=\frac12\Bigl(\frac1{k(k+1)}-\frac1{(k+1)(k+2)}\Bigr)$, the sum telescopes to $\frac12\cdot\frac1{1\cdot2}=\frac14$. So $\Pr(\text{miss})=\frac12$, $\Pr(\text{meet})=\frac12$, and $m+n=\boxed{3}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Integrate the waiting window</summary><div class="ct-text">
+<p>With the notation of Solution 1, a person arriving at a time $x\in I_k$ leaves at $L(x)=t_{k+2}$.</p><p>Let $x$ and $y$ be the two arrival times. They meet exactly when the later one arrives no later than the earlier one leaves. By symmetry the probability of meeting is $2\Pr(x&lt;y\le L(x))$ (ties have probability $0$), and for fixed $x\in I_k$ the probability that $x&lt;y\le L(x)$ is $t_{k+2}-x$. Therefore
+\[\Pr(\text{meet})=2\sum_{k\ge1}\int_{t_k}^{t_{k+1}}(t_{k+2}-x)\,dx=2\Bigl(\sum_{k\ge1}|I_k|\,t_{k+2}-\int_0^1x\,dx\Bigr).\]
+Here $|I_k|\,t_{k+2}=\frac1{k(k+1)}\cdot\frac{k+1}{k+2}=\frac1{k(k+2)}=\frac12\bigl(\frac1k-\frac1{k+2}\bigr)$, which telescopes to $\frac12\bigl(1+\frac12\bigr)=\frac34$. Hence
+\[\Pr(\text{meet})=2\Bigl(\frac34-\frac12\Bigr)=\frac12,\qquad m+n=1+2=\boxed{3}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p7">
+<h3>Problem 10</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 55: Three-Dimensional and Spatial Geometry &middot; Spatial Coordinate and Vector Methods</div>
+<div class="ct-text"><p>A cube of side length $24$ is centered at the origin $O$, with its faces parallel to the coordinate planes. A laser beam is emitted from $O$ toward the point $(3,6,12)$. The beam reflects off the interior faces of the cube until it first returns to $O$.</p><p>Let $A,B,C,D,E,F,G$ be the seven reflection points in chronological order. These seven points form the vertices of a convex polyhedron. Find the volume of this polyhedron.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$1440$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Unfold the cube, then slice</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:390px" src="/assets/contests/2026-27/duke-math-meet-7_s1.svg" alt="Figure for the solution"></div>
+<p>The cube is $[-12,12]^3$ and the beam travels in direction $(1,2,4)$.</p><p><strong>Unfolding.</strong> Instead of reflecting the beam, reflect the cube: the beam then travels along the straight line $t(1,2,4)$, $t&gt;0$, through a grid of copies of the cube, and it crosses a face whenever a coordinate passes an odd multiple of $12$. The copies of $O$ are the points whose coordinates are all multiples of $24$, and the line first reaches such a point when $t$, $2t$ and $4t$ are all multiples of $24$, i.e. at $t=24$, the point $(24,48,96)$. Before that, $x=t$ passes $12$ once (at $t=12$), $y=2t$ passes $12,36$ (at $t=6,18$) and $z=4t$ passes $12,36,60,84$ (at $t=3,9,15,21$). These seven times are different, so the beam makes exactly seven reflections, never at an edge or corner. Folding the points $t(1,2,4)$ at these times back into the cube (a coordinate $u$ beyond $12$ becomes $24-u$, one beyond $36$ becomes $u-48$, and so on) gives
+\[A(3,6,12),\ B(6,12,0),\ C(9,6,-12),\ D(12,0,0),\ E(9,-6,12),\ F(6,-12,0),\ G(3,-6,-12).\]
+The half-turn about the $x$-axis, $(x,y,z)\mapsto(x,-y,-z)$, swaps $A\leftrightarrow G$, $B\leftrightarrow F$, $C\leftrightarrow E$ and fixes $D$, so it maps the polyhedron to itself; in particular the parts with $z\ge0$ and $z\le0$ have equal volume.</p><p><strong>The upper half.</strong> Only $A,E$ lie above the plane $z=0$, only $C,G$ below it, and $B,D,F$ lie on it. The section of the convex hull by this plane is the convex hull of $B,D,F$ and of the points where the segments $AC,AG,EC,EG$ cross the plane, namely their midpoints $(6,6,0)$, $P(3,0,0)$, $(9,0,0)$, $(6,-6,0)$. In the $xy$-plane this hull is the quadrilateral $Q=PBDF$ with $P(3,0)$, $B(6,12)$, $D(12,0)$, $F(6,-12)$ (the points $(6,\pm6)$ and $(9,0)$ lie inside it). Its diagonals $PD$ (length $9$) and $BF$ (length $24$) are perpendicular, so its area is $\frac12\cdot9\cdot24=108$. The part of the polyhedron with $z\ge0$ is the convex hull of $Q$ and the segment $AE$ at height $12$, a prismatoid of height $12$. For a prismatoid, the volume is $\frac h6(S_0+4S_{1/2}+S_1)$, where $S_0,S_{1/2},S_1$ are the areas of the bottom, middle and top sections, and the middle section is the set of midpoints $\frac12(u+v)$ with $u\in Q$, $v\in AE$, a scaled copy (factor $\frac12$) of the Minkowski sum $Q+AE$.</p><p>The Minkowski sum of a convex polygon and a segment of length $\ell$ has area $\operatorname{area}(Q)+\ell w$, where $w$ is the width of $Q$ perpendicular to the segment. Here $AE$ is parallel to $(6,-12)$, so $\ell=6\sqrt5$; projecting the vertices of $Q$ onto the unit normal $(2,1)/\sqrt5$ gives $6,24,24,0$ (divided by $\sqrt5$), so $w=24/\sqrt5$ and $\ell w=144$. Hence $S_{1/2}=\frac14(108+144)=63$, and the upper half has volume
+\[\frac{12}6\bigl(108+4\cdot63+0\bigr)=720 .\]
+By the symmetry the whole polyhedron has volume $2\cdot720=\boxed{1440}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Pyramids from one vertex</summary><div class="ct-text">
+<p>Use the seven points found in Solution 1. The faces of their convex hull are the planes
+\[\begin{gathered}ABDE:\ 2x+y+z=24,\qquad CDFG:\ 2x-y-z=24,\qquad BCD:\ 2x+y=24,\qquad DEF:\ 2x-y=24,\\
+ABG:\ 8x-2y+z=24,\qquad AFG:\ 8x+2y-z=24,\qquad AEF:\ 2x+y-z=0,\qquad BCG:\ 2x-y+z=0;\end{gathered}\]
+for each plane one checks that the listed points lie on it and the other points lie on one side of it (for instance, for $2x+y+z=24$ the values at $C,F,G$ are $12,0,-12$, all below $24$). So the polyhedron has $8$ faces, $7$ vertices and $13$ edges ($7-13+8=2$).</p><p>Since the polyhedron is convex, it is the union of the pyramids with apex $D$ over the faces not containing $D$, namely the triangles $ABG$, $AFG$, $AEF$, $BCG$. With vectors from $D(12,0,0)$:
+\[\begin{gathered}\vec{DA}=(-9,6,12),\quad \vec{DB}=(-6,12,0),\quad \vec{DC}=(-3,6,-12),\\ \vec{DE}=(-3,-6,12),\quad \vec{DF}=(-6,-12,0),\quad \vec{DG}=(-9,-6,-12).\end{gathered}\]
+The volume of tetrahedron $DUVW$ is $\frac16\bigl|\det(\vec{DU},\vec{DV},\vec{DW})\bigr|$, and
+\[\det\begin{pmatrix}-9&amp;6&amp;12\\-6&amp;12&amp;0\\-9&amp;-6&amp;-12\end{pmatrix}=2592,\qquad \det\begin{pmatrix}-9&amp;6&amp;12\\-3&amp;-6&amp;12\\-6&amp;-12&amp;0\end{pmatrix}=-1728 .\]
+So $[DABG]=432$ and $[DAEF]=288$. The half-turn $(x,y,z)\mapsto(x,-y,-z)$ fixes $D$ and maps $DABG$ to $DGFA$ and $DAEF$ to $DGCB$, so $[DAFG]=432$ and $[DBCG]=288$. The volume is
+\[432+432+288+288=\boxed{1440}.\]</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="team">Team</h2>
+<section class="ct-problem" id="p8">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Algebra &middot; LPS VI, Chapter 33: Radicals and Irrational Expressions &middot; Bounding Irrational Values</div>
+<div class="ct-text"><p>Find
+\[\sum_{n=1}^{30}\left\lfloor\sqrt{(n^2+n+1)(n^2-n+1)}\right\rfloor,\]
+where $\lfloor x\rfloor$ is the greatest integer at most $x$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$9455$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Squeeze between consecutive squares</summary><div class="ct-text">
+<p>Multiply out:
+\[(n^2+n+1)(n^2-n+1)=(n^2+1)^2-n^2=n^4+n^2+1 .\]
+For $n\ge1$,
+\[(n^2)^2=n^4&lt;n^4+n^2+1&lt;n^4+2n^2+1=(n^2+1)^2,\]
+so $n^2&lt;\sqrt{n^4+n^2+1}&lt;n^2+1$ and the floor equals $n^2$. Therefore the sum is
+\[\sum_{n=1}^{30}n^2=\frac{30\cdot31\cdot61}{6}=\boxed{9455}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p9">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 43: Locus, Transformation, and Construction Geometry &middot; Transformation of Moving Points</div>
+<div class="ct-text"><p>Let $ABCD$ be a square of side length $8$. A rigid semicircular arc initially has diameter $AB$ and lies inside the square. It moves continuously, with one endpoint sliding along $AB$ from $A$ to $B$ and the other sliding along $BC$ from $B$ to $C$, while the arc keeps its shape and size.</p><p>The arc sweeps out a region. The curved outer boundary of this region from $A$ to $C$ has length $k\pi$, where $k$ is a positive integer. Find $k$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$4$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; The midpoint of the diameter</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:244px" src="/assets/contests/2026-27/duke-math-meet-9_s1.svg" alt="Figure for the solution"></div>
+<p>Let $P$ be the endpoint on $AB$ and $Q$ the endpoint on $BC$, and let $M$ be the midpoint of $PQ$, the centre of the arc. Since $\angle PBQ=90^\circ$, the point $B$ lies on the circle with diameter $PQ$ (Thales), so $BM=4$: the centre $M$ moves along the quarter circle of radius $4$ about $B$. Since $B$ lies on this circle, the arc is one of its two halves cut off by $PQ$. At the start it is the half inside the square. Just after the start the half containing $B$ lies outside the square, and $B$ can never become an interior point of the moving arc (it would have to pass an endpoint). So throughout, the arc is the half of the circle that does not contain $B$.</p><p><strong>Every point of the arc is within $8$ of $B$.</strong> Any point $X$ of the circle satisfies $BX\le BM+MX=4+4=8$, with equality only for the point $B'$ diametrically opposite $B$, i.e. $B'=2M-B$.</p><p><strong>The point $B'$ is on the arc.</strong> $B$ and $B'$ are opposite ends of a diameter of the circle and so is $PQ$; two diameters split the circle into arcs so that $B$ and $B'$ lie on opposite sides of $PQ$ (or on it, at the start and the end). Hence $B'$ lies on the half not containing $B$, which is the arc.</p><p>So the swept region lies in the quarter disc of radius $8$ about $B$, and as $M$ runs over its quarter circle from the midpoint of $AB$ to the midpoint of $BC$, the point $B'=2M-B$ runs over the whole quarter circle of radius $8$ from $A$ to $C$. This quarter circle is the curved outer boundary, of length $\frac14\cdot2\pi\cdot8=4\pi$. Thus $k=\boxed{4}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates</summary><div class="ct-text">
+<p>Put $B=(0,0)$, $A=(8,0)$, $C=(0,8)$. At a moment of the motion let $P=(8\cos\theta,0)$ and $Q=(0,8\sin\theta)$ with $0\le\theta\le90^\circ$ (this keeps $PQ=8$). The centre of the arc is $M=(4\cos\theta,4\sin\theta)$, and a point of the arc is $X=M+4(\cos\varphi,\sin\varphi)$, where $\varphi$ runs from $-\theta$ (at $P$) to $180^\circ-\theta$ (at $Q$), the half of the circle away from $B$. Then
+\[BX^2=|M|^2+16+2\cdot M\cdot(4\cos\varphi,4\sin\varphi)=32+32\cos(\varphi-\theta)\le64,\]
+with equality exactly for $\varphi=\theta$, which lies in $[-\theta,180^\circ-\theta]$. So $BX\le8$ always, and the farthest point of the arc at this moment is $X=(8\cos\theta,8\sin\theta)$. As $\theta$ goes from $0$ to $90^\circ$ these points fill the quarter circle of radius $8$ about $B$ from $A$ to $C$, which is therefore the outer boundary of the swept region. Its length is $\frac{2\pi\cdot8}{4}=4\pi$, so $k=\boxed{4}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p10">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Combinatorics &middot; LPS VII, Chapter 27: Bijections and Structural Equivalence &middot; Encoding and Representation</div>
+<div class="ct-text"><p>Twelve distinct fixed points on a circle are labeled $1,2,\dots,12$ in clockwise order. They are partitioned into six pairs, and each pair is joined by a straight segment. How many pairings make every segment intersect an odd number of the other segments in their interiors? If several segments cross a given segment at the same point, count each of those other segments separately.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$225$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Parity of the points on one side</summary><div class="ct-text">
+<p>Take a segment joining points $a&lt;b$. The other ten points split into the $b-a-1$ points strictly between $a$ and $b$ (on one side of the segment) and the rest. Another segment crosses $ab$ exactly when it joins a point on one side to a point on the other side; segments with both ends on the same side do not meet $ab$ at all. (Two chords of a circle with four distinct endpoints cross exactly when their endpoints alternate around the circle.)</p><p>Among the $b-a-1$ points between $a$ and $b$, those whose partners are also between $a$ and $b$ come in pairs. So the number of segments crossing $ab$ has the same parity as $b-a-1$. It is odd exactly when $b-a$ is even, i.e. when $a$ and $b$ have the same parity.</p><p>Hence a pairing is valid exactly when every pair consists of two odd labels or of two even labels: the six odd points are paired among themselves and the six even points among themselves. Six points can be paired in $5\cdot3\cdot1=15$ ways, so the number of pairings is $15\cdot15=\boxed{225}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p11">
+<h3>Problem 6</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 23: Recurrence and Combinatorial Construction &middot; State-Based Construction</div>
+<div class="ct-text"><p>Twelve distinct students board a bus to the Duke Math Meet, one at a time. They come from six schools, with two students per school. After each student boards, at most two schools may have exactly one student aboard. The number of valid boarding orders can be written as $n!\cdot2^a\cdot3^b$, where $n$ is a positive integer and $a$, $b$ are nonnegative integers. Choose $n$ as large as possible. Find $n+a+b$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$17$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Three choices between openings</summary><div class="ct-text">
+<p>Call a school <em>open</em> when exactly one of its students is aboard. When a student boards, either a new school opens or an open school closes; the rule says that at most two schools are open at any time.</p><p><strong>Separate the choices.</strong> A boarding order is determined by (i) which student of each school boards first ($2^6$ ways), (ii) the order in which the six schools open, i.e. which school is the $1$st, $2$nd, $\dots$, $6$th to open ($6!$ ways), and (iii) the <em>pattern</em>: the sequence of $12$ events, each &ldquo;open the next school&rdquo; or &ldquo;close the open school number $j$&rdquo;. Conversely these three data recover the boarding order. So the answer is $2^6\cdot6!\cdot(\text{number of valid patterns})$.</p><p><strong>Counting patterns.</strong> The first event opens a school, leaving exactly one school open. Suppose exactly one school is open and some schools have not yet opened. The next events are one of:</p><ul class="ct-ul"><li><p>close the open school, after which the next school must open (one way);</p></li><li><p>open a new school (now two are open), after which one of the two open schools must close, since a third may not open (two ways).</p></li></ul><p>In all three cases we return to exactly one open school, having opened one more school and closed one. So each of the schools $2,3,\dots,6$ adds a factor of $3$, and at the end the last open school closes. There are $3^5$ patterns, and
+\[N=2^6\cdot6!\cdot3^5=11\,197\,440=2^{10}\cdot3^7\cdot5 .\]</p><p><strong>Choosing $n$.</strong> Since $5\mid N$ but $N/n!$ must be of the form $2^a3^b$, we need $5\mid n!$, so $n\ge5$; and $7\nmid N$ forces $n\le6$. For $n=6$, $N/6!=2^6\cdot3^5$, so $a=6$, $b=5$, and $n+a+b=\boxed{17}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A recursion on the number of open schools</summary><div class="ct-text">
+<p>Let $f(z,o)$ be the number of ways to finish boarding when $z$ schools have nobody aboard and $o$ schools are open (exactly one student aboard), the rest being complete. The next student is either one of the $2z$ students of an empty school (allowed only if $o\le1$), or the missing student of one of the $o$ open schools. Hence
+\[f(z,o)=2z\,f(z-1,o+1)\,[o\le1]+o\,f(z,o-1),\qquad f(0,0)=1 .\]
+For $z=0$ we get $f(0,1)=1$, $f(0,2)=2$. Then for $z\ge1$:
+\[f(z,1)=2z\,f(z-1,2)+f(z,0),\qquad f(z,2)=2f(z,1),\qquad f(z,0)=2z\,f(z-1,1).\]
+Writing $u_z=f(z,1)$ and using $f(z-1,2)=2u_{z-1}$, $f(z,0)=2z\,u_{z-1}$, we get $u_z=4z\,u_{z-1}+2z\,u_{z-1}=6z\,u_{z-1}$, so $u_z=6^z z!$ (as $u_0=1$). The answer is
+\[N=f(6,0)=12\,u_5=12\cdot6^5\cdot5!=11\,197\,440=2^{10}\cdot3^7\cdot5 .\]
+As in Solution 1, $n$ must be $5$ or $6$ (because $5\mid N$, $7\nmid N$), the largest choice is $n=6$ with $N=6!\cdot2^6\cdot3^5$, and $n+a+b=6+6+5=\boxed{17}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p12">
+<h3>Problem 7</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 36: Coordinate Geometry and Analytic Representation &middot; Cartesian Coordinate Setup</div>
+<div class="ct-text"><p>Triangle $ABC$ has $AB=5$, $BC=4\sqrt2$ and $AC=7$, and orthocenter $H$. Extend $HC$ through $C$ to $D$ so that $CD=HC$. The line through $D$ parallel to $AC$ meets the circumcircle of $ABC$ at $W$, $X$, and the line through $D$ parallel to $BC$ meets it at $Y$, $Z$. Label each pair so that $H,W,X,Y,Z$ occur in that order around their convex hull. Find the area of pentagon $HWXYZ$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$17$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Coordinates in a convenient unit</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:363px" src="/assets/contests/2026-27/duke-math-meet-12_s1.svg" alt="Figure for the solution"></div>
+<p>Work in the unit $u=\frac{\sqrt2}{2}$, so lengths in this unit must be multiplied by $u$ and areas by $u^2=\frac12$. Put $B=(0,0)$, $C=(8,0)$ (so $BC=8u=4\sqrt2$) and $A=(1,7)$: then $AB=\sqrt{50}\,u=5$ and $AC=\sqrt{49+49}\,u=7$, as required.</p><p><strong>Orthocentre.</strong> The altitude from $A$ is the line $x=1$. The altitude from $B$ is perpendicular to $\vec{AC}=(7,-7)$, so it is the line $y=x$. Hence $H=(1,1)$, and $D=2C-H=(15,-1)$.</p><p><strong>Circumcircle.</strong> The perpendicular bisector of $BC$ is $x=4$; the centre $O=(4,k)$ satisfies $OB^2=OA^2$: $16+k^2=9+(7-k)^2$, so $k=3$ and $R^2=25$. The circle is $(x-4)^2+(y-3)^2=25$.</p><p><strong>The four points.</strong> The line through $D$ parallel to $AC$ (direction $(1,-1)$) is $x+y=14$; substituting $y=14-x$ gives $(x-4)^2+(11-x)^2=25$, i.e. $x^2-15x+56=0$, so $x=7$ or $8$: the points $(7,7)$ and $(8,6)$. The line through $D$ parallel to $BC$ is $y=-1$; then $(x-4)^2=9$, giving $(1,-1)$ and $(7,-1)$.</p><p>Going around the convex hull of these five points the order is $H(1,1)$, $W(7,7)$, $X(8,6)$, $Y(7,-1)$, $Z(1,-1)$ (see the figure). By the shoelace formula,
+\[\tfrac12\bigl|(1\cdot7-7\cdot1)+(7\cdot6-8\cdot7)+(8\cdot(-1)-7\cdot6)+(7\cdot(-1)-1\cdot(-1))+(1\cdot1-1\cdot(-1))\bigr|=\tfrac12|0-14-50-6+2|=34\]
+square units of $u^2$. So the area is $34\cdot\frac12=\boxed{17}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Reflections of the orthocentre and the power of D</summary><div class="ct-text">
+<p><strong>The triangle.</strong> By the law of cosines, $\cos C=\frac{32+49-25}{2\cdot4\sqrt2\cdot7}=\frac1{\sqrt2}$, $\cos B=\frac{32+25-49}{2\cdot4\sqrt2\cdot5}=\frac1{5\sqrt2}$, $\cos A=\frac{25+49-32}{70}=\frac35$. So $C=45^\circ$, all angles are acute and $H$ is inside the triangle. Its area is $\frac12\cdot4\sqrt2\cdot7\sin45^\circ=14$. Let $A_1,B_1$ be the feet of the altitudes from $A,B$; then $A_1C=AC\cos C=\frac7{\sqrt2}$ and $B_1C=BC\cos C=4$. In the right triangles $HA_1C$ and $HB_1C$ we have $\angle HCA_1=90^\circ-B$ and $\angle HCB_1=90^\circ-A$, so
+\[HA_1=A_1C\cot B=\frac{7}{\sqrt2}\cdot\frac17=\frac1{\sqrt2},\qquad HB_1=B_1C\cot A=4\cdot\frac34=3 .\]</p><p><strong>$Z$ and $W$ are reflections of $H$.</strong> The point reflection in $C$ sends $H$ to $D$ and sends each line through $C$ to itself, so $D$ is on the other side of line $BC$ from $H$, at the same distance. Hence the line through $D$ parallel to $BC$ is the mirror image of the line through $H$ parallel to $BC$ in $BC$, and it contains the reflection $H_a$ of $H$ in $BC$. It is well known that $H_a$ lies on the circumcircle ($\angle BH_aC=\angle BHC=180^\circ-A$). So $H_a$ is one of $Y,Z$; in the same way the reflection $H_b$ of $H$ in $AC$ is one of $W,X$. Write $Z=H_a$, $W=H_b$. Then $HZ\perp BC\parallel ZD$ and $HW\perp AC\parallel WD$, so $\angle HZD=\angle HWD=90^\circ$, and
+\[HZ=2HA_1=\sqrt2,\quad HW=2HB_1=6,\quad ZD=2A_1C=7\sqrt2,\quad WD=2B_1C=8,\]
+where $ZD$ and $WD$ are the projections of $HD$ onto $BC$ and $AC$, twice the projections of $HC$.</p><p><strong>Power of $D$.</strong> Line $DC$ passes through $H$ and meets the circle again at $H_c$, the reflection of $H$ in $AB$, beyond $H$. With $HC=2R\cos C=5$ (here $2R=\frac{BC}{\sin A}=5\sqrt2$) and $HH_c=2(h_c-HC)$, where $h_c=\frac{2\cdot14}{5}=\frac{28}5$ is the altitude from $C$, we get $HH_c=\frac65$ and
+\[\text{pow}(D)=DC\cdot DH_c=5\cdot\Bigl(10+\frac65\Bigr)=56 .\]
+Hence $DY=\frac{56}{DZ}=4\sqrt2&lt;DZ$ and $DX=\frac{56}{DW}=7&lt;DW$, so $Y$ lies between $D$ and $Z$, and $X$ between $D$ and $W$. The angle $\angle XDY$ between the two lines through $D$ equals $\angle ACB=45^\circ$.</p><p><strong>Area.</strong> The pentagon $HWXYZ$ is the quadrilateral $HWDZ$ with the triangle $DXY$ cut off (this also shows the vertex order). Therefore
+\[[HWXYZ]=\tfrac12\cdot HW\cdot WD+\tfrac12\cdot HZ\cdot ZD-\tfrac12\cdot DX\cdot DY\sin45^\circ=24+7-14=\boxed{17}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p13">
+<h3>Problem 9</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Number Theory &middot; LPS VII, Chapter 21: Arithmetic Functions and Multiplicative Structure &middot; Divisor and Sum Functions</div>
+<div class="ct-text"><p>There are $100$ people labeled $1,2,\dots,100$ and $5000$ initially empty bowls labeled $1,2,\dots,5000$. First, the odd-numbered people take turns in increasing numerical order, each placing one ball into every bowl whose label is a multiple of that person's number. Next, the even-numbered people take turns in increasing numerical order, each removing one ball from every remaining bowl whose label is a multiple of that person's number. If a person attempts to remove a ball from an empty bowl, that bowl is immediately discarded. How many bowls are discarded?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$1240$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Compare odd and even divisors up to 100</summary><div class="ct-text">
+<p>Bowl $m$ receives one ball from each odd person $d\le100$ with $d\mid m$, and later one removal is attempted by each even person $e\le100$ with $e\mid m$. Removals only decrease the count, so bowl $m$ is discarded exactly when the number $E(m)$ of even divisors of $m$ that are at most $100$ exceeds the number $O(m)$ of odd divisors that are at most $100$.</p><p>Write $m=2^kq$ with $q$ odd, and let $N(x)$ be the number of (odd) divisors of $q$ that are at most $x$. The odd divisors of $m$ are the divisors of $q$, and the even ones are $2^jd$ with $1\le j\le k$, $d\mid q$. Hence
+\[O(m)=N(100),\qquad E(m)=N(50)+N(25)+N(12.5)+\dots\ (k\text{ terms}).\]
+If $k\le1$ then $E(m)\le N(50)\le O(m)$: never discarded. For $k\ge2$, since $N(100)=N(50)+\#\{d\mid q:\,50&lt;d\le100\}$, the bowl is discarded exactly when
+\[N(25)+N(12.5)+\dots&gt;\#\{d\mid q:\ 50&lt;d\le100\}. \tag{$*$}\]
+The key tool: if $d\mid q$ and $d&gt;50$, then its cofactor $q/d$ is a divisor of $q$ smaller than $q/50=m/(50\cdot2^k)\le 100/2^k$, and $d\mapsto q/d$ is injective.</p><p><strong>$k\ge3$.</strong> The cofactors are divisors less than $100/2^k\le12.5$, so the right side of $(*)$ is at most $N(100/2^k)$, which is one of the terms on the left; the left side also contains $N(25)\ge1$ (the divisor $1$), and when $k=3$ these are the two terms $N(25)$ and $N(12.5)$. So the left side is larger, and <em>every</em> such bowl is discarded. The numbers $m\le5000$ with exactly $k$ factors of $2$ correspond to the odd $q\le5000/2^k$; there are $313,156,78,39,20,10,5,2,1,1$ of them for $k=3,\dots,12$, in total $625$.</p><p><strong>$k=2$.</strong> Now $q\le1250$ and $(*)$ reads $N(25)&gt;\#\{d\mid q:50&lt;d\le100\}$. The cofactors are divisors less than $25$, so the right side is at most $N(25)$, with equality exactly when every divisor $e\le25$ of $q$ has $q/e\in(50,100]$. For $e=1$ this says $50&lt;q\le100$; then no divisor $e$ with $3\le e\le25$ is possible (it would need $q&gt;50e\ge150$), so $q$ has no prime factor below $26$. As $q\le100&lt;29^2$, $q$ must then be a prime between $50$ and $100$: one of the $10$ primes $53,59,61,67,71,73,79,83,89,97$. Conversely for these $q$ equality holds and the bowl survives. So of the $625$ bowls with $k=2$, exactly $615$ are discarded.</p><p>The number of discarded bowls is $625+615=\boxed{1240}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p14">
+<h3>Problem 10</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 52: Advanced Combinatorial Structure and Hybrid Methods &middot; Combinatorics with Algebraic Interaction</div>
+<div class="ct-text"><p>Ten copies of $2$ are written on a board. On each move, two entries $a$, $b$ are erased and one new entry is written. On exactly two of the nine moves, the new entry is $ab+1$; on the other seven moves, it is $ab$. How many distinct final values are possible?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$49$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Two shapes of a merging tree, read in binary</summary><div class="ct-text">
+<p>Every entry on the board is built from some of the original $2$'s; follow the history of the process as a tree whose leaves are the ten $2$'s and whose nine internal nodes are the moves. Call the two moves that write $ab+1$ the <em>special</em> moves. An entry built from $p$ twos by ordinary moves only equals $2^p$.</p><p><strong>Case 1: neither special move is an ancestor of the other.</strong> The first special move combines a group of $p\ge2$ twos (all other moves inside it are ordinary) into $2^p+1$; the second combines a disjoint group of $q\ge2$ twos into $2^q+1$; every other move is a product. So the final value is
+\[(2^p+1)(2^q+1)\,2^{10-p-q}=2^{10}+2^{10-p}+2^{10-q}+2^{10-p-q},\qquad p,q\ge2,\ p+q\le10,\]
+and every such pair $p\le q$ occurs (form the two groups, then multiply everything).</p><p><strong>Case 2: one special move is an ancestor of the other.</strong> The inner special move produces $2^p+1$ from $p\ge2$ twos; up to the outer special move this is multiplied by $2^r$, where $r\ge1$ counts the other twos below the outer move (the outer move combines two entries, one of them not containing the inner group); the outer move then adds $1$, and the result is multiplied by the remaining $2^s$. The final value is
+\[\bigl((2^p+1)2^r+1\bigr)2^s=2^{10}+2^{r+s}+2^s,\qquad p\ge2,\ r\ge1,\ s\ge0,\ p+r+s=10,\]
+again with every such triple occurring.</p><p><strong>Counting distinct values.</strong> In Case 2, put $i=r+s$ and $j=s$: the values are $2^{10}+2^i+2^j$ for all $0\le j&lt;i\le8$, which are $\binom92=36$ different numbers (different binary expansions). In Case 1 with $p&lt;q$, the exponents $10&gt;10-p&gt;10-q&gt;10-p-q\ge0$ are distinct, so the value has exactly four $1$'s in binary; these are new and distinct, one for each pair $2\le p&lt;q$ with $p+q\le10$: $6+4+2=12$ values. In Case 1 with $p=q$, the value is $2^{10}+2^{11-p}+2^{10-2p}$ for $p=2,3,4,5$, i.e. $1600,1296,1156,1089$; the last three are $2^{10}+2^i+2^j$ with $i\le8$, already counted in Case 2, while $1600=2^{10}+2^9+2^6$ is new.</p><p>The number of distinct final values is $36+12+1=\boxed{49}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="relay">Relay</h2>
+<section class="ct-problem" id="p15">
+<h3>Problem 1.1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 17: Sequences, Recurrences, and Discrete Dynamics &middot; Invariant and Monotone Sequence Behavior</div>
+<div class="ct-text"><p>A calculator initially displays a positive real number. Each button press either replaces the displayed number $x$ by $2x-3$ or replaces it by $x^2-6$. After $2026$ button presses, the display returns to its initial value. If every displayed number was positive, what was the initial value?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$3$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Both buttons push away from 3</summary><div class="ct-text">
+<p>Let $f(x)=2x-3$ and $g(x)=x^2-6$. Both fix the number $3$: $f(3)=3$ and $g(3)=3$. Measure everything from $3$:
+\[f(x)-3=2(x-3),\qquad g(x)-3=x^2-9=(x+3)(x-3).\]
+For a positive displayed number $x\ne3$ we have $x+3&gt;3$, so in both cases
+\[|f(x)-3|&gt;|x-3|,\qquad |g(x)-3|&gt;|x-3| .\]
+Hence, as long as all displayed numbers are positive, the distance from $3$ strictly increases with every press unless it is $0$. If the initial value were $x_0\ne3$, then after $2026$ presses the distance from $3$ would be strictly larger than $|x_0-3|$, so the display could not show $x_0$ again. Therefore the initial value must be $3$, and indeed $3$ stays $3$ (and positive) under any presses. The answer is $\boxed{3}$.</p>
+</div></details>
+</section>
+<h2 class="ct-group" id="guts">Guts</h2>
+<section class="ct-problem" id="p16">
+<h3>Problem 2.1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Number Theory &middot; LPS VI, Chapter 39: Perfect Powers and Prime Exponents &middot; Difference of Powers in Number Theory</div>
+<div class="ct-text"><p>Find the sum of all positive integers $n$ such that $n^2+102n+2026$ is a perfect square.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$246$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Difference of squares</summary><div class="ct-text">
+<p>Complete the square: $n^2+102n+2026=(n+51)^2-575$. If this equals $m^2$ with $m\ge0$, then
+\[(n+51-m)(n+51+m)=575=5^2\cdot23 .\]
+Both factors are positive (their product and the second factor are positive), they have the same parity (their sum $2(n+51)$ is even), and the first is the smaller. The factorizations of $575$ into two factors $u\le v$ are $1\cdot575$, $5\cdot115$, $23\cdot25$, all with odd factors. Then $n+51=\frac{u+v}2=288,\,60,\,24$, so $n=237,\,9,\,-27$. The positive ones are $9$ and $237$ (check: $9^2+918+2026=3025=55^2$ and $237^2+102\cdot237+2026=82369=287^2$). Their sum is $\boxed{246}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Trapped between consecutive squares</summary><div class="ct-text">
+<p>Write $N=n^2+102n+2026=(n+51)^2-575&lt;(n+51)^2$. So if $N$ is a square, $N=(n+51-t)^2$ for some integer $t\ge1$ (with $n+51-t\ge0$). Expanding,
+\[(n+51)^2-575=(n+51)^2-2t(n+51)+t^2\iff 2t(n+51)=575+t^2\iff n+51=\frac{575+t^2}{2t}.\]
+For this to be an integer, $t$ must divide $575$ and $575/t+t$ must be even. Also $n+51-t\ge0$ gives $t^2\le575$, so $t\in\{1,5,23\}$ (the divisors of $575$ below $24$). These give $n+51=288,60,24$, i.e. $n=237,9,-27$. (For large $n$ this is the familiar squeeze: once $n&gt;237$ we have $(n+50)^2&lt;N&lt;(n+51)^2$.) The positive solutions are $9$ and $237$, with sum $\boxed{246}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p17">
+<h3>Problem 2.2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 49: Combinatorial Number Theory and Structure &middot; Counting Integer Configurations</div>
+<div class="ct-text"><p>How many integers from $1$ to $2026$, inclusive, can be expressed as
+\[2\lfloor3x\rfloor+\lfloor4x\rfloor\]
+for some positive real number $x$? Here $\lfloor t\rfloor$ denotes the greatest integer at most $t$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$1216$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; One period of the function</summary><div class="ct-text">
+<p>Let $f(x)=2\lfloor3x\rfloor+\lfloor4x\rfloor$. Replacing $x$ by $x+1$ adds $2\cdot3+4=10$, so $f(k+y)=10k+f(y)$ for integers $k\ge0$ and $0\le y&lt;1$. On $[0,1)$ the floors change only at multiples of $\frac13$ and $\frac14$:
+\[\begin{array}{c|cccccc} y\in &amp; [0,\frac14) &amp; [\frac14,\frac13) &amp; [\frac13,\frac12) &amp; [\frac12,\frac23) &amp; [\frac23,\frac34) &amp; [\frac34,1)\\ \hline \lfloor3y\rfloor &amp; 0&amp;0&amp;1&amp;1&amp;2&amp;2\\ \lfloor4y\rfloor &amp; 0&amp;1&amp;1&amp;2&amp;2&amp;3\\ f(y)&amp;0&amp;1&amp;3&amp;4&amp;6&amp;7\end{array}\]
+So the values of $f$ on positive reals are exactly the nonnegative integers whose last digit is $0,1,3,4,6$ or $7$.</p><p>The blocks $\{10k,\dots,10k+9\}$ for $k=0,1,\dots,201$ cover $0,\dots,2019$ and contain $6$ admissible numbers each, $1212$ in all; removing $0$ leaves $1211$ admissible numbers in $1,\dots,2019$. Among $2020,\dots,2026$ the admissible numbers are $2020,2021,2023,2024,2026$, five more. The total is $1211+5=\boxed{1216}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Count the skipped integers</summary><div class="ct-text">
+<p>The function $f(x)=2\lfloor3x\rfloor+\lfloor4x\rfloor$ is nondecreasing, starts at $f(x)=0$ for small $x&gt;0$, is unbounded, and changes only by jumps. An integer is missed exactly when some jump passes over it. In $(0,1]$ the jumps are: at $x=\frac14$ by $1$, at $\frac13$ by $2$ (skipping $2$), at $\frac12$ by $1$, at $\frac23$ by $2$ (skipping $5$), at $\frac34$ by $1$, and at $x=1$, where both floors jump, by $2+1=3$ (skipping $8$ and $9$). Since $f(x+1)=f(x)+10$, this repeats in every unit interval. So the missed positive integers are exactly those with last digit $2,5,8,9$.</p><p>In $1,\dots,2020$ there are $202\cdot4=808$ of them, and in $2021,\dots,2026$ there are two more ($2022$ and $2025$). So $810$ integers are missed and $2026-810=\boxed{1216}$ are attained.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p18">
+<h3>Problem 2.3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Combinatorics &middot; LPS VI, Chapter 38: Probability and Expected Value &middot; Expected Value and Fairness</div>
+<div class="ct-text"><p>Thomas, Nikhil, Ben and David sit around a circle in that order. Nikhil starts with a ball worth $70$ dollars. Whenever a person other than David holds the ball, they independently choose either neighbor with equal probability and pass the ball to that neighbor. Every pass halves the ball's value before the new holder receives it. When David first receives the ball, the game ends and he cashes its value. What is his expected payout, in dollars?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$10$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Expected values from each seat</summary><div class="ct-text">
+<p>For a person $X$, let $e_X$ be David's expected payout when $X$ holds a ball of value $1$ (by linearity, a ball of value $v$ gives $v\,e_X$). Around the circle Nikhil's neighbours are Thomas and Ben, and David's neighbours are Ben and Thomas. Each pass halves the value, so
+\[e_N=\tfrac12\cdot\tfrac12e_T+\tfrac12\cdot\tfrac12e_B,\qquad e_T=\tfrac12\cdot\tfrac12e_N+\tfrac12\cdot\tfrac12\cdot1,\qquad e_B=\tfrac12\cdot\tfrac12e_N+\tfrac12\cdot\tfrac12\cdot1 .\]
+Thus $e_T=e_B=\frac{e_N+1}4$ and $e_N=\frac{e_T+e_B}4=\frac{e_N+1}8$, giving $e_N=\frac17$. (All these expectations are finite, since the value is at most $70$.) David's expected payout is $70\cdot\frac17=\boxed{10}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The ball returns in pairs of passes</summary><div class="ct-text">
+<p>The first pass from Nikhil goes to Thomas or Ben. From either of them, the next pass goes to David (probability $\frac12$) or back to Nikhil (probability $\frac12$). So the game proceeds in rounds of two passes, each round ending at David with probability $\frac12$, independently; the game ends after exactly $j$ rounds ($2j$ passes) with probability $\frac1{2^j}$, and then David receives $70/4^j$. Hence
+\[\mathbb E[\text{payout}]=\sum_{j\ge1}\frac1{2^j}\cdot\frac{70}{4^j}=70\sum_{j\ge1}\frac1{8^j}=70\cdot\frac{1/8}{1-1/8}=\boxed{10}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p19">
+<h3>Problem 3.1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Number Theory &middot; LPS VII, Chapter 8: Modular Arithmetic and Congruence Methods &middot; Residue Classes and Case Analysis</div>
+<div class="ct-text"><p>How many integers $n$ with $1\le n\le1001$ have the property that $n$, $n+1$, $n+2$, $n+3$ are all relatively prime to $1001$?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$189$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Chinese remainder theorem</summary><div class="ct-text">
+<p>Here $1001=7\cdot11\cdot13$, and $1,\dots,1001$ is a complete set of residues modulo $1001$. A number is coprime to $1001$ exactly when it is divisible by none of $7,11,13$. So we need $n\not\equiv0,-1,-2,-3$ modulo each of $7$, $11$ and $13$, which leaves $7-4=3$ allowed residues modulo $7$, $11-4=7$ modulo $11$ and $13-4=9$ modulo $13$. By the Chinese remainder theorem each choice of the three residues corresponds to exactly one $n$ modulo $1001$, so the count is $3\cdot7\cdot9=\boxed{189}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Inclusion-exclusion</summary><div class="ct-text">
+<p>For a prime $p\in\{7,11,13\}$ let $S_p$ be the set of $n\in\{1,\dots,1001\}$ for which one of $n,n+1,n+2,n+3$ is divisible by $p$, i.e. $n\equiv0,-1,-2,-3\pmod p$. Since $p\mid1001$, exactly $4\cdot\frac{1001}p$ numbers $n$ in the range lie in $S_p$; a number lies in $S_p\cap S_q$ for $4\cdot4$ residues modulo $pq$, i.e. for $16\cdot\frac{1001}{pq}$ numbers; and $|S_7\cap S_{11}\cap S_{13}|=64$. By inclusion-exclusion the count of good $n$ is
+\[1001-4(143+91+77)+16(13+11+7)-64=1001-1244+496-64=\boxed{189}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p20">
+<h3>Problem 3.3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Combinatorics &middot; LPS VII, Chapter 14: Inclusion-Exclusion and Overcounting Control &middot; Higher-Order Inclusion-Exclusion</div>
+<div class="ct-text"><p>How many distinct linear arrangements of the multiset $\{1,1,2,2,3,3,4,4\}$ have no two equal entries adjacent?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$864$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Inclusion-exclusion over glued pairs</summary><div class="ct-text">
+<p>For a set $K$ of $k$ of the four values, count the arrangements in which both copies of each value in $K$ are adjacent: glue each such pair into one block, leaving $8-k$ objects, of which $4-k$ values still appear twice. There are $\frac{(8-k)!}{2^{4-k}}$ such arrangements. By inclusion-exclusion the number with no equal neighbours is
+\[\sum_{k=0}^4(-1)^k\binom4k\frac{(8-k)!}{2^{4-k}}=2520-4\cdot630+6\cdot180-4\cdot60+24=2520-2520+1080-240+24=\boxed{864}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Insert the two 4s</summary><div class="ct-text">
+<p>First count arrangements of $\{1,1,2,2,3,3\}$ by their number $j$ of adjacent equal pairs. There are $\frac{6!}{8}=90$ arrangements. Gluing pairs as in Solution 1 gives $S_1=3\cdot\frac{5!}{4}=90$, $S_2=3\cdot\frac{4!}2=36$, $S_3=3!=6$ (sums over sets of $1,2,3$ glued values). The numbers with exactly $j$ adjacent pairs are
+\[a_3=S_3=6,\quad a_2=S_2-3S_3=18,\quad a_1=S_1-2S_2+3S_3=36,\quad a_0=90-36-18-6=30 .\]
+Now insert the two $4$s into the $7$ gaps (ends included) of such an arrangement. They must go into different gaps (else they are adjacent), and every adjacent equal pair must be split by a $4$. So an arrangement with $j$ bad pairs allows $\binom72=21$ choices if $j=0$, $6$ choices if $j=1$ (the bad gap and one other), $1$ choice if $j=2$, and none if $j=3$. Each final arrangement arises exactly once (remove its $4$s). The total is
+\[30\cdot21+36\cdot6+18\cdot1=630+216+18=\boxed{864}.\]</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p21">
+<h3>Problem 4.2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 31: Extremal Principle and Bounding Arguments &middot; Bounding and Limiting Arguments</div>
+<div class="ct-text"><p>A $10\times10$ grid initially has no colored squares. In one move, one may either color a single square, or choose one of the following symmetries of the grid: rotation about its center by $90^\circ$, $180^\circ$ or $270^\circ$, or reflection across its horizontal or vertical axis through the center. All images of currently colored squares under the chosen symmetry are then colored simultaneously; previously colored squares remain colored. What is the minimum number of moves required to color the entire grid?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$18$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Orbits and doubling</summary><div class="ct-text">
+<p><strong>Orbits.</strong> Let $G$ be the group generated by the five allowed symmetries. The rotation $\rho$ by $90^\circ$ and the reflection $h$ in the horizontal axis generate all $8$ symmetries of the square, so $G$ is the full symmetry group of the grid (including the diagonal reflections, although these are not allowed moves). Every move maps squares inside their $G$-orbits. A square on one of the two diagonals has an orbit of $4$ squares (its images under the four rotations); the diagonals contain $20$ squares, giving $5$ such orbits. Every other square has an orbit of $8$; these $80$ squares form $10$ orbits. So there are $15$ orbits.</p><p><strong>Lower bound.</strong> Suppose a sequence of moves colours the whole grid, with $c$ colouring moves and $s$ symmetry moves. Each orbit must contain at least one square coloured by a colouring move, since symmetry moves never colour a square outside the orbits of already coloured squares; so $c\ge15$. A symmetry move replaces the coloured set $S$ by $S\cup g(S)$; hence the set of squares that &ldquo;descend&rdquo; from one coloured square at most doubles at each symmetry move, and a square coloured before at most $s$ symmetry moves has at most $2^s$ descendants. If $s\le2$, each of the $10$ orbits of size $8$ needs at least $2$ colouring moves, so $c+s\ge2\cdot10+5=25$. If $s\ge3$, then $c+s\ge15+3=18$. In all cases at least $18$ moves are needed.</p><p><strong>Construction with 18 moves.</strong> Colour one square in each of the $15$ orbits, then apply $h$, then the reflection $v$ in the vertical axis, then $\rho$. After these three moves each originally coloured square $x$ has produced the images $g(x)$ for
+\[g\in\{e,\rho\}\{e,v\}\{e,h\}=\{e,\ h,\ v,\ vh,\ \rho,\ \rho h,\ \rho v,\ \rho vh\}\]
+(a product $\rho vh$ means: first $h$, then $v$, then $\rho$). Here $vh$ is the half-turn, $\rho vh$ is the rotation by $270^\circ$, and $\rho h$, $\rho v$ are the two diagonal reflections; so these are eight distinct symmetries, i.e. all of $G$. So each orbit is completely coloured, and the whole grid is coloured after $15+3=18$ moves. The minimum is $\boxed{18}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p22">
+<h3>Problem 4.3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 2: Fundamental Counting and Structured Enumeration &middot; Constraint-Based Enumeration</div>
+<div class="ct-text"><p>Cards numbered $1$ through $8$ are placed uniformly at random in positions $1$ through $8$. Round A pairs positions $(1,2)$, $(3,4)$, $(5,6)$, $(7,8)$; round B pairs positions $(2,3)$, $(4,5)$, $(6,7)$, $(8,1)$; round C pairs positions $(1,4)$, $(3,6)$, $(5,8)$, $(7,2)$. Each round retains the larger-numbered card from each pair. All cards are restored to their original positions before the next round. The probability that all three rounds retain the same set of four cards is $m/n$ in lowest terms, with $m$, $n$ positive integers. Find $m+n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$29$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; The kept cards form one colour class of a cube</summary><div class="ct-text">
+<p>Join two positions when some round pairs them. Each round pairs an odd position with an even one, and the $12$ pairs form a graph in which odd position $1$ is joined to $2,8,4$; $3$ to $4,2,6$; $5$ to $6,4,8$; $7$ to $8,6,2$. So each odd position is joined to every even position except one partner: $1$&ndash;$6$, $3$&ndash;$8$, $5$&ndash;$2$, $7$&ndash;$4$ are the non-adjacent pairs. (This graph is the cube graph; in particular it is connected.)</p><p>Suppose all three rounds keep the same set $K$ of four cards. Each pair of each round contains exactly one card of $K$. So adjacent positions never both hold cards of $K$ and never both hold cards outside $K$; along the connected graph the positions holding $K$ alternate, hence they are all the odd positions or all the even positions. Say $K$ is at the odd positions (the even case is symmetric). Then on every edge the odd card must be the larger: every odd card is larger than every even card except possibly its non-adjacent partner.</p><p><strong>At most one exception.</strong> Suppose two partner pairs $(o_1,e_1)$, $(o_2,e_2)$ both had the even card larger: $e_1&gt;o_1$ and $e_2&gt;o_2$. Since $o_1,e_2$ and $o_2,e_1$ are adjacent, $o_1&gt;e_2$ and $o_2&gt;e_1$, giving $o_1&gt;e_2&gt;o_2&gt;e_1&gt;o_1$, a contradiction.</p><ul class="ct-ul"><li><p>No exception: the odd positions hold $5,6,7,8$ and the even positions $1,2,3,4$, in any order: $4!\cdot4!=576$ arrangements.</p></li><li><p>One exception, in partner pair $(o,e)$: $o$ must exceed the three other even cards and $e$ must be below the three other odd cards, while $e&gt;o$. So the other evens hold $1,2,3$, then $o=4$, $e=5$, and the other odds hold $6,7,8$: $4\cdot3!\cdot3!=144$ arrangements ($4$ choices of the partner pair).</p></li></ul><p>This gives $720$ arrangements for $K$ at odd positions and $720$ more for even positions, $1440$ in all. The probability is $\frac{1440}{8!}=\frac1{28}$, and $m+n=\boxed{29}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p23">
+<h3>Problem 5.1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 52: Advanced Combinatorial Structure and Hybrid Methods &middot; Combinatorics with Geometric Insight</div>
+<div class="ct-text"><p>Eric and Tony are competing for tofu. Eric chooses three distinct points uniformly at random from the $27\times27$ lattice-point array $\{(x,y):x,y\in\{0,1,\dots,26\}\}$ and forms the triangle with those vertices. The triangle may have area zero. Tony gets the tofu if twice the triangle's area is divisible by $3$. The probability that Tony gets the tofu is $m/n$ in lowest terms, with $m$, $n$ positive integers. Find $m+n$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$92948$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Reduce modulo 3</summary><div class="ct-text">
+<p>Twice the area of the triangle $PQR$ is $|\det(Q-P,\,R-P)|$, an integer whose residue modulo $3$ depends only on the residues of the coordinates modulo $3$. Since $27=3\cdot9$, each of the $9$ residue classes $(x\bmod3,\,y\bmod3)$ contains exactly $81$ of the $729$ points. Think of the classes as the $9$ points of the plane over $\mathbb F_3=\{0,1,2\}$, in which each line has $3$ points and there are $12$ lines.</p><p>The determinant is $0$ modulo $3$ exactly when the three classes are <em>collinear</em> in this plane, which includes the case of two equal classes. So Tony loses exactly when the three points lie in three different classes that are not collinear. The number of such class triples is $\binom93-12=72$, and each gives $81^3$ triples of points. Therefore
+\[\Pr(\text{Tony loses})=\frac{72\cdot81^3}{\binom{729}3}=\frac{72\cdot 3^{12}\cdot6}{3^6\cdot728\cdot727}=\frac{314928}{529256}=\frac{39366}{66157},\]
+so $\Pr(\text{Tony wins})=\frac{26791}{66157}$. This fraction is in lowest terms ($66157=7\cdot13\cdot727$ and $26791$ is divisible by none of these), so $m+n=26791+66157=\boxed{92948}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Choose the points one at a time</summary><div class="ct-text">
+<p>Pick the three points one after another (without replacement); this gives a uniformly random set of three distinct points. As in Solution 1, only the residue classes modulo $3$ matter, each class contains $81$ points, and Tony loses exactly when the classes are distinct and not collinear in the $3\times3$ plane over $\mathbb F_3$.</p><p>The first point is arbitrary. The second must be in a different class: $729-81=648$ of the remaining $728$ points. The two classes determine a line of the $\mathbb F_3$-plane, which has $3$ classes; the third point must avoid all three, leaving $6\cdot81=486$ of the remaining $727$ points. Hence
+\[\Pr(\text{Tony loses})=\frac{648}{728}\cdot\frac{486}{727}=\frac{81}{91}\cdot\frac{486}{727}=\frac{39366}{66157},\]
+and $\Pr(\text{Tony wins})=1-\frac{39366}{66157}=\frac{26791}{66157}$, so $m+n=\boxed{92948}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p24">
+<h3>Problem 5.3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 39: Graph Theory and Structural Combinatorics &middot; Basic Graph Properties</div>
+<div class="ct-text"><p>Ten identical counters occupy distinct squares of a $6\times6$ board. Each counter shares a row or column with exactly three other counters. How many placements are possible? Rotations and reflections count separately.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$1800$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Blocks of rows and columns</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/duke-math-meet-24_s1.svg" alt="Figure for the solution"></div>
+<p>Let $r_i$ be the number of counters in row $i$ and $c_j$ the number in column $j$. A counter at $(i,j)$ shares its row with $r_i-1$ others and its column with $c_j-1$ others, so the condition is
+\[r_i+c_j=5\qquad\text{for every occupied square }(i,j).\]
+<strong>Blocks.</strong> Group the nonempty rows by their count $r$. The counters of a row with count $r$ lie in columns with count $5-r$, and every counter in such a column lies in a row with count $r$. So for each value $r$ the rows with count $r$ and the columns with count $5-r$ form a block containing all of their counters, with $a$ rows and $b$ columns, where $ar=b(5-r)$ is the number of counters in the block, and blocks for different $r$ use different rows and columns. Since $1\le r\le4$:</p><ul class="ct-ul"><li><p>$r=1$ or $r=4$: $a=4b$ or $b=4a$, so the block has a multiple of $4$ counters;</p></li><li><p>$r=2$ or $r=3$: $2a=3b$ or $3a=2b$, so the block has a multiple of $6$ counters.</p></li></ul><p>As $10$ is neither a multiple of $4$ nor of $6$, and $10=4+6$ is the only way to write it as a sum of such numbers, there are exactly two blocks, one with $4$ counters and one with $6$. A $4$-counter block is a full $4\times1$ column segment ($r=1$) or a full $1\times4$ row segment ($r=4$); a $6$-counter block is a full $3\times2$ rectangle ($r=2$) or a full $2\times3$ rectangle ($r=3$) (rows and columns taken anywhere, not necessarily adjacent).</p><p><strong>Counting.</strong> The two blocks use disjoint rows and disjoint columns, and the board has $6$ of each.</p><ul class="ct-ul"><li><p>$4\times1$ with $3\times2$: needs $7$ rows, impossible. $1\times4$ with $2\times3$: needs $7$ columns, impossible.</p></li><li><p>$4\times1$ with $2\times3$: choose the $4$ rows of the first block ($\binom64=15$; the other $2$ rows go to the second), its column ($6$) and $3$ of the remaining $5$ columns ($\binom53=10$): $900$ placements. (The figure shows one of them.)</p></li><li><p>$1\times4$ with $3\times2$: by transposing, also $900$.</p></li></ul><p>Each such placement does satisfy the condition (every counter has $r+c=1+4$ or $3+2$, etc.). The number of placements is $\boxed{1800}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p25">
+<h3>Tiebreaker 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Combinatorics &middot; LPS VII, Chapter 47: Probabilistic Method and Random Structure &middot; Expectation Arguments</div>
+<div class="ct-text"><p>Nine integers are arranged in a row, with all distinct arrangements equally likely. The largest integer occurs exactly twice, and the other seven integers are pairwise distinct. An entry is a <em>peak</em> if it has two neighbors and is strictly greater than both of them. The expected number of peaks is $\frac ab$, where $a$ and $b$ are relatively prime positive integers. Find $a+b$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$113$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Linearity over positions</summary><div class="ct-text">
+<p>Call the largest integer $M$ and make its two copies distinguishable, $M$ and $M'$. Each of the $9!/2$ distinct arrangements corresponds to exactly $2$ of the $9!$ equally likely orderings of the nine labelled items, so we may work with uniformly random orderings. Only positions $2,\dots,8$ can be peaks, and for each of them the items in positions $i-1,i,i+1$ form a uniformly random ordered triple of distinct items.</p><p>Position $i$ is a peak when either</p><ul class="ct-ul"><li><p>the middle item is $M$ or $M'$ and neither neighbour is the other copy: probability $\frac29\cdot\frac78\cdot\frac67=\frac16$; or</p></li><li><p>all three items are among the seven distinct smaller numbers and the middle one is the largest of the three: probability $\frac{7\cdot6\cdot5}{9\cdot8\cdot7}\cdot\frac13=\frac5{36}$.</p></li></ul><p>So each of the $7$ interior positions is a peak with probability $\frac16+\frac5{36}=\frac{11}{36}$, and the expected number of peaks is $7\cdot\frac{11}{36}=\frac{77}{36}$. Hence $a+b=\boxed{113}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Linearity over values</summary><div class="ct-text">
+<p>As in Solution 1, treat the two copies $M,M'$ of the maximum as different and use a uniformly random ordering. Now sum, over the nine items, the probability that the item is a peak.</p><p>An item is a peak only if it is not at an end (probability $\frac79$) and both neighbours are smaller. Given its position is interior, its two neighbours are a random ordered pair of the other $8$ items.</p><ul class="ct-ul"><li><p>The $k$-th smallest of the seven distinct numbers ($k=1,\dots,7$) has $k-1$ smaller items, so it is a peak with probability $\frac79\cdot\frac{(k-1)(k-2)}{8\cdot7}$. Summing, $\frac1{72}\sum_{k=1}^7(k-1)(k-2)=\frac{0+0+2+6+12+20+30}{72}=\frac{70}{72}=\frac{35}{36}$.</p></li><li><p>A copy of $M$ is a peak when it is interior and neither neighbour is the other copy: $\frac79\cdot\frac78\cdot\frac67=\frac7{12}$. For two copies: $\frac76=\frac{42}{36}$.</p></li></ul><p>The expected number of peaks is $\frac{35}{36}+\frac{42}{36}=\frac{77}{36}$, so $a+b=\boxed{113}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p26">
+<h3>Tiebreaker 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VI scale">E</span>Combinatorics &middot; LPS VI, Chapter 42: Recursion, Paths, and Dynamic Counting &middot; Recursive Counting Rules</div>
+<div class="ct-text"><p>A machine initially displays $1$. Button A adds $1$, and button B multiplies the display by $2$. You stop when the display reaches $15$. How many different sequences of button presses accomplish this? Sequences with different buttons count separately, even if the displayed numbers coincide.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$26$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Recursion on the last press</summary><div class="ct-text">
+<p>The display only increases, so the sequences stop exactly when $15$ is first reached and never pass it. Let $f(n)$ be the number of press sequences taking the display from $1$ to $n$. The last press is A (from $n-1$) or, when $n$ is even, B (from $n/2$). So
+\[f(1)=1,\qquad f(n)=f(n-1)+\bigl[n\text{ even}\bigr]\,f(n/2).\]
+Note $f(2)=f(1)+f(1)=2$: from $1$, both A and B give $2$, and they count separately. Continuing,
+\[\begin{array}{c|ccccccccccccccc} n&amp;1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7&amp;8&amp;9&amp;10&amp;11&amp;12&amp;13&amp;14&amp;15\\ \hline f(n)&amp;1&amp;2&amp;2&amp;4&amp;4&amp;6&amp;6&amp;10&amp;10&amp;14&amp;14&amp;20&amp;20&amp;26&amp;26\end{array}\]
+so there are $\boxed{26}$ sequences.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Count by the number of doublings</summary><div class="ct-text">
+<p>Suppose a sequence uses B exactly $k$ times, with $a_0$ presses of A before the first B, $a_i$ between the $i$-th and $(i+1)$-st B, and $a_k$ after the last. The final display is
+\[2^k(1+a_0)+2^{k-1}a_1+\dots+2a_{k-1}+a_k=15,\]
+and the sequence is determined by $(a_0,\dots,a_k)$, so we count nonnegative solutions.</p><ul class="ct-ul"><li><p>$k=0$: $a_0=14$: $1$ way.</p></li><li><p>$k=1$: $2a_0+a_1=13$: $a_0=0,\dots,6$: $7$ ways.</p></li><li><p>$k=2$: $4a_0+2a_1+a_2=11$: for $a_0=0,1,2$ the equation $2a_1+a_2=11,7,3$ has $6,4,2$ solutions: $12$ ways.</p></li><li><p>$k=3$: $8a_0+4a_1+2a_2+a_3=7$ forces $a_0=0$; for $a_1=0,1$, $2a_2+a_3=7,3$ has $4,2$ solutions: $6$ ways.</p></li><li><p>$k\ge4$: $2^k&gt;15$, impossible.</p></li></ul><p>The total is $1+7+12+6=\boxed{26}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p27">
+<h3>Tiebreaker 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VI scale">M</span>Combinatorics &middot; LPS VI, Chapter 34: Distributions and Stars-and-Bars &middot; Positive and Nonnegative Distributions</div>
+<div class="ct-text"><p>Eight identical red beads and five identical blue beads are arranged uniformly at random among thirteen labeled positions around a circle. A color change occurs between adjacent positions containing different colors, including the last and first positions. The probability of exactly six color changes is $a/b$ in lowest terms. Find $a+b$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$47$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Mark a red run</summary><div class="ct-text">
+<p>There are $\binom{13}5=1287$ equally likely arrangements. Around the circle the colour changes separate runs of equal colour; red and blue runs alternate, so exactly six changes means exactly three red runs and three blue runs.</p><p>Count pairs (arrangement with $3+3$ runs, one of its red runs marked). Reading clockwise from the first position of the marked run, we see a red run, a blue run, a red run, a blue run, a red run, a blue run. Such a pair is determined by the starting position ($13$ choices) and the run lengths: three positive red lengths with sum $8$ ($\binom72=21$ ways) and three positive blue lengths with sum $5$ ($\binom42=6$ ways). So the number of pairs is $13\cdot21\cdot6$, and since each arrangement has three red runs to mark, the number of arrangements is
+\[\frac{13\cdot21\cdot6}{3}=546 .\]
+The probability is $\frac{546}{1287}=\frac{14}{33}$, and $a+b=\boxed{47}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Cut the circle at the first position</summary><div class="ct-text">
+<p>Read the positions $1,2,\dots,13$ as a row. The number of colour changes on the circle equals the number of changes in the row plus one if positions $13$ and $1$ differ. Let a row have $\rho$ red runs and $\beta$ blue runs; distributing $8$ reds into $\rho$ positive runs and $5$ blues into $\beta$ runs gives $\binom7{\rho-1}\binom4{\beta-1}$ rows for each admissible pattern of starting/ending colours.</p><ul class="ct-ul"><li><p>Row starts and ends with red: the circle has $6$ changes exactly when the row has $4$ red and $3$ blue runs: $\binom73\binom42=35\cdot6=210$.</p></li><li><p>Row starts and ends with blue: $3$ red and $4$ blue runs: $\binom72\binom43=21\cdot4=84$.</p></li><li><p>Row starts and ends with different colours: $5$ changes in the row, i.e. $3$ red and $3$ blue runs, starting with either colour: $2\binom72\binom42=252$.</p></li></ul><p>In total $210+84+252=546$ arrangements, probability $\frac{546}{1287}=\frac{14}{33}$, and $a+b=\boxed{47}$.</p>
+</div></details>
+</section>
+{% endraw %}
