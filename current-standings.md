@@ -96,10 +96,10 @@ Quick reference for terms and column names used throughout this page and the she
 
 | Column | Meaning |
 |---|---|
-| `Status` | The plain-language summary everyone actually reads — see the table under "Checking your status" below for every message it can show. Computed automatically from all the columns below; you shouldn't need the raw columns to understand your own row. |
+| `Status` | The plain-language summary everyone actually reads — see the table under [Checking your status](./tests.md#checking-your-status) on How tests work for every message it can show. Computed automatically from all the columns below; you shouldn't need the raw columns to understand your own row. |
 | `StartedUTC` | The moment "I'm ready to open my test paper" was clicked. Blank until then. |
 | `Deadline` | Computed automatically: start time + that level's time limit + a 10-minute buffer. Never a fixed clock time set in advance. |
-| `SubmissionFileLink` | A link to the latest accepted submission PDF. Visible to anyone who can see the row, but the file itself is only actually open-able by a grader — see "Submitting your solution" below. |
+| `SubmissionFileLink` | A link to the latest accepted submission PDF. Visible to anyone who can see the row, but the file itself is only actually open-able by a grader — see [Submitting your solution](./tests.md#submitting-your-solution) on How tests work. |
 | `SubmittedUTC` | When the latest *accepted* submission arrived. A rejected attempt (see below) never changes this. |
 | `ElapsedMinutes` | How long the team actually took: `SubmittedUTC` − `StartedUTC`. |
 | `LateByMinutes` | Minutes past `Deadline` the accepted submission arrived — `0` if on time. |
@@ -116,7 +116,7 @@ Quick reference for terms and column names used throughout this page and the she
 | `GradedBy` / `GradedUTC` | Who graded it, and when. |
 | Comments | Not on this sheet. The grader's comments go to the Feedback tab of the Regional Pacing sheet (coordinators and graders only) and to the Results tab of the team's own [Family Pacing](./family-pacing.md#your-results) sheet. |
 
-*(Coordinators: `NextExamDate`, `ExamFrequencyWeeks`, `NextChapter`, `LastExamDate`, and `Active` are covered where they're used, under "Changing a team's pace or date" and "Pausing vs. skipping" below — they live on the separate Regional Pacing sheet, not Exams & Standing.)*
+*(Coordinators: `NextExamDate`, `ExamFrequencyWeeks`, `NextChapter`, `LastExamDate`, and `Active` are covered where they're used, under [Changing a team's pace or date](./coordinators-and-graders.md#changing-a-teams-pace-or-date) and [Pausing vs. skipping](./coordinators-and-graders.md#pausing-vs-skipping) on For coordinators and graders — they live on the separate Regional Pacing sheet, not Exams & Standing.)*
 
 <details class="vn" markdown="1">
 <summary>🇻🇳 Tiếng Việt — Bảng thuật ngữ (click to expand)</summary>
