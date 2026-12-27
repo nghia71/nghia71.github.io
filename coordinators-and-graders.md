@@ -34,7 +34,7 @@ This assumes you're already familiar with [Organization](./organization.md)'s re
 
 <div class="tc-step">
 <div class="tc-step-text">
-<strong>4.</strong> You don't need to do anything to actually schedule a test: once a team's <code>NextExamDate</code> enters the next 7 days, the system locks a session in automatically, overnight. If you've just changed a date and don't want to wait, <strong>MCC Tools → Coordinator tools → Lock in changed exam dates</strong> runs that same check immediately.
+<strong>4.</strong> You don't need to do anything to actually schedule a test: once a team's <code>NextExamDate</code> enters the next 30 days, the system books the test automatically, overnight, and it appears on the Public Roster about 4 weeks ahead. If you've just changed a date and don't want to wait, <strong>MCC Tools → Coordinator tools → Lock in changed exam dates</strong> runs that same check immediately.
 </div>
 </div>
 
@@ -64,7 +64,7 @@ Phần này giả định đã quen với vai trò quản lý vùng ở trang [O
 1. Xin quyền truy cập hai bảng tính sẽ dùng suốt năm: **Master Registration** và **Regional Pacing** (đường link và toàn bộ cấu trúc cột ở mục [Tài nguyên cho quản lý vùng & ban tổ chức](#coordinator--organizer-resources)). Nếu link yêu cầu xin quyền, đó là điều bình thường ở lần đầu.
 2. Trên tab `Teams` của Master Registration, tìm các đội được giao cho mình (`CoordinatorID` trùng với `Region` của đội, hoặc đội được giao trực tiếp). Trên Regional Pacing, tìm đúng các dòng của những đội đó — đây là nơi theo dõi và sửa `NextExamDate` và `ExamFrequencyWeeks` về sau.
 3. Bấm **MCC Tools → Coordinator tools → Check my data** (trên cùng Master Registration, cạnh File/Edit/View). Lần đầu, Google có thể hiện màn hình xin quyền — bấm **Allow**. Một tab **Data Check** sẽ xuất hiện; dòng xanh là ổn, dòng đỏ cho biết chính xác cần sửa gì. An toàn để chạy bất cứ lúc nào — chỉ báo cáo, không bao giờ thay đổi gì.
-4. Không cần làm gì để thực sự lên lịch một bài thi: khi `NextExamDate` của một đội rơi vào trong 7 ngày tới, hệ thống sẽ tự khóa lịch một buổi thi qua đêm. Nếu vừa đổi ngày và không muốn chờ, **MCC Tools → Coordinator tools → Lock in changed exam dates** sẽ chạy đúng việc kiểm tra đó ngay lập tức.
+4. Không cần làm gì để thực sự lên lịch một bài thi: khi `NextExamDate` của một đội rơi vào trong 30 ngày tới, hệ thống sẽ tự đặt lịch bài thi qua đêm, và bài thi hiện trên Public Roster khoảng 4 tuần trước ngày thi. Nếu vừa đổi ngày và không muốn chờ, **MCC Tools → Coordinator tools → Lock in changed exam dates** sẽ chạy đúng việc kiểm tra đó ngay lập tức.
 5. Khi có kết quả, `NextExamDate`, `LastExamDate`, và (nếu Pass) `NextChapter` sẽ tự cập nhật. Nếu Fail mà vẫn còn lượt, một buổi thi lại được tạo tự động và dòng của gia đình sẽ báo là quản lý vùng sẽ liên hệ. Đến lần thi thứ ba không đạt, hệ thống dừng lại và chờ quyết định của quản lý vùng — thi lại chương đó, chuyển sang chương khác, hay bất cứ cách nào phù hợp.
 6. Nếu một gia đình thực sự cần reset lại bài thi hiện tại, nhắn cho thầy Nghĩa và thầy sẽ reset — xem mục [Nếu một gia đình cần reset bài thi hiện tại](#neu-mot-gia-dinh-can-reset-bai-thi-hien-tai).
 7. Ngày qua ngày: một gia đình báo Form "không hoạt động" hầu như luôn là do đăng nhập sai tài khoản Google. Một bài nộp trễ (trong vòng 30 phút) được tự động chấp nhận; quá thời gian đó sẽ bị từ chối và gia đình được thông báo ngay trên bảng. Cả hai điều này được giải thích đầy đủ ở mục [Tài nguyên cho quản lý vùng & ban tổ chức](#coordinator--organizer-resources).
@@ -214,7 +214,7 @@ The rest of this section assumes you're already familiar with [Organization](./o
 
 ### Tests now lock in — and clean up — on their own
 
-Once a family's `NextExamDate` is within a week, the system creates that test occurrence automatically overnight — no action needed from you. It skips (and logs why) any team that's inactive, already has an unresolved test pending, or has a stale/past date that needs a fresh one from you first.
+Once a team's `NextExamDate` is within 30 days, the system creates that test occurrence (books the test) automatically overnight, so it shows on the Public Roster about 4 weeks ahead — no action needed from you. It skips (and logs why) any team that's inactive, already has an unresolved test pending, or has a stale/past date that needs a fresh one from you first.
 
 A team that opens its paper and never submits is also handled automatically: once their 30-minute grace window fully closes, their access to that paper is revoked on its own — you don't need to go clean anything up. Their row still needs your attention in one way, though: an abandoned test doesn't grade itself, so it'll keep showing as unresolved (blocking a fresh session for that team) until it is closed. A missed test counts as an attempt (the same goes for a test never opened on its date): that paper is gone for the team, and the next attempt is a new paper on a new date. The system doesn't do this by itself yet, so tell Mr. Nghia, who closes the row and sets up the next attempt.
 
@@ -222,7 +222,7 @@ Before trusting this for a family whose team is about to test a new chapter for 
 
 ### Locking in a changed date right away
 
-You don't have to wait for the overnight run. If you've just changed a team's `NextExamDate` and want that session created immediately -- to double-check it landed correctly, or because the family wants to see it reflected right away -- open the Master Registration Spreadsheet, click **MCC Tools → Coordinator tools → Lock in changed exam dates**. It runs the exact same check the nightly process does, just on demand: any team whose `NextExamDate` has entered the next 7 days and doesn't already have a session gets one locked in right there. It's safe to click any time -- a team with nothing due yet is simply skipped, and it won't create a duplicate for a team that's already locked in. Same access as everything else here: you (any regional coordinator listed on the `Coordinators` tab) or Nghia can use it; if your email isn't confirmed there, the menu tells you rather than running.
+You don't have to wait for the overnight run. If you've just changed a team's `NextExamDate` and want that session created immediately -- to double-check it landed correctly, or because the family wants to see it reflected right away -- open the Master Registration Spreadsheet, click **MCC Tools → Coordinator tools → Lock in changed exam dates**. It runs the exact same check the nightly process does, just on demand: any team whose `NextExamDate` has entered the next 30 days and doesn't already have a session gets one locked in right there. It's safe to click any time -- a team with nothing due yet is simply skipped, and it won't create a duplicate for a team that's already locked in. Same access as everything else here: you (any regional coordinator listed on the `Coordinators` tab) or Nghia can use it; if your email isn't confirmed there, the menu tells you rather than running.
 
 ### Grades now update a team's pacing automatically -- and a failed team gets an automatic retake
 
@@ -282,9 +282,9 @@ Message Nghia: he resets the team's current test attempt back to a fresh, unstar
 **Families now do this themselves** in their [Family Pacing](./family-pacing.md#choosing-your-test-date-and-pace) sheet, and a family's change overrides yours: check the Family Changes tab of Regional Pacing before changing a date a family has chosen. Edit Regional Pacing only when a family asks you to. Two fields, two separate effects:
 
 * **`ExamFrequencyWeeks`** only affects tests *after* the next one — it's the cadence going forward.
-* **`NextExamDate`** is the literal next test date, and you can move it freely — **right up until it locks** (inside the one-week window and a test occurrence has been created for it). After that, editing `NextExamDate` no longer moves that specific, already-locked test.
+* **`NextExamDate`** is the literal next test date, and you can move it freely, even after the test is booked: the hourly Family Pacing sync carries your change to the booked test on the Public Roster. It can no longer move once the paper has been opened or the test day has begun.
 
-**If a family genuinely needs an already-locked test date changed** — a real emergency, not routine pacing — that's a direct edit on the `Exams` sheet's `ExamDate` cell for that row, not the Regional Pacing sheet. This is deliberate: it keeps a last-minute pacing edit from ever colliding with a test that's effectively already started.
+**A family's own change in its Family Pacing sheet has the final word** over yours, so check the Family Changes tab of Regional Pacing before you move a date the family chose. Moving a test whose test day has already begun is a real emergency: ask Nghia.
 
 ### Pausing vs. skipping
 
@@ -338,7 +338,7 @@ Phần còn lại của mục này giả định đã quen với vai trò quản
 
 ### Bài thi tự động được khóa lịch — và tự dọn dẹp
 
-Khi `NextExamDate` của một gia đình còn trong vòng một tuần, hệ thống tự tạo buổi thi đó vào ban đêm — không cần quản lý vùng làm gì. Hệ thống sẽ bỏ qua (và ghi rõ lý do) bất kỳ đội nào đang ngưng hoạt động, đã có một buổi thi chưa xử lý xong, hoặc có ngày thi đã cũ/quá hạn cần quản lý vùng cập nhật lại trước.
+Khi `NextExamDate` của một đội còn trong vòng 30 ngày, hệ thống tự tạo (đặt lịch) buổi thi đó vào ban đêm, nên bài thi hiện trên Public Roster khoảng 4 tuần trước ngày thi — không cần quản lý vùng làm gì. Hệ thống sẽ bỏ qua (và ghi rõ lý do) bất kỳ đội nào đang ngưng hoạt động, đã có một buổi thi chưa xử lý xong, hoặc có ngày thi đã cũ/quá hạn cần quản lý vùng cập nhật lại trước.
 
 Một đội mở đề thi rồi không nộp bài cũng được xử lý tự động: khi hết 30 phút gia hạn, quyền truy cập đề thi của đội đó tự động bị thu hồi — không cần quản lý vùng dọn dẹp gì thêm. Tuy vậy dòng đó vẫn cần quản lý vùng chú ý một việc: một bài thi bị bỏ dở không tự chấm được, nên sẽ tiếp tục hiển thị là "chưa xử lý xong" (và chặn một buổi thi mới cho đội đó) cho đến khi dòng đó được đóng lại. Một bài thi bị bỏ lỡ được tính là một lần thi (bài thi không được mở vào đúng ngày cũng vậy): đội không được làm lại đề đó, và lần thi tiếp theo là một đề mới vào một ngày mới. Hệ thống chưa tự làm việc này, nên quản lý vùng xin báo Thầy Nghĩa để thầy đóng dòng đó và sắp xếp lần thi tiếp theo.
 
@@ -346,7 +346,7 @@ Trước khi yên tâm rằng điều này sẽ tự động đúng cho một gi
 
 ### Khóa lịch ngay, không cần chờ qua đêm
 
-Không cần chờ đến lượt chạy tự động ban đêm. Nếu vừa đổi `NextExamDate` của một đội và muốn buổi thi đó được tạo ngay -- để kiểm tra lại cho chắc, hoặc vì gia đình muốn thấy cập nhật ngay lập tức -- mở Master Registration Spreadsheet, bấm **MCC Tools → Coordinator tools → Lock in changed exam dates**. Menu này chạy đúng việc kiểm tra mà quy trình ban đêm vẫn làm, chỉ khác là chạy ngay theo yêu cầu: đội nào có `NextExamDate` rơi vào 7 ngày tới và chưa có buổi thi nào được tạo sẽ được khóa lịch ngay lúc đó. Có thể bấm bất cứ lúc nào cũng an toàn -- đội nào chưa đến hạn sẽ tự động được bỏ qua, và sẽ không tạo trùng cho đội đã được khóa lịch rồi. Quyền sử dụng giống mọi phần khác ở đây: quản lý vùng đã có tên trên tab `Coordinators`, hoặc thầy Nghĩa, đều dùng được; nếu email chưa có trên tab đó, menu sẽ báo cho biết thay vì chạy.
+Không cần chờ đến lượt chạy tự động ban đêm. Nếu vừa đổi `NextExamDate` của một đội và muốn buổi thi đó được tạo ngay -- để kiểm tra lại cho chắc, hoặc vì gia đình muốn thấy cập nhật ngay lập tức -- mở Master Registration Spreadsheet, bấm **MCC Tools → Coordinator tools → Lock in changed exam dates**. Menu này chạy đúng việc kiểm tra mà quy trình ban đêm vẫn làm, chỉ khác là chạy ngay theo yêu cầu: đội nào có `NextExamDate` rơi vào 30 ngày tới và chưa có buổi thi nào được tạo sẽ được khóa lịch ngay lúc đó. Có thể bấm bất cứ lúc nào cũng an toàn -- đội nào chưa đến hạn sẽ tự động được bỏ qua, và sẽ không tạo trùng cho đội đã được khóa lịch rồi. Quyền sử dụng giống mọi phần khác ở đây: quản lý vùng đã có tên trên tab `Coordinators`, hoặc thầy Nghĩa, đều dùng được; nếu email chưa có trên tab đó, menu sẽ báo cho biết thay vì chạy.
 
 ### Kết quả chấm bài giờ tự động cập nhật nhịp độ — và một đội không đạt sẽ tự động có buổi thi lại
 
@@ -379,9 +379,9 @@ Nhắn cho thầy Nghĩa: thầy sẽ đưa lần thi hiện tại của đội 
 **Giờ đây gia đình tự làm việc này** trong bảng [Family Pacing](./family-pacing.md#choosing-your-test-date-and-pace) của đội, và thay đổi của gia đình được ưu tiên hơn của quản lý vùng: xem tab Family Changes của Regional Pacing trước khi đổi một ngày gia đình đã chọn. Chỉ sửa Regional Pacing khi gia đình nhờ. Hai cột, hai tác dụng riêng biệt:
 
 * **`ExamFrequencyWeeks`** chỉ ảnh hưởng đến các bài thi *sau* bài kế tiếp — đây là nhịp độ về sau.
-* **`NextExamDate`** là ngày thi kế tiếp thật, có thể thay đổi tự do — **cho đến khi bị khóa** (vào trong tuần cuối và buổi thi đã được tạo). Sau đó, sửa `NextExamDate` không còn ảnh hưởng đến buổi thi cụ thể đã bị khóa đó nữa.
+* **`NextExamDate`** là ngày thi kế tiếp thật, có thể thay đổi tự do, kể cả sau khi bài thi đã được đặt lịch: lần đồng bộ Family Pacing hằng giờ sẽ chuyển thay đổi sang bài thi trên Public Roster. Chỉ không dời được nữa khi đề đã được mở hoặc ngày thi đã bắt đầu.
 
-**Nếu một gia đình thực sự cần đổi ngày một buổi thi đã bị khóa** — trường hợp khẩn cấp thật sự, không phải điều chỉnh nhịp độ thông thường — cần sửa trực tiếp ô `ExamDate` của dòng đó trên bảng `Exams`, không sửa trên bảng Regional Pacing. Đây là chủ ý: để một lần sửa nhịp độ vào giờ chót không bao giờ va vào một buổi thi đã coi như đang diễn ra.
+**Thay đổi của gia đình trong bảng Family Pacing luôn có quyết định cuối cùng** so với thay đổi của quản lý vùng, nên xem tab Family Changes của Regional Pacing trước khi dời một ngày gia đình đã chọn. Dời một bài thi khi ngày thi đã bắt đầu là trường hợp khẩn cấp: báo thầy Nghĩa.
 
 ### Tạm ngưng so với bỏ qua một lần
 

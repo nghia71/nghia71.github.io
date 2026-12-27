@@ -118,6 +118,8 @@ Each chapter has its own test. The problems are new, they are not in the book, a
 
 Points are given for good steps and good reasons, not only for the final answer. Every student gets written comments and the full solutions after the grading.
 
+**On the test day** the student opens the paper and hands in the solution with the club's **Test Paper Open/Submit Form**, signed in with their own Google account, as in T1–T4: opening the paper starts the clock (60 minutes, plus 10 minutes to download and print it), and a solution handed in up to 30 minutes late is still accepted. The link and all the rules are on [How tests work → Test day](./tests.md#test-day) and on [My MCC](./my-mcc.md).
+
 ## Part exams
 
 The book has four parts with 8 chapters each. When a student has finished a part, the family registers the student for the **exam of that part**. So there are four part exams on the way through the book. For First Taste they take the place of the semester exams of T1–T4.
@@ -152,6 +154,8 @@ Học xong mỗi chương, em làm **bài kiểm tra chương**. Học xong mỗ
 **Cuốn sách.** *Your First Taste of Problem Solving* của Nghia Doan **đã phát hành**: 32 chương trong bốn phần, 503 bài toán, 326 trang A4, bìa cứng bọc vải, in màu. Mỗi chương dạy **một công cụ**, với một câu chuyện, bốn ví dụ có hình, bốn bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; cuối mỗi phần có một cuộc phiêu lưu. Sách và bài kiểm tra bằng tiếng Anh; lời nói đầu cho học sinh và phụ huynh có cả tiếng Việt. [Đặt sách từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html). Gia đình có thể đọc thử [lời nói đầu và Chương 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf?v=2).
 
 **Bài kiểm tra chương.** Mỗi chương có một bài kiểm tra, em làm **một mình** trong **60 phút**: 4 bài toán, tổng 100 điểm, đạt từ **51 điểm**. Không dùng sách, máy tính bỏ túi hay sự giúp đỡ của người khác. Em làm bài sau khi học xong mỗi chương, theo nhịp gia đình đã chọn. Không có thi lại: em đọc lời giải, rút kinh nghiệm và học tiếp chương sau. Điểm được cho cả các bước đúng và lý lẽ tốt, không chỉ cho đáp số.
+
+**Ngày kiểm tra.** Em mở đề và nộp bài bằng **Test Paper Open/Submit Form** của câu lạc bộ, đăng nhập bằng tài khoản Google của chính em, như học sinh T1–T4: mở đề là bắt đầu tính giờ (60 phút, cộng 10 phút để tải và in đề), và bài nộp trễ không quá 30 phút vẫn được nhận. Đường dẫn và mọi quy định có ở [How tests work → Test day](./tests.md#test-day) và trang [My MCC](./my-mcc.md).
 
 **Đăng ký.** Xin gia đình liên hệ **Mr. Nam**, điều phối viên của chương trình First Taste: **[hainam@gmail.com](mailto:hainam@gmail.com)**. Xin cho biết em học lớp mấy, đang ở nước nào và thích gì trong môn toán. Hạn đăng ký là **31/12/2026**. Mỗi em cần có **tài khoản Google riêng** để mở đề và nộp bài (không dùng tài khoản của phụ huynh), và cần có **cuốn sách của chương trình** ([đặt từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html)). Xin không dùng form đăng ký của T1–T4.
 </div>

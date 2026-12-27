@@ -21,6 +21,12 @@ We teach problem solving, not formulas. Our students learn to read a problem car
 
 </div>
 
+<div class="note" id="already-a-member" markdown="1">
+**Already a member?** Everything for your team starts at **[My MCC](./my-mcc.md)**: the Test Paper Open/Submit Form, your team's Family Pacing sheet, the Purple Comet training and the AMC 8 mock, and, once you sign in with your Student ID and PIN, your own sittings, reports and solutions. Your regional contact is on [Organization](./organization.md).
+
+*Đã là thành viên? Mọi thứ của đội bắt đầu từ trang [My MCC](./my-mcc.md); đầu mối liên lạc theo khu vực ở trang [Organization](./organization.md).*
+</div>
+
 ## 📣 MCC now welcomes new members all year round
 
 <div class="note" markdown="1">
@@ -241,12 +247,6 @@ Starting this year, MCC is becoming a more structured organisation, moving from 
 [Xem đầu mối liên lạc Hội Phụ huynh](./organization.md)
 
 </div>
-
-## Already a member?
-
-Find your regional contact on the **[Organization](./organization.md)** page.
-
-*Đã là thành viên?* Xem đầu mối liên lạc theo khu vực tại trang **[Hội Phụ huynh](./organization.md)**.
 
 ## How to join
 

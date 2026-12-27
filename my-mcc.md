@@ -82,7 +82,33 @@ Các nút ở đầu trang: **Test Paper Open/Submit Form** (mở đề và nộ
     if (!t) { $('mm-team').innerHTML = '<p>Your team was not found in the club register. Find your sheet in the <a href="/family-pacing#team-sheets">list of team sheets</a>, or ask your <a href="/organization">coordinator</a>.</p>'; return; }
     $('mm-team').innerHTML = '<p><strong>' + esc(t.name || t.id) + '</strong> (' + esc(t.id) + ') &middot; ' +
       (t.url ? '<a href="' + esc(t.url) + '" target="_blank" rel="noopener">Open your Family Pacing sheet</a>' : '<a href="/family-pacing#team-sheets">Find your Family Pacing sheet</a>') +
-      ' (next test date, pace, graded tests, PINs).</p>';
+      ' (next test date, pace, graded tests, PINs).</p><div id="mm-tests"><p class="mm-note">Loading your chapter tests…</p></div>';
+    loadTests(t.id);
+  }
+  // The team's chapter tests, from the public roster (Exams tab): the booked test and the last graded one.
+  var ROSTER = '1m_CzWRfQxUt7puw1mVBqAZCpm1zvYDrxievSJXKGGFI';
+  function gviz(tq) {
+    return fetch('https://docs.google.com/spreadsheets/d/' + ROSTER + '/gviz/tq?tqx=out:json&headers=1&sheet=Exams&tq=' + encodeURIComponent(tq), { credentials: 'omit' })
+      .then(function (r) { return r.text(); }).then(function (t) { var j = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); if (j.status !== 'ok') throw new Error('query'); return j.table; });
+  }
+  function gdate(v) { var m = /^Date\((\d+),(\d+),(\d+)/.exec(String(v || '')); return m ? new Date(+m[1], +m[2], +m[3]) : null; }
+  function loadTests(teamId) {
+    var box = function () { return $('mm-tests'); };
+    gviz('select * limit 0').then(function (t) {
+      var c = {}; t.cols.forEach(function (x) { c[(x.label || '').trim()] = x.id; });
+      var want = ['Chapter', 'Attempt', 'ExamDate', 'Status', 'Total', 'Result', 'GradedUTC'];
+      if (want.some(function (k) { return !c[k]; }) || !c.TeamID) throw new Error('columns');
+      return gviz('select ' + want.map(function (k) { return c[k]; }).join(', ') + " where " + c.TeamID + " = '" + String(teamId).replace(/'/g, '') + "' order by " + c.ExamDate + ' desc limit 12');
+    }).then(function (t) {
+      var rows = t.rows.map(function (r) { var v = r.c.map(function (x) { return x ? x.v : null; }); return { ch: v[0], att: v[1], date: gdate(v[2]), status: v[3], total: v[4], result: v[5], graded: !!v[6] }; });
+      var next = rows.filter(function (r) { return !r.graded; })[0], last = rows.filter(function (r) { return r.graded; })[0];
+      var d = function (x) { return x ? x.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : ''; };
+      var h = [];
+      h.push(next ? '<p><strong>Next chapter test:</strong> Chapter ' + esc(next.ch) + ', attempt ' + esc(next.att) + ', on ' + d(next.date) + '. <span class="mm-note">' + esc(next.status || '') + '</span></p>'
+                  : '<p><strong>Next chapter test:</strong> none booked yet. Tests are booked about 4 weeks ahead; your date is in your Family Pacing sheet.</p>');
+      if (last) h.push('<p><strong>Last graded test:</strong> Chapter ' + esc(last.ch) + ', attempt ' + esc(last.att) + ', ' + d(last.date) + ': ' + esc(last.total) + ' points, ' + esc(last.result || '') + '. <span class="mm-note">Comments and solutions: Results tab of your Family Pacing sheet.</span></p>');
+      if (box()) box().innerHTML = h.join('');
+    }).catch(function () { if (box()) box().innerHTML = '<p class="mm-note">Your chapter tests could not be loaded just now; they are on your Family Pacing sheet.</p>'; });
   }
   function renderPC(m) {
     var h = [];
