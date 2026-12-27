@@ -6,7 +6,7 @@ title: Current Standings
 
 This page is the club's live index: where the roster and every team's exam status can be seen by anyone, what each column and status message means, and where the coordinator and organizer spreadsheets live for the people who run the club.
 
-**Jump to:** [Sunday session](#sunday-session) · [Team standings](#team-standings) · [Start here](#start-here) · [Where the data lives](#where-the-clubs-data-lives) · [Glossary](#glossary) · [The public roster](#the-public-roster) · [Test day (My MCC)](./my-mcc.md#test-day) · [Coordinator & organizer resources](#coordinator--organizer-resources) · [For Graders](#for-graders){% if site.show_test_material %} · [Test suites](#test-suites){% endif %}
+**Jump to:** [Sunday session](#sunday-session) · [Team standings](#team-standings) · [Start here](#start-here) · [Where the data lives](#where-the-clubs-data-lives) · [Glossary](#glossary) · [The public roster](#the-public-roster) · [Test day](./tests.md#test-day) · [Coordinator & organizer resources](#coordinator--organizer-resources) · [For Graders](#for-graders){% if site.show_test_material %} · [Test suites](#test-suites){% endif %}
 
 <div class="note" id="sunday-session" markdown="0">
 <strong>Sunday sessions: semester 1 is finished. The last session was on Sunday 6 December. The next session is on Sunday 10 January 2027 (perfect-score solutions from the semester 1 exam papers, see the <a href="/calendar">calendar</a>); its agenda will be posted here.</strong>
@@ -385,7 +385,7 @@ Nếu có gì trên dòng của mình trông không đúng — tên viết sai, 
 
 ## For Parents & Students
 
-<span id="the-one-form-you-need"></span>The test-day rules for students and parents (the Test Paper Open/Submit Form, starting, submitting, being late, checking your status) are now on **[My MCC → Test day](./my-mcc.md#test-day)**, next to your team's sheet and your contests.
+<span id="the-one-form-you-need"></span>The test-day rules for students and parents (the Test Paper Open/Submit Form, starting, submitting, being late, checking your status) are now on **[How tests work → Test day](./tests.md#test-day)**. Your own team, contests and results: [My MCC](./my-mcc.md).
 
 ---
 
