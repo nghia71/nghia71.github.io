@@ -139,7 +139,9 @@ Các nút ở đầu trang: **Test Paper Open/Submit Form** (mở đề và nộ
       var st = x.phase === 'done' ? 'Finished: ' + x.score + ' / 25' : x.phase !== 'ready' ? 'In progress' : !x.ready ? 'Paper not ready yet' : x.today ? 'Open today' : x.past ? 'Missed' : 'Opens on its day';
       h.push('<tr><td>' + esc(x.paper) + '</td><td>' + esc(x.date) + '</td><td>' + st + '</td></tr>');
     });
-    h.push('</tbody></table><p class="mm-note">Take a test, see your results and solutions: <a href="/amc8.html">AMC 8 mock</a>. <a href="/amc8-results">Hall of Fame</a>.</p>');
+    var allDone = j.tests.every(function (x) { return x.phase === 'done' || (x.phase === 'ready' && x.past); });
+    h.push('</tbody></table>' + (allDone ? '<p><strong>Your AMC 8 mock tests are all done.</strong> The series ends with R3-T2; your results and solutions stay on the AMC 8 mock page.</p>' : '') +
+      '<p class="mm-note">' + (allDone ? 'Your results and solutions' : 'Take a test, see your results and solutions') + ': <a href="/amc8.html">AMC 8 mock</a>. <a href="/amc8-results">Hall of Fame</a>.</p>');
     $('mm-amc8').innerHTML = h.join('');
   }
   function showMe(s) {
