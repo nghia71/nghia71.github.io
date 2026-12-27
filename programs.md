@@ -87,10 +87,8 @@ Each semester ends with a proctored **semester exam**, the club's internal olymp
 
 ## The Sunday session {#the-weekly-sunday-session}
 
-Because each team now tests at its own pace, Sunday is the club's one shared session. It runs on a two-week cycle:
+Because each team now tests at its own pace, Sunday is the club's one shared session, **Math Sunday**: a lecture on a math topic or on the recent test solutions. Official solutions are taught by Mr. Nghia, Mr. Toan, or one of the teachers, and students who solved a problem perfectly present their own solution. The next session, its agenda and the rules for the presentations are on the [Math Sunday](./math-sunday.md) page; the dates are in the [calendar](./calendar.md). (In the first semester the Sundays in between held the TOML coding contest, which ended on 29 November 2026.)
 
-* **Math Sunday:** a lecture on a math topic or on the recent test solutions. Official solutions are taught by Mr. Nghia, Mr. Toan, or one of the teachers, and students who solved a problem perfectly present their own solution.
-* **The Sunday after:** in the first semester, the TOML coding contest (see [TOML](./toml.html), which ended on 29 November 2026).
 * **From 25 December 2026 to 28 March 2027:** the opt-in [Purple Comet training](./purple-comet-training), ahead of the contest on 6–15 April: a trial (25 December – 10 January), two individual evaluation rounds (11–24 January), then a new club-written set every week, sat at any time in the week by teams of 1–6 formed on the contest page. See the [quick guide](./purple-comet-training/guide).
 
 Sessions are recorded for the club's YouTube channel, so no one is locked out by time zone.

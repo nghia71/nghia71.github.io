@@ -43,7 +43,7 @@ These hold from November to mid-March 2027. The [Purple Comet training](./purple
 |---|---|
 | September – December | First semester, ending with the semester exam |
 | January – June | Second semester; [First Taste (T0)](./first-taste.md), the new program for Grades 4–6, starts in the week of 4–10 January |
-| Sundays | Math Sunday ([Programs](./programs.md#the-weekly-sunday-session)); in the first semester also the TOML coding contest |
+| Sundays | [Math Sunday](./math-sunday.md); in the first semester also the TOML coding contest |
 | 25 December – 28 March | [Purple Comet training](./purple-comet-training): the trial, two evaluation rounds, then a new set each week, sat at any time in the week |
 | Any time in the school year | New teams register and sit the two-day entrance test on dates they choose ([Programs](./programs.md#entrance-and-reassessment)); try the free [readiness check](./readiness.md) first |
 | Spring 2027, before Easter | 🥚 The Mystical Egg, for ingenuity on puzzle-style problems |
