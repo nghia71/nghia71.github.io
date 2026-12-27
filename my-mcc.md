@@ -10,9 +10,25 @@ description: The page for MCC students and parents, T0 to T4 - your team's sheet
 
 **Jump to:** [Your team's sheet](#your-team) · [Test day](#test-day) · [Your contests](#your-contests) · [Your solutions and feedback](#your-solutions) · [Tiếng Việt](#tieng-viet)
 
-<div class="note" markdown="1">
-**Sign-in is coming.** Soon you will sign in here once, with your Student ID and PIN, and see all your own contests and results on this page. Until then, sign in on each contest page (links below).
+<div id="mm" class="mm" markdown="0">
+  <div id="mm-signin" class="note">
+    <p><strong>Sign in</strong> with your <strong>Student ID and PIN</strong> (from the Sign-in tab of your team's sheet) to see your own team, contests and results. <span class="mm-vn">Đăng nhập bằng mã học sinh và mã PIN để xem đội, các cuộc thi và kết quả của em.</span></p>
+    <form id="mm-form" class="mm-form">
+      <label>Student ID <input id="mm-id" autocomplete="username" required></label>
+      <label>PIN <input id="mm-pin" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Sign in</button>
+    </form>
+    <p id="mm-msg" class="mm-msg"></p>
+  </div>
+  <div id="mm-me" hidden>
+    <p class="mm-who"><strong id="mm-name"></strong> <button type="button" id="mm-out" class="mm-link">Sign out</button></p>
+    <h3>Your team</h3><div id="mm-team"></div>
+    <h3>Purple Comet training</h3><div id="mm-pc"></div>
+    <h3>AMC 8 mock tests</h3><div id="mm-amc8"></div>
+    <p class="mm-note">You stay signed in on the contest pages too, until you close this browser tab.</p>
+  </div>
 </div>
+<noscript><p>Sign-in needs JavaScript.</p></noscript>
 
 ## Your team's sheet {#your-team}
 
@@ -209,7 +225,7 @@ Solutions belong to the test or contest they come from:
 <details class="vn" id="tieng-viet" markdown="1">
 <summary>🇻🇳 Tiếng Việt — My MCC (click to expand)</summary>
 
-**Trang dành cho học sinh (T0–T4) và phụ huynh của câu lạc bộ.** Cách tổ chức thi nói chung có ở trang [How tests work](./tests.md); trang này nói về bài thi *của em*. Sắp tới em sẽ đăng nhập một lần ở đây bằng mã học sinh và mã PIN để xem mọi kết quả của mình; trong lúc chờ, em đăng nhập trên từng trang thi.
+**Trang dành cho học sinh (T0–T4) và phụ huynh của câu lạc bộ.** Cách tổ chức thi nói chung có ở trang [How tests work](./tests.md); trang này nói về bài thi *của em*. Em đăng nhập một lần ở đầu trang này bằng mã học sinh và mã PIN để xem đội, các cuộc thi và kết quả của mình; sau đó em cũng đã đăng nhập sẵn trên các trang thi.
 
 **Bảng của đội.** Mỗi đội có một bảng **Family Pacing** riêng: ngày thi kế tiếp và nhịp độ thi (gia đình tự chọn), mọi bài thi đã chấm cùng nhận xét và lời giải, thẻ **Sign-in** với mã học sinh và mã PIN, và nhật ký thay đổi. [Tìm bảng của đội →](./family-pacing.md#team-sheets)
 
@@ -220,3 +236,103 @@ Solutions belong to the test or contest they come from:
 **Lời giải và nhận xét.** Bài thi chương và thi học kỳ: thẻ **Results** trong [bảng của đội](./family-pacing.md#your-results), chỉ đội xem được. Purple Comet: [trang lời giải](./purple-comet-training/solutions) công khai sau khi công bố; đáp án của em có trong báo cáo trên trang thi. AMC 8: trang kết quả sau khi đăng nhập.
 
 </details>
+
+<style>
+.mm-form { display: flex; flex-wrap: wrap; gap: .6em 1em; align-items: center; margin: .5em 0; }
+.mm-form input { padding: .35em .5em; border: 1px solid #ccc; border-radius: 6px; font: inherit; width: 11em; }
+.mm-form button, .mm-btn { padding: .4em 1.1em; border: 0; border-radius: 999px; background: var(--gold, #f5c451); font: inherit; font-weight: 600; cursor: pointer; }
+.mm-msg { color: #a40000; margin: .3em 0 0; }
+.mm-vn { display: block; color: #666; font-size: .92em; margin-top: .2em; }
+.mm-link { background: none; border: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; font-size: .9em; margin-left: .6em; }
+.mm-who { font-size: 1.1em; margin: .2em 0 .4em; }
+#mm-me h3 { margin: 1.1em 0 .4em; }
+.mm-table { border-collapse: collapse; margin: .3em 0; } .mm-table td, .mm-table th { border: 1px solid #ddd; padding: .3em .6em; text-align: left; vertical-align: top; }
+.mm-note { color: #666; font-size: .92em; }
+</style>
+
+<script>
+(function () {
+  var PC = "https://script.google.com/macros/s/AKfycbwnt8x6vu_eief0GaJ1YguHjDa-mcHXD32Th3GZCy8YinbCwal5TeXYRoWHgOGwuA/exec";
+  var AMC8 = "https://script.google.com/macros/s/AKfycbwLkVQCWDLRiopawD9g9FyvEAVnAlsm3V-Rvok2oE3tdtf_Nu4_u55BgNVQI_zQaPuzcg/exec";
+  var PAGE = { TRIAL: '/purple-comet-training/trial', EVAL1: '/purple-comet-training/evaluation-1', EVAL2: '/purple-comet-training/evaluation-2' };
+  var $ = function (id) { return document.getElementById(id); };
+  function post(url, body) {
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); });
+  }
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function day(t) { var d = new Date(t); return isNaN(d) ? '' : d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' }); }
+  function when(ms) { return new Date(ms).toLocaleString(undefined, { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); }
+  function msg(t) { $('mm-msg').textContent = t || ''; }
+  function store(k, v) { try { if (v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v)); } catch (e) {} }
+  function load(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+
+  function renderTeam(t) {
+    if (!t) { $('mm-team').innerHTML = '<p>Your team was not found in the club register. Find your sheet in the <a href="/family-pacing#team-sheets">list of team sheets</a>, or ask your <a href="/organization">coordinator</a>.</p>'; return; }
+    $('mm-team').innerHTML = '<p><strong>' + esc(t.name || t.id) + '</strong> (' + esc(t.id) + ') &middot; ' +
+      (t.url ? '<a href="' + esc(t.url) + '" target="_blank" rel="noopener">Open your Family Pacing sheet</a>' : '<a href="/family-pacing#team-sheets">Find your Family Pacing sheet</a>') +
+      ' (next test date, pace, graded tests, PINs).</p>';
+  }
+  function renderPC(m) {
+    var h = [];
+    if (!m.sittings.length) h.push('<p>No sittings yet. <a href="/purple-comet-training/">Purple Comet training</a></p>');
+    else {
+      h.push('<table class="mm-table"><thead><tr><th>Paper</th><th>Started</th><th>Team</th><th>Your result</th><th></th></tr></thead><tbody>');
+      m.sittings.slice().reverse().forEach(function (s) {
+        var link = PAGE[s.paper] || '/purple-comet-training/team-contest', res, act;
+        if (s.phase === 'running') { res = 'In progress'; act = '<a href="' + link + '">Continue</a>'; }
+        else if (s.released) {
+          res = (s.me.section ? 'Section ' + s.me.section + ': ' + s.me.correct + ' of ' + s.me.attempted + ' attempted correct' : 'No section') +
+            '<br><span class="mm-note">Team: ' + s.team.correct + ' / ' + s.team.total + '</span>';
+          act = '<a href="' + link + '">Report</a> &middot; <a href="/purple-comet-training/solutions?paper=' + esc(s.paper) + '">Solutions</a>';
+        } else { res = 'Results on ' + when(s.release); act = ''; }
+        h.push('<tr><td>' + esc(s.title) + ' (' + esc(s.division) + ')</td><td>' + day(s.started) + '</td><td>' + esc(s.crew || s.code) + '</td><td>' + res + '</td><td>' + act + '</td></tr>');
+      });
+      h.push('</tbody></table>');
+    }
+    if (m.crews.length) h.push('<p><strong>Your lasting teams:</strong> ' + m.crews.map(function (c) { return esc(c.name) + ' (code <strong>' + esc(c.code) + '</strong>: ' + c.members.map(esc).join(', ') + ')'; }).join('; ') + '</p>');
+    h.push('<p class="mm-note">Sit a paper: <a href="/purple-comet-training/">Purple Comet training</a>. Public results: <a href="/purple-comet-training/compare">compare page</a>.</p>');
+    $('mm-pc').innerHTML = h.join('');
+  }
+  function renderAMC8(j) {
+    if (!j || !j.ok) { $('mm-amc8').innerHTML = '<p>Your AMC 8 tests could not be loaded just now. <a href="/amc8.html">AMC 8 mock</a></p>'; return; }
+    if (!j.tests.length) { $('mm-amc8').innerHTML = '<p>No AMC 8 mock tests are booked for you.</p>'; return; }
+    var h = ['<table class="mm-table"><thead><tr><th>Test</th><th>Booked day</th><th>Status</th></tr></thead><tbody>'];
+    j.tests.forEach(function (x) {
+      var st = x.phase === 'done' ? 'Finished: ' + x.score + ' / 25' : x.phase !== 'ready' ? 'In progress' : !x.ready ? 'Paper not ready yet' : x.today ? 'Open today' : x.past ? 'Missed' : 'Opens on its day';
+      h.push('<tr><td>' + esc(x.paper) + '</td><td>' + esc(x.date) + '</td><td>' + st + '</td></tr>');
+    });
+    h.push('</tbody></table><p class="mm-note">Take a test, see your results and solutions: <a href="/amc8.html">AMC 8 mock</a>. <a href="/amc8-results">Hall of Fame</a>.</p>');
+    $('mm-amc8').innerHTML = h.join('');
+  }
+  function showMe(s) {
+    $('mm-signin').hidden = true; $('mm-me').hidden = false;
+    $('mm-name').textContent = (s.name || '') + ' (' + s.id + ')';
+    $('mm-team').innerHTML = $('mm-pc').innerHTML = $('mm-amc8').innerHTML = '<p class="mm-note">Loading…</p>';
+    post(PC, { action: 'mine', token: s.token }).then(function (m) {
+      if (!m.ok) { signOut(); msg('Please sign in again.'); return; }
+      renderTeam(m.team); renderPC(m);
+    }, function () { $('mm-pc').innerHTML = '<p>The Purple Comet server could not be reached just now. Please reload the page.</p>'; $('mm-team').innerHTML = ''; });
+    post(AMC8, { action: 'status', id: s.id, pin: s.pin }).then(renderAMC8, function () { renderAMC8(null); });
+  }
+  function signIn(e) {
+    if (e) e.preventDefault();
+    var id = $('mm-id').value.trim().toUpperCase(), pin = $('mm-pin').value.trim();
+    msg('Signing in…');
+    post(PC, { action: 'signin', id: id, pin: pin }).then(function (r) {
+      if (!r.ok) { msg(r.error || 'Student ID or PIN not recognised.'); return; }
+      var s = { id: r.id, name: r.name, token: r.token, pin: pin };
+      store('myMcc', s); store('pcTrialToken', r.token); store('pcTeamToken', r.token); store('amc8', { id: r.id, pin: pin });
+      msg(''); showMe(s);
+    }, function () { msg('Cannot reach the server. Check your connection and try again.'); });
+  }
+  function signOut() {
+    ['myMcc', 'pcTrialToken', 'pcTeamToken', 'amc8'].forEach(function (k) { store(k, null); });
+    $('mm-me').hidden = true; $('mm-signin').hidden = false; msg('');
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    $('mm-form').onsubmit = signIn; $('mm-out').onclick = signOut;
+    var s = null; try { s = JSON.parse(load('myMcc') || 'null'); } catch (x) {}
+    if (s && s.token) showMe(s);
+  });
+})();
+</script>
