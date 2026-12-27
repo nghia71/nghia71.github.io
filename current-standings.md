@@ -26,7 +26,7 @@ Read the rates together with the counts: a team with one test behind it can show
 Teams are shown by their own team name (or by their team ID if they have not chosen a name), with numbers only. Each team's detailed grading comments go to that team privately, in the Results tab of its [Family Pacing](./family-pacing.md#your-results) sheet.
 
 <div id="live-standings" class="live-standings"></div>
-<script src="{{ '/assets/js/paper-points.js' | relative_url }}?v=13"></script>
+<script src="{{ '/assets/js/paper-points.js' | relative_url }}?v=14"></script>
 <script src="{{ '/assets/js/live-standings.js' | relative_url }}?v=8"></script>
 
 <details class="vn" markdown="1">
