@@ -11,7 +11,7 @@ description: Your own page in the club - sign in to see your team, your Purple C
 <div class="mm-quick" markdown="0">
   <a class="mm-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdrDdmflJ9K6IR7BCAlTU_7ziffSilCjkywuVJT_MoEoDFPGg/viewform" target="_blank" rel="noopener">Test Paper Open/Submit Form</a>
   <a class="mm-btn mm-btn2" href="/family-pacing#team-sheets">Find your team's sheet</a>
-  <a class="mm-btn mm-btn2" href="/purple-comet-training/">Purple Comet training</a>
+  <a class="mm-btn mm-btn2" href="/purple-comet-training">Purple Comet training</a>
   <a class="mm-btn mm-btn2" href="/amc8.html">AMC 8 mock tests</a>
 </div>
 
@@ -86,7 +86,7 @@ Các nút ở đầu trang: **Test Paper Open/Submit Form** (mở đề và nộ
   }
   function renderPC(m) {
     var h = [];
-    if (!m.sittings.length) h.push('<p>No sittings yet. <a href="/purple-comet-training/">Purple Comet training</a></p>');
+    if (!m.sittings.length) h.push('<p>No sittings yet. <a href="/purple-comet-training">Purple Comet training</a></p>');
     else {
       h.push('<table class="mm-table"><thead><tr><th>Paper</th><th>Started</th><th>Team</th><th>Your result</th><th></th></tr></thead><tbody>');
       m.sittings.slice().reverse().forEach(function (s) {
@@ -102,7 +102,7 @@ Các nút ở đầu trang: **Test Paper Open/Submit Form** (mở đề và nộ
       h.push('</tbody></table>');
     }
     if (m.crews.length) h.push('<p><strong>Your lasting teams:</strong> ' + m.crews.map(function (c) { return esc(c.name) + ' (code <strong>' + esc(c.code) + '</strong>: ' + c.members.map(esc).join(', ') + ')'; }).join('; ') + '</p>');
-    h.push('<p class="mm-note">Sit a paper: <a href="/purple-comet-training/">Purple Comet training</a>. Public results: <a href="/purple-comet-training/compare">compare page</a>.</p>');
+    h.push('<p class="mm-note">Sit a paper: <a href="/purple-comet-training">Purple Comet training</a>. Public results: <a href="/purple-comet-training/compare">compare page</a>.</p>');
     $('mm-pc').innerHTML = h.join('');
   }
   function renderAMC8(j) {
