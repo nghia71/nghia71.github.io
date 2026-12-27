@@ -46,7 +46,7 @@
     S.view = id;
     ['amc8-signin', 'amc8-list', 'amc8-run', 'amc8-result'].forEach(function (x) { $(x).hidden = x !== id; });
     $('amc8-info').hidden = !(id === 'amc8-signin' || id === 'amc8-list');   // programme information: not during a test or on results
-    $('amc8-fame').hidden = $('amc8-info').hidden || !$('amc8-fame').innerHTML;
+    if ($('amc8-fame')) $('amc8-fame').hidden = $('amc8-info').hidden || !$('amc8-fame').innerHTML;   // the Hall of Fame now has its own page (amc8-results)
   }
   function msg(t) { $('amc8-msg').innerHTML = t || ''; }
   function typeset(node) { return window.MathJax && MathJax.typesetPromise ? MathJax.typesetPromise([node]) : Promise.resolve(); }
@@ -353,6 +353,7 @@
   var LV = { dhr: 'Distinguished Honor Roll', hr: 'Honor Roll', ar: 'Achievement Roll' };
   function paperName(p) { var m = /^R(\d)-T(\d)$/.exec(p); return m ? 'Round ' + m[1] + ', Test ' + m[2] : p; }
   function loadFame() {
+    if (!$('amc8-fame')) return;
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'fame' }) })
       .then(function (r) { return r.json(); })
       .then(function (f) {

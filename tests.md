@@ -108,7 +108,7 @@ The best semester-exam results earn prizes.
 
 **Opening the paper and submitting: exactly as for a chapter test.**
 
-* Each student signs in to the **Test Paper Open/Submit Form** (the same link as for chapter tests, see [Current Standings](./current-standings.md#for-parents--students)) with the Gmail registered with the club. Another Gmail is not recognised.
+* Each student signs in to the **Test Paper Open/Submit Form** (the same link as for chapter tests, see [My MCC](./my-mcc.md#test-day)) with the Gmail registered with the club. Another Gmail is not recognised.
 * At your start time, and only when your proctor says so, press **Start**. Your team's own paper opens and the clock starts.
 * When the time is up, put your pens down. Only then photograph or scan your work, and submit **one PDF file** for the team through the same form. The usual grace window for a late upload applies.
 
@@ -170,7 +170,7 @@ Những kết quả thi học kỳ xuất sắc nhất sẽ có giải.
 
 **Mở đề và nộp bài: giống hệt bài kiểm tra chương.**
 
-* Mỗi em đăng nhập **Test Paper Open/Submit Form** (cùng link như bài kiểm tra chương, xem [Current Standings](./current-standings.md#for-parents--students)) bằng đúng Gmail đã đăng ký với CLB. Gmail khác sẽ không được nhận.
+* Mỗi em đăng nhập **Test Paper Open/Submit Form** (cùng link như bài kiểm tra chương, xem [My MCC](./my-mcc.md#test-day)) bằng đúng Gmail đã đăng ký với CLB. Gmail khác sẽ không được nhận.
 * Đúng giờ bắt đầu, và chỉ khi proctor cho phép, bấm **Start**. Đề riêng của đội mở ra và đồng hồ bắt đầu chạy.
 * Hết giờ thì bỏ bút. Sau đó mới chụp hoặc scan bài, và nộp **một file PDF** cho cả đội qua cùng form đó. Thời gian ân hạn nộp bài như thường lệ.
 
@@ -224,9 +224,9 @@ Team assignments are submitted through a simple online form.
 
 The last rule looks harsh and is meant kindly. It takes about a term to become a habit, and after that nobody spends the rest of the year sending reminders.
 
-Tests go through the club's permanent **Test Paper Open/Submit Form** instead (see [Current Standings](./current-standings.md#for-parents--students) for the link) — a team opens it when their test is due, works the paper together at home under a parent's supervision, and submits **one solution per problem, jointly**, through the same form before time runs out.
+Tests go through the club's permanent **Test Paper Open/Submit Form** instead (see [My MCC](./my-mcc.md#test-day) for the link) — a team opens it when their test is due, works the paper together at home under a parent's supervision, and submits **one solution per problem, jointly**, through the same form before time runs out.
 
-For exactly what happens after that click — how the countdown works, the grace window for a late submission, and what changes once a result comes in — see [Current Standings](./current-standings.md#for-parents--students).
+For exactly what happens after that click — how the countdown works, the grace window for a late submission, and what changes once a result comes in — see [My MCC](./my-mcc.md#test-day).
 
 ## Grading and feedback
 

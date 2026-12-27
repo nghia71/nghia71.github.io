@@ -4,9 +4,11 @@ title: Family Pacing
 
 # Family Pacing
 
+*Part of [My MCC](./my-mcc.md), the page for students and parents.*
+
 From semester 2, each team has its own **Family Pacing** sheet: a Google Sheet where the team's students and parents choose when the next chapter test is and how often the team tests, read their graded tests and see every change made to their schedule. Nobody has to e-mail a coordinator to book or move a test.
 
-**On the day of a test** the team opens and hands in its paper with the [Test Paper Open/Submit Form](./current-standings.md#the-one-form-you-need); the public dates and scores are on the [Public Roster](./current-standings.md#the-public-roster). How the tests work is on [Tests](./tests.md), and who your coordinator is on [Organization](./organization.md). *Tiếng Việt: xem [cuối trang](#tieng-viet).*
+**On the day of a test** the team opens and hands in its paper with the [Test Paper Open/Submit Form](./my-mcc.md#the-one-form-you-need); the public dates and scores are on the [Public Roster](./current-standings.md#the-public-roster). How the tests work is on [Tests](./tests.md), and who your coordinator is on [Organization](./organization.md). *Tiếng Việt: xem [cuối trang](#tieng-viet).*
 
 ## Team sheets
 
@@ -90,7 +92,7 @@ As a rule, such a team should take a break of a few months to rebuild its founda
 
 A test appears on the Public Roster (Exams tab) **4 weeks before its date**, so everybody can see and plan ahead. You can still move it after that, until its test day begins.
 
-The rules on the day itself are unchanged. Open the paper with the [Test Paper Open/Submit Form](./current-standings.md#the-one-form-you-need) on your test day and hand it in on time. A test day that passes without a submission counts as a **missed attempt**.
+The rules on the day itself are unchanged. Open the paper with the [Test Paper Open/Submit Form](./my-mcc.md#the-one-form-you-need) on your test day and hand it in on time. A test day that passes without a submission counts as a **missed attempt**.
 
 ## Your results
 
@@ -138,7 +140,7 @@ Từ học kỳ 2, mỗi đội có một bảng **Family Pacing** riêng (một
 
 **Một chương không đạt sau ba lần thi.** Đội ngừng thi chương. Gia đình và các em lập một kế hoạch cụ thể để học tiếp và e-mail cho quản lý vùng và thầy Nghĩa. Thường đội nên nghỉ vài tháng để củng cố nền tảng rồi thi lại chương đó.
 
-**Ngày thi.** Bài thi hiện trên [Public Roster](./current-standings.md#the-public-roster) **4 tuần trước ngày thi**; vẫn dời được cho đến khi ngày thi bắt đầu. Vào ngày thi, đội mở đề và nộp bài qua [Test Paper Open/Submit Form](./current-standings.md#the-one-form-you-need). Một ngày thi trôi qua mà không nộp bài được tính là **một lần thi**.
+**Ngày thi.** Bài thi hiện trên [Public Roster](./current-standings.md#the-public-roster) **4 tuần trước ngày thi**; vẫn dời được cho đến khi ngày thi bắt đầu. Vào ngày thi, đội mở đề và nộp bài qua [Test Paper Open/Submit Form](./my-mcc.md#the-one-form-you-need). Một ngày thi trôi qua mà không nộp bài được tính là **một lần thi**.
 
 **Kết quả.** Thẻ **Results** liệt kê các bài đã chấm, mới nhất ở trên: điểm, kết quả (Pass hoặc Fail), nhận xét chung và nhận xét từng bài, và đường dẫn tới lời giải. Kết quả có sau khi thầy công bố, thường trong vài ngày sau bài thi. Thẻ **Change log** ghi mọi thay đổi thật trong lịch thi: lúc nào, ai, thay đổi gì và kết quả.
 

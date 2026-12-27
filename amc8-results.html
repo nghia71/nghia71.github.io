@@ -1,0 +1,69 @@
+---
+title: AMC 8 mock tests — Hall of Fame
+permalink: /amc8-results
+description: Scores and honor rolls of the club's AMC 8 mock tests, by student ID and region
+---
+<!-- Public Hall of Fame of the AMC 8 mock tests: student IDs and regions only, no names.
+     Data from the AMC 8 Apps Script endpoint (mcc-automation src/amc8Api.js, action "fame"). -->
+
+<h1>AMC 8 mock tests — Hall of Fame</h1>
+
+<p>First-try scores out of 25 on each mock test, by student ID and region. A test appears here once it is finished. To take a test, or to see your own results and solutions, sign in on the <a href="/amc8.html">AMC 8 mock</a> page (<a href="/my-mcc#your-contests">My MCC</a>).</p>
+
+<div id="fame-status" class="note">Loading the Hall of Fame…</div>
+<div id="fame" class="amc8-fame"></div>
+
+<details class="vn">
+  <summary>&#x1F1FB;&#x1F1F3; Tiếng Việt</summary>
+  <p>Điểm lần đầu (trên 25) của từng bài thi thử AMC 8, theo mã học sinh và khu vực, không ghi tên. Bài thi chỉ hiện ở đây khi đã kết thúc. Muốn làm bài, hoặc xem kết quả và lời giải của riêng mình, hãy đăng nhập ở trang <a href="/amc8.html">thi thử AMC 8</a>.</p>
+</details>
+
+<style>
+.amc8-fame { margin: 1.2em 0; }
+.amc8-table { border-collapse: collapse; margin: .5em 0; } .amc8-table td, .amc8-table th { border: 1px solid #ccc; padding: .3em .7em; text-align: left; }
+.amc8-table td.amc8-num { text-align: right; font-variant-numeric: tabular-nums; }
+.amc8-hint { color: #555; font-size: .95em; font-weight: normal; }
+.amc8-lv { display: inline-block; font-weight: bold; font-size: .85em; padding: 0 .4em; border-radius: 4px; white-space: nowrap; }
+.amc8-lv-dhr { background: #f7e3a1; color: #6b4b00; } .amc8-lv-hr { background: #dde7f7; color: #1f4a8a; } .amc8-lv-ar { background: #e3f1e3; color: #2b6a2b; }
+.amc8-star { color: #c99400; }
+</style>
+
+<script>
+(function () {
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbwLkVQCWDLRiopawD9g9FyvEAVnAlsm3V-Rvok2oE3tdtf_Nu4_u55BgNVQI_zQaPuzcg/exec";
+  var LV = { dhr: 'Distinguished Honor Roll', hr: 'Honor Roll', ar: 'Achievement Roll' };
+  var status = document.getElementById('fame-status'), box = document.getElementById('fame');
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function paperName(p) { var m = /^R(\d)-T(\d)$/.exec(p); return m ? 'Round ' + m[1] + ', Test ' + m[2] : esc(p); }
+  function render(f) {
+    var s = f.standard, h = [];
+    h.push('<p>The honor rolls use the ' + esc(s.year) + ' AMC 8 cut-offs: <span class="amc8-lv amc8-lv-dhr">' + LV.dhr + '</span> ' + esc(s.dhr) +
+      ' or more, <span class="amc8-lv amc8-lv-hr">' + LV.hr + '</span> ' + esc(s.hr) + ' or more, <span class="amc8-lv amc8-lv-ar">' + LV.ar + '</span> ' + esc(s.ar) + ' or more.</p>');
+    if (!f.papers.length) h.push('<p><em>The Hall of Fame opens when the first mock test has been taken.</em></p>');
+    f.papers.forEach(function (p) {
+      h.push('<h2>' + paperName(p.paper) + ' <span class="amc8-hint">(' + p.taken + ' student' + (p.taken === 1 ? '' : 's') + ')</span></h2>');
+      if (p.perfect.length) h.push('<p><span class="amc8-star">&#9733;</span> <strong>Perfect 25:</strong> ' + p.perfect.map(esc).join(', ') + '</p>');
+      h.push('<table class="amc8-table"><thead><tr><th>Rank</th><th>Student</th><th>Region</th><th>Score</th><th>Honor roll</th></tr></thead><tbody>');
+      p.top.forEach(function (r) {
+        h.push('<tr><td class="amc8-num">' + r.rank + '</td><td><strong>' + esc(r.sid) + '</strong></td><td>' + esc(r.region) + '</td><td class="amc8-num">' +
+          r.score + '</td><td>' + (r.level ? '<span class="amc8-lv amc8-lv-' + r.level + '">' + LV[r.level] + '</span>' : '') + '</td></tr>');
+      });
+      h.push('</tbody></table>');
+      ['dhr', 'hr', 'ar'].forEach(function (k) { if (p[k].length) h.push('<p><span class="amc8-lv amc8-lv-' + k + '">' + LV[k] + '</span> ' + p[k].map(esc).join(', ') + '</p>'); });
+    });
+    box.innerHTML = h.join('');
+    status.hidden = true;
+  }
+  function load(attempt) {
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'fame' }) })
+      .then(function (r) { return r.json(); })
+      .then(function (f) { if (!f || !f.ok) throw new Error((f && f.error) || 'no data'); render(f); })
+      .catch(function () {
+        if (attempt < 2) { status.textContent = 'Still loading…'; setTimeout(function () { load(attempt + 1); }, 2500); return; }
+        status.innerHTML = 'The Hall of Fame could not be loaded from the club\'s server just now. <a href="#" id="fame-retry">Try again</a>.';
+        document.getElementById('fame-retry').onclick = function (e) { e.preventDefault(); status.textContent = 'Loading the Hall of Fame…'; load(1); };
+      });
+  }
+  load(1);
+})();
+</script>

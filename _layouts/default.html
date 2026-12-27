@@ -57,6 +57,7 @@
           <a class="nav-top{% if here == item.url or page.url == item.url %} active{% endif %}" href="{{ item.url | relative_url }}">{{ item.title }}</a>
         {% endif %}
       {% endfor %}
+      {% if site.nav_signin %}{% assign su = site.nav_signin.url | remove: '.html' %}<a class="nav-signin{% if su == here %} active{% endif %}" href="{{ site.nav_signin.url | relative_url }}">{{ site.nav_signin.title }}</a>{% endif %}
       {% if site.nav_cta %}<a class="nav-cta" href="{{ site.nav_cta.url | relative_url }}">{{ site.nav_cta.title }}</a>{% endif %}
     </nav>
   </div>
