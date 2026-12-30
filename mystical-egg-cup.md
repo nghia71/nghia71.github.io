@@ -6,7 +6,7 @@ description: A weekly family puzzle contest, January to Easter 2027
 
 # 🥚 The Mystical Egg Puzzle Cup
 
-From January to Easter 2027, the club runs a **weekly family puzzle contest**. Every week brings **three new science puzzles**, rated ★, ★★ and ★★★, in the style of our story book [*Four Roads*](/books#four-roads). Students can solve them alone or **together with their family**.
+From January to Easter 2027, the club runs a **weekly family puzzle contest**. Every week brings **three new puzzles**, rated ★, ★★ and ★★★: little stories with a puzzle inside, each with its own picture (and a golden egg hidden in every picture: can you find it?). Students can solve them alone or **together with their family**.
 
 <div class="note" markdown="1">
 **Week 1 is open now, with extra time: send your answers by Sunday 17 January 2027, 23:59** (your own time). From Monday 18 January a new week opens every Monday, until **Easter Sunday, 28 March 2027**: 11 weeks, 33 puzzles. No registration: the puzzles are below, and you send your answers here, **in English or Vietnamese**.
@@ -19,7 +19,7 @@ From January to Easter 2027, the club runs a **weekly family puzzle contest**. E
 ## How it works
 
 * **Week 1 runs from now until Sunday 17 January, 23:59.** From week 2, **every week runs from Monday 00:00 to Sunday 23:59**, in your own time zone, and the new puzzles appear on Monday morning.
-* **Three puzzles a week**: one ★, one ★★ and one ★★★. They are **new puzzles**, written for Volume 2 of *Four Roads*. You won't find them anywhere else.
+* **Three puzzles a week**: one ★, one ★★ and one ★★★. They are **new puzzles** written by the club: no special knowledge needed, just careful thinking.
 * **Send an answer and a short explanation** for each puzzle: what you worked out, and why it is right. A few clear sentences, a small table or a sketch is enough. Type it in the form above, or **upload your written work** as a PDF or photos (10 MB at most per submission).
 * **Families are welcome.** Parents enter **with the student's account** (Student ID and PIN): one entry per student, either the student alone or the student with their family. If you send more than one submission in a week, the last one before Sunday 23:59 counts.
 * **No registration.** Sign in with the student's **Student ID and PIN**, found in the **Sign-in** tab of the team's [Family Pacing](/family-pacing) sheet.
@@ -50,7 +50,7 @@ The **[Hall of Fame](/mystical-egg-cup-hall-of-fame)** (in the Results menu) sho
 
 **Cúp Giải đố Quả trứng Thần kỳ** là cuộc thi giải đố hằng tuần dành cho cả gia đình, đến Chủ nhật Phục sinh 28/3/2027 (11 tuần, 33 câu đố).
 
-* **Tuần 1 đã mở, có thêm thời gian: gửi bài trước 23:59 Chủ nhật 17/1/2027** (giờ địa phương). Từ tuần 2, mỗi tuần (từ 00:00 thứ Hai đến 23:59 Chủ nhật) có **ba câu đố khoa học mới**, mức ★, ★★ và ★★★, viết cho Tập hai của *Bốn ngả đường*.
+* **Tuần 1 đã mở, có thêm thời gian: gửi bài trước 23:59 Chủ nhật 17/1/2027** (giờ địa phương). Từ tuần 2, mỗi tuần (từ 00:00 thứ Hai đến 23:59 Chủ nhật) có **ba câu đố mới**, mức ★, ★★ và ★★★: những câu chuyện nhỏ chứa một câu đố, mỗi câu có một bức tranh (và trong mỗi tranh có giấu một quả trứng vàng: em tìm được không?).
 * **Viết bài bằng tiếng Anh hoặc tiếng Việt**, tùy gia đình.
 * Gửi **đáp số kèm lời giải thích ngắn** cho mỗi câu, gõ trong mẫu gửi bài ở trên hoặc **tải lên bài viết tay** (PDF hoặc ảnh chụp, tối đa 10 MB mỗi lần gửi). Đúng và giải thích rõ: 1, 2 hoặc 3 điểm theo số sao; có điểm từng phần khi lời giải tốt nhưng sơ suất nhỏ.
 * **Phụ huynh tham gia bằng tài khoản của học sinh** (mã học sinh và PIN): mỗi học sinh một bài, làm một mình hoặc cùng gia đình. Nếu gửi nhiều lần trong tuần, bài gửi cuối cùng trước 23:59 Chủ nhật được tính.

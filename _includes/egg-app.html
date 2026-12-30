@@ -8,8 +8,12 @@
 #egg-app .egg-box{border:1px solid #d0d7de;border-radius:6px;padding:12px 14px;margin:12px 0}
 #egg-app .egg-lang button{padding:.3em 1em;margin-right:.4em;border:0;border-radius:999px;background:none;box-shadow:inset 0 0 0 2px var(--gold,#f2c14e);font:inherit;cursor:pointer}
 #egg-app .egg-lang button.on{background:var(--gold,#f2c14e);font-weight:600}
-#egg-app .egg-pz{margin:14px 0 18px}
-#egg-app .egg-pz h4{margin:0 0 6px}
+#egg-app .egg-pz{margin:18px 0 26px;padding:14px 18px;background:#fff;border:1px solid var(--rule,#e6dccb);border-left:5px solid var(--gold,#f2c14e);border-radius:8px}
+#egg-app .egg-pz h4{margin:0 0 10px;font-size:1.2em;color:var(--brand-dark,#7a2914)}
+#egg-app .egg-stars{color:#d4a017;letter-spacing:1px}
+#egg-app img.egg-art{width:100%;max-width:720px;border-radius:8px;margin:4px auto 12px}
+#egg-app img.egg-fig{max-width:460px;width:100%;margin:12px auto}
+#egg-app .egg-text{line-height:1.6}
 #egg-app img{max-width:100%;height:auto;display:block;margin:8px auto}
 #egg-app label{display:block;margin:8px 0 2px;font-weight:600}
 #egg-app input[type=text],#egg-app input[type=password],#egg-app textarea{width:100%;max-width:520px;padding:5px;box-sizing:border-box}
@@ -74,10 +78,16 @@
   function $(id) { return document.getElementById(id); }
 
   function puzzleHtml(p, keyed) {
-    var h = '<div class="egg-pz"><h4>' + stars(p.stars) + ' ' + esc(pick(p.title)) + '</h4><div>' + fmt(pick(p.text)) + '</div>';
-    if (p.image) h += '<img src="' + esc(p.image) + '" alt="">';
+    // House format (Nghia, 30 Dec 2026): title with stars, the illustration, the story and questions,
+    // then any diagrams (ImageURL: several URLs separated by spaces; the first is the illustration).
+    var imgs = String(p.image || '').split(/\s+/).filter(String);
+    var h = '<div class="egg-pz"><h4><span class="egg-stars">' + stars(p.stars) + '</span> ' + esc(pick(p.title)) + '</h4>';
+    if (imgs[0]) h += '<img class="egg-art" src="' + esc(imgs[0]) + '" alt="">';
+    h += '<div class="egg-text">' + fmt(pick(p.text)) + '</div>';
+    imgs.slice(1).forEach(function (u) { h += '<img class="egg-fig" src="' + esc(u) + '" alt="">'; });
     if (pick(p.hint)) h += '<details><summary>' + t('hint') + '</summary>' + fmt(pick(p.hint)) + '</details>';
-    if (keyed) h += '<details><summary>' + t('answer') + ' · ' + t('solution') + '</summary><p><b>' + esc(p.answer) + '</b></p>' + fmt(pick(p.solution)) + '</details>';
+    if (keyed) h += '<details><summary>' + t('answer') + ' · ' + t('solution') + '</summary><p><b>' + esc(p.answer) + '</b></p>' + fmt(pick(p.solution)) +
+      (p.solImages || []).map(function (u) { return '<img class="egg-fig" src="' + esc(u) + '" alt="">'; }).join('') + '</details>';
     return h + '</div>';
   }
   function openWeek() { return data && data.weeks.filter(function (w) { return w.status === 'open'; })[0]; }
