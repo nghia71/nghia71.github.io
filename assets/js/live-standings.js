@@ -175,7 +175,8 @@
   function compute(teams, exams) {
     var byTeam = {}, missing = {};
     teams.forEach(function (t) {
-      if (!t.teamId || (t.status && t.status !== "active")) return;
+      // First Taste (T0, level 0) is not shown here yet (Nghia, 23 Dec 2026), nor a team with no level.
+      if (!t.teamId || (t.status && t.status !== "active") || !t.level) return;
       if (!byTeam[t.teamId]) {
         byTeam[t.teamId] = { teamId: t.teamId, teamName: "", level: t.level, passed: 0, points: 0,
           attempts: 0, chapters: {}, latest: null, first: newFirst() };

@@ -47,6 +47,8 @@ Find your team and open its sheet. Each sheet opens **only for the Google accoun
 
 A new team is added to this table when it is registered.
 
+**First Taste (T0):** every student has a sheet of their own, made when Mr. Nam adds the student; its link is sent to the family and is not listed here. It works the same way, with one difference: a T0 student has one attempt per chapter, so the section on three attempts below does not apply.
+
 ## Opening your sheet
 
 - The sheet is called **Family Pacing - <your team name> (<your team ID>)**. It is shared with both students and their parents, using the Google accounts on the club's registration list. Its link is in the table above; it never changes.
@@ -131,6 +133,8 @@ If something can't be done in the sheet, for example a test day has already begu
 Từ học kỳ 2, mỗi đội có một bảng **Family Pacing** riêng (một Google Sheet). Ở đó học sinh và phụ huynh của đội chọn ngày thi chương kế tiếp và nhịp độ thi, đọc các bài thi đã chấm và xem mọi thay đổi trong lịch thi của đội. Không cần e-mail cho quản lý vùng để đặt hay dời một bài thi.
 
 **Mở bảng.** Tìm đội của mình trong bảng [Team sheets](#team-sheets) ở trên và bấm *Open*. Bảng chỉ mở được với **tài khoản Google của học sinh và phụ huynh của đội** (đã đăng ký với câu lạc bộ) và của quản lý vùng. Nếu Google báo "You need access", em đang đăng nhập bằng tài khoản khác: đổi tài khoản, hoặc hỏi quản lý vùng địa chỉ nào đã đăng ký. Xin đừng bấm *Request access*.
+
+**First Taste (T0):** mỗi em có một bảng riêng, được tạo khi Mr. Nam thêm em vào danh sách; đường dẫn được gửi cho gia đình và không có trong bảng ở trên. Bảng dùng giống hệt, chỉ khác một điều: học sinh T0 làm mỗi chương một lần, nên phần ba lần thi không áp dụng.
 
 **Thẻ Sign-in** có **mã học sinh và mã PIN** của từng em cho các trang thi của câu lạc bộ ([luyện thi Purple Comet](/purple-comet-training) và đề thi thử AMC 8). Xin giữ kín mã PIN.
 
