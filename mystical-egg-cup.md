@@ -1,7 +1,8 @@
 ---
 title: The Mystical Egg Puzzle Cup
 permalink: /mystical-egg-cup
-description: A weekly family puzzle contest, January to Easter 2027
+description: "Three new puzzle stories every week for students and their families, until Easter 2027. Week 1: a goblin market, candles that burn unevenly, and a stolen pie. Can you find the golden egg?"
+image: /img/mystical-egg/egg-cup-share.jpg
 ---
 
 # 🥚 The Mystical Egg Puzzle Cup
