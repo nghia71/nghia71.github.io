@@ -12,10 +12,16 @@
 :is(#egg-app,#egg-past) .egg-pz h4{margin:0 0 10px;font-size:1.2em;color:var(--brand-dark,#7a2914)}
 :is(#egg-app,#egg-past) .egg-stars{color:#d4a017;letter-spacing:1px}
 :is(#egg-app,#egg-past) img.egg-art{width:100%;max-width:720px;border-radius:8px;margin:4px auto 12px}
-:is(#egg-app,#egg-past) img.egg-fig{max-width:460px;width:100%;margin:12px auto}
+:is(#egg-app,#egg-past) img.egg-fig{display:block;max-width:540px;width:100%;margin:14px auto}
 :is(#egg-app,#egg-past) .egg-text{line-height:1.6}
-:is(#egg-app,#egg-past) .egg-text-vn{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule,#e6dccb)}
-:is(#egg-app,#egg-past) .egg-lab{font-size:.78em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-dark,#7a2914);margin-bottom:4px}
+:is(#egg-app,#egg-past) .egg-text p{margin:0 0 .75em}
+:is(#egg-app,#egg-past) .egg-text ul,:is(#egg-app,#egg-past) .egg-text ol{margin:0 0 .75em;padding-left:1.6em}
+:is(#egg-app,#egg-past) .egg-text li{margin:0 0 .25em}
+:is(#egg-app,#egg-past) .egg-text ul.egg-plain{list-style:none;padding-left:.4em}
+:is(#egg-app,#egg-past) .egg-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin:4px 0}
+:is(#egg-app,#egg-past) .egg-vncol{border-left:1px dashed var(--rule,#e6dccb);padding-left:22px}
+:is(#egg-app,#egg-past) .egg-lab{font-size:.72em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-dark,#7a2914);margin-bottom:4px}
+@media (max-width:720px){:is(#egg-app,#egg-past) .egg-2col{grid-template-columns:1fr}:is(#egg-app,#egg-past) .egg-vncol{border-left:0;padding-left:0;border-top:1px dashed var(--rule,#e6dccb);padding-top:10px;margin-top:4px}}
 :is(#egg-app,#egg-past) .egg-pz h4 .egg-vn{font-size:.8em;font-weight:600;margin-top:.15em}
 :is(#egg-app,#egg-past) .egg-later{color:#57606a;margin:.8em 0 0}
 :is(#egg-app,#egg-past) img{max-width:100%;height:auto;display:block;margin:8px auto}
@@ -74,7 +80,22 @@
   try { me = JSON.parse(sessionStorage.getItem('eggMe') || 'null'); } catch (e) {}
   function t(k, o) { var s = T[lang][k] || k; Object.keys(o || {}).forEach(function (x) { s = s.split('{' + x + '}').join(o[x]); }); return s; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function fmt(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'); }
+  // Puzzle text: a blank line starts a new paragraph; lines "- …" make a list (no bullets when every
+  // item starts with an emoji), lines "1. …" a numbered list; **bold**, *italics*.
+  function inl(s) { return s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*([^*\n]+)\*/g, '<i>$1</i>'); }
+  function fmt(s) {
+    return esc(s).split(/\n{2,}/).map(function (b) {
+      if (b === '[[fig]]') return '\u0000FIG\u0000';
+      var L = b.split('\n');
+      if (L.every(function (l) { return /^- /.test(l); })) {
+        var items = L.map(function (l) { return l.slice(2); });
+        var plain = items.every(function (x) { return /^\p{Extended_Pictographic}/u.test(x); });
+        return '<ul' + (plain ? ' class="egg-plain"' : '') + '>' + items.map(function (x) { return '<li>' + inl(x) + '</li>'; }).join('') + '</ul>';
+      }
+      if (L.every(function (l) { return /^\d+\. /.test(l); })) return '<ol>' + L.map(function (l) { return '<li>' + inl(l.replace(/^\d+\. /, '')) + '</li>'; }).join('') + '</ol>';
+      return '<p>' + inl(L.join('<br>')) + '</p>';
+    }).join('');
+  }
   function when(ms) { return new Date(ms).toLocaleString(lang === 'vn' ? 'vi-VN' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }); }
   function pick(o) { return (o && (o[lang] || o.en || o.vn)) || ''; }
   function stars(n) { return '★★★'.slice(0, n || 1); }
@@ -82,24 +103,31 @@
   function $(id) { return document.getElementById(id); }
 
   function puzzleHtml(p, keyed) {
-    // House format (Nghia, 30 Dec 2026): title with stars, the illustration, the story and questions in
-    // English with the Vietnamese right after it, then any diagrams (ImageURL: several URLs separated by
-    // spaces; the first is the illustration). Hints and solutions also come in both languages.
+    // House format (Nghia, 30 Dec 2026): title with stars, the illustration (first ImageURL; several URLs
+    // separated by spaces), then the story and questions; hints and solutions too.
     var imgs = String(p.image || '').split(/\s+/).filter(String);
-    function two(o, cls) {
-      var en = (o && o.en) || '', vn = (o && o.vn) || '';
-      return (en ? '<div class="' + cls + '">' + fmt(en) + '</div>' : '') +
-        (vn ? '<div class="' + cls + ' egg-text-vn"><div class="egg-lab">Tiếng Việt</div>' + fmt(vn) + '</div>' : '');
+    // Nghia, 30 Dec 2026: English and Vietnamese side by side (stacked on a phone); the picture and the
+    // diagrams are shared, full width. A paragraph "[[fig]]" (same place in both languages) puts the next
+    // diagram right there; diagrams not placed follow the text.
+    function two(o, figs) {
+      var F = (figs || []).map(function (u) { return '<img class="egg-fig" src="' + esc(u) + '" alt="">'; });
+      var en = fmt((o && o.en) || '').split('\u0000FIG\u0000'), vn = fmt((o && o.vn) || '').split('\u0000FIG\u0000');
+      var n = Math.max(en.length, vn.length), h = '';
+      for (var k = 0; k < n; k++) {
+        if (k) h += F[k - 1] || '';
+        var e = en[k] || '', v = vn[k] || '';
+        if (e || v) h += '<div class="egg-2col"><div class="egg-text" lang="en">' + (k ? '' : '<div class="egg-lab">English</div>') + e + '</div>' +
+          '<div class="egg-text egg-vncol" lang="vi">' + (k ? '' : '<div class="egg-lab">Tiếng Việt</div>') + v + '</div></div>';
+      }
+      return h + F.slice(n - 1).join('');
     }
     var h = '<div class="egg-pz"><h4><span class="egg-stars">' + stars(p.stars) + '</span> ' + esc(p.title && p.title.en || '') +
       (p.title && p.title.vn ? '<span class="egg-vn">' + esc(p.title.vn) + '</span>' : '') + '</h4>';
     if (imgs[0]) h += '<img class="egg-art" src="' + esc(imgs[0]) + '" alt="">';
-    h += two(p.text, 'egg-text');
-    imgs.slice(1).forEach(function (u) { h += '<img class="egg-fig" src="' + esc(u) + '" alt="">'; });
+    h += two(p.text, imgs.slice(1));
     if (p.hintFrom) h += '<p class="egg-later">💡 Hint: available on <b>' + day(p.hintFrom, 'en') + '</b>. · Gợi ý: sẽ có vào <b>' + day(p.hintFrom, 'vn') + '</b>.</p>';
-    else if (p.hint && (p.hint.en || p.hint.vn)) h += '<details><summary>Hint · Gợi ý</summary>' + two(p.hint, 'egg-text') + '</details>';
-    if (keyed) h += '<details><summary>Answer and solution · Đáp số và lời giải</summary><p><b>' + esc(p.answer) + '</b></p>' + two(p.solution, 'egg-text') +
-      (p.solImages || []).map(function (u) { return '<img class="egg-fig" src="' + esc(u) + '" alt="">'; }).join('') + '</details>';
+    else if (p.hint && (p.hint.en || p.hint.vn)) h += '<details><summary>Hint · Gợi ý</summary>' + two(p.hint) + '</details>';
+    if (keyed) h += '<details><summary>Answer and solution · Đáp số và lời giải</summary><p><b>' + esc(p.answer) + '</b></p>' + two(p.solution, p.solImages) + '</details>';
     return h + '</div>';
   }
   function day(ms, l) { return new Date(ms).toLocaleDateString(l === 'vn' ? 'vi-VN' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); }
@@ -126,7 +154,7 @@
     el.innerHTML = '<h3>' + t('past') + '</h3>' + rel.reverse().map(function (w) {
       var g = my[w.week];
       return '<details><summary>' + t('week', { w: w.week }) + (g ? ' · ' + t('yours') + ': ' + g.points.join(' + ') : '') + '</summary>' +
-        (g && g.comment ? '<p class="muted">' + fmt(g.comment) + '</p>' : '') + (w.puzzles || []).map(function (p) { return puzzleHtml(p, true); }).join('') + '</details>';
+        (g && g.comment ? '<div class="muted">' + fmt(g.comment) + '</div>' : '') + (w.puzzles || []).map(function (p) { return puzzleHtml(p, true); }).join('') + '</details>';
     }).join('');
   }
 

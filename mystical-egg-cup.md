@@ -23,7 +23,7 @@ From January to Easter 2027, the club runs a **weekly family puzzle contest**. E
 * **Send an answer and a short explanation** for each puzzle: what you worked out, and why it is right. A few clear sentences, a small table or a sketch is enough. Type it in the form above, or **upload your written work** as a PDF or photos (10 MB at most per submission).
 * **Families are welcome.** Parents enter **with the student's account** (Student ID and PIN): one entry per student, either the student alone or the student with their family. If you send more than one submission in a week, the last one before Sunday 23:59 counts.
 * **No registration.** Sign in with the student's **Student ID and PIN**, found in the **Sign-in** tab of the team's [Family Pacing](/family-pacing) sheet.
-* Every puzzle, hint and solution is in **English, with the Vietnamese right after it**; the form can be shown in either language. **Write your answers in English or Vietnamese**, as you prefer.
+* Every puzzle, hint and solution is in **English and Vietnamese, side by side**; the form can be shown in either language. **Write your answers in English or Vietnamese**, as you prefer.
 * Signed in on [My MCC](/my-mcc)? Then you are signed in here too, and My MCC shows your entries and points.
 
 ## Points
@@ -54,7 +54,7 @@ The **[Hall of Fame](/mystical-egg-cup-hall-of-fame)** (in the Results menu) sho
 * **Viết bài bằng tiếng Anh hoặc tiếng Việt**, tùy gia đình.
 * Gửi **đáp số kèm lời giải thích ngắn** cho mỗi câu, gõ trong mẫu gửi bài ở trên hoặc **tải lên bài viết tay** (PDF hoặc ảnh chụp, tối đa 10 MB mỗi lần gửi). Đúng và giải thích rõ: 1, 2 hoặc 3 điểm theo số sao; có điểm từng phần khi lời giải tốt nhưng sơ suất nhỏ.
 * **Phụ huynh tham gia bằng tài khoản của học sinh** (mã học sinh và PIN): mỗi học sinh một bài, làm một mình hoặc cùng gia đình. Nếu gửi nhiều lần trong tuần, bài gửi cuối cùng trước 23:59 Chủ nhật được tính.
-* **Không cần đăng ký:** đăng nhập bằng mã học sinh và mã PIN, có trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội. Mỗi câu đố, gợi ý và lời giải đều có tiếng Anh, ngay sau đó là tiếng Việt; mẫu gửi bài có thể chọn một trong hai ngôn ngữ.
+* **Không cần đăng ký:** đăng nhập bằng mã học sinh và mã PIN, có trong thẻ **Sign-in** của bảng [Family Pacing](/family-pacing) của đội. Mỗi câu đố, gợi ý và lời giải đều có tiếng Anh và tiếng Việt song song; mẫu gửi bài có thể chọn một trong hai ngôn ngữ.
 * Không dùng AI. Lời giải và [Bảng vàng](/mystical-egg-cup-hall-of-fame) được công bố sau khi chấm mỗi tuần, điểm của em có trên [My MCC](/my-mcc); bài dự thi được ghi là **"S302 Family"** (chỉ mã học sinh, không ghi tên). Đến Phục sinh, câu lạc bộ chọn ra các bài dự thi xuất sắc nhất.
 * Đã đăng nhập trên [My MCC](/my-mcc) thì cũng đã đăng nhập ở trang này.
 </details>
