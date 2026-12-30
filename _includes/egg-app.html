@@ -1,36 +1,40 @@
 <div id="egg-app" markdown="0">
-<div class="egg-lang"><button type="button" data-lang="en">English</button> <button type="button" data-lang="vn">Tiếng Việt</button></div>
 <div id="egg-week" class="egg-box">Loading…</div>
+<div class="egg-lang"><span class="muted">Form language · Ngôn ngữ của mẫu gửi bài:</span> <button type="button" data-lang="en">English</button> <button type="button" data-lang="vn">Tiếng Việt</button></div>
 <div id="egg-send"></div>
 </div>
 
 <style>
-#egg-app .egg-box{border:1px solid #d0d7de;border-radius:6px;padding:12px 14px;margin:12px 0}
-#egg-app .egg-lang button{padding:.3em 1em;margin-right:.4em;border:0;border-radius:999px;background:none;box-shadow:inset 0 0 0 2px var(--gold,#f2c14e);font:inherit;cursor:pointer}
-#egg-app .egg-lang button.on{background:var(--gold,#f2c14e);font-weight:600}
-#egg-app .egg-pz{margin:18px 0 26px;padding:14px 18px;background:#fff;border:1px solid var(--rule,#e6dccb);border-left:5px solid var(--gold,#f2c14e);border-radius:8px}
-#egg-app .egg-pz h4{margin:0 0 10px;font-size:1.2em;color:var(--brand-dark,#7a2914)}
-#egg-app .egg-stars{color:#d4a017;letter-spacing:1px}
-#egg-app img.egg-art{width:100%;max-width:720px;border-radius:8px;margin:4px auto 12px}
-#egg-app img.egg-fig{max-width:460px;width:100%;margin:12px auto}
-#egg-app .egg-text{line-height:1.6}
-#egg-app img{max-width:100%;height:auto;display:block;margin:8px auto}
-#egg-app label{display:block;margin:8px 0 2px;font-weight:600}
-#egg-app input[type=text],#egg-app input[type=password],#egg-app textarea{width:100%;max-width:520px;padding:5px;box-sizing:border-box}
-#egg-app textarea{max-width:100%;min-height:120px}
-#egg-app button.go{margin-top:10px;padding:.4em 1.1em;border:0;border-radius:999px;background:var(--gold,#f2c14e);font:inherit;font-weight:600;cursor:pointer}
-#egg-app button.go:disabled{opacity:.6;cursor:wait}
-#egg-app .egg-form{display:flex;flex-wrap:wrap;gap:.6em 1em;align-items:center;margin:.5em 0}
-#egg-app .egg-form label{display:inline;margin:0;font-weight:400}
-#egg-app .egg-form input{padding:.35em .5em;border:1px solid #ccc;border-radius:6px;font:inherit;width:11em;max-width:none}
-#egg-app .egg-form button{margin:0}
-#egg-app .egg-vn{display:block;color:#666;font-size:.92em;margin-top:.2em}
-#egg-app .egg-who{font-size:1.1em;margin:.2em 0 .4em}
-#egg-app .egg-link{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:.9em;margin-left:.6em}
-#egg-app .msg{margin-top:8px;font-weight:600}
-#egg-app .err{color:#b00020}
-#egg-app .ok{color:#1a7f37}
-#egg-app .muted{color:#57606a;font-size:.92em}
+:is(#egg-app,#egg-past) .egg-box{border:1px solid #d0d7de;border-radius:6px;padding:12px 14px;margin:12px 0}
+:is(#egg-app,#egg-past) .egg-lang button{padding:.3em 1em;margin-right:.4em;border:0;border-radius:999px;background:none;box-shadow:inset 0 0 0 2px var(--gold,#f2c14e);font:inherit;cursor:pointer}
+:is(#egg-app,#egg-past) .egg-lang button.on{background:var(--gold,#f2c14e);font-weight:600}
+:is(#egg-app,#egg-past) .egg-pz{margin:18px 0 26px;padding:14px 18px;background:#fff;border:1px solid var(--rule,#e6dccb);border-left:5px solid var(--gold,#f2c14e);border-radius:8px}
+:is(#egg-app,#egg-past) .egg-pz h4{margin:0 0 10px;font-size:1.2em;color:var(--brand-dark,#7a2914)}
+:is(#egg-app,#egg-past) .egg-stars{color:#d4a017;letter-spacing:1px}
+:is(#egg-app,#egg-past) img.egg-art{width:100%;max-width:720px;border-radius:8px;margin:4px auto 12px}
+:is(#egg-app,#egg-past) img.egg-fig{max-width:460px;width:100%;margin:12px auto}
+:is(#egg-app,#egg-past) .egg-text{line-height:1.6}
+:is(#egg-app,#egg-past) .egg-text-vn{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule,#e6dccb)}
+:is(#egg-app,#egg-past) .egg-lab{font-size:.78em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-dark,#7a2914);margin-bottom:4px}
+:is(#egg-app,#egg-past) .egg-pz h4 .egg-vn{font-size:.8em;font-weight:600;margin-top:.15em}
+:is(#egg-app,#egg-past) .egg-later{color:#57606a;margin:.8em 0 0}
+:is(#egg-app,#egg-past) img{max-width:100%;height:auto;display:block;margin:8px auto}
+:is(#egg-app,#egg-past) label{display:block;margin:8px 0 2px;font-weight:600}
+:is(#egg-app,#egg-past) input[type=text],:is(#egg-app,#egg-past) input[type=password],:is(#egg-app,#egg-past) textarea{width:100%;max-width:520px;padding:5px;box-sizing:border-box}
+:is(#egg-app,#egg-past) textarea{max-width:100%;min-height:120px}
+:is(#egg-app,#egg-past) button.go{margin-top:10px;padding:.4em 1.1em;border:0;border-radius:999px;background:var(--gold,#f2c14e);font:inherit;font-weight:600;cursor:pointer}
+:is(#egg-app,#egg-past) button.go:disabled{opacity:.6;cursor:wait}
+:is(#egg-app,#egg-past) .egg-form{display:flex;flex-wrap:wrap;gap:.6em 1em;align-items:center;margin:.5em 0}
+:is(#egg-app,#egg-past) .egg-form label{display:inline;margin:0;font-weight:400}
+:is(#egg-app,#egg-past) .egg-form input{padding:.35em .5em;border:1px solid #ccc;border-radius:6px;font:inherit;width:11em;max-width:none}
+:is(#egg-app,#egg-past) .egg-form button{margin:0}
+:is(#egg-app,#egg-past) .egg-vn{display:block;color:#666;font-size:.92em;margin-top:.2em}
+:is(#egg-app,#egg-past) .egg-who{font-size:1.1em;margin:.2em 0 .4em}
+:is(#egg-app,#egg-past) .egg-link{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:.9em;margin-left:.6em}
+:is(#egg-app,#egg-past) .msg{margin-top:8px;font-weight:600}
+:is(#egg-app,#egg-past) .err{color:#b00020}
+:is(#egg-app,#egg-past) .ok{color:#1a7f37}
+:is(#egg-app,#egg-past) .muted{color:#57606a;font-size:.92em}
 #egg-fame table,#egg-past table{border-collapse:collapse;width:100%;margin:8px 0}
 #egg-fame td,#egg-fame th{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
 </style>
@@ -78,18 +82,27 @@
   function $(id) { return document.getElementById(id); }
 
   function puzzleHtml(p, keyed) {
-    // House format (Nghia, 30 Dec 2026): title with stars, the illustration, the story and questions,
-    // then any diagrams (ImageURL: several URLs separated by spaces; the first is the illustration).
+    // House format (Nghia, 30 Dec 2026): title with stars, the illustration, the story and questions in
+    // English with the Vietnamese right after it, then any diagrams (ImageURL: several URLs separated by
+    // spaces; the first is the illustration). Hints and solutions also come in both languages.
     var imgs = String(p.image || '').split(/\s+/).filter(String);
-    var h = '<div class="egg-pz"><h4><span class="egg-stars">' + stars(p.stars) + '</span> ' + esc(pick(p.title)) + '</h4>';
+    function two(o, cls) {
+      var en = (o && o.en) || '', vn = (o && o.vn) || '';
+      return (en ? '<div class="' + cls + '">' + fmt(en) + '</div>' : '') +
+        (vn ? '<div class="' + cls + ' egg-text-vn"><div class="egg-lab">Tiếng Việt</div>' + fmt(vn) + '</div>' : '');
+    }
+    var h = '<div class="egg-pz"><h4><span class="egg-stars">' + stars(p.stars) + '</span> ' + esc(p.title && p.title.en || '') +
+      (p.title && p.title.vn ? '<span class="egg-vn">' + esc(p.title.vn) + '</span>' : '') + '</h4>';
     if (imgs[0]) h += '<img class="egg-art" src="' + esc(imgs[0]) + '" alt="">';
-    h += '<div class="egg-text">' + fmt(pick(p.text)) + '</div>';
+    h += two(p.text, 'egg-text');
     imgs.slice(1).forEach(function (u) { h += '<img class="egg-fig" src="' + esc(u) + '" alt="">'; });
-    if (pick(p.hint)) h += '<details><summary>' + t('hint') + '</summary>' + fmt(pick(p.hint)) + '</details>';
-    if (keyed) h += '<details><summary>' + t('answer') + ' · ' + t('solution') + '</summary><p><b>' + esc(p.answer) + '</b></p>' + fmt(pick(p.solution)) +
+    if (p.hintFrom) h += '<p class="egg-later">💡 Hint: available on <b>' + day(p.hintFrom, 'en') + '</b>. · Gợi ý: sẽ có vào <b>' + day(p.hintFrom, 'vn') + '</b>.</p>';
+    else if (p.hint && (p.hint.en || p.hint.vn)) h += '<details><summary>Hint · Gợi ý</summary>' + two(p.hint, 'egg-text') + '</details>';
+    if (keyed) h += '<details><summary>Answer and solution · Đáp số và lời giải</summary><p><b>' + esc(p.answer) + '</b></p>' + two(p.solution, 'egg-text') +
       (p.solImages || []).map(function (u) { return '<img class="egg-fig" src="' + esc(u) + '" alt="">'; }).join('') + '</details>';
     return h + '</div>';
   }
+  function day(ms, l) { return new Date(ms).toLocaleDateString(l === 'vn' ? 'vi-VN' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); }
   function openWeek() { return data && data.weeks.filter(function (w) { return w.status === 'open'; })[0]; }
 
   function renderWeek() {
