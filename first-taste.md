@@ -116,7 +116,7 @@ Each chapter has its own test. The problems are new, they are not in the book, a
 | **How often** | After each chapter, at the pace the family has chosen; also in the summer |
 | **Retakes** | None. Read the solutions, learn from them and go on to the next chapter |
 
-Points are given for good steps and good reasons, not only for the final answer. Every student gets written comments and the full solutions after the grading.
+Points are given for good steps and good reasons, not only for the final answer. Every student gets written comments after the grading, and the full solutions once every student booked on that test has sat it (students choose their own dates, so nobody sees the solutions before their own test).
 
 **On the test day** the student opens the paper and hands in the solution with the club's **Test Paper Open/Submit Form**, signed in with their own Google account, as in T1–T4: opening the paper starts the clock (60 minutes, plus 10 minutes to download and print it), and a solution handed in up to 30 minutes late is still accepted. The link and all the rules are on [How tests work → Test day](./tests.md#test-day) and on [My MCC](./my-mcc.md).
 
@@ -153,7 +153,7 @@ Học xong mỗi chương, em làm **bài kiểm tra chương**. Học xong mỗ
 
 **Cuốn sách.** *Your First Taste of Problem Solving* của Nghia Doan **đã phát hành**: 32 chương trong bốn phần, 503 bài toán, 326 trang A4, bìa cứng bọc vải, in màu. Mỗi chương dạy **một công cụ**, với một câu chuyện, bốn ví dụ có hình, bốn bài tập có gợi ý và lời giải đầy đủ, một trò chơi cho hai người và nhiều câu đố; cuối mỗi phần có một cuộc phiêu lưu. Sách và bài kiểm tra bằng tiếng Anh; lời nói đầu cho học sinh và phụ huynh có cả tiếng Việt. [Đặt sách từ Lulu](https://www.lulu.com/shop/nghia-doan/your-first-taste-of-problem-solving/hardcover/product-yv44nzz.html). Gia đình có thể đọc thử [lời nói đầu và Chương 1–3 (PDF)](./first-taste-book/sample-chapters-1-3.pdf?v=2).
 
-**Bài kiểm tra chương.** Mỗi chương có một bài kiểm tra, em làm **một mình** trong **60 phút**: 4 bài toán, tổng 100 điểm, đạt từ **51 điểm**. Không dùng sách, máy tính bỏ túi hay sự giúp đỡ của người khác. Em làm bài sau khi học xong mỗi chương, theo nhịp gia đình đã chọn. Không có thi lại: em đọc lời giải, rút kinh nghiệm và học tiếp chương sau. Điểm được cho cả các bước đúng và lý lẽ tốt, không chỉ cho đáp số.
+**Bài kiểm tra chương.** Mỗi chương có một bài kiểm tra, em làm **một mình** trong **60 phút**: 4 bài toán, tổng 100 điểm, đạt từ **51 điểm**. Không dùng sách, máy tính bỏ túi hay sự giúp đỡ của người khác. Em làm bài sau khi học xong mỗi chương, theo nhịp gia đình đã chọn. Không có thi lại: em đọc lời giải, rút kinh nghiệm và học tiếp chương sau. Điểm được cho cả các bước đúng và lý lẽ tốt, không chỉ cho đáp số. Sau khi chấm, em nhận nhận xét; lời giải đầy đủ được gửi khi mọi bạn đã đặt lịch bài kiểm tra đó đều đã làm xong (mỗi em tự chọn ngày thi, nên không ai thấy lời giải trước khi tự làm bài).
 
 **Ngày kiểm tra.** Em mở đề và nộp bài bằng **Test Paper Open/Submit Form** của câu lạc bộ, đăng nhập bằng tài khoản Google của chính em, như học sinh T1–T4: mở đề là bắt đầu tính giờ (60 phút, cộng 10 phút để tải và in đề), và bài nộp trễ không quá 30 phút vẫn được nhận. Đường dẫn và mọi quy định có ở [How tests work → Test day](./tests.md#test-day) và trang [My MCC](./my-mcc.md).
 
