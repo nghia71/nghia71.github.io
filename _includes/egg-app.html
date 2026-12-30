@@ -1,20 +1,28 @@
 <div id="egg-app" markdown="0">
 <div class="egg-lang"><button type="button" data-lang="en">English</button> <button type="button" data-lang="vn">Tiếng Việt</button></div>
 <div id="egg-week" class="egg-box">Loading…</div>
-<div id="egg-send" class="egg-box"></div>
+<div id="egg-send"></div>
 </div>
 
 <style>
 #egg-app .egg-box{border:1px solid #d0d7de;border-radius:6px;padding:12px 14px;margin:12px 0}
-#egg-app .egg-lang button{padding:3px 10px;margin-right:4px;border:1px solid #d0d7de;border-radius:4px;background:#fff;cursor:pointer}
-#egg-app .egg-lang button.on{background:#0969da;color:#fff;border-color:#0969da}
+#egg-app .egg-lang button{padding:.3em 1em;margin-right:.4em;border:0;border-radius:999px;background:none;box-shadow:inset 0 0 0 2px var(--gold,#f2c14e);font:inherit;cursor:pointer}
+#egg-app .egg-lang button.on{background:var(--gold,#f2c14e);font-weight:600}
 #egg-app .egg-pz{margin:14px 0 18px}
 #egg-app .egg-pz h4{margin:0 0 6px}
 #egg-app img{max-width:100%;height:auto;display:block;margin:8px auto}
 #egg-app label{display:block;margin:8px 0 2px;font-weight:600}
 #egg-app input[type=text],#egg-app input[type=password],#egg-app textarea{width:100%;max-width:520px;padding:5px;box-sizing:border-box}
 #egg-app textarea{max-width:100%;min-height:120px}
-#egg-app button.go{margin-top:10px;padding:6px 16px;cursor:pointer}
+#egg-app button.go{margin-top:10px;padding:.4em 1.1em;border:0;border-radius:999px;background:var(--gold,#f2c14e);font:inherit;font-weight:600;cursor:pointer}
+#egg-app button.go:disabled{opacity:.6;cursor:wait}
+#egg-app .egg-form{display:flex;flex-wrap:wrap;gap:.6em 1em;align-items:center;margin:.5em 0}
+#egg-app .egg-form label{display:inline;margin:0;font-weight:400}
+#egg-app .egg-form input{padding:.35em .5em;border:1px solid #ccc;border-radius:6px;font:inherit;width:11em;max-width:none}
+#egg-app .egg-form button{margin:0}
+#egg-app .egg-vn{display:block;color:#666;font-size:.92em;margin-top:.2em}
+#egg-app .egg-who{font-size:1.1em;margin:.2em 0 .4em}
+#egg-app .egg-link{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:.9em;margin-left:.6em}
 #egg-app .msg{margin-top:8px;font-weight:600}
 #egg-app .err{color:#b00020}
 #egg-app .ok{color:#1a7f37}
@@ -28,28 +36,30 @@
   var URL = 'https://script.google.com/macros/s/AKfycbwLkVQCWDLRiopawD9g9FyvEAVnAlsm3V-Rvok2oE3tdtf_Nu4_u55BgNVQI_zQaPuzcg/exec';
   var TZ = -new Date().getTimezoneOffset();
   var T = {
-    en: { loading: 'Loading…', none: 'The first puzzles appear here on <b>Monday 11 January 2027</b>, in your own time zone.',
+    en: { loading: 'Loading…', none: 'The week 1 puzzles appear here very soon. Week 1 closes on <b>Sunday 17 January 2027, 23:59</b> (your time).',
       upcoming: 'Week {w} opens on <b>{d}</b> (your time).', week: 'Week {w}', closes: 'Send your answers by <b>{d}</b> (your time).',
       closed: 'Week {w} is closed. Solutions and results follow after grading.', hint: 'Hint', answer: 'Answer', solution: 'Solution',
       send: 'Send your answers', sid: 'Student ID', pin: 'PIN', signin: 'Sign in', signout: 'Sign out',
-      pinwhere: 'Your Student ID and PIN are in the Sign-in tab of your team’s Family Pacing sheet.',
-      as: 'Signed in as <b>{e}</b>. One entry per student: the student alone or with the family.',
+      pinwhere: '<strong>Sign in</strong> with your <strong>Student ID and PIN</strong> (from the Sign-in tab of your team’s sheet) to send your answers.',
+      langnote: 'Write in English or Vietnamese, as you prefer.',
+      as: 'One entry per student: the student alone or with the family.',
       ans: 'Answer to puzzle {n}', expl: 'Your explanations (for all three puzzles)', files: 'Or upload your written work: PDF or photos, 10 MB at most',
       submit: 'Send', sending: 'Sending…', sent: 'Received: version {v}, {d}. You can send again until the week closes; the last one counts.',
       last: 'Your last submission for week {w}: {d}', lastfiles: 'files', nothing: 'Write an answer, an explanation or add a file first.',
       big: 'The files are larger than 10 MB in total.', badsign: 'Student ID or PIN not recognised.', noopen: 'No week is open for answers right now.',
-      fame: 'Hall of Fame', famenone: 'No results yet: the first results follow week 1 (11–17 January).', entry: 'Entry', total: 'Points', past: 'Past weeks', yours: 'Your points' },
-    vn: { loading: 'Đang tải…', none: 'Các câu đố đầu tiên có ở đây vào <b>thứ Hai 11/1/2027</b>, theo giờ địa phương.',
+      fame: 'Hall of Fame', famenone: 'No results yet: the first results follow week 1, which closes on 17 January.', entry: 'Entry', total: 'Points', past: 'Past weeks', yours: 'Your points' },
+    vn: { loading: 'Đang tải…', none: 'Các câu đố của tuần 1 sắp có ở đây. Tuần 1 đóng lúc <b>23:59 Chủ nhật 17/1/2027</b> (giờ của em).',
       upcoming: 'Tuần {w} mở vào <b>{d}</b> (giờ của em).', week: 'Tuần {w}', closes: 'Gửi bài trước <b>{d}</b> (giờ của em).',
       closed: 'Tuần {w} đã đóng. Lời giải và kết quả có sau khi chấm.', hint: 'Gợi ý', answer: 'Đáp số', solution: 'Lời giải',
       send: 'Gửi bài', sid: 'Mã học sinh', pin: 'Mã PIN', signin: 'Đăng nhập', signout: 'Đăng xuất',
-      pinwhere: 'Mã học sinh và mã PIN có trong thẻ Sign-in của bảng Family Pacing của đội.',
-      as: 'Đã đăng nhập: <b>{e}</b>. Mỗi học sinh một bài dự thi: một mình hoặc cùng gia đình.',
+      pinwhere: '<strong>Đăng nhập</strong> bằng <strong>mã học sinh và mã PIN</strong> (trong thẻ Sign-in của bảng của đội) để gửi bài.',
+      langnote: 'Có thể viết bằng tiếng Anh hoặc tiếng Việt.',
+      as: 'Mỗi học sinh một bài dự thi: một mình hoặc cùng gia đình.',
       ans: 'Đáp số câu {n}', expl: 'Lời giải thích (cho cả ba câu)', files: 'Hoặc tải lên bài viết tay: PDF hoặc ảnh chụp, tối đa 10 MB',
       submit: 'Gửi', sending: 'Đang gửi…', sent: 'Đã nhận: lần gửi {v}, {d}. Có thể gửi lại đến khi tuần đóng; bài gửi cuối được tính.',
       last: 'Bài gửi cuối của em cho tuần {w}: {d}', lastfiles: 'tệp', nothing: 'Hãy ghi đáp số, lời giải thích hoặc thêm tệp trước đã.',
       big: 'Tổng dung lượng tệp vượt 10 MB.', badsign: 'Mã học sinh hoặc mã PIN không đúng.', noopen: 'Hiện chưa có tuần nào đang nhận bài.',
-      fame: 'Bảng vàng', famenone: 'Chưa có kết quả: kết quả đầu tiên có sau tuần 1 (11–17/1).', entry: 'Bài dự thi', total: 'Điểm', past: 'Các tuần trước', yours: 'Điểm của em' }
+      fame: 'Bảng vàng', famenone: 'Chưa có kết quả: kết quả đầu tiên có sau tuần 1, đóng vào 17/1.', entry: 'Bài dự thi', total: 'Điểm', past: 'Các tuần trước', yours: 'Điểm của em' }
   };
   var lang = 'en'; try { lang = localStorage.getItem('eggLang') || (navigator.language || '').slice(0, 2) === 'vi' && 'vn' || 'en'; } catch (e) {}
   var data = null, me = null, mine = null;
@@ -98,12 +108,12 @@
   }
 
   function renderSend(msg, cls) {
-    var el = $('egg-send'), h = '<h3>' + t('send') + '</h3>';
+    var el = $('egg-send'), h = '<div class="note"><h3 style="margin-top:0">' + t('send') + '</h3>';
     if (!me) {
-      h += '<p class="muted">' + t('pinwhere') + '</p><label>' + t('sid') + '</label><input type="text" id="egg-sid" autocomplete="username">' +
-        '<label>' + t('pin') + '</label><input type="password" id="egg-pin" autocomplete="current-password"><div><button class="go" id="egg-in">' + t('signin') + '</button></div>';
+      h += '<p>' + t('pinwhere') + '</p><form class="egg-form" id="egg-signin"><label>' + t('sid') + ' <input type="text" id="egg-sid" autocomplete="username" required></label>' +
+        '<label>' + t('pin') + ' <input type="password" id="egg-pin" autocomplete="current-password" required></label><button class="go" type="submit" id="egg-in">' + t('signin') + '</button></form>';
     } else {
-      h += '<p>' + t('as', { e: esc(me.entry) }) + ' <button type="button" id="egg-out">' + t('signout') + '</button></p>';
+      h += '<p class="egg-who"><strong>' + esc(me.entry) + '</strong> <button type="button" class="egg-link" id="egg-out">' + t('signout') + '</button></p><p class="muted">' + t('as') + ' ' + t('langnote') + '</p>';
       var open = openWeek();
       if (!open) h += '<p>' + t('noopen') + '</p>';
       else {
@@ -118,19 +128,26 @@
       }
     }
     if (msg) h += '<div class="msg ' + (cls || '') + '">' + msg + '</div>';
-    el.innerHTML = h;
-    if ($('egg-in')) $('egg-in').onclick = signin;
-    if ($('egg-out')) $('egg-out').onclick = function () { me = null; mine = null; try { sessionStorage.removeItem('eggMe'); } catch (e) {} renderSend(); renderPast(); };
+    el.innerHTML = h + '</div>';
+    if ($('egg-signin')) $('egg-signin').onsubmit = function (e) { e.preventDefault(); signin(); };
+    if ($('egg-out')) $('egg-out').onclick = function () { me = null; mine = null; try { ['eggMe', 'myMcc', 'amc8', 'pcTrialToken', 'pcTeamToken'].forEach(function (k) { sessionStorage.removeItem(k); }); } catch (e) {} renderSend(); renderPast(); };
     if ($('egg-go')) $('egg-go').onclick = submit;
   }
-  function signin() {
-    var id = $('egg-sid').value.trim(), pin = $('egg-pin').value.trim();
-    renderSend(t('loading'));
+  function signin(id, pin, quiet) {
+    if (id === undefined) { id = $('egg-sid').value.trim(); pin = $('egg-pin').value.trim(); }
+    if (!quiet) showMsg(t('loading'));
     post({ action: 'signin', id: id, pin: pin }).then(function (r) {
-      if (!r.ok) { renderSend(t('badsign'), 'err'); return; }
-      me = { id: r.id, pin: pin, entry: r.entry }; try { sessionStorage.setItem('eggMe', JSON.stringify(me)); } catch (e) {}
+      if (!r.ok) { if (!quiet) renderSend(t('badsign'), 'err'); return; }
+      me = { id: r.id, pin: pin, entry: r.entry };
+      try { sessionStorage.setItem('eggMe', JSON.stringify(me)); if (!sessionStorage.getItem('amc8')) sessionStorage.setItem('amc8', JSON.stringify({ id: r.id, pin: pin })); } catch (e) {}
       loadMine();
-    }).catch(function () { renderSend(t('badsign'), 'err'); });
+    }).catch(function () { if (!quiet) renderSend(t('badsign'), 'err'); });
+  }
+  // Signed in on My MCC (or the AMC 8 page) in this browser tab: signed in here too.
+  function sharedSignin() {
+    if (me) return;
+    var s = null; try { s = JSON.parse(sessionStorage.getItem('myMcc') || 'null') || JSON.parse(sessionStorage.getItem('amc8') || 'null'); } catch (e) {}
+    if (s && s.id && s.pin) signin(s.id, s.pin, true);
   }
   function loadMine(msg, cls) {
     post({ action: 'mine', id: me.id, pin: me.pin }).then(function (r) { mine = r.ok ? r : null; renderSend(msg, cls); renderPast(); })
@@ -157,7 +174,7 @@
       loadMine(t('sent', { v: r.version, d: when(r.submitted) }), 'ok');
     }).catch(function (e) { $('egg-go').disabled = false; showMsg(esc(e && e.message || 'Error'), 'err'); });
   }
-  function showMsg(m, cls) { var el = document.querySelector('#egg-send .msg'); if (!el) { el = document.createElement('div'); $('egg-send').appendChild(el); } el.className = 'msg ' + (cls || ''); el.innerHTML = m; }
+  function showMsg(m, cls) { var el = document.querySelector('#egg-send .msg'); if (!el) { el = document.createElement('div'); ($('egg-send').querySelector('.note') || $('egg-send')).appendChild(el); } el.className = 'msg ' + (cls || ''); el.innerHTML = m; }
 
   function renderFame(f) {
     var el = $('egg-fame'); if (!el) return;
@@ -176,7 +193,7 @@
   }
   Array.prototype.forEach.call(document.querySelectorAll('#egg-app .egg-lang button'), function (b) { b.onclick = function () { setLang(b.getAttribute('data-lang')); }; });
   setLang(lang);
-  post({ action: 'weeks' }).then(function (r) { data = r.ok ? r : { weeks: [] }; renderWeek(); renderSend(); if (me) loadMine(); })
+  post({ action: 'weeks' }).then(function (r) { data = r.ok ? r : { weeks: [] }; renderWeek(); renderSend(); if (me) loadMine(); else sharedSignin(); })
     .catch(function () { $('egg-week').innerHTML = t('none'); });
   post({ action: 'fame' }).then(function (r) { fame = r; renderFame(r); }).catch(function () { renderFame(null); });
 })();

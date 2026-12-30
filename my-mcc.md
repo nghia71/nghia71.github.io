@@ -13,6 +13,7 @@ description: Your own page in the club - sign in to see your team, your Purple C
   <a class="mm-btn mm-btn2" href="/family-pacing#team-sheets">Find your team's sheet</a>
   <a class="mm-btn mm-btn2" href="/purple-comet-training">Purple Comet training</a>
   <a class="mm-btn mm-btn2" href="/amc8.html">AMC 8 mock tests</a>
+  <a class="mm-btn mm-btn2" href="/mystical-egg-cup">Mystical Egg Puzzle Cup</a>
 </div>
 
 Rules for the day of a test (opening the paper, submitting, being late, checking your status): [How tests work → Test day](./tests.md#test-day). Where solutions and feedback are: [How tests work → Solutions](./tests.md#your-solutions). How your team's sheet works: [Family Pacing](./family-pacing.md).
@@ -32,6 +33,7 @@ Rules for the day of a test (opening the paper, submitting, being late, checking
     <h3>Your team</h3><div id="mm-team"></div>
     <h3>Purple Comet training</h3><div id="mm-pc"></div>
     <h3>AMC 8 mock tests</h3><div id="mm-amc8"></div>
+    <h3>The Mystical Egg Puzzle Cup</h3><div id="mm-egg"></div>
     <p class="mm-note">You stay signed in on the contest pages too, until you close this browser tab.</p>
   </div>
 </div>
@@ -40,7 +42,7 @@ Rules for the day of a test (opening the paper, submitting, being late, checking
 <details class="vn" id="tieng-viet" markdown="1">
 <summary>🇻🇳 Tiếng Việt — My MCC (click to expand)</summary>
 
-**Trang riêng của em trong câu lạc bộ: đội, bài thi và các cuộc thi, kết quả của em.** Em đăng nhập ở trên bằng mã học sinh và mã PIN (trong thẻ Sign-in của bảng của đội) để xem đội và đường dẫn đến bảng Family Pacing, các bài luyện thi Purple Comet và thi thử AMC 8 của em, cùng báo cáo và lời giải. Sau đó em cũng đã đăng nhập sẵn trên các trang thi.
+**Trang riêng của em trong câu lạc bộ: đội, bài thi và các cuộc thi, kết quả của em.** Em đăng nhập ở trên bằng mã học sinh và mã PIN (trong thẻ Sign-in của bảng của đội) để xem đội và đường dẫn đến bảng Family Pacing, các bài luyện thi Purple Comet và thi thử AMC 8 của em, cùng báo cáo và lời giải, và bài dự thi cùng điểm của em ở Cúp Giải đố Quả trứng Thần kỳ. Sau đó em cũng đã đăng nhập sẵn trên các trang thi.
 
 Các nút ở đầu trang: **Test Paper Open/Submit Form** (mở đề và nộp bài), tìm bảng của đội, luyện thi Purple Comet, thi thử AMC 8. Quy định ngày thi (có bản tiếng Việt): [How tests work → Test day](./tests.md#test-day).
 
@@ -144,15 +146,48 @@ Các nút ở đầu trang: **Test Paper Open/Submit Form** (mở đề và nộ
       '<p class="mm-note">' + (allDone ? 'Your results and solutions' : 'Take a test, see your results and solutions') + ': <a href="/amc8.html">AMC 8 mock</a>. <a href="/amc8-results">Hall of Fame</a>.</p>');
     $('mm-amc8').innerHTML = h.join('');
   }
+  // The Mystical Egg Puzzle Cup (mcc-automation eggCup.js, same web app as the AMC 8 mock).
+  function renderEgg(w, m) {
+    if (!w || !w.ok || !m || !m.ok) { $('mm-egg').innerHTML = '<p>Your puzzle cup entries could not be loaded just now. <a href="/mystical-egg-cup">The Mystical Egg Puzzle Cup</a></p>'; return; }
+    var h = [], open = w.weeks.filter(function (x) { return x.status === 'open'; })[0];
+    var next = w.weeks.filter(function (x) { return x.status === 'upcoming'; })[0];
+    var sub = {}; (m.submissions || []).forEach(function (x) { sub[x.week] = x; });
+    if (open) {
+      var mine = sub[open.week];
+      h.push('<p><strong>Week ' + open.week + '</strong> is open until ' + when(open.closes - 60000) + '. ' +
+        (mine ? 'You sent your answers on ' + when(mine.submitted) + (mine.version > 1 ? ' (version ' + mine.version + ')' : '') + '; you can send again until the week closes.'
+              : 'No answers sent yet.') + ' <a href="/mystical-egg-cup">Puzzles and the form</a></p>');
+    } else if (next) h.push('<p>Week ' + next.week + ' opens on ' + when(next.opens) + '. <a href="/mystical-egg-cup">The Mystical Egg Puzzle Cup</a></p>');
+    var g = (m.grades || []).slice().sort(function (a, b) { return a.week - b.week; });
+    if (g.length) {
+      var total = 0;
+      h.push('<table class="mm-table"><thead><tr><th>Week</th><th>Your points</th><th>Comment</th></tr></thead><tbody>');
+      g.forEach(function (x) {
+        var s = x.points.reduce(function (a, b) { return a + b; }, 0); total += s;
+        h.push('<tr><td>' + x.week + '</td><td>' + x.points.join(' + ') + ' = <strong>' + Math.round(s * 100) / 100 + '</strong></td><td>' + esc(x.comment || '') + '</td></tr>');
+      });
+      h.push('</tbody></table><p><strong>Total: ' + Math.round(total * 100) / 100 + ' points.</strong></p>');
+    }
+    var waiting = Object.keys(sub).map(Number).filter(function (k) { return !g.some(function (x) { return x.week === k; }) && (!open || k !== open.week); });
+    if (waiting.length) h.push('<p class="mm-note">Being graded: week ' + waiting.join(', ') + '.</p>');
+    h.push('<p class="mm-note">Solutions of graded weeks: <a href="/mystical-egg-cup#results">The Mystical Egg Puzzle Cup</a>. All entries: <a href="/mystical-egg-cup-hall-of-fame">Hall of Fame</a>.</p>');
+    $('mm-egg').innerHTML = h.join('');
+  }
+  function loadEgg(s) {
+    var tz = -new Date().getTimezoneOffset();
+    Promise.all([post(AMC8, { app: 'egg', action: 'weeks', tz: tz }), post(AMC8, { app: 'egg', action: 'mine', id: s.id, pin: s.pin, tz: tz })])
+      .then(function (r) { renderEgg(r[0], r[1]); }, function () { renderEgg(null, null); });
+  }
   function showMe(s) {
     $('mm-signin').hidden = true; $('mm-me').hidden = false;
     $('mm-name').textContent = (s.name || '') + ' (' + s.id + ')';
-    $('mm-team').innerHTML = $('mm-pc').innerHTML = $('mm-amc8').innerHTML = '<p class="mm-note">Loading…</p>';
+    $('mm-team').innerHTML = $('mm-pc').innerHTML = $('mm-amc8').innerHTML = $('mm-egg').innerHTML = '<p class="mm-note">Loading…</p>';
     post(PC, { action: 'mine', token: s.token }).then(function (m) {
       if (!m.ok) { signOut(); msg('Please sign in again.'); return; }
       renderTeam(m.team); renderPC(m);
     }, function () { $('mm-pc').innerHTML = '<p>The Purple Comet server could not be reached just now. Please reload the page.</p>'; $('mm-team').innerHTML = ''; });
     post(AMC8, { action: 'status', id: s.id, pin: s.pin }).then(renderAMC8, function () { renderAMC8(null); });
+    loadEgg(s);
   }
   function signIn(e) {
     if (e) e.preventDefault();
@@ -166,7 +201,7 @@ Các nút ở đầu trang: **Test Paper Open/Submit Form** (mở đề và nộ
     }, function () { msg('Cannot reach the server. Check your connection and try again.'); });
   }
   function signOut() {
-    ['myMcc', 'pcTrialToken', 'pcTeamToken', 'amc8'].forEach(function (k) { store(k, null); });
+    ['myMcc', 'pcTrialToken', 'pcTeamToken', 'amc8', 'eggMe'].forEach(function (k) { store(k, null); });
     $('mm-me').hidden = true; $('mm-signin').hidden = false; msg('');
   }
   document.addEventListener('DOMContentLoaded', function () {
