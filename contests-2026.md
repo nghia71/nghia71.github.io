@@ -149,7 +149,16 @@ The contests are grouped from primary school to the International Mathematical O
 <h2 id="junior-olympiads">Junior olympiads</h2>
 <p>Olympiads with an age or grade limit: the first proof contests for middle-school and early high-school students.</p>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">12 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Explorer">Explorer</span><span class="ct-count" data-one="contest" data-many="contests">1 contest</span></p>
+<div class="cards ct-cards">
+  <div class="card" data-lo="7" data-hi="8">
+    <h3><a href="{{ '/contests/kazakhstan-junior-district-2026-27-2026' | relative_url }}">Kazakhstan Junior MO 2026-27 (District Round)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-df-Explorer">Explorer</span></div>
+    <p>41 problems. Kazakhstan junior olympiad 2026-27, district round: 41 multiple-choice questions for grades 7 and 8.</p>
+  </div>
+</div></div>
+<div class="ct-bandwrap">
+<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">13 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="8" data-hi="9">
     <h3><a href="{{ '/contests/azerbaijan-junior-nmo-2026' | relative_url }}">Azerbaijan Junior NMO 2026</a></h3>
@@ -200,6 +209,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/singapore-junior-mo-2026' | relative_url }}">Singapore Junior MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>5 problems. Singapore Mathematical Olympiad 2026, Junior Section: 5 problems.</p>
+  </div>
+  <div class="card" data-lo="7" data-hi="9">
+    <h3><a href="{{ '/contests/turkey-junior-mo-2026' | relative_url }}">Turkey Junior MO 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>4 problems. Turkish junior national olympiad 2026: four problems.</p>
   </div>
   <div class="card" data-lo="8" data-hi="10">
     <h3><a href="{{ '/contests/uk-imok-2026' | relative_url }}">UK Intermediate MO 2026</a></h3>
@@ -441,22 +455,37 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">3 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">6 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/open-239-2026' | relative_url }}">239 Open MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>5 problems. The 239 Open Mathematical Olympiad (St Petersburg): five posted problems.</p>
   </div>
+  <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/brazilian-international-mo-2026' | relative_url }}">Brazilian International MO 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>4 problems. Brazilian International Mathematical Olympiad 2026: four problems.</p>
+  </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/china-girls-mo-2026' | relative_url }}">CGMO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>8 problems. China Girls Mathematical Olympiad 2026: 8 problems.</p>
   </div>
+  <div class="card" data-lo="8" data-hi="12">
+    <h3><a href="{{ '/contests/european-mathematical-cup-2026' | relative_url }}">European Mathematical Cup 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>8 problems. European Mathematical Cup 2026: junior and senior papers, four problems each.</p>
+  </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/india-singapore-friendly-2026' | relative_url }}">India-Singapore Friendly 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>6 problems. India-Singapore Friendly Contest 2026: 6 problems.</p>
+  </div>
+  <div class="card" data-lo="8" data-hi="12">
+    <h3><a href="{{ '/contests/stars-of-mathematics-2026' | relative_url }}">Stars of Mathematics 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>7 problems. Stars of Mathematics 2026 (Bucharest): senior and junior papers, seven problems.</p>
   </div>
 </div></div>
 <div class="ct-bandwrap">
@@ -487,7 +516,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">36 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">37 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/iran-alborz-mo-2026' | relative_url }}">Alborz MO 2026</a></h3>
@@ -568,6 +597,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/kazakhstan-regional-2026' | relative_url }}">Kazakhstan MO 2026 (Regional Round)</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>18 problems. Regional round for grades 9, 10 and 11: two days, three problems each.</p>
+  </div>
+  <div class="card" data-lo="9" data-hi="11">
+    <h3><a href="{{ '/contests/kazakhstan-district-2026-27-2026' | relative_url }}">Kazakhstan MO 2026-27 (District Round)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>8 problems. Kazakhstan olympiad 2026-27, district round: grade 9 and grades 10-11, four problems each.</p>
   </div>
   <div class="card" data-lo="7" data-hi="12">
     <h3><a href="{{ '/contests/kosovo-mo-2026' | relative_url }}">Kosovo MO 2026</a></h3>
@@ -671,7 +705,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">29 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">30 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/austria-mo-2026' | relative_url }}">Austria MO 2026 (National Round)</a></h3>
@@ -808,6 +842,11 @@ The contests are grouped from primary school to the International Mathematical O
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>10 problems. Thai national olympiad: two days, five problems each.</p>
   </div>
+  <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/turkey-mo-round-2-2026' | relative_url }}">Turkey MO 2026 (Round 2)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>6 problems. Turkish national olympiad, second round 2026: two days, six problems.</p>
+  </div>
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/uk-bmo2-2026' | relative_url }}">UK BMO Round 2 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
@@ -820,12 +859,17 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Expert">Expert</span><span class="ct-count" data-one="contest" data-many="contests">8 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Expert">Expert</span><span class="ct-count" data-one="contest" data-many="contests">9 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="11" data-hi="12">
     <h3><a href="{{ '/contests/china-mo-2026' | relative_url }}">China MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Expert">Expert</span></div>
     <p>6 problems. Chinese Mathematical Olympiad (CMO): two days, three problems each.</p>
+  </div>
+  <div class="card" data-lo="10" data-hi="12">
+    <h3><a href="{{ '/contests/china-mo-2026-27-2026' | relative_url }}">China MO 2026-27</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Expert">Expert</span></div>
+    <p>6 problems. Chinese Mathematical Olympiad (CMO) 2026-27: two days, three problems each.</p>
   </div>
   <div class="card" data-lo="11" data-hi="12">
     <h3><a href="{{ '/contests/iran-3rd-round-2026' | relative_url }}">Iran MO 2025 (Third Round)</a></h3>
@@ -868,7 +912,7 @@ The contests are grouped from primary school to the International Mathematical O
 <h2 id="regional-olympiads">Regional olympiads</h2>
 <p>Olympiads shared by the countries of one region.</p>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">6 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">7 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="8" data-hi="11">
     <h3><a href="{{ '/contests/caucasus-mo-2026' | relative_url }}">Caucasus MO 2026</a></h3>
@@ -884,6 +928,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/eamo-2026' | relative_url }}">EAMO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>6 problems. 4th East African Mathematics Olympiad 2026: 6 problems.</p>
+  </div>
+  <div class="card" data-lo="9" data-hi="12">
+    <h3><a href="{{ '/contests/lusophon-mo-2026' | relative_url }}">Lusophon MO 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>6 problems. Lusophon Mathematical Olympiad 2026: six problems.</p>
   </div>
   <div class="card" data-lo="9" data-hi="12">
     <h3><a href="{{ '/contests/nordic-2026' | relative_url }}">Nordic MO 2026</a></h3>
@@ -1159,7 +1208,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Expert">Expert</span><span class="ct-count" data-one="contest" data-many="contests">10 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Expert">Expert</span><span class="ct-count" data-one="contest" data-many="contests">11 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="11" data-hi="12">
     <h3><a href="{{ '/contests/china-tst-2026' | relative_url }}">China TST 2026</a></h3>
@@ -1200,6 +1249,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/usa-tst-2026' | relative_url }}">USA TST 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Expert">Expert</span></div>
     <p>6 problems. USA team selection test for the IMO: six problems.</p>
+  </div>
+  <div class="card" data-lo="10" data-hi="12">
+    <h3><a href="{{ '/contests/usa-tst-2026-27-2026' | relative_url }}">USA TST 2026-27 (Day 1)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Expert">Expert</span></div>
+    <p>3 problems. USA team selection test for IMO 2027, first day: three problems.</p>
   </div>
   <div class="card" data-lo="11" data-hi="12">
     <h3><a href="{{ '/contests/usa-tstst-2026' | relative_url }}">USA TSTST 2026</a></h3>

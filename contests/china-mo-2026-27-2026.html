@@ -1,0 +1,299 @@
+---
+title: "Chinese Mathematical Olympiad 2026-27"
+permalink: /contests/china-mo-2026-27-2026
+description: "Chinese Mathematical Olympiad 2026-27: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>Chinese Mathematical Olympiad 2026-27</h1>
+
+<div class="ct-intro">
+<p>The 6 problems of the Chinese Mathematical Olympiad 2026-27, each with our own solutions, hidden until you open them. 5 of them ask for an answer and 1 asks for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The CMO of the 2026-27 school year, held on 25 and 26 November 2026: three problems each day. (AoPS files it as the 2027 China National Olympiad; the November 2025 edition is China MO 2026.)</p>
+</div>
+<div class="ct-credit">Problems: Chinese Mathematical Olympiad 2026-27, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a><a href="#p4">4</a><a href="#p5">5</a><a href="#p6">6</a></div></div>
+
+{% raw %}
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 17: Sequences, Recurrences, and Discrete Dynamics &middot; Nonlinear Recurrences</div>
+<div class="ct-text"><p>A sequence of positive integers $a_1,a_2,\dots$ is called a <em>lek sequence</em> if for every $n\ge1$
+\[a_{n+1}=\begin{cases} a_n-1, &amp; a_n\ge2,\\ n, &amp; a_n=1.\end{cases}\]
+Suppose a lek sequence has $a_1=m$ and there is an integer $t\ge2$ with
+\[m=\frac1t\sum_{i=1}^{t}a_i,\]
+where $m\ge2$.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Prove that $t\ge\frac52m$.</p></li><li><p><span class="ct-lbl">(b)</span> Find the smallest real number $C$ such that $t\le Cm$ always holds.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) proof; (b) $C=7-\sqrt7$ (not attained)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Blocks, a quadratic, and a Pell equation</summary><div class="ct-text">
+<p>Write $S_t=a_1+\dots+a_t$ and $E_t=S_t-mt=\sum_{i=1}^{t}(a_i-m)$. The condition on $t$ is exactly $E_t=0$ with $t\ge2$.</p><p><strong>Shape of the sequence.</strong> We have $a_1,\dots,a_m=m,m-1,\dots,1$. If $a_L=1$, then $a_{L+1}=L$ and the next terms decrease by $1$, so $a_{L+1},\dots,a_{2L}=L,L-1,\dots,1$, and again $a_{2L}=1$. Starting from $L=m$ we get, for $L=m,2m,4m,8m,\dots$,
+\[a_{L+k}=L+1-k\qquad(1\le k\le L).\]
+So the indices split into the block $1,\dots,m$ and the blocks $L+1,\dots,2L$ for $L=m,2m,4m,\dots$.</p><p><strong>$t\le 2m$.</strong> Here every $a_i\le m$ and $a_2=m-1&lt;m$, so $E_t&lt;0$ for $2\le t\le 2m$. Also $E_{2m}=2\cdot\frac{m(m+1)}2-2m^2=m-m^2$.</p><p><strong>Block $L=2m$, $t=2m+k$ with $1\le k\le 2m$.</strong> Here $a_{2m+i}-m=m+1-i$, so
+\[E_t=m-m^2+\sum_{i=1}^{k}(m+1-i)=m-m^2+k(m+1)-\tfrac{k(k+1)}2,\]
+and completing the square,
+\[8E_t=1+12m-4m^2-(2k-2m-1)^2 .\]
+For $m\ge4$ we have $1+12m-4m^2=1-4m(m-3)&lt;0$, so $E_t&lt;0$. For $m=2$: $8E_t=9-(2k-5)^2$, zero for $k=1,4$, i.e. $t=5,8$. For $m=3$: $8E_t=1-(2k-7)^2$, zero for $k=3,4$, i.e. $t=9,10$. At the end of the block, $E_{4m}=m-m^2+2m(m+1)-m(2m+1)=2m-m^2$.</p><p><strong>Block $L=4m$, $t=4m+k$ with $1\le k\le 4m$.</strong> Now $a_{4m+i}-m=3m+1-i$, so
+\[E_t=2m-m^2+k(3m+1)-\tfrac{k(k+1)}2,\qquad 8E_t=(28m^2+28m+1)-(2k-6m-1)^2 .\]
+At the end of the block, $E_{8m}=2m-m^2+4m(3m+1)-2m(4m+1)=3m^2+4m&gt;0$.</p><p><strong>$t&gt;8m$.</strong> We show by induction over the blocks $L=8m,16m,\dots$ that $E_L&gt;0$ implies $E_{L+k}&gt;0$ for $0\le k\le L$ (in particular $E_{2L}&gt;0$). Put $g(k)=E_{L+k}-E_L=\sum_{i=1}^{k}(L+1-m-i)$. The increments $L+1-m-i$ decrease in $i$, so $g$ first increases and then decreases (or is monotone) on $0\le k\le L$; hence its minimum is at an endpoint. As $g(0)=0$ and $g(L)=\frac{L(L+1)}2-mL=\frac{L(L+1-2m)}2&gt;0$, we get $g\ge0$ and $E_{L+k}\ge E_L&gt;0$. So $E_t&gt;0$ for all $t\ge 8m$.</p><p><strong>All solutions.</strong> Hence $E_t=0$ with $t\ge2$ happens only for $(m,t)\in\{(2,5),(2,8),(3,9),(3,10)\}$, or for $t=4m+k$, $1\le k\le 4m$, with
+\[(2k-6m-1)^2=D^2,\qquad D=\sqrt{28m^2+28m+1}\in\mathbb Z .\]
+Since $2k-6m-1\le 2m-1&lt;D$, we must have $2k-6m-1=-D$, so
+\[k=\frac{6m+1-D}2,\qquad t=\frac{14m+1-D}2 .\tag{$*$}\]</p><p><strong>(a)</strong> In the first four cases $t/m\in\{\frac52,4,3,\frac{10}3\}$, and in case $(*)$ $t&gt;4m$. Hence $t\ge\frac52m$ always (with equality for $m=2$, $t=5$).</p><p><strong>(b) The bound.</strong> In case $(*)$,
+\[D^2-(2\sqrt7\,m+1)^2=28m-4\sqrt7\,m&gt;0,\]
+so $D&gt;2\sqrt7\,m+1$ and $t&lt;\frac{14m-2\sqrt7\,m}{2}=(7-\sqrt7)m$. In the other four cases $t\le4m&lt;(7-\sqrt7)m$ because $\sqrt7&lt;3$. Thus $t&lt;(7-\sqrt7)m$ for every lek sequence, and $C=7-\sqrt7$ works.</p><p><strong>(b) Sharpness.</strong> Put $y=2m+1$; then $D^2=28m^2+28m+1=7y^2-6$. The pairs $(D_0,y_0)=(1,1)$ and
+\[(D_{n+1},y_{n+1})=(8D_n+21y_n,\ 3D_n+8y_n)\]
+all satisfy $D^2-7y^2=-6$, because $(8D+21y)^2-7(3D+8y)^2=D^2-7y^2$. If $D_n,y_n$ are odd then so are $D_{n+1},y_{n+1}$, so $m_n=(y_n-1)/2$ is an integer, and $y_n$ strictly increases. The seed gives $m_0=0$, which is not allowed; for $n\ge1$ we get $(D,y)=(29,11),(463,175),(7379,2789),\dots$, i.e. $m=5,87,1394,\dots$, all at least $5$. For these $m$ the value $k$ in $(*)$ is an integer, $k\le 4m$, and $k\ge1$ because $D\le 6m-1\iff 8m^2\ge40m\iff m\ge5$. So each such $m$ has a valid $t$ (for example $m=5,t=21$ and $m=87,t=378$), and
+\[\frac tm=7+\frac1{2m}-\frac D{2m}=7+\frac1{2m}-\sqrt{7+\frac7m+\frac1{4m^2}}\ \longrightarrow\ 7-\sqrt7 .\]
+Therefore no $C&lt;7-\sqrt7$ works, and the smallest constant is $\boxed{C=7-\sqrt7}$ (approached but never attained).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A direct estimate and Vieta jumping</summary><div class="ct-text">
+<p>Write $E_t=\sum_{i=1}^{t}(a_i-m)$; we need $E_t=0$ with $t\ge2$.</p><p><strong>Shape.</strong> The first terms are $m,m-1,\dots,1$. Whenever $a_L=1$, the next $L$ terms are $L,L-1,\dots,1$, ending again with $1$ at index $2L$. So after the block $1,\dots,m$ come blocks of lengths $m,2m,4m,8m,\dots$; the block after index $L$ ($L=m,2m,4m,\dots$) is $a_{L+i}=L+1-i$, $1\le i\le L$.</p><p><strong>(a)</strong> For $2\le t\le2m$ all terms are at most $m$ and $a_2=m-1$, so $E_t&lt;0$. Moreover $E_{2m}=2\cdot\frac{m(m+1)}2-2m^2=-m(m-1)$. The next block is $a_{2m+i}=2m+1-i$ ($1\le i\le2m$), so each of its terms adds $a_{2m+i}-m=m+1-i\le m$ to $E$. Hence $E_{2m+j}\le-m(m-1)+jm&lt;0$ for $0\le j&lt;m-1$ (these indices lie in this block), so $t\ge2m+(m-1)=3m-1\ge\frac52m$ (as $m\ge2$).</p><p><strong>(b) Upper bound.</strong> If $t\le4m$, then $t/m\le4&lt;7-\sqrt7$. For $t=4m+k$ with $1\le k\le4m$, the terms after index $4m$ are $4m+1-i$, and $E_{4m}=-m(m-1)+\sum_{i=1}^{2m}(m+1-i)=2m-m^2$, so
+\[2E_t=4m-2m^2+2k(3m+1)-k(k+1)=-2m^2+6mk-k^2+4m+k .\]
+With $u=k/m$ this reads
+\[2E_t=m^2\bigl(7-(u-3)^2\bigr)+4m+k .\]
+If $3-\sqrt7\le u\le4$, then $(u-3)^2\le7$ and $E_t&gt;0$. So a solution in this block has $u&lt;3-\sqrt7$, i.e. $t&lt;(7-\sqrt7)m$. In particular $E_{8m}&gt;0$ ($u=4$). Beyond $8m$, every block of length $L\ge8m$ consists of $L,L-1,\dots,1$; the first $j$ terms have average $\frac{2L+1-j}2\ge\frac{L+1}2&gt;m$, so every prefix of the block adds a positive amount to $E$. Starting from $E_{8m}&gt;0$, block by block, $E_t&gt;0$ for all $t\ge8m$. Hence $t&lt;(7-\sqrt7)m$ always.</p><p><strong>(b) Sharpness.</strong> For $t=4m+k$ with $1\le k\le4m$ the condition $E_t=0$ is
+\[2m^2-(6k+4)m+k^2-k=0 .\tag{$\dagger$}\]
+We now work with integer solutions of $(\dagger)$ as an equation, without the range restriction, and check the range at the end. As a quadratic in $k$ its roots add up to $6m+1$; as a quadratic in $m$ its roots add up to $3k+2$. Start from $(m,k)=(2,0)$, which satisfies $(\dagger)$, and repeat the step
+\[(m,k)\ \longmapsto\ (m',k'),\qquad k'=6m+1-k,\quad m'=3k'+2-m .\]
+By Vieta's formulas, $(m,k')$ and then $(m',k')$ again satisfy $(\dagger)$, and both are integers. If $0\le k&lt;m$, then $k'&gt;5m$, so $m&lt;k'/5$ and $m'&gt;3k'-k'/5&gt;2k'$; hence $1\le k'&lt;m'/2$ and the new pair again has $0\le k'&lt;m'$, while $m'&gt;10m$. So the step can be repeated forever: $(m,k)=(39,13),(629,222),(10032,3553),\dots$. Each pair has $m\ge2$ and $1\le k\le4m$, so $(\dagger)$ says exactly that $t=4m+k$ satisfies $E_t=0$; this gives $t=169,2738,43681,\dots$ Dividing $(\dagger)$ by $m^2$ gives
+\[(3-u)^2=7+\frac{4+u}{m},\qquad 0\le u&lt;1,\]
+and since $m\to\infty$ along the chain, $u\to3-\sqrt7$ and $t/m=4+u\to7-\sqrt7$. So no smaller constant works, and the answer is $\boxed{C=7-\sqrt7}$, approached but never attained.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-S" title="Superhard, on the LPS VII scale">S</span>Number Theory &middot; LPS VII, Chapter 12: Exponential Congruences and Order Structure &middot; Orders and Primitive Behavior</div>
+<div class="ct-text"><p>Prove that there exists a positive integer $N$ such that for every $n\ge N$ there is a positive integer $a$, coprime to $n!+1$, such that none of the numbers
+\[a-1,\ a^2-1,\ \dots,\ a^{n^2}-1\]
+is divisible by $n!+1$.</p></div>
+<details class="ct-sol"><summary>Show the solution &ndash; A simultaneous primitive root and the divisor bound</summary><div class="ct-text">
+<p>Let $n\ge2$ and $K=n!+1$; $K$ is odd. We use two standard facts.</p><ul class="ct-ul"><li><p>For an odd prime $p$ and $e\ge1$ there is a primitive root modulo $p^e$, i.e. an integer whose order modulo $p^e$ is $\varphi(p^e)=p^{e-1}(p-1)$.</p></li><li><p>If $K=\prod_j p_j^{e_j}$ and $\gcd(a,K)=1$, then $a^k\equiv1\pmod K$ iff $a^k\equiv1\pmod{p_j^{e_j}}$ for all $j$; hence $\operatorname{ord}_K(a)=\operatorname{lcm}_j\operatorname{ord}_{p_j^{e_j}}(a)$.</p></li></ul><p><strong>The choice of $a$.</strong> Write $K=p_1^{e_1}\cdots p_r^{e_r}$ (all $p_j\ge3$) and let $g_j$ be a primitive root modulo $p_j^{e_j}$. By the Chinese Remainder Theorem choose a positive integer $a$ with $a\equiv g_j\pmod{p_j^{e_j}}$ for every $j$. Then $\gcd(a,K)=1$ and
+\[\operatorname{ord}_K(a)=L:=\operatorname{lcm}_j\, p_j^{e_j-1}(p_j-1).\]
+If $K\mid a^k-1$ for some $1\le k\le n^2$, then $L\mid k$, so $L\le n^2$. Hence it suffices to prove:
+\[L&gt;n^2\quad\text{for all } n\ge 2\cdot10^7 .\]</p><p><strong>Lemma (divisor bound).</strong> Every positive integer $L$ has at most $729\,L^{1/4}$ divisors.</p><p><em>Proof.</em> If $L=\prod q^{c_q}$, then $\dfrac{d(L)}{L^{1/4}}=\prod_q\dfrac{c_q+1}{q^{c_q/4}}$. For $q\ge16$, $q^{c/4}\ge2^c\ge c+1$, so the factor is at most $1$. For each of the six primes $q&lt;16$ we have $q^{c/4}\ge2^{c/4}$ and $c+1\le3\cdot2^{c/4}$ for all $c\ge0$: this is checked directly for $c=0,1,\dots,6$ (the right side is about $3,\,3.6,\,4.2,\,5.0,\,6,\,7.1,\,8.5$), and if it holds for some $c\ge3$ then $c+5\le2(c+1)\le 6\cdot2^{c/4}=3\cdot2^{(c+4)/4}$. So each of these factors is at most $3$, and $d(L)\le3^6L^{1/4}$. $\square$</p><p><strong>Suppose $L\le n^2$.</strong></p><ul class="ct-ul"><li><p>Each $p_j^{e_j-1}(p_j-1)$ divides $L$, so $p_j^{e_j}=\frac{p_j}{p_j-1}\,p_j^{e_j-1}(p_j-1)\le\frac32L\le2n^2$.</p></li><li><p>The numbers $p_1-1,\dots,p_r-1$ are $r$ distinct divisors of $L$, so by the lemma $r\le d(L)\le729\,L^{1/4}\le729\sqrt n$.</p></li></ul><p>Therefore, using $2n^2\le n^3$,
+\[n!&lt;K=\prod_{j=1}^{r}p_j^{e_j}\le(2n^2)^{r}\le n^{3\cdot729\sqrt n}=n^{2187\sqrt n}.\]
+On the other hand $e^n=\sum_k n^k/k!\ge n^n/n!$ gives $n!\ge(n/e)^n$, and for $n\ge e^2$ we have $n/e\ge\sqrt n$, so $n!\ge n^{n/2}$. Thus $n/2&lt;2187\sqrt n$, i.e. $n&lt;4374^2=19\,131\,876$.</p><p>So for every $n\ge 2\cdot10^7$ we have $L&gt;n^2$, and the integer $a$ constructed above is coprime to $n!+1$ while none of $a-1,a^2-1,\dots,a^{n^2}-1$ is divisible by $n!+1$. This proves the statement with $N=2\cdot10^7$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Number Theory &middot; LPS VII, Chapter 16: Diophantine Equations: Linear and Structural Foundations &middot; Parametric Solution Families</div>
+<div class="ct-text"><p>Let $a&gt;b$ be coprime positive integers, one odd and one even. A ram jumps on the lattice points of the coordinate plane, starting at the origin. A <em>type-A jump</em> adds one of the vectors $(a,b)$, $(-b,a)$, $(-a,-b)$, $(b,-a)$ to the current position; a <em>type-B jump</em> adds one of $(b,a)$, $(-a,b)$, $(-b,-a)$, $(a,-b)$.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Prove that there is a lattice point $P$ that cannot be reached from the origin using any number of type-B jumps together with at most $\sqrt{\frac{a^2+b^2}{2}}-100$ type-A jumps.</p></li><li><p><span class="ct-lbl">(b)</span> Prove that there is a lattice point $Q$ at distance at most $\sqrt{a^2+b^2}$ from the origin that cannot be reached from the origin using at most
+\[\frac{\sqrt2\,a(a+b)}{\sqrt{a^2+2ab-b^2}}-100\]
+jumps.</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>proof (both parts; the point $a-b$, i.e. $(a-b,0)$, works for (a) and (b) and needs exactly $2a-1$ jumps)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Gaussian integers and an $\ell^1$ lattice lemma</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:240px" src="/assets/contests/2026-27/china-mo-2026-27-3_s1.svg" alt="Figure for the solution"></div>
+<p>Identify $(x,y)$ with $x+yi$ and write $\lVert x+yi\rVert_1=|x|+|y|$; this satisfies the triangle inequality. Let $z=a+bi$, $\bar z=a-bi$, $N=a^2+b^2$. The type-A vectors are $z,iz,-z,-iz$, and since $b+ai=i\bar z$, the type-B vectors are $\bar z,i\bar z,-\bar z,-i\bar z$. So after some jumps the ram is at
+\[\alpha z+\beta\bar z,\qquad \alpha,\beta\in\mathbb Z[i],\]
+where $\alpha$ is a sum of one unit $\pm1,\pm i$ per type-A jump and $\beta$ one per type-B jump; thus
+\[\#\text{A-jumps}\ge\lVert\alpha\rVert_1,\qquad \#\text{B-jumps}\ge\lVert\beta\rVert_1 .\]
+Note $N$ is odd and $\gcd(a,N)=\gcd(b,N)=1$.</p><p><strong>Lemma 1.</strong> $x+yi\in\bar z\,\mathbb Z[i]$ iff $N\mid ax-by$; and $x+yi\in z\,\mathbb Z[i]$ iff $N\mid ax+by$. Consequently $\mathbb Z[i]$ splits into exactly $N$ classes modulo $\bar z\,\mathbb Z[i]$, and if $\delta z=\varepsilon\bar z$ with $\delta,\varepsilon\in\mathbb Z[i]$, then $\delta\in\bar z\,\mathbb Z[i]$.</p><p><em>Proof.</em> $x+yi\in\bar z\mathbb Z[i]$ iff $(x+yi)z/N=\big((ax-by)+(bx+ay)i\big)/N\in\mathbb Z[i]$. The second divisibility follows from the first, because $a(bx+ay)=b(ax-by)+yN$ and $\gcd(a,N)=1$. The case of $z$ is the same with $b\to-b$. The map $x+yi\mapsto ax-by \bmod N$ is additive, onto (as $a$ is invertible mod $N$), and has kernel $\bar z\mathbb Z[i]$; this gives $N$ classes. Finally, if $w$ lies in both $z\mathbb Z[i]$ and $\bar z\mathbb Z[i]$, then $N\mid ax+by$ and $N\mid ax-by$ give $N\mid 2by$ and then $N\mid y$, $N\mid x$; so $w\in N\mathbb Z[i]$. Applying this to $w=\delta z=\varepsilon\bar z$ gives $\delta z=z\bar z\kappa$, so $\delta=\bar z\kappa$. $\square$</p><p><strong>Lemma 2.</strong> If $\zeta=\frac{m+ni}2$ with $m,n$ odd, then $\lVert\bar z\zeta\rVert_1\ge a$ and $\lVert z\zeta\rVert_1\ge a$.</p><p><em>Proof.</em> If $\zeta=\pm\frac{1+i}2$ or $\pm\frac{1-i}2$, a direct computation gives $\bar z\frac{1+i}2=\frac{(a+b)+(a-b)i}2$, $\bar z\frac{1-i}2=\frac{(a-b)-(a+b)i}2$, $z\frac{1+i}2=\frac{(a-b)+(a+b)i}2$, $z\frac{1-i}2=\frac{(a+b)-(a-b)i}2$, all with $\lVert\cdot\rVert_1=a$. Otherwise $|\zeta|^2\ge\frac{1+9}4$, and $\lVert w\rVert_1\ge|w|$ gives $\lVert\bar z\zeta\rVert_1\ge\sqrt{5N/2}&gt;a$; the same for $z\zeta$. $\square$</p><p>(The figure shows Lemma 2 for $a=3,b=2$: the square $\bar z\mathbb Z[i]$-cell has centre $h=\frac{1+i}2\bar z$, and the $\ell^1$-ball of radius $a$ about $h$ passes through all four corners.)</p><p><strong>Lemma 3 (the point $Q=a-b$).</strong> If $a-b=\alpha z+\beta\bar z$ with $\alpha,\beta\in\mathbb Z[i]$, then $\lVert\alpha\rVert_1\ge a-1$ and $\lVert\beta\rVert_1\ge a-1$.</p><p><em>Proof.</em> Let $\varepsilon=\frac{1+i}2$ and
+\[\alpha_0=\varepsilon-\tfrac{1+i}2\bar z=\tfrac{(1+i)(1-a+bi)}2,\qquad \beta_0=\bar\varepsilon+\tfrac{1+i}2 z=\tfrac{(1+a-b)+(a+b-1)i}2 .\]
+Both are Gaussian integers (as $a+b$ is odd, $1-a+b$ and $1+a-b$ are even), and $\alpha_0z+\beta_0\bar z=\varepsilon z+\bar\varepsilon\bar z=2\operatorname{Re}\frac{(1+i)(a+bi)}2=a-b$. Given any representation, $(\alpha-\alpha_0)z=(\beta_0-\beta)\bar z$, so by Lemma 1 $\alpha=\alpha_0+\gamma\bar z$ and then $\beta=\beta_0-\gamma z$ for some $\gamma\in\mathbb Z[i]$. With $\zeta=\frac{1+i}2-\gamma$ (both coordinates half-odd),
+\[\alpha=\varepsilon-\bar z\zeta,\qquad \beta=\bar\varepsilon+z\zeta,\]
+and Lemma 2 with $\lVert\varepsilon\rVert_1=1$ gives $\lVert\alpha\rVert_1\ge a-1$, $\lVert\beta\rVert_1\ge a-1$. $\square$</p><p><strong>(a)</strong> Take $P=(a-b,0)$. Reaching $P$ needs at least $\lVert\alpha\rVert_1\ge a-1$ type-A jumps. Since $a&gt;b$, $a\ge\sqrt{(a^2+b^2)/2}$, so $a-1&gt;\sqrt{\frac{a^2+b^2}2}-100$, and $P$ cannot be reached with at most $\sqrt{\frac{a^2+b^2}2}-100$ type-A jumps.</p><p><strong>(b)</strong> Take $Q=(a-b,0)$; its distance from the origin is $a-b&lt;\sqrt{a^2+b^2}$. Any way of reaching $Q$ uses at least $\lVert\alpha\rVert_1+\lVert\beta\rVert_1\ge2a-2$ jumps; in fact at least $2a-1$, because every jump vector has odd coordinate sum ($\pm(a+b)$ or $\pm(a-b)$), so the number of jumps has the parity of $a-b$, which is odd. On the other hand, with $a^2+2ab-b^2&gt;0$,
+\[\Big(\frac{\sqrt2\,a(a+b)}{\sqrt{a^2+2ab-b^2}}\Big)^2\le4a^2\iff(a+b)^2\le2(a^2+2ab-b^2)\iff0\le(a-b)(a+3b),\]
+which is true. So the bound in the problem is at most $2a-100&lt;2a-2$, and $Q$ cannot be reached within that many jumps. (The count $2a-1$ is exact: $\lVert\alpha_0\rVert_1=\frac{(a+b-1)+(a-b-1)}2=a-1$ and $\lVert\beta_0\rVert_1=\frac{(1+a-b)+(a+b-1)}2=a$, so taking as many jumps in each direction as the absolute values of the coordinates of $\alpha_0$ and $\beta_0$ reaches $Q$ in $2a-1$ jumps.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Solving the linear Diophantine system directly</summary><div class="ct-text">
+<p>Identify the point $(x,y)$ with the Gaussian integer $x+yi$ and put $z=a+bi$, $\bar z=a-bi$, $N=a^2+b^2$. The type-A vectors are $z,iz,-z,-iz$, and the type-B vectors are $\bar z,i\bar z,-\bar z,-i\bar z$ (note $b+ai=i\bar z$). So after $k_A$ type-A and $k_B$ type-B jumps the ram is at $\alpha z+\beta\bar z$, where $\alpha=p+qi$, $\beta=r+si$ are Gaussian integers with $|p|+|q|\le k_A$, $|r|+|s|\le k_B$ (here $p$ is the number of $(a,b)$-jumps minus the number of $(-a,-b)$-jumps, and so on).</p><p>Take the target $Q=(a-b,0)$. Comparing real and imaginary parts of $(p+qi)(a+bi)+(r+si)(a-bi)=a-b$:
+\[a(p+r)+b(s-q)=a-b,\qquad b(p-r)+a(q+s)=0 .\]
+From the second equation $a\mid b(p-r)$, so $a\mid p-r$ (as $\gcd(a,b)=1$): $p-r=ak$ and then $q+s=-bk$ for an integer $k$. The first equation is $aP+bS=a-b$ with $P=p+r$, $S=s-q$; its integer solutions are $P=1+bj$, $S=-1-aj$ ($j\in\mathbb Z$). Hence
+\[p=\tfrac{1+bj+ak}2,\quad r=\tfrac{1+bj-ak}2,\quad q=\tfrac{1+aj-bk}2,\quad s=-\tfrac{1+aj+bk}2,\]
+where $j,k$ must make these integers. Using $|X+Y|+|X-Y|=2\max(|X|,|Y|)$,
+\[|p|+|q|+|r|+|s|=\max\big(|1+bj|,\ a|k|\big)+\max\big(|1+aj|,\ b|k|\big).\]</p><ul class="ct-ul"><li><p>$k\ne0$: otherwise $1+bj$ and $1+aj$ are even, so $a$, $b$, $j$ are all odd, contradicting that $a+b$ is odd. Hence the first maximum is at least $a$.</p></li><li><p>$j\ne0$: otherwise $1+ak$ and $1-bk$ are even, so $a$ and $b$ are both odd, again impossible. Hence the second maximum is at least $|1+aj|\ge a|j|-1\ge a-1$.</p></li></ul><p>So every way of reaching $Q$ uses at least $2a-1$ jumps.</p><p><strong>(a) by counting.</strong> Let $K=\sqrt{(a^2+b^2)/2}-100$. If $K&lt;0$, every walk exceeds the type-A budget (its number of type-A jumps is non-negative), so no point is reachable and any $P$ works. If $K\ge0$, a point reached with at most $K$ type-A jumps is $\alpha z+\beta\bar z\equiv\alpha z\pmod{\bar z}$ with $\lVert\alpha\rVert_1\le K$. There are $2K'^2+2K'+1$ Gaussian integers with $\lVert\alpha\rVert_1\le K'=\lfloor K\rfloor$, and with $s=\sqrt{N/2}\ge K'+1$,
+\[2K'^2+2K'+1=2\big(K'+\tfrac12\big)^2+\tfrac12\le2\big(s-\tfrac12\big)^2+\tfrac12=N-2s+1&lt;N .\]
+There are exactly $N$ classes modulo $\bar z\mathbb Z[i]$. Indeed, since $z\bar z=N$, $w=x+yi$ lies in $\bar z\mathbb Z[i]$ iff $wz=(ax-by)+(bx+ay)i$ lies in $N\mathbb Z[i]$; and as $a(bx+ay)=b(ax-by)+yN$ with $\gcd(a,N)=\gcd(a,b^2)=1$, this happens iff $N\mid ax-by$. So $x+yi\mapsto ax-by\bmod N$ is an additive map $\mathbb Z[i]\to\mathbb Z_N$, onto because $a$ is invertible mod $N$, with kernel $\bar z\mathbb Z[i]$. Hence some class contains no reachable point; any $P$ in it works.</p><p><strong>(b)</strong> $Q=(a-b,0)$ is within distance $\sqrt{a^2+b^2}$ and needs at least $2a-1$ jumps. The bound in the problem is at most $2a-100$, because (with $a^2+2ab-b^2&gt;0$)
+\[\frac{2a^2(a+b)^2}{a^2+2ab-b^2}\le4a^2\iff(a+b)^2\le2(a^2+2ab-b^2)\iff0\le(a-b)(a+3b).\]
+So $Q$ cannot be reached within the allowed number of jumps.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 3 &ndash; Counting by area</summary><div class="ct-text">
+<p>Identify the point $(x,y)$ with $x+yi$, write $\lVert x+yi\rVert_1=|x|+|y|$ and $|w|$ for the Euclidean length, and recall $|w|\le\lVert w\rVert_1\le\sqrt2\,|w|$. Put $z=a+bi$, $\bar z=a-bi$, $N=a^2+b^2=r^2$. The type-A vectors are $\pm z,\pm iz$ and the type-B vectors are $\pm\bar z,\pm i\bar z$ (as $b+ai=i\bar z$), so a walk with $k_A$ type-A and $k_B$ type-B jumps ends at $\alpha z+\beta\bar z$ with Gaussian integers $\alpha,\beta$, $\lVert\alpha\rVert_1\le k_A$, $\lVert\beta\rVert_1\le k_B$.</p><p><strong>Classes.</strong> Since $z\bar z=N$, $w=x+yi$ lies in $\bar z\mathbb Z[i]$ iff $wz=(ax-by)+(bx+ay)i\in N\mathbb Z[i]$. As $a(bx+ay)=b(ax-by)+yN$ and $\gcd(a,N)=\gcd(a,b^2)=1$, this holds iff $N\mid ax-by$. The map $x+yi\mapsto ax-by\bmod N$ is additive, onto, with kernel $\bar z\mathbb Z[i]$, so $\mathbb Z[i]$ splits into exactly $N$ classes modulo $\bar z\mathbb Z[i]$. The endpoint $\alpha z+\beta\bar z$ is in the class of $\alpha z$, so <em>points in different classes need different $\alpha$</em>.</p><p>Each class has a representative $\rho$ with $|\rho|\le r/\sqrt2$: for any $w$ in it, round both coordinates of the complex number $w/\bar z$ to a nearest Gaussian integer $\kappa$; then $\rho=w-\kappa\bar z=\bar z\,(w/\bar z-\kappa)$ has $|\rho|\le r\cdot\frac1{\sqrt2}$. Fix such representatives $\rho_1,\dots,\rho_N$.</p><p><strong>(a)</strong> Let $K=\sqrt{N/2}-100$. If $K&lt;0$, every walk exceeds the type-A budget (its number of type-A jumps is non-negative), so no point is reachable and any $P$ works. Let $K\ge0$ and suppose every class contains a point reachable with at most $K$ type-A jumps. This gives $N$ distinct Gaussian integers $\alpha$ with $\lVert\alpha\rVert_1\le K$. The unit squares centred at them have disjoint interiors, and each lies in the diamond $\lVert w\rVert_1\le K+1$ (a point of the square differs from the centre by at most $\frac12$ in each coordinate). The diamond has area $2(K+1)^2&lt;2\cdot\frac N2=N$, a contradiction. So some class contains no reachable point, and any $P$ in it works.</p><p><strong>(b)</strong> Let $f=\frac{\sqrt2\,a(a+b)}{\sqrt{a^2+2ab-b^2}}$ and $J=f-100$. If $J&lt;0$, no walk is allowed and $Q=(1,0)$ works. Let $J\ge0$ and suppose each $\rho_j$ is reachable with at most $J$ jumps: $\rho_j=\alpha_jz+\beta_j\bar z$ with $\lVert\alpha_j\rVert_1+\lVert\beta_j\rVert_1\le J$. Dividing by $\bar z$, $\beta_j=\rho_j/\bar z-\alpha_j\,z/\bar z$, and $\lVert\rho_j/\bar z\rVert_1\le\sqrt2\,|\rho_j|/r\le1$. With the norm
+\[h(w)=\lVert w\rVert_1+\lVert w\,z/\bar z\rVert_1\]
+this gives $h(\alpha_j)\le\lVert\alpha_j\rVert_1+\lVert\beta_j\rVert_1+1\le J+1$. The $\alpha_j$ are distinct. For $w$ in the unit square centred at $\alpha_j$ we have $|w-\alpha_j|\le\frac1{\sqrt2}$, and $|z/\bar z|=1$, so $h(w-\alpha_j)\le\sqrt2\cdot\frac1{\sqrt2}+\sqrt2\cdot\frac1{\sqrt2}=2$. Hence the $N$ squares, with disjoint interiors, lie in the region $h(w)\le J+3$, whose area is $(J+3)^2\cdot\operatorname{area}\{h\le1\}$.</p><p><em>The area of $\{h\le1\}$.</em> Substitute $w=\bar z(s+ti)$, which multiplies areas by $|\bar z|^2=N$. Then $w=(as+bt)+(at-bs)i$ and $wz/\bar z=z(s+ti)=(as-bt)+(at+bs)i$; using $|X+Y|+|X-Y|=2\max(|X|,|Y|)$,
+\[h(w)=2\max(a|s|,b|t|)+2\max(a|t|,b|s|).\]
+This is unchanged by sign changes and by swapping $s,t$, so we compute the part with $0\le t\le s$ and multiply by $8$. There $a s\ge bt$, and $h\le1$ means $s+t\le\frac1{2a}$ and $s\le u:=\frac1{2(a+b)}$. This is the quadrilateral with vertices $(0,0)$, $(u,0)$, $(u,\frac{bu}a)$, $(v,v)$, where $v=\frac1{4a}$ (note $\frac1{2a}-u=\frac{bu}a$ and $v\le u$). By the shoelace formula its area is $\frac12\bigl(\frac{bu^2}a+uv-\frac{buv}a\bigr)$, so
+\[\operatorname{area}\{h\le1\}=N\cdot4\Bigl(\frac{b}{4a(a+b)^2}+\frac{a-b}{8a^2(a+b)}\Bigr)=N\cdot\frac{a^2+2ab-b^2}{2a^2(a+b)^2}=\frac N{f^2}.\]
+Therefore $N\le(J+3)^2N/f^2$, i.e. $J+3\ge f$, contradicting $J=f-100$. So some $\rho_j$, at distance at most $r/\sqrt2&lt;\sqrt{a^2+b^2}$ from the origin, cannot be reached within the allowed number of jumps; take $Q=\rho_j$.</p><p>For non-negative budgets the two area contradictions need $K+1&lt;\sqrt{N/2}$ and $J+3&lt;f$ respectively: the leading terms of the constants in the problem come from these areas, and the subtraction of $100$ more than covers the losses $1$ and $3$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 40: Vector Geometry and Affine Structure &middot; Vector Reformulation of Classical Geometry</div>
+<div class="ct-text"><p>A convex quadrilateral $ABCD$ has $AD\parallel BC$, and its diagonals $AC$ and $BD$ meet at $E$. A point $F$ inside triangle $BCE$ is such that $A,B,F,E$ are concyclic and $C,D,E,F$ are concyclic. The line through $A$ parallel to $BD$ meets line $FE$ extended at $G$. Given that $AE^2=EF\cdot EG$, find all possible values of $\dfrac{AD}{BC}$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$\dfrac{AD}{BC}=\dfrac12$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Vectors from the intersection of the diagonals</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:292px" src="/assets/contests/2026-27/china-mo-2026-27-4_s1.svg" alt="Figure for the solution"></div>
+<p>Put the origin at $E$ and write $\vec b=\overrightarrow{EB}$, $\vec c=\overrightarrow{EC}$; these vectors are not parallel. Let $k=\dfrac{AD}{BC}$. Since $AD\parallel BC$, triangles $EAD$ and $ECB$ are similar (vertically opposite angles at $E$ and alternate angles), with ratio $k$, so
+\[\overrightarrow{EA}=-k\vec c,\qquad \overrightarrow{ED}=-k\vec b.\]</p><p><strong>The point $F$.</strong> A circle through the origin with centre $\vec w$ consists of the points $\vec p$ with $|\vec p-\vec w|^2=|\vec w|^2$, that is $|\vec p|^2=2\,\vec w\cdot\vec p$. Let $\vec w_1,\vec w_2$ be the centres of the circles $(ABE)$ and $(CDE)$. Putting in $B,A$ and $C,D$:
+\[2\vec w_1\cdot\vec b=|\vec b|^2,\quad 2\vec w_1\cdot\vec c=-k|\vec c|^2,\qquad 2\vec w_2\cdot\vec c=|\vec c|^2,\quad 2\vec w_2\cdot\vec b=-k|\vec b|^2 .\]
+Write $\overrightarrow{EF}=\lambda\vec c+\mu\vec b$. Since $F$ lies on both circles, $2\vec w_1\cdot\overrightarrow{EF}=2\vec w_2\cdot\overrightarrow{EF}$, i.e.
+\[-k\lambda|\vec c|^2+\mu|\vec b|^2=\lambda|\vec c|^2-k\mu|\vec b|^2\iff (1+k)\bigl(\mu|\vec b|^2-\lambda|\vec c|^2\bigr)=0 .\]
+Hence $\lambda|\vec c|^2=\mu|\vec b|^2=:\sigma$, and $\overrightarrow{EF}=\sigma\vec u$, where
+\[\vec u=\frac{\vec c}{|\vec c|^2}+\frac{\vec b}{|\vec b|^2}.\]
+Moreover $|EF|^2=2\vec w_2\cdot\overrightarrow{EF}=\lambda|\vec c|^2-k\mu|\vec b|^2=\sigma(1-k)$, while $|EF|^2=\sigma^2|\vec u|^2$. As $F\ne E$, $\sigma\neq0$, so
+\[\sigma=\frac{1-k}{|\vec u|^2},\qquad \overrightarrow{EF}=\frac{1-k}{|\vec u|^2}\,\vec u,\qquad EF=\frac{|1-k|}{|\vec u|}.\]
+Because $F$ lies inside triangle $BCE$, it lies inside the angle $BEC$, so $\lambda&gt;0$ and $\mu&gt;0$; hence $\sigma&gt;0$ and $k&lt;1$. (For $k=1$ the formula would give $F=E$: the two circles are tangent at $E$.) So $EF=\dfrac{1-k}{|\vec u|}$.</p><p><strong>The point $G$.</strong> $G$ lies on line $EF$, so $\overrightarrow{EG}=\tau\vec u$ for some real $\tau$; and $G$ lies on the line through $A$ parallel to $BD$, so $\overrightarrow{EG}=-k\vec c+\rho\vec b$ for some real $\rho$. Comparing the coefficients of $\vec c$ (the vectors $\vec b,\vec c$ are independent):
+\[\frac{\tau}{|\vec c|^2}=-k,\qquad\text{so}\qquad \overrightarrow{EG}=-k|\vec c|^2\,\vec u,\qquad EG=k|\vec c|^2|\vec u| .\]
+(In particular $G$ and $F$ lie on opposite sides of $E$, as in the figure.)</p><p><strong>The condition.</strong> Now
+\[EF\cdot EG=\frac{1-k}{|\vec u|}\cdot k|\vec c|^2|\vec u|=k(1-k)|\vec c|^2,\qquad AE^2=k^2|\vec c|^2 .\]
+So $AE^2=EF\cdot EG$ holds exactly when $k(1-k)=k^2$, i.e. $k=\tfrac12$.</p><p><strong>The value is attained.</strong> Take $E=(0,0)$, $C=(2,0)$, $B=(0,-2)$, $A=-\tfrac12 C=(-1,0)$, $D=-\tfrac12 B=(0,1)$. Then $ABCD$ is convex, $AD\parallel BC$ and $AD/BC=\tfrac12$. Here $\vec u=(\tfrac12,-\tfrac12)$, $|\vec u|^2=\tfrac12$, so $F=(\tfrac12,-\tfrac12)$, which lies inside triangle $BCE$ (the triangle $x\ge0$, $y\le0$, $x-y\le2$), and $G=-2\vec u=(-1,1)$. Indeed $AG$ is vertical like $BD$, and $EF\cdot EG=\tfrac{\sqrt2}{2}\cdot\sqrt2=1=AE^2$. (By the computation above, every such trapezoid with $k=\frac12$ and $F$ inside triangle $BCE$ works.)</p><p>Therefore the only possible value is
+\[\frac{AD}{BC}=\boxed{\tfrac12}.\]</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A third circle through $E$ and $F$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:277px" src="/assets/contests/2026-27/china-mo-2026-27-4_s2.svg" alt="Figure for the solution"></div>
+<p>Let $k=AD/BC$. Since $AD\parallel BC$, triangles $EAD$ and $ECB$ are similar (vertically opposite angles at $E$ and alternate angles), so $EA=k\cdot EC$ and $ED=k\cdot EB$; as $ABCD$ is convex, $E$ lies between $A$ and $C$ and between $B$ and $D$. Let $\omega_1=(ABEF)$ and $\omega_2=(CDEF)$, and for a circle $\omega$ write $p_\omega(P)$ for the power of $P$ with respect to $\omega$.</p><p><strong>Powers along a line.</strong> If a line through $E$ is given a coordinate $t$ (signed length from $E$) and it meets a circle $\omega$ through $E$ again at the point with coordinate $t_0$, then $p_\omega=t(t-t_0)$ at the point with coordinate $t$. On line $BD$ put $B$ at $t=\beta=EB$, so $D$ is at $t=-k\beta$; on line $AC$ put $C$ at $s=\gamma=EC$, so $A$ is at $s=-k\gamma$. Then
+\[\text{on } BD:\ p_{\omega_1}=t(t-\beta),\ \ p_{\omega_2}=t(t+k\beta);\qquad \text{on } AC:\ p_{\omega_1}=s(s+k\gamma),\ \ p_{\omega_2}=s(s-\gamma).\]</p><p><strong>A third circle through $E$ and $F$.</strong> In coordinates, $p_\omega(P)=|P|^2-2\,\vec w\cdot P+\kappa$, where $\vec w$ is the centre of $\omega$. Hence for every real $\lambda$, the function $p=\lambda p_{\omega_1}+(1-\lambda)p_{\omega_2}$ has the same form $|P|^2-2\vec w'\cdot P+\kappa'$; it vanishes at $E$ and $F$, so it is the power function of a genuine circle through $E$ and $F$. Choose $\lambda=\frac{k}{1+k}$ and call this circle $\Gamma$. On line $BD$,
+\[p_\Gamma=\tfrac{k}{1+k}\,t(t-\beta)+\tfrac{1}{1+k}\,t(t+k\beta)=t^2,\]
+so $\Gamma$ meets $BD$ only at $E$: <em>$\Gamma$ is tangent to $BD$ at $E$</em>. On line $AC$,
+\[p_\Gamma=\tfrac{k}{1+k}\,s(s+k\gamma)+\tfrac{1}{1+k}\,s(s-\gamma)=s\bigl(s-(1-k)\gamma\bigr),\]
+so $\Gamma$ meets line $AC$ again at the point $X$ with coordinate $(1-k)\gamma$.</p><p><strong>$k&lt;1$.</strong> $\Gamma$ touches $BD$ at $E$, so it lies in the closed half-plane of $BD$ that contains $F$, which is the side of $C$ (since $F$ is inside triangle $BCE$). Hence $X$ lies on ray $EC$ and $X\neq E$ (if $X=E$ then $\Gamma$ would be tangent to both lines at $E$), so $(1-k)\gamma&gt;0$, i.e. $k&lt;1$, and
+\[EX=(1-k)\,EC=EC-EA .\]</p><p><strong>$A,G,X,F$ are concyclic.</strong> Use directed angles between lines, modulo $180^\circ$. By the tangent-chord angle in $\Gamma$, $\angle(XE,XF)=\angle(EB,EF)$. Since $GA\parallel EB$ and line $GE$ is line $EF$,
+\[\angle(GA,GF)=\angle(EB,EF)=\angle(XE,XF)=\angle(XA,XF),\]
+so $A,G,X,F$ lie on one circle.</p><p><strong>Conclusion.</strong> Line $AG$ lies on the side of $BD$ containing $A$, so $G$ lies on the ray from $E$ opposite to $F$; also $E$ lies between $A$ and $X$. Thus $E$ is inside the circle $(AGXF)$, and the power of $E$ gives
+\[EF\cdot EG=EA\cdot EX=EA\,(EC-EA).\]
+Hence $AE^2=EF\cdot EG$ if and only if $EA=EC-EA$, i.e. $EC=2EA$, i.e. $\dfrac{AD}{BC}=\dfrac{EA}{EC}=\boxed{\tfrac12}$. This value really occurs: take $E=(0,0)$, $A=(-1,0)$, $B=(0,-2)$, $C=(2,0)$, $D=(0,1)$, so that $AD\parallel BC$ and $AD/BC=\frac12$. The circles $(ABE)$ and $(CDE)$ are $x^2+y^2+x+2y=0$ and $x^2+y^2-2x-y=0$; they meet again at $F=(\frac12,-\frac12)$, which is inside triangle $BCE$. Line $EF$ is $y=-x$, and the line through $A$ parallel to $BD$ is $x=-1$, so $G=(-1,1)$ and $EF\cdot EG=\frac{\sqrt2}2\cdot\sqrt2=1=AE^2$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p5">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-S" title="Superhard, on the LPS VII scale">S</span>Combinatorics &middot; LPS VII, Chapter 31: Extremal Principle and Bounding Arguments &middot; Bounding and Limiting Arguments</div>
+<div class="ct-text"><p>Let $d\ge2$ be an integer and $M$ a non-negative integer. Let $S$ be a set of distinct $d$-tuples of non-negative integers. For each $i=1,\dots,d$, let $a_i$ be the arithmetic mean of the $i$-th coordinates of all the $d$-tuples in $S$. Suppose that $a_i\le M$ for all $1\le i\le d-1$ and $a_d\le3M+1$. Find the largest possible value of $|S|$.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$3\dbinom{(d+1)M+d}{d}$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; A weighted sum and a simplex</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:239px" src="/assets/contests/2026-27/china-mo-2026-27-5_s1.svg" alt="Figure for the solution"></div>
+<p>Write $K=(d+1)M$ and $T=3K+2$. We show that the answer is
+\[|S|_{\max}=\boxed{3\dbinom{(d+1)M+d}{d}}.\]</p><p><strong>The weight.</strong> For $x=(x_1,\dots,x_d)$ with non-negative integer entries put
+\[f(x)=3(x_1+\dots+x_{d-1})+x_d .\]
+(To guess this weight, write $3M+1$ as three times a mean $M$ plus $1$, the mean of $0,1,2$; this suggests grouping the values of the last coordinate in threes.) Divide $x_d$ by $3$: $x_d=3q+r$ with $r\in\{0,1,2\}$, and put $z=(x_1,\dots,x_{d-1},q)$. The map $x\mapsto(z,r)$ is a bijection from $\mathbb Z_{\ge0}^d$ onto $\mathbb Z_{\ge0}^d\times\{0,1,2\}$, and
+\[f(x)=3|z|+r,\qquad\text{where } |z| \text{ is the sum of the coordinates of } z.\]</p><p><strong>The extremal set.</strong> Let $S^*=\{x: f(x)\le T\}$. Since $3|z|+r\le 3K+2$ exactly when $|z|\le K$, the set $S^*$ corresponds to all pairs $(z,r)$ with $|z|\le K$ and $r\in\{0,1,2\}$. Add a slack coordinate $z_0=K-|z|$: the vectors $z$ with $|z|\le K$ correspond to the solutions of $z_0+z_1+\dots+z_d=K$ in non-negative integers, of which there are $\binom{K+d}{d}$ (stars and bars). So
+\[|S^*|=3\binom{K+d}{d}.\]
+The solution set of $z_0+\dots+z_d=K$ is unchanged by permuting the $d+1$ coordinates, so all coordinates have the same average over it; the averages add up to $K$, so each is $\frac{K}{d+1}=M$. Over $S^*$, therefore, each of $x_1,\dots,x_{d-1}$ has mean $M$, $q$ has mean $M$, and $r$ takes the values $0,1,2$ equally often (independently of $z$), so has mean $1$. Hence $x_d=3q+r$ has mean $3M+1$. Thus $S^*$ satisfies the conditions, and $|S|=3\binom{K+d}{d}$ is possible. Moreover
+\[\sum_{x\in S^*}f(x)=|S^*|\bigl(3(d-1)M+3M+1\bigr)=(3dM+1)\,|S^*| .\]</p><p><strong>The bound.</strong> Let $S$ satisfy the conditions and put $N=|S|$. Adding the conditions with weights $3,\dots,3,1$:
+\[\sum_{x\in S}f(x)=3\sum_{i&lt;d}\sum_{x\in S}x_i+\sum_{x\in S}x_d\le 3(d-1)MN+(3M+1)N=(3dM+1)N. \tag{1}\]
+Suppose $N&gt;|S^*|$. Let $A=S^*\setminus S$ and $B=S\setminus S^*$; then $|B|-|A|=N-|S^*|&gt;0$. Points of $A$ have $f\le T$ and points of $B$ have $f\ge T+1$, so
+\[\sum_{x\in S}f(x)=\sum_{S^*}f-\sum_{A}f+\sum_{B}f\ \ge\ (3dM+1)|S^*|-|A|\,T+|B|\,(T+1)\ \ge\ (3dM+1)|S^*|+(N-|S^*|)(T+1).\]
+Since $T+1=3(d+1)M+3&gt;3dM+1$, the right-hand side is larger than $(3dM+1)|S^*|+(N-|S^*|)(3dM+1)=(3dM+1)N$, contradicting (1). Hence $N\le|S^*|$.</p><p>So the largest possible value of $|S|$ is $3\binom{(d+1)M+d}{d}$. For example, $d=2$, $M=1$ gives $30$ (the points with $3x_1+x_2\le11$ in the figure), and $M=0$ gives $3$ (the tuples $(0,\dots,0,j)$, $j=0,1,2$).</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A sum of positive parts</summary><div class="ct-text">
+<p>Write $L=(d+1)M$ and, for a $d$-tuple $x$ of non-negative integers, $w(x)=3(x_1+\dots+x_{d-1})+x_d$. Adding the conditions with weights $3,\dots,3,1$, any admissible $S$ has average weight at most $B=3(d-1)M+3M+1=3dM+1$.</p><p><strong>The bound.</strong> Let $H=3L+3$ and $y_+=\max(y,0)$. Then
+\[(H-B)\,|S|\le\sum_{x\in S}\bigl(H-w(x)\bigr)\le\sum_{x\in S}\bigl(H-w(x)\bigr)_+\le\sum_{x}\bigl(H-w(x)\bigr)_+ ,\]
+where the last sum is over all $d$-tuples of non-negative integers. To compute it, write $x_d=3q+\varepsilon$ with $\varepsilon\in\{0,1,2\}$ and let $j=x_1+\dots+x_{d-1}+q$; then $w(x)=3j+\varepsilon$ and $H-w(x)=3(L-j)+3-\varepsilon$. This is positive exactly when $j\le L$, and for fixed $x_1,\dots,x_{d-1},q$ the three values of $\varepsilon$ contribute $9(L-j)+6$. The number of choices of $(x_1,\dots,x_{d-1},q)$ with sum $j$ is $\binom{j+d-1}{d-1}$. By the hockey-stick identity $\sum_{j=0}^{i}\binom{j+d-1}{d-1}=\binom{i+d}{d}$, used once and then twice,
+\[\sum_{j=0}^{L}\binom{j+d-1}{d-1}=\binom{L+d}{d},\]
+\[\sum_{j=0}^{L}(L-j)\binom{j+d-1}{d-1}=\sum_{i=0}^{L-1}\binom{i+d}{d}=\binom{L+d}{d+1}=\frac{L}{d+1}\binom{L+d}{d}.\]
+Hence the sum of positive parts is $\bigl(9M+6\bigr)\binom{L+d}{d}$. Since $H-B=3(d+1)M+3-3dM-1=3M+2&gt;0$,
+\[|S|\le\frac{3(3M+2)}{3M+2}\binom{L+d}{d}=3\binom{(d+1)M+d}{d}.\]</p><p><strong>Equality.</strong> Take $S^*=\{x:w(x)\le3L+2\}$, i.e. all $(x_1,\dots,x_{d-1},q,\varepsilon)$ with $x_1+\dots+x_{d-1}+q\le L$. Adding a slack variable $x_0$, the tuples $(x_1,\dots,x_{d-1},q)$ correspond to the solutions of $x_0+x_1+\dots+x_{d-1}+q=L$, of which there are $\binom{L+d}{d}$; with three values of $\varepsilon$, $|S^*|=3\binom{L+d}{d}$. The solution set is symmetric in its $d+1$ variables, so each variable has average $\frac L{d+1}=M$; $\varepsilon$ takes $0,1,2$ equally often, with average $1$. So $x_1,\dots,x_{d-1}$ have average $M$ and $x_d=3q+\varepsilon$ has average $3M+1$: $S^*$ satisfies the conditions. Therefore the largest possible value of $|S|$ is $\boxed{3\dbinom{(d+1)M+d}{d}}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 6</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-S" title="Superhard, on the LPS VII scale">S</span>Algebra &middot; LPS VII, Chapter 31: Extremal Principle and Bounding Arguments &middot; Forcing Structure via Extremes</div>
+<div class="ct-text"><p>Let $m&lt;n$ be positive integers. For any real numbers $x_1,\dots,x_n$ with
+\[\sum_{i=1}^{n}x_i=0,\qquad\sum_{i=1}^{n}x_i^2=1,\]
+there exist $m$ indices $1\le i_1&lt;\dots&lt;i_m\le n$ such that
+\[0\le x_{i_1}+\dots+x_{i_m}\le C.\]
+Let $F(m,n)$ be the smallest real number $C$ with this property.</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> Find $F(20,26)$.</p></li><li><p><span class="ct-lbl">(b)</span> Prove that for all sufficiently large $n$,
+\[\min_{1\le m\le n-1}F(m,n)&lt;0.85.\]</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) $F(20,26)=\dfrac{4}{\sqrt{26}}=\dfrac{2\sqrt{26}}{13}$; (b) proof (in fact $F(\lfloor n/2\rfloor,n)\le0.84$ for all $n\ge7$)</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; One small step at a time</summary><div class="ct-text">
+<p>Call $x=(x_1,\dots,x_n)$ <em>admissible</em> if $\sum x_i=0$ and $\sum x_i^2=1$. For a set $I$ of indices write $\Sigma(I)=\sum_{i\in I}x_i$.</p><p><strong>Key Lemma.</strong> Let $n\ge4$, $2\le m\le\frac n2$, and let $C&gt;0$ satisfy
+\[\text{(i)}\ \ C\ge\frac{n-m}{\sqrt{n(n-1)}},\qquad\text{(ii)}\ \ \frac{2(n-2)}{n}\,C^2&gt;1 .\]
+Then every admissible $x$ has an $m$-element set $I$ with $0\le\Sigma(I)\le C$. (Note that (ii) implies $2C^2&gt;1$.)</p><p><em>Proof.</em> Renumber so that $x_1\ge x_2\ge\dots\ge x_n$ and let $g_i=x_i-x_{i+1}\ge0$. We use twice the inequality $\sum_{i\in J}x_i^2\ge\frac1{|J|}\bigl(\sum_{i\in J}x_i\bigr)^2$ (QM&ndash;AM).</p><p><em>Step 1: $g_i&lt;C$ for $2\le i\le n-2$.</em> Suppose $g_i\ge C$. Let $a$ be the mean of $x_1,\dots,x_i$ and $b$ the mean of $x_{i+1},\dots,x_n$. Then $a\ge x_i$, $b\le x_{i+1}$, so $a-b\ge C$; and $ia+(n-i)b=0$ gives $a=\frac{n-i}{n}(a-b)$, $b=-\frac{i}{n}(a-b)$. Hence
+\[1=\sum x_j^2\ge ia^2+(n-i)b^2=\frac{i(n-i)}{n}(a-b)^2\ge\frac{i(n-i)}{n}C^2\ge\frac{2(n-2)}{n}C^2&gt;1,\]
+using $i(n-i)-2(n-2)=(i-2)(n-2-i)\ge0$. This is a contradiction.</p><p><em>Step 2: the set $Q=\{1\}\cup\{n-m+2,\dots,n\}$.</em> If $0\le\Sigma(Q)\le C$ we are done. Suppose $\Sigma(Q)&gt;C$. The numbers $x_{n-m+2},\dots,x_n$ are the $m-1$ smallest of $x_2,\dots,x_n$, whose sum is $-x_1$; so their sum is at most $-\frac{m-1}{n-1}x_1$, and $C&lt;\Sigma(Q)\le\frac{n-m}{n-1}x_1$. Then
+\[1=x_1^2+\sum_{j\ge2}x_j^2\ge x_1^2+\frac{x_1^2}{n-1}=\frac{n}{n-1}x_1^2&gt;\frac{n(n-1)}{(n-m)^2}C^2\ge1\]
+by (i), a contradiction. So from now on $\Sigma(Q)&lt;0$.</p><p><em>Step 3: a chain of sets.</em> Let $P=\{1,\dots,m\}$; the $m$ largest numbers have mean at least the overall mean $0$, so $\Sigma(P)\ge0$. We walk from $P$ to $Q$ through sets $I=\{1\}\cup W$, $|W|=m-1$, moving one element of $W$ one place down at a time (replacing $i\in W$ by $i+1\notin W$), which lowers $\Sigma(I)$ by $g_i$:</p><ul class="ct-ul"><li><p>start with $W=\{2,\dots,m\}$; move its largest element down to $n-1$, then the next one down to $n-2$, and so on, until $W=\{n-m+1,\dots,n-1\}$ (all moves use $2\le i\le n-2$);</p></li><li><p>move $n-1$ to $n$ (this move uses $g_{n-1}$);</p></li><li><p>move $n-2$ to $n-1$, then $n-3$ to $n-2$, &hellip;, then $n-m+1$ to $n-m+2$ (again $i\le n-2$; this step is empty if $m=2$), reaching $W=\{n-m+2,\dots,n\}$, i.e. $I=Q$.</p></li></ul><p>Along the chain $\Sigma$ starts $\ge0$ and ends $&lt;0$. Let $I'$ be the last set of the chain with $\Sigma(I')\ge0$ and $I''$ the next one, so $\Sigma(I'')&lt;0$ and $0\le\Sigma(I')&lt;g$, where $g$ is the gap used by the move $I'\to I''$. If this move uses some $g_i$ with $i\le n-2$, then $g&lt;C$ by Step 1 and $I'$ is the required set.</p><p><em>Step 4: the special move.</em> Otherwise $I'=X=\{1,n-m+1,\dots,n-1\}$ and $I''=X\setminus\{n-1\}\cup\{n\}$. If $\Sigma(X)\le C$ we are done; suppose $\Sigma(X)&gt;C$. Then $g_{n-1}=\Sigma(X)-\Sigma(I'')&gt;C$. Let $s=x_{n-m+1}+\dots+x_{n-1}$, so $x_1+s&gt;C$. The smallest of these $m-1$ numbers is at most their mean: $x_{n-1}\le\frac{s}{m-1}$, hence $x_n=x_{n-1}-g_{n-1}&lt;\frac{s}{m-1}-C$.</p><ul class="ct-ul"><li><p>If $s\le0$: $x_1&gt;C-s\ge C$ and $x_n&lt;-C$, so $x_1-x_n&gt;2C$.</p></li><li><p>If $s&gt;0$: for $2\le i\le n-m$ we have $x_i\ge x_{n-m+1}\ge\frac{s}{m-1}$, and $n-m-1\ge m-1$, so $\sum_{i=2}^{n-m}x_i\ge s$. From $\sum x_i=0$, $-x_n=x_1+\sum_{i=2}^{n-m}x_i+s\ge x_1+2s$, so $x_1-x_n\ge2(x_1+s)&gt;2C$.</p></li></ul><p>In both cases $1\ge x_1^2+x_n^2\ge\frac12(x_1-x_n)^2&gt;2C^2&gt;1$, a contradiction. This proves the Key Lemma. $\square$</p><p><strong>(a)</strong> <em>Upper bound.</em> Take $n=26$, $m=6$, $C=\frac4{\sqrt{26}}$. Then $\frac{n-m}{\sqrt{n(n-1)}}=\frac{20}{\sqrt{650}}=\frac{20}{5\sqrt{26}}=C$, so (i) holds, and $\frac{2\cdot24}{26}\cdot\frac{16}{26}=\frac{768}{676}&gt;1$, so (ii) holds. Let $x$ be admissible. Then $-x$ is admissible, so by the Key Lemma there is a $6$-element set $T$ with $0\le-\Sigma(T)\le C$. Its complement $I$ has $20$ elements and, as $\sum x_i=0$, $\Sigma(I)=-\Sigma(T)\in[0,C]$. Hence $F(20,26)\le\frac4{\sqrt{26}}$.</p><p><em>Lower bound.</em> Let $q=\frac1{\sqrt{650}}$ and $x=(-25q,q,q,\dots,q)$ (twenty-five entries $q$). Then $\sum x_i=0$ and $\sum x_i^2=(625+25)q^2=1$. A $20$-element set containing index $1$ has sum $-25q+19q=-6q&lt;0$; any other has sum $20q=\frac{20}{\sqrt{650}}=\frac4{\sqrt{26}}$. So no number $C&lt;\frac4{\sqrt{26}}$ has the property. Therefore
+\[F(20,26)=\boxed{\frac{4}{\sqrt{26}}=\frac{2\sqrt{26}}{13}\approx0.7845}.\]</p><p><strong>(b)</strong> Let $n\ge7$, $m=\lfloor n/2\rfloor$ (so $2\le m\le\frac n2$) and $C=0.84$. Condition (i): since $\sqrt{n(n-1)}\ge n-1$,
+\[\frac{n-m}{\sqrt{n(n-1)}}\le\frac{(n+1)/2}{n-1}\le\frac{8}{12}&lt;0.84 .\]
+Condition (ii): $\frac{2(n-2)}{n}$ increases with $n$, so $\frac{2(n-2)}{n}C^2\ge\frac{10}{7}\cdot0.7056=1.008&gt;1$. By the Key Lemma, $F(\lfloor n/2\rfloor,n)\le0.84$, hence
+\[\min_{1\le m\le n-1}F(m,n)\le0.84&lt;0.85\qquad\text{for every } n\ge7.\]
+(Letting $C$ decrease to $\sqrt{n/(2(n-2))}$ even gives $F(\lfloor n/2\rfloor,n)\le\sqrt{\tfrac{n}{2(n-2)}}$ for large $n$, which tends to $\frac1{\sqrt2}\approx0.707$.)</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Part (b): exchanges from the least positive sum</summary><div class="ct-text">
+<p>We prove that for every $n\ge9$ and $m=\lfloor n/2\rfloor$ we have $F(m,n)\le\sqrt{\lceil n/2\rceil/(n-2)}\le\sqrt{5/7}&lt;0.85$, which gives (b).</p><p>Let $x_1,\dots,x_n$ satisfy $\sum x_i=0$, $\sum x_i^2=1$, and call the sums of $m$ of the numbers <em>$m$-sums</em>. If some $m$-sum is $0$, it lies in $[0,C]$ for every $C\ge0$. Otherwise, each index lies in the same number of $m$-sets, so the $m$-sums average to $0$; they are not all $0$, so some $m$-sum is positive. Let $S$ be an $m$-set whose sum $p&gt;0$ is the least positive $m$-sum. We show $p^2\le\frac{\lceil n/2\rceil}{n-2}$; then $S$ itself has sum in $[0,p]$.</p><p><strong>Exchanges.</strong> Take $i\in S$ and $j\notin S$, and let $d=x_i-x_j$. Replacing $i$ by $j$ gives an $m$-set with sum $p-d$. This sum is not $0$ and not in $(0,p)$ by the choice of $p$, so $p-d&lt;0$ or $p-d\ge p$; that is, $d&gt;p$ or $d\le0$. In both cases $d(d-p)\ge0$, i.e. $d^2\ge pd$.</p><p><strong>Summing over all pairs.</strong> Let $D=\sum_{i\in S}x_i^2\in[0,1]$; the numbers outside $S$ have sum $-p$ and sum of squares $1-D$. Summing over the $m(n-m)$ pairs $i\in S$, $j\notin S$:
+\[\sum(x_i-x_j)^2=(n-m)D+m(1-D)-2\cdot p\cdot(-p),\qquad\sum(x_i-x_j)=(n-m)p-m(-p)=np .\]
+So $(n-m)D+m(1-D)+2p^2\ge np^2$. Since $m\le n-m$, the left part $(n-m)D+m(1-D)$ is at most $n-m=\lceil n/2\rceil$, and
+\[p^2\le\frac{\lceil n/2\rceil}{n-2}\le\frac{n+1}{2(n-2)}\le\frac{10}{14}=\frac57\qquad(n\ge9),\]
+because $\frac{n+1}{2(n-2)}$ decreases in $n$. As $\frac57&lt;0.7225=0.85^2$, every admissible $x$ has an $m$-sum in $[0,\sqrt{5/7}]$. Hence $\min_mF(m,n)\le F(\lfloor n/2\rfloor,n)\le\sqrt{5/7}\approx0.845&lt;0.85$ for all $n\ge9$.</p>
+</div></details>
+</section>
+{% endraw %}

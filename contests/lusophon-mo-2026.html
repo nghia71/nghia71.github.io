@@ -1,0 +1,256 @@
+---
+title: "Lusophon Mathematical Olympiad 2026"
+permalink: /contests/lusophon-mo-2026
+description: "Lusophon Mathematical Olympiad 2026: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>Lusophon Mathematical Olympiad 2026</h1>
+
+<div class="ct-intro">
+<p>The 6 problems of the Lusophon Mathematical Olympiad 2026, each with our own solutions, hidden until you open them. 2 of them ask for an answer and 4 ask for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The olympiad of the Portuguese-speaking countries, 2026: two days, three problems each.</p>
+</div>
+<div class="ct-credit">Problems: Lusophon Mathematical Olympiad 2026, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a><a href="#p4">4</a><a href="#p5">5</a><a href="#p6">6</a></div></div>
+
+{% raw %}
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 1: Inequalities: Core Classical Methods &middot; AM-GM and Mean Inequalities</div>
+<div class="ct-text"><p>Do there exist positive rational numbers $a$, $b$, $c$ such that</p><ul class="ct-parts"><li><p><span class="ct-lbl">(a)</span> $abc=a+b+c=5$;</p></li><li><p><span class="ct-lbl">(b)</span> $abc=a+b+c=7$?</p></li></ul></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>(a) no; (b) yes, for example $(a,b,c)=\left(\tfrac76,\tfrac43,\tfrac92\right)$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; AM-GM, then a square discriminant</summary><div class="ct-text">
+<p><strong>(a) No.</strong> There are not even positive <em>real</em> numbers with this property. By the AM-GM inequality, for positive reals
+\[abc\le\left(\frac{a+b+c}{3}\right)^3 .\]
+If $a+b+c=5$, this gives $abc\le \frac{125}{27}&lt;5$, so $abc=5$ is impossible.</p><p><strong>(b) Yes.</strong> Here AM-GM is no obstacle, since $\left(\frac73\right)^3=\frac{343}{27}&gt;7$. To find an example, fix a rational number $c$ with $0&lt;c&lt;7$. Then $a$ and $b$ must satisfy
+\[a+b=7-c,\qquad ab=\frac7c ,\]
+so they are the roots of $u^2-(7-c)u+\frac7c=0$. As $c$ is rational, both roots are rational exactly when the discriminant
+\[\Delta(c)=(7-c)^2-\frac{28}{c}\]
+is the square of a rational number; then the roots are real, and since their sum and product are positive, both are positive. Trying values of $c$ with small denominators, $c=\frac92$ gives
+\[\Delta=\frac{25}{4}-\frac{56}{9}=\frac{225-224}{36}=\frac1{36}=\left(\frac16\right)^2 .\]
+The roots are $\frac12\left(\frac52\pm\frac16\right)$, that is $\frac43$ and $\frac76$. Check:
+\[\frac76+\frac43+\frac92=\frac{7+8+27}{6}=7,\qquad \frac76\cdot\frac43\cdot\frac92=\frac{252}{36}=7 .\]
+So $(a,b,c)=\left(\frac76,\frac43,\frac92\right)$ works.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Tangents of the angles of a triangle</summary><div class="ct-text">
+<p>Let $a,b,c&gt;0$ and put $A=\arctan a$, $B=\arctan b$, $C=\arctan c$, three angles in $(0^\circ,90^\circ)$. Expanding $\sin(A+B+C)$ by the addition formula and factoring out $\cos A\cos B\cos C&gt;0$ gives
+\[\sin(A+B+C)=\cos A\cos B\cos C\,\bigl(a+b+c-abc\bigr).\]
+So $a+b+c=abc$ holds exactly when $\sin(A+B+C)=0$. Since $0^\circ&lt;A+B+C&lt;270^\circ$, this means $A+B+C=180^\circ$: <em>positive numbers with $a+b+c=abc$ are the tangents of the angles of an acute triangle, and conversely.</em></p><p><strong>(a) No.</strong> The function $\tan$ is convex on $(0^\circ,90^\circ)$ (with $x$ in radians, its second derivative $2\tan x\,(1+\tan^2x)$ is positive for $0&lt;x&lt;\frac{\pi}{2}$). By Jensen's inequality,
+\[a+b+c=\tan A+\tan B+\tan C\ge 3\tan\frac{A+B+C}{3}=3\tan 60^\circ=3\sqrt3 .\]
+As $3\sqrt3=\sqrt{27}&gt;5$, the common value cannot be $5$, not even for positive reals.</p><p><strong>(b) Yes.</strong> Now we build an acute triangle from two rational tangents. If $A,B$ are acute with $ab&gt;1$, then $\tan(A+B)=\frac{a+b}{1-ab}&lt;0$, so $90^\circ&lt;A+B&lt;180^\circ$, and $C=180^\circ-A-B$ is acute with
+\[c=\tan C=-\tan(A+B)=\frac{a+b}{ab-1},\]
+which is rational. By the first paragraph, $a+b+c=abc$ automatically, so we only need $a+b+c=7$. With $s=a+b$ and $p=ab$ this reads $s+\frac{s}{p-1}=7$, that is $sp=7(p-1)$. Trying $p=\frac{14}{9}$ gives $s=\frac{7\cdot 5/9}{14/9}=\frac52$, and $a,b$ are the roots of
+\[u^2-\tfrac52u+\tfrac{14}{9}=0\iff 18u^2-45u+28=0\iff (6u-7)(3u-4)=0 .\]
+So $a=\frac76$, $b=\frac43$ (indeed $ab=\frac{14}9&gt;1$), and $c=\frac{5/2}{5/9}=\frac92$. Then $a+b+c=\frac{7+8+27}{6}=7$ and $abc=\frac{7\cdot4\cdot9}{6\cdot3\cdot2}=7$, so $(a,b,c)=\left(\frac76,\frac43,\frac92\right)$ works.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Combinatorics &middot; LPS VII, Chapter 39: Graph Theory and Structural Combinatorics &middot; Graph Coloring and Labeling</div>
+<div class="ct-text"><p>A school has $6$ girls and $k$ boys. For each of the $15$ pairs of girls, two boys are chosen to form a club of $4$ people with them (the same boy may take part in several clubs). Determine the smallest possible value of $k$ for which the choices can be made so that any two clubs have at most $2$ people in common.</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$k=4$</p></div></details>
+<details class="ct-sol"><summary>Show the solution &ndash; Edge colouring of $K_6$</summary><div class="ct-text">
+<p><strong>Reformulation.</strong> Each club consists of a pair of girls and a pair of (distinct) boys; call them its girl pair and its boy pair. Take two different clubs.</p><ul class="ct-ul"><li><p>If their girl pairs are disjoint, they share only boys, hence at most $2$ people. Such clubs never violate the condition.</p></li><li><p>If their girl pairs share a girl, they have exactly $1$ girl in common, so the condition says that they have at most $1$ boy in common, that is, their boy pairs are different.</p></li></ul><p>So the requirement is exactly: <em>clubs whose girl pairs share a girl must have different boy pairs.</em></p><p><strong>Lower bound.</strong> Fix a girl $g$. She belongs to $5$ girl pairs, and any two of these share $g$. So the $5$ clubs containing $g$ need $5$ different boy pairs. With $k$ boys there are $\binom k2$ boy pairs, so $\binom k2\ge5$, which forces $k\ge4$ (as $\binom32=3$).</p><p><strong>Construction with $k=4$.</strong> Number the girls $1,\dots,6$. The $15$ girl pairs split into $5$ groups of $3$ pairwise disjoint pairs (a round-robin schedule):
+\[
+\begin{aligned}
+&amp;M_1=\{16,\,25,\,34\}, &amp;&amp; M_2=\{26,\,13,\,45\}, &amp;&amp; M_3=\{36,\,24,\,15\},\\
+&amp;M_4=\{46,\,35,\,12\}, &amp;&amp; M_5=\{56,\,14,\,23\}.
+\end{aligned}
+\]
+Every one of the $15$ pairs appears exactly once. With boys $b_1,b_2,b_3,b_4$, give the clubs whose girl pairs are in $M_1,M_2,M_3,M_4,M_5$ the boy pairs
+\[\{b_1,b_2\},\ \{b_1,b_3\},\ \{b_1,b_4\},\ \{b_2,b_3\},\ \{b_2,b_4\},\]
+respectively. Two girl pairs that share a girl are not in the same group (pairs inside a group are disjoint), so their clubs have different boy pairs. By the reformulation, any two clubs have at most $2$ people in common.</p><p>Hence the smallest possible value is $\boxed{k=4}$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 53: Barycentric and Projective-Flavored Geometry &middot; Projective Incidence Structure</div>
+<div class="ct-text"><p>Let $ABCD$ be a convex quadrilateral with an inscribed circle $\Gamma$. The diagonals $AC$ and $BD$ meet at $P$. The diagonal $AC$ meets $\Gamma$ at $E$ and $F$, where $E$ lies inside segment $AF$. Finally, let $G$ be a point such that $\angle AGF=\angle EGC=90^\circ$. Prove that ray $GP$ bisects angle $EGF$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Poles, polars and a common harmonic pair</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:321px" src="/assets/contests/2026-27/lusophon-mo-3_s1.svg" alt="Figure for the solution"></div>
+<p>Let $\Gamma$ touch $AB,BC,CD,DA$ at $K,L,M,N$.</p><p><strong>Step 1: $P$ lies on $KM$ and $LN$.</strong> This is Newton's theorem for a tangential quadrilateral: apply Brianchon's theorem to the degenerate hexagons $AKBCMD$ and $ABLCDN$ circumscribed about $\Gamma$; their main diagonals give that $AC$, $BD$, $KM$ are concurrent and that $AC$, $BD$, $LN$ are concurrent. Since the chords $KM$ and $LN$ meet inside $\Gamma$, the point $P$ lies inside $\Gamma$; hence $P$ lies on the chord $EF$, strictly between $E$ and $F$. On line $AC$ the order is $A,E,P,F,C$.</p><p><strong>Step 2: the polar of $P$.</strong> Work in the projective plane (a point may be at infinity if two sides are parallel). Let $X=AB\cap CD$ and $Y=AD\cap BC$. The two tangents from $X$ touch $\Gamma$ at $K$ and $M$, so the polar of $X$ is $KM$; likewise the polar of $Y$ is $LN$. As $P$ lies on both polars, La Hire's theorem says that $X$ and $Y$ lie on the polar of $P$; so the polar of $P$ is the line $XY$. Let $Q=XY\cap AC$. Then:</p><ul class="ct-ul"><li><p>$(E,F;P,Q)=-1$, because $Q$ lies on the polar of $P$ and the line $PQ$ meets $\Gamma$ at $E$ and $F$;</p></li><li><p>$(A,C;P,Q)=-1$, because in the complete quadrilateral formed by the lines $AB,BC,CD,DA$ the diagonal $AC$ is divided harmonically by the other two diagonals $BD$ and $XY$.</p></li></ul><p>So $P$ and $Q$ form a pair that is harmonic with respect to both $\{E,F\}$ and $\{A,C\}$.</p><p><strong>Step 3: the bisectors at $G$ give such a pair too.</strong> Let the internal bisector of $\angle EGF$ meet line $AC$ at $P'$ (so $P'$ is strictly between $E$ and $F$) and the external bisector meet it at $Q'$ (at infinity if $GE=GF$). By the internal and external bisector theorems, $(E,F;P',Q')=-1$. Since $E$ lies inside $\angle AGF$ and $F$ inside $\angle EGC$,
+\[\angle AGE=90^\circ-\angle EGF=\angle FGC .\]
+Therefore $\angle AGP'=\angle AGE+\angle EGP'=\angle FGC+\angle P'GF=\angle P'GC$, so $GP'$ also bisects $\angle AGC$, and $GQ'$ (perpendicular to $GP'$) is its external bisector. Hence also $(A,C;P',Q')=-1$.</p><p><strong>Step 4: such a pair is unique.</strong> Put a coordinate on line $AC$, with $A,E,F,C$ at $a&lt;e&lt;f&lt;c$. For a point $Z$ with coordinate $z$, different from $u$ and $v$, the harmonic conjugate $W$ of $Z$ with respect to the points with coordinates $u,v$ is given by
+\[\frac{2}{w-z}=\frac1{u-z}+\frac1{v-z}\]
+(with $W$ at infinity when the right side is $0$). So a point $Z$ strictly between $E$ and $F$ has the same conjugate with respect to $\{E,F\}$ and to $\{A,C\}$ exactly when
+\[\varphi(z)=\frac1{e-z}+\frac1{f-z}-\frac1{a-z}-\frac1{c-z}=0 .\]
+For $e&lt;z&lt;f$ we have $|e-z|&lt;|a-z|$ and $|f-z|&lt;|c-z|$, so
+\[\varphi'(z)=\frac1{(e-z)^2}+\frac1{(f-z)^2}-\frac1{(a-z)^2}-\frac1{(c-z)^2}&gt;0 .\]
+Thus $\varphi$ is strictly increasing on $(e,f)$ and has at most one zero there.</p><p>By Steps 2 and 3, both $P$ and $P'$ are zeros of $\varphi$ in $(e,f)$. Hence $P'=P$, which means that ray $GP$ is the internal bisector of $\angle EGF$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Lengths: tangent lengths and a foot of a perpendicular</summary><div class="ct-text">
+<p>Let $\Gamma$ touch $AB,BC,CD,DA$ at $K,L,M,N$, and write $t_A=AK=AN$, $t_B=BK=BL$, $t_C=CL=CM$, $t_D=DM=DN$ for the tangent lengths.</p><p><strong>Step 1: $AP:PC=t_A:t_C$.</strong> The points $K\in AB$ and $M\in CD$ lie on different sides of line $AC$ (the diagonal $AC$ separates $B$ from $D$), so segment $KM$ crosses line $AC$; the crossing point $Z$ is inside the convex quadrilateral, hence on segment $AC$. The tangents at $K$ and $M$ are symmetric in the perpendicular bisector of $KM$ (this reflection fixes $\Gamma$ and swaps $K,M$), so line $KM$ makes equal angles with them; hence $\angle AKZ$ and $\angle CMZ$ are equal or supplementary, and $\sin\angle AKZ=\sin\angle CMZ$. Also $\angle AZK=\angle CZM$ (vertical angles). The law of sines in triangles $AKZ$ and $CMZ$ gives
+\[\frac{AZ}{ZC}=\frac{AK\,\sin\angle AKZ/\sin\angle AZK}{CM\,\sin\angle CMZ/\sin\angle CZM}=\frac{t_A}{t_C}.\]
+In the same way $LN$ meets $AC$ at the point dividing it in the ratio $AN:CL=t_A:t_C$, which is the same point $Z$. So $KM$ and $LN$ meet on $AC$. By the same argument with $BD$ (ratios $BK:DM$ and $BL:DN$, both $t_B:t_D$) they also meet on $BD$. Hence $KM\cap LN=AC\cap BD=P$ (Newton's theorem), and
+\[\frac{PA}{PC}=\frac{t_A}{t_C}. \tag{1}\]
+Moreover $P$, the intersection of two chords, lies inside $\Gamma$, so $P$ lies between $E$ and $F$.</p><p><strong>Step 2: a relation for $P$.</strong> By the power of a point, $t_A^2=AE\cdot AF$ and $t_C^2=CF\cdot CE$. Write
+\[\alpha=AE,\quad \gamma=CF,\quad x=PE,\quad y=PF,\quad s=x+y=EF .\]
+Then $AF=\alpha+s$, $CE=\gamma+s$, and with $u=PA=\alpha+x$, $w=PC=\gamma+y$ we have $\gamma+s=w+x$, $\alpha+s=u+y$. Squaring (1) gives $\gamma(w+x)u^2=\alpha(u+y)w^2$. Now
+\[\gamma(w+x)u^2-\alpha(u+y)w^2=uw(\gamma u-\alpha w)+\gamma xu^2-\alpha yw^2 .\]
+Since $\gamma u-\alpha w=\gamma x-\alpha y$, the right side equals $\gamma xu(u+w)-\alpha yw(u+w)=(u+w)\,(\gamma xu-\alpha yw)$. As $u+w&gt;0$,
+\[\gamma x(\alpha+x)=\alpha y(\gamma+y),\qquad\text{i.e.}\qquad \Phi:=\gamma x^2-\alpha y^2+\alpha\gamma(x-y)=0. \tag{2}\]
+Consequently, using $x^2-y^2=s(x-y)$,
+\[\gamma(\alpha+s)x^2-\alpha(\gamma+s)y^2=\alpha\gamma(x^2-y^2)+s(\gamma x^2-\alpha y^2)=s\Phi=0,\]
+which says
+\[\left(\frac{PE}{PF}\right)^2=\frac{AE\cdot CE}{CF\cdot AF}. \tag{3}\]</p><p><strong>Step 3: the same ratio at $G$.</strong> Let $H$ be the foot of the perpendicular from $G$ to $AC$. In the right triangle $EGC$ (right angle at $G$) the angles at $E$ and $C$ are acute, so $H$ lies on segment $EC$, and
+\[GE^2=EH\cdot EC,\qquad GH^2=HE\cdot HC .\]
+In the right triangle $AGF$, likewise $H$ lies on segment $AF$ and $GF^2=FH\cdot FA$, $GH^2=HA\cdot HF$. So $H$ lies on segment $EF$ and $HE\cdot HC=HA\cdot HF$, i.e. $HE\,(HF+\gamma)=(\alpha+HE)\,HF$, which simplifies to $HE:HF=\alpha:\gamma=AE:CF$. Therefore
+\[\left(\frac{GE}{GF}\right)^2=\frac{EH\cdot EC}{FH\cdot FA}=\frac{AE}{CF}\cdot\frac{CE}{AF}. \tag{4}\]</p><p><strong>Conclusion.</strong> By (3) and (4), $PE:PF=GE:GF$. The internal bisector of $\angle EGF$ meets segment $EF$ at the unique point dividing it in the ratio $GE:GF$, and $P$ is a point of segment $EF$ with this ratio. Hence $GP$ bisects $\angle EGF$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p4">
+<h3>Problem 4</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-E" title="Easy, on the LPS VII scale">E</span>Number Theory &middot; LPS VII, Chapter 8: Modular Arithmetic and Congruence Methods &middot; Residue Classes and Case Analysis</div>
+<div class="ct-text"><p>Prove that no positive integer whose digits are all $0$, $2$ or $6$ (such as $2026$) is a perfect square.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Modulo $4$</summary><div class="ct-text">
+<p>Suppose, for contradiction, that $N=n^2$ is a positive integer whose digits are all $0$, $2$ or $6$.</p><p><strong>Removing final zeros.</strong> If the last digit of $N$ is $0$, then $2\mid n^2$ and $5\mid n^2$, so $2\mid n$ and $5\mid n$, hence $10\mid n$ and $100\mid N$. Then $N/100=(n/10)^2$ is a smaller positive square whose digits are again $0$, $2$ or $6$ (we only deleted two final zeros). Repeating this, we reach such a square whose last digit is not $0$. So we may assume that the last digit $d$ of $N$ is $2$ or $6$.</p><p><strong>Modulo $4$.</strong> Let $t$ be the tens digit of $N$ ($t=0$ if $N&lt;10$); then $t\in\{0,2,6\}$ is even. Since $100$ is divisible by $4$,
+\[N\equiv 10t+d\equiv 2t+d\equiv d\equiv 2\pmod 4 ,\]
+because $2t\equiv0$ for even $t$, and $2\equiv6\equiv2\pmod4$. But a square is $\equiv 0$ or $1\pmod 4$. This contradiction proves that no such number is a perfect square.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; The tens digit of a square ending in $6$</summary><div class="ct-text">
+<p>Suppose $N=n^2$ has all digits in $\{0,2,6\}$. If the last digit of $N$ is $0$, then $2\mid n$ and $5\mid n$, so $10\mid n$ and $N/100=(n/10)^2$ is a smaller positive square whose digits are again $0$, $2$ or $6$. Repeating this, we may assume the last digit of $N$ is $2$ or $6$.</p><p>Squares end in $0,1,4,5,6$ or $9$, so the last digit is $6$, and then $n\equiv 4$ or $6\pmod{10}$, i.e. $n=10k\pm4$ for an integer $k\ge0$. Then
+\[n^2=100k^2\pm80k+16=10\,(10k^2\pm8k+1)+6 .\]
+The tens digit of $N$ is the last digit of $10k^2\pm8k+1$, which is odd. But the tens digit of $N$ is $0$, $2$ or $6$, which is even. Contradiction; so no such number is a square.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p5">
+<h3>Problem 5</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Geometry &middot; LPS VII, Chapter 3: Foundational Angle and Configuration Chasing &middot; Cyclic Quadrilateral Recognition</div>
+<div class="ct-text"><p>Let $ABC$ be a triangle with $AB=AC$, and let $D$ be a point on segment $BC$. Let $E$ on $AB$ and $F$ on $AC$ be points such that $DE\parallel AC$ and $DF\parallel AB$. Let $G$ be the reflection of $D$ in line $EF$. Prove that $G$ lies on the circumcircle of triangle $ABC$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Two circles centred at $E$ and $F$</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:280px" src="/assets/contests/2026-27/lusophon-mo-5_s1.svg" alt="Figure for the solution"></div>
+<p>Here $E$ is where the line through $D$ parallel to $AC$ meets $AB$, and $F$ is where the line through $D$ parallel to $AB$ meets $AC$. If $D=B$, then $E=B$ and $F=A$, so $D$ lies on line $EF=AB$ and $G=D=B$ is on the circumcircle; similarly, if $D=C$, then $(E,F)=(A,C)$ and $G=D=C$. From now on $D$ is an interior point of $BC$. Since $DE\parallel AC$ and $AB=AC$,
+\[\angle EDB=\angle ACB=\angle ABC=\angle EBD ,\]
+so $EB=ED$. Similarly $FD=FC$. Reflection in $EF$ keeps distances to $E$ and $F$, so $EG=ED$ and $FG=FD$. Hence</p><ul class="ct-ul"><li><p>the circle $\omega_E$ with centre $E$ passes through $B$, $D$, $G$;</p></li><li><p>the circle $\omega_F$ with centre $F$ passes through $D$, $C$, $G$.</p></li></ul><p>Here $G\ne D$, since $D$ is not on line $EF$ ($AEDF$ is a genuine parallelogram). Also $G$ is not on line $BC$: that line meets $\omega_E$ only at $B,D$ and $\omega_F$ only at $D,C$, and the only common point is $D$.</p><p>We use directed angles between lines, taken modulo $180^\circ$, written $\measuredangle(\ell_1,\ell_2)$; this avoids dependence on the picture. Let $t_B$ be the tangent to $\omega_E$ at $B$ and $t_C$ the tangent to $\omega_F$ at $C$. By the tangent-chord angle theorem,
+\[\measuredangle(GB,GD)=\measuredangle(t_B,BD),\qquad \measuredangle(GD,GC)=\measuredangle(CD,t_C).\]
+Adding, and using that $BD$ and $CD$ are both the line $BC$,
+\[\measuredangle(GB,GC)=\measuredangle(t_B,BC)+\measuredangle(BC,t_C)=\measuredangle(t_B,t_C).\]
+Now $t_B\perp EB$, i.e. $t_B\perp AB$, and $t_C\perp FC$, i.e. $t_C\perp AC$. Turning both lines through $90^\circ$ does not change the angle between them, so
+\[\measuredangle(GB,GC)=\measuredangle(AB,AC).\]
+As $G$ is not on line $BC$, this means that $G$ lies on the circle through $A$, $B$, $C$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Coordinates</summary><div class="ct-text">
+<p>Place $B=(-1,0)$, $C=(1,0)$, $A=(0,h)$ with $h&gt;0$, and $D=(d,0)$ with $-1\le d\le1$ (for $d=\pm1$, $E$ and $F$ are where the lines through $D$ parallel to $AC$ and $AB$ meet $AB$ and $AC$; they are $B,A$ or $A,C$). Since $BE:BA=BD:BC=\frac{d+1}{2}$ and $CF:CA=CD:CB=\frac{1-d}{2}$,
+\[E=\left(\tfrac{d-1}{2},\ \tfrac{h(d+1)}{2}\right),\qquad F=\left(\tfrac{d+1}{2},\ \tfrac{h(1-d)}{2}\right).\]
+Both points satisfy $hd\,x+y=\frac{h(1+d^2)}{2}$, so this is the equation of line $EF$, with normal vector $\mathbf n=(hd,1)$. For $D$ we have $hd\cdot d+0-\frac{h(1+d^2)}{2}=-\frac{h(1-d^2)}{2}$, and $|\mathbf n|^2=1+h^2d^2=:W$. The reflection formula gives
+\[G=D+\frac{h(1-d^2)}{W}\,\mathbf n=\left(\frac{d(1+h^2)}{W},\ \frac{h(1-d^2)}{W}\right).\]
+The circumcircle of $ABC$ has equation $h(x^2+y^2-1)=(h^2-1)\,y$ (it is a circle, and $A$, $B$, $C$ satisfy it). For $G=(x,y)$,
+\[W^2(x^2+y^2-1)=d^2(1+h^2)^2+h^2(1-d^2)^2-(1+d^2h^2)^2 .\]
+Expanding, this equals $h^2-1+d^2-2d^2h^2+d^2h^4+d^4h^2-d^4h^4$, which is the expansion of $(h^2-1)(1-d^2)(1+d^2h^2)$. Hence
+\[h(x^2+y^2-1)=\frac{h(h^2-1)(1-d^2)}{W}=(h^2-1)\,y ,\]
+so $G$ lies on the circumcircle of $ABC$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p6">
+<h3>Problem 6</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-M" title="Medium, on the LPS VII scale">M</span>Algebra &middot; LPS VII, Chapter 9: Polynomials and Root-Coefficient Strategy &middot; Remainder, Factor, and Evaluation Logic</div>
+<div class="ct-text"><p>For each integer $n\ge1$, let $x_n$ be the unique positive real root of the equation
+\[x^n=x^{n-1}+x^{n-2}+\dots+x+1.\]
+(For $n=1$ the equation is simply $x=1$.) Prove that
+\[x_{n+1}&gt;\frac{x_n}{2}+1\qquad\text{for every integer } n\ge1.\]</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Multiply by $x-1$</summary><div class="ct-text">
+<p>For $n\ge1$ let $f_n(x)=x^n-(x^{n-1}+x^{n-2}+\dots+1)$.</p><p><strong>Sign of $f_n$.</strong> For $x&gt;0$,
+\[\frac{f_n(x)}{x^n}=1-\left(\frac1x+\frac1{x^2}+\dots+\frac1{x^n}\right)\]
+is strictly increasing. So $f_n$ has a unique positive root $x_n$, and $f_n(x)&lt;0$ for $0&lt;x&lt;x_n$, $f_n(x)&gt;0$ for $x&gt;x_n$.</p><p><strong>A simpler equation.</strong> Since $(x-1)(x^{n-1}+\dots+1)=x^n-1$,
+\[(x-1)f_n(x)=x^{n+1}-2x^n+1 . \tag{1}\]
+For $n=1$, $x_1=1$ and $x_1^1(2-x_1)=1$. For $n\ge2$, $f_n(1)=1-n&lt;0$, so $x_n&gt;1$, and (1) gives $x_n^{n+1}-2x_n^n+1=0$. In all cases
+\[x_n^n\,(2-x_n)=1,\qquad\text{hence}\qquad 1\le x_n&lt;2 . \tag{2}\]</p><p><strong>Reduction.</strong> Fix $n\ge1$, write $x=x_n$ and $y=1+\frac x2$; then $1&lt;y&lt;2$ and $2-y=\frac{2-x}{2}$. By the sign rule, $x_{n+1}&gt;y$ holds if and only if $f_{n+1}(y)&lt;0$, and since $y&gt;1$, by (1) this is equivalent to
+\[y^{n+2}-2y^{n+1}+1&lt;0\iff y^{n+1}(2-y)&gt;1 .\]
+Using (2) to replace $1$ by $x^n(2-x)$, and $2-y=\frac{2-x}{2}$, then dividing by $2-x&gt;0$:
+\[y^{n+1}(2-y)&gt;1\iff y^{n+1}\cdot\frac{2-x}{2}&gt;x^n(2-x)\iff y^{n+1}&gt;2x^n\iff y\left(\frac yx\right)^{n}&gt;2 .\]</p><p><strong>The final inequality.</strong> Since $x&lt;2$, $\frac yx=\frac{2+x}{2x}&gt;1$, so $\left(\frac yx\right)^n\ge\frac yx$ for $n\ge1$. Therefore
+\[y\left(\frac yx\right)^n\ge\frac{y^2}{x}=\frac{(2+x)^2}{4x}=2+\frac{(2-x)^2}{4x}&gt;2,\]
+because $x\ne2$. This proves $x_{n+1}&gt;\frac{x_n}{2}+1$ for every $n\ge1$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Compare consecutive roots directly</summary><div class="ct-text">
+<p>For $z&gt;0$ the original equation $z^n=z^{n-1}+\dots+z+1$ is equivalent to
+\[S_n(z):=\frac1z+\frac1{z^2}+\dots+\frac1{z^n}=1 ,\]
+and $S_n$ is strictly decreasing on $(0,\infty)$; so $x_n$ is the unique positive $z$ with $S_n(z)=1$, and $S_n(z)&gt;1$ exactly when $0&lt;z&lt;x_n$.</p><p><strong>The roots increase.</strong> $S_{n+1}(x_n)=S_n(x_n)+x_n^{-(n+1)}=1+x_n^{-(n+1)}&gt;1$, hence $x_n&lt;x_{n+1}$.</p><p><strong>A closed form for $2-x_n$.</strong> For $n=1$, $x_1=1$ and $2-x_1=1=x_1^{-1}$. For $n\ge2$ we have $x_n\ne1$ (as $S_n(1)=n$), and summing the geometric series gives $x_n^n=\frac{x_n^n-1}{x_n-1}$, i.e. $x_n^{n+1}-x_n^n=x_n^n-1$. In every case
+\[2-x_n=x_n^{-n}. \tag{1}\]</p><p><strong>The comparison.</strong> Using the equation for $x_{n+1}$, then $x_{n+1}&gt;x_n&gt;0$, then the equation for $x_n$:
+\[x_{n+1}^{\,n+1}=\sum_{j=0}^{n}x_{n+1}^{\,j}&gt;\sum_{j=0}^{n}x_n^{\,j}=x_n^n+\sum_{j=0}^{n-1}x_n^{\,j}=2x_n^n .\]
+Taking reciprocals and applying (1) to both indices,
+\[2-x_{n+1}=x_{n+1}^{-(n+1)}&lt;\frac12\,x_n^{-n}=\frac{2-x_n}{2},\]
+which rearranges to $x_{n+1}&gt;1+\frac{x_n}{2}$ for every $n\ge1$.</p>
+</div></details>
+</section>
+{% endraw %}

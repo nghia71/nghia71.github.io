@@ -1,0 +1,178 @@
+---
+title: "USA Team Selection Test for IMO 2027, Day 1"
+permalink: /contests/usa-tst-2026-27-2026
+description: "USA Team Selection Test for IMO 2027, Day 1: problems with answers and solutions"
+---
+{% raw %}
+<style>
+  .ct-intro { margin-bottom: 1.2em; }
+  .ct-credit { font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--white); margin: 1em 0; }
+  .ct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 1em 0 1.4em; }
+  .ct-toc a { display: inline-block; min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--white); text-decoration: none; font-size: 14px; }
+  .ct-problem { background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 18px; margin: 1.1em 0; }
+  .ct-problem h3 { margin: 0 0 .3em; font-size: 1.08rem; border-bottom: none; padding-bottom: 0; }
+  .ct-meta { font-size: 13px; color: var(--ink-soft); margin-bottom: .6em; }
+  .ct-text { font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 1.02em; line-height: 1.6; }
+  .ct-text p { margin: .5em 0; }
+  .ct-fig { text-align: center; margin: .8em 0; }
+  .ct-fig img { max-width: 100%; height: auto; max-height: 340px; }
+  .ct-choices { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: .6em 0 .2em; }
+  .ct-choices b { margin-right: .3em; }
+  .ct-problem details { margin-top: .8em; border-top: 1px dashed var(--rule); padding-top: .5em; }
+  .ct-problem summary { cursor: pointer; font-weight: 600; color: var(--brand); font-size: 15px; }
+  .ct-problem details[open] summary { margin-bottom: .5em; }
+  .ct-sol h4 { font-size: 1rem; margin: 1em 0 .3em; color: var(--ink); }
+  .ct-answer { font-weight: 600; }
+  .ct-parts { list-style: none; padding-left: .4em; }
+  .ct-parts li { margin: .35em 0; }
+  .ct-lbl { font-weight: 700; margin-right: .3em; }
+  .ct-note { font-size: 14px; color: var(--ink-soft); font-style: italic; }
+  .ct-bar { margin: .6em 0 1em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ct-bar button { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: var(--radius); border: 1px solid var(--brand); background: var(--white); color: var(--brand); cursor: pointer; }
+</style>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
+                     options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script>
+  function ctAll(open) { document.querySelectorAll('.ct-problem details').forEach(function (d) { d.open = open; }); }
+</script>
+
+<style>
+  .ct-problem details.ct-hint { margin-top: .5em; }
+  .ct-problem details.ct-hint details.ct-hint { border-top: none; margin-left: 1em; padding-top: .2em; }
+  .ct-hint > summary { font-style: italic; }
+
+  .ct-group { font-size: 1.25rem; margin: 1.6em 0 .2em; }
+  .ct-toc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: .3em 0; }
+  .ct-toc-g { font-size: 13px; color: var(--ink-soft); min-width: 9em; }
+  .ct-toc-wrap { margin: 1em 0 1.4em; }
+  .ct-center { text-align: center; margin: .6em 0; }
+  .ct-tablewrap { overflow-x: auto; margin: .6em 0; text-align: center; }
+  .ct-table { border-collapse: collapse; margin: 0 auto; }
+  .ct-table td { padding: 2px 9px; text-align: center; }
+  .ct-table tr.ct-hl td { border-bottom: 1px solid var(--ink-soft); }
+  .ct-table.ct-vfirst td:first-child { border-right: 1px solid var(--ink-soft); }
+  .ct-ul { padding-left: 1.4em; }
+  .ct-ul li { margin: .3em 0; }
+  .ct-text li > p:first-child { margin-top: 0; }
+  .ct-text li > p:last-child { margin-bottom: 0; }
+  .ct-text mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+</style>
+
+<style>
+  .ct-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 .55em; }
+  .ct-tg { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; line-height: 1.5; }
+  .ct-lv { background: #eee7dc; color: #4a3d33; }
+  .ct-df-Starter { background: #dcf1dc; color: #245c24; }
+  .ct-df-Explorer { background: #d6efec; color: #155e57; }
+  .ct-df-Challenger { background: #dce8f7; color: #1f4c80; }
+  .ct-df-Olympiad { background: #e7defa; color: #4b2a8a; }
+  .ct-df-Advanced { background: #fbe4cc; color: #8a4a0b; }
+  .ct-df-Expert { background: #f8d6cf; color: #8c2600; }
+  .ct-band { margin: 1.3em 0 .5em; font-size: 14px; color: var(--ink-soft); }
+  .ct-band .ct-tg { font-size: 13px; margin-right: .4em; }
+  .ct-legend { font-size: 14.5px; background: var(--white); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 16px; margin: 1em 0 1.4em; }
+  .ct-legend p { margin: .35em 0; }
+  .ct-legend ul { margin: .2em 0 .4em; padding-left: 1.1em; }
+  .ct-legend li { margin: .2em 0; }
+  .ct-pd { display: inline-block; min-width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-right: .45em; }
+  .ct-pd-E { background: #dcf1dc; color: #245c24; }
+  .ct-pd-M { background: #dce8f7; color: #1f4c80; }
+  .ct-pd-H { background: #fbe4cc; color: #8a4a0b; }
+  .ct-pd-S { background: #f8d6cf; color: #8c2600; }
+</style>
+{% endraw %}
+<p><a href="{{ '/contests-2026' | relative_url }}">&larr; All contests 2026</a></p>
+
+<h1>USA Team Selection Test for IMO 2027, Day 1</h1>
+
+<div class="ct-intro">
+<p>The 3 problems of the USA Team Selection Test for IMO 2027, Day 1, each with our own solutions, hidden until you open them. 2 of them ask for an answer and 1 asks for a proof. Where a problem has a final answer, it is shown separately. Try a problem first, then check.</p><p>The first day of the USA TST for IMO 2027, held in December 2026. The second day is in January 2027 and is not included yet.</p>
+</div>
+<div class="ct-credit">Problems: USA Team Selection Test for IMO 2027, Day 1, from the AoPS contest collection or the official paper. Solutions written by MCC.</div>
+<div class="ct-toc-wrap"><div class="ct-toc-row"><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a></div></div>
+
+{% raw %}
+<section class="ct-problem" id="p1">
+<h3>Problem 1</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Geometry &middot; LPS VII, Chapter 11: Similarity, Homothety, and Ratio Geometry &middot; Homothety Centers and Image Tracking</div>
+<div class="ct-text"><p>Let $ABC$ be an acute scalene triangle with circumcircle $\omega$. Let $X_B$, $X_C$, $Y_B$, $Y_C$ be distinct points, with $X_B$ and $Y_B$ on line $AB$ and $X_C$ and $Y_C$ on line $AC$, such that lines $X_BX_C$ and $Y_BY_C$ are both parallel to $BC$. Suppose that the circles with diameters $X_BX_C$ and $Y_BY_C$ are tangent to $\omega$ at $P$ and $Q$, respectively. Prove that line $PQ$ is parallel to line $BC$.</p></div>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Vectors from the circumcentre</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:335px" src="/assets/contests/2026-27/usa-tst-2026-27-1_s1.svg" alt="Figure for the solution"></div>
+<p>Put the origin at the circumcentre $O$ and take the circumradius as unit, so $|Z|=1$ for every point $Z$ of $\omega$; points are treated as vectors. Let $K$ be the midpoint of $BC$ and $\beta=\tfrac12 BC$. Then $OK\perp BC$ and $|K|^2=1-\beta^2$ (right triangle $OKB$); $0&lt;\beta&lt;1$ because $BC$ is not a diameter, and $K\neq O$.</p><p><strong>The family of circles.</strong> Since $X_BX_C\parallel BC$, there is a real $\lambda$ with $X_B=A+\lambda(B-A)$ and $X_C=A+\lambda(C-A)$ (a homothety with centre $A$); $\lambda\neq0$ because $X_B\neq X_C$. The circle $\Gamma_\lambda$ with diameter $X_BX_C$ has centre $c_\lambda=A+\lambda(K-A)$ and radius $|\lambda|\beta$. Write $\rho=\lambda\beta$, $m=AK$ and
+\[D=m^2-\beta^2=KA^2-KB^2 .\]
+Since $\angle BAC$ is acute, $A$ lies outside the circle with diameter $BC$, so $D&gt;0$. Moreover, from $m^2=|A-K|^2=1-2A\cdot K+|K|^2=2-2A\cdot K-\beta^2$ we get
+\[S:=D+2\beta^2=2(1-A\cdot K). \tag{1}\]
+In particular $S&gt;0$.</p><p><strong>Tangency.</strong> Two different circles with radii $1$ and $|\rho|$ are tangent exactly when the distance of the centres is $1+|\rho|$ or $\bigl|1-|\rho|\bigr|$, that is, when $|c_\lambda|=|1+\varepsilon\rho|$ for some $\varepsilon\in\{1,-1\}$. In that case $1+\varepsilon\rho\neq0$ (otherwise $c_\lambda=O$ and the circles would coincide), and the point
+\[T=\frac{c_\lambda}{1+\varepsilon\rho}\]
+lies on both circles: $|T|=1$, and $|T-c_\lambda|=|c_\lambda|\cdot\dfrac{|\varepsilon\rho|}{|1+\varepsilon\rho|}=|\rho|$. Tangent circles have only one common point, so $T$ is the point of tangency.</p><p>Squaring $|c_\lambda|=|1+\varepsilon\lambda\beta|$ gives
+\[1+2\lambda(A\cdot K-1)+\lambda^2m^2=1+2\varepsilon\lambda\beta+\lambda^2\beta^2 ,\]
+and dividing by $\lambda\neq0$ and using (1),
+\[\lambda=\lambda_\varepsilon:=\frac{S+2\varepsilon\beta}{D}.\]
+So a circle of the family is tangent to $\omega$ only for $\lambda=\lambda_1$ (with $\varepsilon=1$) or $\lambda=\lambda_{-1}$ (with $\varepsilon=-1$), and $\lambda_1\ne\lambda_{-1}$. The two given circles have different values of $\lambda$ (because $X_B\neq Y_B$), so one of them is $\Gamma_{\lambda_1}$ and the other is $\Gamma_{\lambda_{-1}}$; their tangency points are $T_1$ and $T_{-1}$, where $T_\varepsilon$ is computed with $\lambda_\varepsilon$.</p><p><strong>Computing $T_\varepsilon$.</strong> With $\lambda=\lambda_\varepsilon$ a direct expansion gives
+\[1+\varepsilon\lambda\beta=\frac{S(1+\varepsilon\beta)}{D},\qquad 1-\lambda=-\frac{2\varepsilon\beta(1+\varepsilon\beta)}{D}\]
+(for the first: $D+\varepsilon\beta(S+2\varepsilon\beta)=D+2\beta^2+\varepsilon\beta S=S(1+\varepsilon\beta)$). Since $c_\lambda=(1-\lambda)A+\lambda K$,
+\[T_\varepsilon=-\frac{2\varepsilon\beta}{S}\,A+\frac{S+2\varepsilon\beta}{S(1+\varepsilon\beta)}\,K .\]
+Hence, using $1-\beta^2=|K|^2$,
+\[T_1-T_{-1}=-\frac{4\beta}{S}A+\frac{K}{S}\cdot\frac{(S+2\beta)(1-\beta)-(S-2\beta)(1+\beta)}{1-\beta^2}
+=\frac{2\beta}{S}\Bigl(-2A+\frac{2-S}{|K|^2}\,K\Bigr).\]
+By (1), $2-S=2A\cdot K$, so
+\[T_1-T_{-1}=-\frac{4\beta}{S}\Bigl(A-\frac{A\cdot K}{|K|^2}\,K\Bigr).\]
+The vector in brackets is the component of $A$ perpendicular to $OK$. It is nonzero, because $A$ does not lie on line $OK$, the perpendicular bisector of $BC$ ($AB\neq AC$). Therefore $P\neq Q$ and $PQ=T_1T_{-1}$ is perpendicular to $OK$, that is, parallel to $BC$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Monge's theorem and an inversion lemma</summary><div class="ct-text">
+<div class="ct-fig"><img style="width:220px" src="/assets/contests/2026-27/usa-tst-2026-27-1_s2.svg" alt="Figure for the solution"></div>
+<p>Let $K$ be the midpoint of $BC$, $\ell$ the perpendicular bisector of $BC$ (it contains $O$ and $K$), $R$ the radius of $\omega$, and $\gamma$ the circle with diameter $BC$ (centre $K$, radius $r=\tfrac12BC&lt;R$, since $BC$ is not a diameter). Let $O$ be the circumcentre of $ABC$. Since $X_BX_C\parallel BC$, there is a common scale $\lambda\neq0$ with $X_B=A+\lambda(B-A)$ and $X_C=A+\lambda(C-A)$, so the circle $\Gamma$ with diameter $X_BX_C$ is the image of $\gamma$ under the homothety $h_A$ with centre $A$ and ratio $\lambda$.</p><p><strong>Step 1 (Monge).</strong> Let $h_P$ be the homothety with centre $P$ that maps $\omega$ onto $\Gamma$ (it exists because the circles are tangent at $P$; its ratio is $\pm\rho_\Gamma/R$, where $\rho_\Gamma=|\lambda|r$ is the radius of $\Gamma$). Then $h_A^{-1}\circ h_P$ maps $\omega$ onto $\gamma$; its ratio is $\pm r/R\neq1$, so it is a homothety, and its centre lies on the line through the centres $P$ and $A$ of the two composed homotheties (a standard fact about composing two homotheties whose ratios do not multiply to $1$). Here $P\neq A$: $P$ lies on $\Gamma$, while $A$ does not, since $A\in\Gamma$ would mean $\angle X_BAX_C=90^\circ$, and $\angle X_BAX_C=\angle BAC$ (the rays $AX_B,AX_C$ are both the rays $AB,AC$ or both their opposites), which is acute. A homothety mapping $\omega$ onto $\gamma$ maps $O$ to $K$, so its centre is one of the two centres of similitude of $\omega$ and $\gamma$:
+\[E_+=O+\frac{R}{R-r}\,\overrightarrow{OK},\qquad E_-=O+\frac{R}{R+r}\,\overrightarrow{OK}.\]
+Hence $P$ is the second intersection of $\omega$ with $AE_+$ or with $AE_-$; the same holds for $Q$. Note $E_\pm\in\ell$, $A\notin\ell$ (as $AB\ne AC$).</p><p><strong>Step 2 ($E_+$ and $E_-$ are inverse in $\omega$).</strong> They lie on the same ray from $O$, and since $OK\perp BC$ gives $OK^2=R^2-r^2$,
+\[OE_+\cdot OE_-=\frac{R^2\,OK^2}{R^2-r^2}=R^2 .\]</p><p><strong>Step 3 (a reflection lemma).</strong> <em>Let $E,E^*$ be points of $\ell$ inverse in $\omega$, and let a line through $E$ meet $\omega$ at $A$ and $Z$, where $A\notin\ell$. Then the reflection $Z'$ of $Z$ in $\ell$ lies on line $AE^*$.</em> Indeed, the line $AZ$ does not pass through $O$ (else it would be $\ell$), so inversion in $\omega$ maps it to a circle through $O$, $A$, $Z$ and the image $E^*$ of $E$. If $E\in\omega$, then $E^*=E=Z$ and $Z'=Z\in AE^*$, as required. Otherwise $E^*\notin\omega$, so $E^*\neq A,Z$. On this circle the chords $OA$ and $OZ$ are equal, so with directed angles modulo $180^\circ$,
+\[\measuredangle(E^*A,\ell)=\measuredangle(ZA,ZO)=\measuredangle(AO,AZ)=\measuredangle(\ell,E^*Z),\]
+the outer equalities by the inscribed angle theorem and the middle one because triangle $OAZ$ is isosceles. So the lines $E^*A$ and $E^*Z$ are mirror images in $\ell$, i.e. $Z'\in AE^*$.</p><p><strong>Step 4 (conclusion).</strong> First, $P\neq Q$: the centre of a circle tangent to $\omega$ at $P$ lies on line $OP$, and the centres of both circles lie on the median $AK$; the lines $OP$ and $AK$ are different ($O\notin AK$ since $A\notin\ell$), so a common tangency point would give a common centre, hence equal radii $|\lambda|r$ and equal centres $A+\lambda(K-A)$, i.e. the same $\lambda$, which is false. Consequently $P$ and $Q$ use different points in Step 1; say $P\in AE_-$ and $Q\in AE_+$.</p><p>By the lemma (with $E=E_-$, $E^*=E_+$), the reflection $P'$ of $P$ in $\ell$ lies on $AE_+$ and on $\omega$, so $P'\in\{A,Q\}$. Likewise the reflection $Q'$ of $Q$ lies on $AE_-\cap\omega$, so $Q'\in\{A,P\}$. If $P'=Q$ we are done. Otherwise $P'=A$, i.e. $P=A'$ (the reflection of $A$); then $Q'=A$ would give $Q=A'=P$, and $Q'=P$ would give $Q=P'=A$, which is impossible ($Q\ne A$ as $A\notin$ either circle). Hence $Q$ is the reflection of $P$ in $\ell$, and $PQ\perp\ell$, that is, $PQ\parallel BC$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p2">
+<h3>Problem 2</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-S" title="Superhard, on the LPS VII scale">S</span>Number Theory &middot; LPS VII, Chapter 54: Advanced Number Theory Synthesis &middot; Deep Structural Classification Problems</div>
+<div class="ct-text"><p>Let $f(x)$ and $g(x)$ be monic polynomials with integer coefficients such that for every pair of integers $m$ and $n$, if $f(m)$, $f(n)$, $g(m)$, $g(n)$ are all nonzero, then
+\[\gcd\bigl(|f(m)|,|f(n)|\bigr)\le\gcd\bigl(|g(m)|,|g(n)|\bigr).\]
+Must $f(n)$ divide $g(n)$ for every integer $n$?</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>yes</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Localising at one prime</summary><div class="ct-text">
+<p><strong>Answer: yes.</strong> We prove that $f$ divides $g$ as a polynomial; then $f(n)\mid g(n)$ for every integer $n$ (with $g(n)=0$ whenever $f(n)=0$).</p><p>Suppose not. Write $c(g)$ for the greatest common divisor of all values $g(y)$, $y\in\mathbb{Z}$; it is a positive integer because $g$ is monic (not the zero polynomial). Since $f$ is monic, $f\mid g$ in $\mathbb{Z}[x]$ is equivalent to $f\mid g$ in $\mathbb{Q}[x]$. Factor $f$ and $g$ into monic irreducible polynomials of $\mathbb{Z}[x]$ (Gauss's lemma). As $f\nmid g$, some irreducible $\varphi$ occurs in $f$ with multiplicity $a$ and in $g$ with multiplicity $b&lt;a$ ($\deg\varphi\ge1$).</p><p><strong>Choice of a prime.</strong> Since $\varphi$ is irreducible over $\mathbb{Q}$, it is coprime to $\varphi'$ and to every other irreducible factor $\psi$ of $fg$. By Bézout in $\mathbb{Q}[x]$ and clearing denominators there are nonzero integers $d_0,d_\psi$ and polynomials with integer coefficients such that $u\varphi+v\varphi'=d_0$ and $u_\psi\varphi+v_\psi\psi=d_\psi$. By Schur's theorem infinitely many primes divide some value $\varphi(t)$ (if $\varphi(0)=0$ every prime does; otherwise, for primes $p_1,\dots,p_s$ the number $\varphi(\varphi(0)p_1\cdots p_s t)/\varphi(0)\equiv1\pmod{p_1\cdots p_s}$ is not $\pm1$ for a suitable $t$, so it has a new prime factor). Choose such a prime $p$ not dividing $d_0\prod_\psi d_\psi$, and $t_1$ with $p\mid\varphi(t_1)$. Then $p\nmid\varphi'(t_1)$ and $p\nmid\psi(t)$ whenever $t\equiv t_1\pmod p$.</p><p><strong>Hensel lifting.</strong> For every $N\ge1$ there is $t_N\equiv t_1\pmod p$ with $p^N\mid\varphi(t_N)$: if $p^N\mid\varphi(t_N)$, then $\varphi(t_N+sp^N)\equiv\varphi(t_N)+sp^N\varphi'(t_N)\pmod{p^{N+1}}$, and since $p\nmid\varphi'(t_N)$ we can choose $s$ with $p^{N+1}$ dividing the right side. Fix $N$ with $p^N&gt;c(g)$ and put $m=t_N+kp^N$ with $k$ so large that $f(m)g(m)\neq0$. Let $e=v_p(\varphi(m))\ge N$ (finite). Because no other irreducible factor of $f$ or $g$ is divisible by $p$ at $m$,
+\[v_p(f(m))=ae,\qquad v_p(g(m))=be .\]</p><p><strong>Choice of $n$.</strong> For each prime $q\neq p$ dividing $g(m)$ let $\gamma_q=\min_{y}v_q(g(y))=v_q(c(g))$, attained at some $y_q$. By the Chinese remainder theorem choose $n$ with
+\[n\equiv m\pmod{p^{ae+1}},\qquad n\equiv y_q\pmod{q^{\gamma_q+1}}\ \text{ for each such } q,\]
+and with $f(n)g(n)\neq0$ (all but finitely many members of the resulting progression qualify). Now $f(n)\equiv f(m)$ and $g(n)\equiv g(m)\pmod{p^{ae+1}}$, so $v_p(f(n))=ae$ and $v_p(g(n))=be$; and $v_q(g(n))=v_q(g(y_q))=\gamma_q$. Therefore
+\[\gcd\bigl(|f(m)|,|f(n)|\bigr)\ge p^{ae},\qquad \gcd\bigl(|g(m)|,|g(n)|\bigr)\le p^{be}\prod_{q}q^{\gamma_q}\le p^{be}\,c(g)&lt;p^{be}\,p^{N}\le p^{ae},\]
+using $a\ge b+1$ and $e\ge N$. This contradicts the hypothesis. Hence $f\mid g$, and the answer is <em>yes</em>: $f(n)$ divides $g(n)$ for every integer $n$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; A polynomial shift</summary><div class="ct-text">
+<p><strong>Answer: yes.</strong> We prove that $f$ divides $g$ as a polynomial; then $f(n)\mid g(n)$ for every integer $n$ (with $g(n)=0$ whenever $f(n)=0$).</p><p>Suppose not. Since $f$ is monic, $f\mid g$ in $\mathbb{Z}[x]$ is equivalent to $f\mid g$ in $\mathbb{Q}[x]$. Factor $f$ and $g$ into monic irreducible polynomials of $\mathbb{Z}[x]$ (Gauss's lemma). As $f\nmid g$, some nonconstant monic irreducible $P$ occurs in $f$ with multiplicity $a$ and in $g$ with multiplicity $b&lt;a$. Write $f=P^aF$ and $g=P^bG$ with $F,G\in\mathbb{Z}[x]$ monic; then $P$ and $G$ have no common complex root.</p><p><strong>Choice of a shift.</strong> For a positive integer $c$ put $H_c(x)=g\bigl(x+cP(x)^a\bigr)\in\mathbb{Z}[x]$. We claim that for some $c$ the polynomials $G$ and $H_c$ have no common complex root. A common root $\alpha$ satisfies $G(\alpha)=0$ and $\alpha+cP(\alpha)^a=\beta$ for some root $\beta$ of $g$. Since $P(\alpha)\neq0$, each of the finitely many pairs $(\alpha,\beta)$ allows at most one value, $c=(\beta-\alpha)/P(\alpha)^a$. So all but finitely many $c$ work; fix one. (If $G$ is constant, every $c$ works.)</p><p>Now $G$ and $H_c$ are coprime in $\mathbb{Q}[x]$, so by Bézout's identity there are $u,v\in\mathbb{Q}[x]$ with $uG+vH_c=1$. Clearing denominators gives a positive integer $D$ and $U,V\in\mathbb{Z}[x]$ with $UG+VH_c=D$. Hence, for every integer $n$,
+\[\gcd\bigl(G(n),\,g(n+cP(n)^a)\bigr)\ \text{divides}\ D .\]</p><p><strong>The contradiction.</strong> Let $n$ be a large positive integer and $m=n+cP(n)^a$. Since $P$ is monic and nonconstant, $P(n)&gt;0$ for large $n$ and $P(n)\to\infty$; so $m&gt;n$, and for $n$ large enough $f(n),f(m),g(n),g(m)$ are all nonzero.</p><ul class="ct-ul"><li><p>$P(n)^a$ divides $f(n)$. Also $m-n=cP(n)^a$ divides $f(m)-f(n)$, because $f$ has integer coefficients, so $P(n)^a$ divides $f(m)$ too. Hence $\gcd\bigl(|f(m)|,|f(n)|\bigr)\ge P(n)^a$.</p></li><li><p>For integers $x,y,z$ the number $\gcd(xy,z)$ divides $\gcd(xy,xz)=|x|\gcd(y,z)$. With $x=P(n)^b$, $y=G(n)$, $z=g(m)$ this gives $\gcd\bigl(|g(m)|,|g(n)|\bigr)\le P(n)^b\gcd\bigl(G(n),g(m)\bigr)\le P(n)^bD$.</p></li></ul><p>The hypothesis now gives $P(n)^a\le P(n)^bD$, that is, $P(n)^{a-b}\le D$ with $a-b\ge1$. This fails for large $n$, since $P(n)\to\infty$. Hence $f\mid g$, and the answer is <em>yes</em>: $f(n)$ divides $g(n)$ for every integer $n$.</p>
+</div></details>
+</section>
+<section class="ct-problem" id="p3">
+<h3>Problem 3</h3>
+<div class="ct-meta"><span class="ct-pd ct-pd-H" title="Hard, on the LPS VII scale">H</span>Combinatorics &middot; LPS VII, Chapter 31: Extremal Principle and Bounding Arguments &middot; Bounding and Limiting Arguments</div>
+<div class="ct-text"><p>Let $S=\{1,2,\dots,2026\}$ and let $f\colon S\to S$ be a function such that for every $t\in S$, at least $f(t)$ elements $x\in S$ satisfy $f(x)\le t$. Determine the largest possible value of
+\[f(1)+f(2)+\dots+f(2000).\]</p></div>
+<details class="ct-ans"><summary>Show the answer</summary><div class="ct-answer ct-text"><p>$2027000$</p></div></details>
+<details class="ct-sol"><summary>Show solution 1 &ndash; Sorting and pairing cells along chains</summary><div class="ct-text">
+<p><strong>Answer: $2027000$.</strong> Write $N=2026$, $m=2000$, $r=N-m=26$, $s=r-1=25$; note $m=80s$. For $t\in S$ let $c(t)=\#\{x\in S: f(x)\le t\}$, so the condition is $f(t)\le c(t)$.</p><p><strong>Construction.</strong> Let $f(x)=25\lceil x/25\rceil+1$ for $1\le x\le2000$ and $f(x)=1$ for $2001\le x\le2026$. All values lie in $[1,2001]\subseteq S$. For $t\le2000$ with $\lceil t/25\rceil=j$ we have $f(t)=25j+1$, and the values $\le t$ are the $26$ ones and the values $25i+1$ with $25i+1\le t$, i.e. $i\le j-1$, each taken $25$ times; so $c(t)=26+25(j-1)=25j+1=f(t)$. For $t&gt;2000$, $f(t)=1\le c(t)$. The sum is
+\[25\sum_{j=1}^{80}(25j+1)=25(81000+80)=2027000 .\]</p><p><strong>Reduction.</strong> Let $w_1\le w_2\le\dots\le w_m$ be the values $f(1),\dots,f(m)$ in increasing order and $C(k)=\#\{i: w_i\le k\}$. We claim
+\[w_k\le r+C(k)\qquad(1\le k\le m). \tag{1}\]
+At least $m-k+1$ indices $t\in\{1,\dots,m\}$ have $f(t)\ge w_k$, and at most $m-k$ indices of $\{1,\dots,m\}$ exceed $k$, so one of them satisfies $t\le k$. Then $w_k\le f(t)\le c(t)\le c(k)$, and $c(k)\le r+C(k)$ because at most $r$ of the elements counted by $c(k)$ lie outside $\{1,\dots,m\}$.</p><p><strong>A picture.</strong> Let $D$ be the set of lattice cells $(x,y)$ with $1\le x\le m$, $1\le y\le w_x$; then $|D|=w_1+\dots+w_m$ is the sum to be bounded, and $D\subseteq A=[1,m]\times[1,m+r]$ since $w_x\le N$. Define $\psi(x,y)=(y-r,\,x+1)$. (The map comes from (1): for a cell $(k,y)\in D$ with $y&gt;r$, the cell $\psi(k,y)$ is one that (1) forces to lie outside $D$.)</p><p><em>Claim: if $u\in D$, then $\psi(u)\notin D$.</em> Let $u=(k,y)\in D$. If $y\le r$, then $\psi(u)$ has first coordinate $\le0$. If $y&gt;r$, then by (1) $C(k)\ge w_k-r\ge y-r$, so at least $y-r$ of the $w_i$ are $\le k$; as the $w_i$ increase, $w_{y-r}\le k&lt;k+1$, i.e. $(y-r,k+1)\notin D$.</p><p><strong>Chains.</strong> Follow $\psi$ inside $A$: a cell $(x,y)\in A$ has a $\psi$-preimage $(y-1,x+r)$ in $A$ exactly when $2\le y\le m+1$, and its image is in $A$ exactly when $y\ge r+1$. Since $\psi^2(x,y)=(x-s,y-s)$, there are no cycles, so $A$ splits into disjoint chains $u_0,u_1=\psi(u_0),\dots,u_{L-1}$, each starting at a cell of row $1$ or of rows $m+2,\dots,m+r$ and ending at the first cell in a row $\le r$.</p><ul class="ct-ul"><li><p>A cell $(x,1)$ of row $1$ has neither preimage nor image in $A$: it is a chain of length $1$. There are $m$ of them.</p></li><li><p>Let a chain start at $(x,y)$ with $m+2\le y\le m+r$. Its cells are $u_{2j}=(x-js,\,y-js)$ and $u_{2j+1}=(y-r-js,\,x+1-js)$, with rows $y-js$ and $x+1-js$. Put $J=\lfloor(x-1)/s\rfloor\le79$. For $0\le j\le J$ the row $y-js$ of $u_{2j}$ is at least $2002-79\cdot25=27&gt;r$. The row $x+1-js$ of $u_{2j+1}$ exceeds $r$ for $j&lt;J$ and lies in $[2,r]$ for $j=J$. Thus the chain ends at $u_{2J+1}$ and has <em>even</em> length $2J+2$.</p></li></ul><p>By the Claim, $D$ never contains two consecutive cells of a chain. Pairing the cells of each even chain as $(u_0,u_1),(u_2,u_3),\dots$, $D$ contains at most one cell of each pair, plus possibly the $m$ cells of row $1$. Therefore
+\[f(1)+\dots+f(2000)=|D|\le m+\frac{|A|-m}{2}=2000+\frac{2000\cdot2026-2000}{2}=2027000 .\]
+With the construction, the largest possible value is $\boxed{2027000}$.</p>
+</div></details>
+<details class="ct-sol"><summary>Show solution 2 &ndash; Charging excesses to deficits</summary><div class="ct-text">
+<p><strong>Answer: $2027000$.</strong> For $t\in S$ let $c(t)=\#\{x\in S: f(x)\le t\}$, so the condition says $f(t)\le c(t)$ for every $t$.</p><p><strong>Construction.</strong> Let $f(x)=25\lceil x/25\rceil+1$ for $1\le x\le2000$ and $f(x)=1$ for $2001\le x\le2026$. All values lie in $[1,2001]\subseteq S$. For $t\le2000$ with $\lceil t/25\rceil=j$ we have $f(t)=25j+1$; the values $\le t$ are the $26$ ones and the values $25i+1$ with $i\le j-1$, each taken $25$ times, so $c(t)=26+25(j-1)=f(t)$. For $t&gt;2000$, $f(t)=1\le c(t)$. The sum is
+\[25\sum_{j=1}^{80}(25j+1)=25(81000+80)=2027000 .\]</p><p><strong>Benchmarks.</strong> Split $1,2,\dots,2000$ into $80$ consecutive blocks of $25$ numbers, and for $i\le2000$ let $u_i=25\lceil i/25\rceil$ be the last number of the block containing $i$. Call $b_i=u_i+1$ the <em>benchmark</em> of $i$; the construction shows $\sum_{i\le2000}b_i=2027000$. For $i\le2000$ define the <em>excess</em> $e_i=\max(0,f(i)-b_i)$ and the <em>deficit</em> $d_i=\max(0,b_i-f(i))$, so that $f(i)-b_i=e_i-d_i$. It suffices to prove
+\[\sum_{i=1}^{2000}e_i\le\sum_{j=1}^{2000}d_j .\]</p><p><strong>Where an excess comes from.</strong> Fix $i\le2000$. The numbers $x\in S$ with $f(x)\le i$ are of three kinds: at most $26$ of them exceed $2000$; at most $u_i-25$ of them lie before the block of $i$; the rest lie in
+\[J_i=\{\,j:\ u_i-25&lt;j\le2000,\ f(j)\le i\,\}.\]
+Hence $f(i)\le c(i)\le26+(u_i-25)+|J_i|=b_i+|J_i|$, that is, $e_i\le|J_i|$.</p><p><strong>Charging.</strong> For each $i$ with $e_i&gt;0$ choose $e_i$ distinct elements $j\in J_i$ and let $i$ <em>charge</em> each of them once. The total number of charges is $\sum e_i$. Now fix $j\le2000$ and look at the numbers $i$ that charge $j$. Since $j&gt;u_i-25$, the number $j$ lies in the block of $i$ or in a later block, so $i\le u_i\le u_j$; and $f(j)\le i$ by the definition of $J_i$. Thus every such $i$ lies in the interval $[f(j),u_j]$, which contains $\max(0,u_j+1-f(j))=d_j$ integers. So $j$ receives at most $d_j$ charges, and
+\[\sum_{i=1}^{2000}e_i=\#\{\text{charges}\}\le\sum_{j=1}^{2000}d_j .\]</p><p>Therefore $f(1)+\dots+f(2000)=\sum b_i+\sum e_i-\sum d_i\le2027000$, and with the construction the largest possible value is $\boxed{2027000}$.</p>
+</div></details>
+</section>
+{% endraw %}
