@@ -8,14 +8,14 @@ description: Scores and honor rolls of the club's AMC 8 mock tests, by student I
 
 <h1>AMC 8 mock tests — Hall of Fame</h1>
 
-<p>First-try scores out of 25 on each mock test, by student ID and region. A test appears here once it is finished. To take a test, or to see your own results and solutions, sign in on the <a href="/amc8.html">AMC 8 mock</a> page or on <a href="/my-mcc">My MCC</a>.</p>
+<p>Overall standings of all students, then the first-try scores out of 25 on each mock test, by student ID and region. A test appears here once it is finished. To take a test, or to see your own results and solutions, sign in on the <a href="/amc8.html">AMC 8 mock</a> page or on <a href="/my-mcc">My MCC</a>.</p>
 
 <div id="fame-status" class="note">Loading the Hall of Fame…</div>
 <div id="fame" class="amc8-fame"></div>
 
 <details class="vn">
   <summary>&#x1F1FB;&#x1F1F3; Tiếng Việt</summary>
-  <p>Điểm lần đầu (trên 25) của từng bài thi thử AMC 8, theo mã học sinh và khu vực, không ghi tên. Bài thi chỉ hiện ở đây khi đã kết thúc. Muốn làm bài, hoặc xem kết quả và lời giải của riêng mình, hãy đăng nhập ở trang <a href="/amc8.html">thi thử AMC 8</a>.</p>
+  <p>Bảng xếp hạng chung (nhóm theo số bài đã làm, xếp theo điểm trung bình), rồi điểm lần đầu (trên 25) của từng bài thi thử AMC 8, theo mã học sinh và khu vực, không ghi tên. Bài thi chỉ hiện ở đây khi đã kết thúc. Muốn làm bài, hoặc xem kết quả và lời giải của riêng mình, hãy đăng nhập ở trang <a href="/amc8.html">thi thử AMC 8</a>.</p>
 </details>
 
 <style>
@@ -26,6 +26,9 @@ description: Scores and honor rolls of the club's AMC 8 mock tests, by student I
 .amc8-lv { display: inline-block; font-weight: bold; font-size: .85em; padding: 0 .4em; border-radius: 4px; white-space: nowrap; }
 .amc8-lv-dhr { background: #f7e3a1; color: #6b4b00; } .amc8-lv-hr { background: #dde7f7; color: #1f4a8a; } .amc8-lv-ar { background: #e3f1e3; color: #2b6a2b; }
 .amc8-star { color: #c99400; }
+.amc8-sum .amc8-lv { margin-left: .2em; }
+.amc8-spark { display: block; }
+.amc8-table .amc8-lv { margin: .1em 0; }
 </style>
 
 <script>
@@ -36,10 +39,56 @@ description: Scores and honor rolls of the club's AMC 8 mock tests, by student I
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function paperName(p) { var m = /^R(\d)-T(\d)$/.exec(p); return m ? 'Round ' + m[1] + ', Test ' + m[2] : esc(p); }
   function render(f) {
-    var s = f.standard, h = [];
+    var s = f.standard, h = [];   // s: cut-offs, used by the overall chart too
     h.push('<p>The honor rolls use the ' + esc(s.year) + ' AMC 8 cut-offs: <span class="amc8-lv amc8-lv-dhr">' + LV.dhr + '</span> ' + esc(s.dhr) +
       ' or more, <span class="amc8-lv amc8-lv-hr">' + LV.hr + '</span> ' + esc(s.hr) + ' or more, <span class="amc8-lv amc8-lv-ar">' + LV.ar + '</span> ' + esc(s.ar) + ' or more.</p>');
     if (!f.papers.length) h.push('<p><em>The Hall of Fame opens when the first mock test has been taken.</em></p>');
+    var o = f.overall;
+    if (o && o.groups && o.groups.length) {
+      var SH = { dhr: 'Distinguished Honor Roll', hr: 'Honor Roll', ar: 'Achievement Roll' };
+      var lvOf = function (x) { return x >= s.dhr ? 'dhr' : x >= s.hr ? 'hr' : x >= s.ar ? 'ar' : ''; };
+      var COL = { dhr: '#c99400', hr: '#1f6fd1', ar: '#2b8a2b', '': '#999' };
+      // mini chart: one point per test in paper order (gaps for tests not finished), scale 10 to 25 (lower scores sit on the bottom line), dashed line at each cut-off
+      var chart = function (sc) {
+        var W = 132, H = 44, px = function (i) { return 6 + i * (W - 12) / (sc.length - 1); }, py = function (v) { return H - 4 - (Math.max(v, 10) - 10) * (H - 8) / 15; };   // scale 10-25
+        var g = ['<svg class="amc8-spark" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Scores by test">'];
+        ['dhr', 'hr', 'ar'].forEach(function (k) { g.push('<line x1="2" x2="' + (W - 2) + '" y1="' + py(s[k]) + '" y2="' + py(s[k]) + '" stroke="' + COL[k] + '" stroke-opacity=".35" stroke-dasharray="2 2"/>'); });
+        var seg = [];
+        sc.forEach(function (v, i) {
+          if (v == null) { if (seg.length > 1) g.push('<polyline fill="none" stroke="#555" stroke-width="1.5" points="' + seg.join(' ') + '"/>'); seg = []; return; }
+          seg.push(px(i).toFixed(1) + ',' + py(v).toFixed(1));
+        });
+        if (seg.length > 1) g.push('<polyline fill="none" stroke="#555" stroke-width="1.5" points="' + seg.join(' ') + '"/>');
+        sc.forEach(function (v, i) {
+          if (v == null) return;
+          var k = lvOf(v);
+          g.push('<circle cx="' + px(i).toFixed(1) + '" cy="' + py(v).toFixed(1) + '" r="3" fill="' + COL[k] + '"><title>' +
+            paperName(f.slots ? f.slots[i] : 'R' + (1 + (i >> 1)) + '-T' + (1 + (i & 1))) + ': ' + v + (k ? ' (' + SH[k] + ')' : '') + '</title></circle>');
+        });
+        return g.join('') + '</svg>';
+      };
+      h.push('<h2>Overall standings</h2>');
+      var all = [].concat.apply([], o.groups.map(function (g) { return g.rows; }));
+      var atHr = all.filter(function (r) { return r.avg >= s.hr; }).length;
+      h.push('<p class="amc8-sum">Club average on the mock tests: <strong>' + o.avg.toFixed(1) + '</strong> out of 25. The ' + esc(s.year) +
+        ' AMC 8 national average was <strong>' + esc(s.avg) + '</strong>, and the Honor Roll cut-off is ' + esc(s.hr) + '. <strong>' + atHr + ' of ' + all.length +
+        '</strong> student' + (all.length === 1 ? '' : 's') + ' average at Honor Roll level or above.</p>');
+      h.push('<p class="amc8-hint">Students are grouped by the number of tests they have finished, and ranked inside each group by their average first-try score (ties: best score). ' +
+        'The chart shows each test in order (Round 1 Test 1 to Round 3 Test 2); dot colours are the honor rolls, dashed lines the cut-offs. Point at a dot to see the score.</p>');
+      o.groups.forEach(function (g) {
+        h.push('<h3>' + g.tests + ' of ' + o.slots + ' tests finished <span class="amc8-hint">(' + g.rows.length + ' student' + (g.rows.length === 1 ? '' : 's') + ')</span></h3>');
+        h.push('<table class="amc8-table"><thead><tr><th>Rank</th><th>Student</th><th>Region</th><th>Average</th><th>Best</th><th>Scores</th><th>Titles earned</th></tr></thead><tbody>');
+        g.rows.forEach(function (r) {
+          var hon = ['dhr', 'hr', 'ar'].filter(function (k) { return r.honors[k]; })
+            .map(function (k) { return '<span class="amc8-lv amc8-lv-' + k + '">' + SH[k] + ' &times;' + r.honors[k] + '</span>'; }).join('<br>');
+          h.push('<tr><td class="amc8-num">' + r.rank + '</td><td><strong>' + esc(r.sid) + '</strong></td><td>' + esc(r.region) + '</td><td class="amc8-num">' +
+            r.avg.toFixed(1) + '</td><td class="amc8-num">' + r.best + '</td><td>' + chart(r.scores) + '</td><td>' +
+            hon + '</td></tr>');
+        });
+        h.push('</tbody></table>');
+      });
+      h.push('<h2>Test by test</h2>');
+    }
     f.papers.forEach(function (p) {
       h.push('<h2>' + paperName(p.paper) + ' <span class="amc8-hint">(' + p.taken + ' student' + (p.taken === 1 ? '' : 's') + ')</span></h2>');
       if (p.perfect.length) h.push('<p><span class="amc8-star">&#9733;</span> <strong>Perfect 25:</strong> ' + p.perfect.map(esc).join(', ') + '</p>');
