@@ -26,7 +26,13 @@ description: Scores and honor rolls of the club's AMC 8 mock tests, by student I
 .amc8-lv { display: inline-block; font-weight: bold; font-size: .85em; padding: 0 .4em; border-radius: 4px; white-space: nowrap; }
 .amc8-lv-dhr { background: #f7e3a1; color: #6b4b00; } .amc8-lv-hr { background: #dde7f7; color: #1f4a8a; } .amc8-lv-ar { background: #e3f1e3; color: #2b6a2b; }
 .amc8-star { color: #c99400; }
-.amc8-sum .amc8-lv { margin-left: .2em; }
+.amc8-sum { background: #fbeccd; border-radius: 10px; padding: 1em 1.2em .6em; margin: 1em 0 1.2em; }
+.amc8-kpis { display: flex; flex-wrap: wrap; gap: .6em 2.2em; align-items: flex-end; }
+.amc8-kpi { display: flex; flex-direction: column; }
+.amc8-kpi-v { font-size: 1.9em; font-weight: bold; line-height: 1.1; color: #6b4b00; font-variant-numeric: tabular-nums; }
+.amc8-kpi-main .amc8-kpi-v { font-size: 2.8em; color: #a23a12; }
+.amc8-kpi-l { font-size: .85em; color: #555; }
+.amc8-sum p { margin: .7em 0 .3em; }
 .amc8-spark { display: block; }
 .amc8-table .amc8-lv { margin: .1em 0; }
 </style>
@@ -70,9 +76,12 @@ description: Scores and honor rolls of the club's AMC 8 mock tests, by student I
       h.push('<h2>Overall standings</h2>');
       var all = [].concat.apply([], o.groups.map(function (g) { return g.rows; }));
       var atHr = all.filter(function (r) { return r.avg >= s.hr; }).length;
-      h.push('<p class="amc8-sum">Club average on the mock tests: <strong>' + o.avg.toFixed(1) + '</strong> out of 25. The ' + esc(s.year) +
-        ' AMC 8 national average was <strong>' + esc(s.avg) + '</strong>, and the Honor Roll cut-off is ' + esc(s.hr) + '. <strong>' + atHr + ' of ' + all.length +
-        '</strong> student' + (all.length === 1 ? '' : 's') + ' average at Honor Roll level or above.</p>');
+      var tile = function (v, label, cls) { return '<div class="amc8-kpi' + (cls ? ' ' + cls : '') + '"><span class="amc8-kpi-v">' + v + '</span><span class="amc8-kpi-l">' + label + '</span></div>'; };
+      h.push('<div class="amc8-sum">' +
+        '<div class="amc8-kpis">' + tile(o.avg.toFixed(1), 'Club average on the mock tests (out of 25)', 'amc8-kpi-main') +
+        tile(esc(s.avg), esc(s.year) + ' AMC 8 national average') + tile(esc(s.hr), 'Honor Roll cut-off') + '</div>' +
+        '<p>The club averages <strong>' + Math.abs(o.avg - s.avg).toFixed(1) + ' points ' + (o.avg >= s.avg ? 'above' : 'below') + '</strong> the national average. <strong>' + atHr + ' of ' + all.length +
+        '</strong> student' + (all.length === 1 ? '' : 's') + ' average at Honor Roll level or above.</p></div>');
       h.push('<p class="amc8-hint">Students are grouped by the number of tests they have finished, and ranked inside each group by their average first-try score (ties: best score). ' +
         'The chart shows each test in order (Round 1 Test 1 to Round 3 Test 2); dot colours are the honor rolls, dashed lines the cut-offs. Point at a dot to see the score.</p>');
       o.groups.forEach(function (g) {
