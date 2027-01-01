@@ -149,7 +149,7 @@ The contests are grouped from primary school to the International Mathematical O
 <h2 id="junior-olympiads">Junior olympiads</h2>
 <p>Olympiads with an age or grade limit: the first proof contests for middle-school and early high-school students.</p>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">11 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Olympiad">Olympiad</span><span class="ct-count" data-one="contest" data-many="contests">12 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="8" data-hi="9">
     <h3><a href="{{ '/contests/azerbaijan-junior-nmo-2026' | relative_url }}">Azerbaijan Junior NMO 2026</a></h3>
@@ -175,6 +175,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/cono-sur-2026' | relative_url }}">Cono Sur MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
     <p>6 problems. The Cono Sur Olympiad of the South American countries: two days, three problems each.</p>
+  </div>
+  <div class="card" data-lo="9" data-hi="9">
+    <h3><a href="{{ '/contests/hanoi-gifted-entrance-2026' | relative_url }}">Hanoi Gifted Entrance 2026</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">MS</span><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Olympiad">Olympiad</span></div>
+    <p>8 problems. Hanoi entrance exam to the high schools for the gifted 2026: the specialized mathematics paper, for students finishing grade 9.</p>
   </div>
   <div class="card" data-lo="8" data-hi="10">
     <h3><a href="{{ '/contests/jom-2026' | relative_url }}">JOM 2026</a></h3>
@@ -815,7 +820,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Expert">Expert</span><span class="ct-count" data-one="contest" data-many="contests">7 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Expert">Expert</span><span class="ct-count" data-one="contest" data-many="contests">8 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="11" data-hi="12">
     <h3><a href="{{ '/contests/china-mo-2026' | relative_url }}">China MO 2026</a></h3>
@@ -851,6 +856,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/vietnam-mo-2026' | relative_url }}">Vietnam MO 2026</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Expert">Expert</span></div>
     <p>7 problems. Vietnamese national olympiad (VMO): two days.</p>
+  </div>
+  <div class="card" data-lo="10" data-hi="12">
+    <h3><a href="{{ '/contests/vietnam-mo-2026-27-2026' | relative_url }}">Vietnam MO 2026-27</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Expert">Expert</span></div>
+    <p>7 problems. Vietnamese national olympiad (VMO) 2026-27: two days, seven problems.</p>
   </div>
 </div></div>
 </section>
@@ -1035,7 +1045,7 @@ The contests are grouped from primary school to the International Mathematical O
   </div>
 </div></div>
 <div class="ct-bandwrap">
-<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">20 contests</span></p>
+<p class="ct-band"><span class="ct-tg ct-df-Advanced">Advanced</span><span class="ct-count" data-one="contest" data-many="contests">22 contests</span></p>
 <div class="cards ct-cards">
   <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/argentina-ibero-tst-2026' | relative_url }}">Argentina Ibero TST 2026</a></h3>
@@ -1113,6 +1123,11 @@ The contests are grouped from primary school to the International Mathematical O
     <p>12 problems. Philippine Team Selection Test 2026 (for the 67th IMO): 12 problems.</p>
   </div>
   <div class="card" data-lo="10" data-hi="12">
+    <h3><a href="{{ '/contests/ptnk-selection-2026-27-2026' | relative_url }}">PTNK Selection Test 2026-27</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>4 problems. High School for the Gifted (PTNK), Ho Chi Minh City: selection test for its olympiad candidate team, 2026-27, four problems.</p>
+  </div>
+  <div class="card" data-lo="10" data-hi="12">
     <h3><a href="{{ '/contests/romania-egmo-tst-2026' | relative_url }}">Romania TST 2026 (EGMO)</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>6 problems. Romanian selection test for the EGMO team.</p>
@@ -1136,6 +1151,11 @@ The contests are grouped from primary school to the International Mathematical O
     <h3><a href="{{ '/contests/turkey-egmo-tst-2026' | relative_url }}">Turkey TST 2026 (EGMO)</a></h3>
     <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
     <p>6 problems. Turkish selection test for the EGMO team: two days, three problems each.</p>
+  </div>
+  <div class="card" data-lo="10" data-hi="12">
+    <h3><a href="{{ '/contests/vietnam-school-tsts-2026-27-2026' | relative_url }}">Vietnam School TSTs 2026-27 (selection)</a></h3>
+    <div class="ct-tags"><span class="ct-tg ct-lv">HS</span><span class="ct-tg ct-df-Advanced">Advanced</span></div>
+    <p>2 problems. Vietnamese school and provincial selection tests 2026-27: two sequence problems.</p>
   </div>
 </div></div>
 <div class="ct-bandwrap">
